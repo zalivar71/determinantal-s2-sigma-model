@@ -3,7 +3,8 @@
 **Author:** Vladimir Zuikov (Independent Researcher · ORCID [`0009-0006-5973-0085`](https://orcid.org/0009-0006-5973-0085))  
 **Public GitHub Repository:** [`https://github.com/zalivar71/determinantal-s2-sigma-model`](https://github.com/zalivar71/determinantal-s2-sigma-model)  
 **Permanent CERN Zenodo Index:** [All 19 Live Records (`creators.orcid:0009-0006-5973-0085`)](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest)  
-**Journal Submissions:** `RSPA-2026-1338` (*Proc. R. Soc. A*) · `JPhysA-126924` (*J. Phys. A*) · `NON-112071` (*Nonlinearity*)
+**Journal Submissions:** `RSPA-2026-1338` (*Proc. R. Soc. A*) · `JPhysA-126924` (*J. Phys. A*) · `NON-112071` (*Nonlinearity*)  
+**Public Research Log & Popular Essays:** [Substack (`zalivar.substack.com`)](https://zalivar.substack.com) · [Medium (`medium.com/@zalivar`)](https://medium.com/@zalivar)
 
 ![Determinantal S² Sigma Model — Overview](assets/hero_preview_determinantal_s2.png)
 
@@ -160,4 +161,5 @@ This table reflects our own strict internal audit as of **December 5, 2026** (th
 - **Governance & Independent Re-Verification:** See [`CONTRIBUTING.md`](CONTRIBUTING.md). Every proposed theorem, benchmark, or falsification must use the unaltered action $\mathcal{L}_\alpha$ and is independently re-derived and re-verified from scratch by the author (`Vladimir Zuikov`) before merging.
 - **Permanent Contributor Attribution:** See [`CREDITS.md`](CREDITS.md). Every contributor whose theorem, verified benchmark, refinement, or rigorous falsification is accepted retains full named authorship and discovery credit.
 - **Citation:** See [`CITATION.cff`](CITATION.cff).
+- **Public Research Log & Popular Essays:** Readable lab logs, benchmark walkthroughs, and open-problem essays are published on [Substack (`zalivar.substack.com`)](https://zalivar.substack.com) and [Medium (`medium.com/@zalivar`)](https://medium.com/@zalivar).
 - **Licensing.** See [`LICENSE`](LICENSE) for CC BY 4.0 on documentation, figures, and benchmark datasets, and MIT on verification software.
