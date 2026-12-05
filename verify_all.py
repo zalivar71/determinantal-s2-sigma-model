@@ -8,6 +8,7 @@ Use `--self-test-tamper` to run isolated tamper-detection probes in a temp copy.
 
 import ast
 import cmath
+import hashlib
 import json
 import math
 import pathlib
@@ -40,6 +41,21 @@ EXPECTED_DOCS = (
     "BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md",
     "BLIND_07_LATE_COSMOLOGY.md",
     "BLIND_08_ELECTRON.md",
+)
+
+DATA_FILES = (
+    "sheet_crossover_and_impedance.json",
+    "stored_momentum_and_one_eighteenth.json",
+    "milne_memory_and_crossing_shift.json",
+    "trapped_cones_and_sech_layers.json",
+)
+FIGURES = tuple(f"docs/{name[:-3]}_FIG1.png" for name in EXPECTED_DOCS if name.startswith("BLIND_"))
+HERO = "assets/hero_preview_determinantal_s2.png"
+RELEASE_FILES = (
+    ".gitignore", "CITATION.cff", "CONTRIBUTING.md", "CREDITS.md", "LICENSE",
+    "README.md", "verify_all.py", HERO, *FIGURES,
+    *(f"docs/{name}" for name in EXPECTED_DOCS),
+    *(f"data/{name}" for name in DATA_FILES),
 )
 
 GITHUB_URL = "https://github.com/zalivar71/determinantal-s2-sigma-model"
@@ -148,7 +164,13 @@ def verify_sheet_dataset(data_dir):
     data = json.loads((data_dir / "sheet_crossover_and_impedance.json").read_text(encoding="utf-8"))
 
     # 1. Pure-root Legendre/Gamma impedance vs Riccati ODE and FD grids
-    for row in data["exact_impedance_alpha0"]:
+    impedance_rows = data["exact_impedance_alpha0"]
+    expected_grid = [(a, k_ell) for a in (0.4, 0.8) for k_ell in (0.3, 1.0, 3.0)]
+    require(
+        [(row["a"], row["k_ell"]) for row in impedance_rows] == expected_grid,
+        "impedance grid is incomplete or changed",
+    )
+    for row in impedance_rows:
         z_exact = exact_sheet_impedance_alpha0(row["a"], row["k_ell"])
         require_close(row["gamma"], z_exact, 1e-12, f"Z_imp gamma a={row['a']} kell={row['k_ell']}")
         require_close(row["riccati"], z_exact, 1e-11, f"Z_imp riccati a={row['a']} kell={row['k_ell']}")
@@ -207,6 +229,14 @@ def verify_sheet_dataset(data_dir):
         for mode in ("local", "total"):
             m = c[mode]
             require(m["M_bar_sqrt"] < m["M_bar_cube_root"] < m["R_eff"] < c["baryons_median_abs_dex"], f"SPARC {cid} {mode} ordering mismatch")
+    # Exported medians from sealed fa32127d1, for the four headline square-root comparisons.
+    for cid, local, total in (
+        ("123", 0.044850297219, 0.040765810802),
+        ("153", 0.048446123217, 0.046155242805),
+    ):
+        for mode, expected in (("local", local), ("total", total)):
+            actual = cv["cohorts"][cid][mode]["M_bar_sqrt"]
+            require_close(actual, expected, 5e-12, f"SPARC {cid} {mode} sqrt median")
     require(cv["cohorts"]["123"]["local"]["sqrt_beats_cube_root_galaxies"] == 86, "SPARC 123 local win count mismatch")
     require(cv["cohorts"]["153"]["local"]["sqrt_beats_cube_root_galaxies"] == 103, "SPARC 153 local win count mismatch")
 
@@ -326,7 +356,16 @@ def verify_milne_dataset(data_dir):
 
     # 3. Barbashov-Chernikov crossing delay Delta_t = F/(1-a^2)
     bc = data["barbashov_chernikov_crossing_delay_alpha0"]
-    for run in bc["runs"]:
+    runs = bc["runs"]
+    require([run["a"] for run in runs] == [0.0, 0.35, 0.75], "crossing delay grid is incomplete")
+    # The archive uses p(u)=A(1-(u/L)^2)^6 for |u|<L, L=3/2.
+    # In these profile coordinates ∫p'² du = 64 A² L B(3/2,11).
+    # F_left in the physical characteristic coordinate is s times this integral.
+    beta = math.gamma(1.5) * math.gamma(11) / math.gamma(12.5)
+    integral = 64 * bc["amplitude_A"] ** 2 * 1.5 * beta
+    for run in runs:
+        delay = integral / math.sqrt(1 - run["a"] ** 2)
+        require_close(run["exact_delay"], delay, 5e-12, f"crossing delay from profile a={run['a']}")
         require(run["min_D_sampled"] > 0.0, f"Barbashov-Chernikov min_D <= 0 at a={run['a']}")
         rel_err = abs(run["measured_delay"] - run["exact_delay"]) / run["exact_delay"]
         require(rel_err < 2e-5, f"Barbashov-Chernikov relative delay error {rel_err} at a={run['a']}")
@@ -407,26 +446,29 @@ def verify_repo_hygiene(repo_root):
     require(GITHUB_URL in readme_text, f"README.md missing GitHub URL {GITHUB_URL}")
     require(ZENODO_ORCID_URL in readme_text, f"README.md missing Zenodo ORCID URL {ZENODO_ORCID_URL}")
     require(GITHUB_URL in citation_text, f"CITATION.cff missing GitHub URL {GITHUB_URL}")
-    require(ZENODO_ORCID_URL in citation_text, f"CITATION.cff missing Zenodo ORCID URL {ZENODO_ORCID_URL}")
     require(GITHUB_URL in credits_text and ZENODO_ORCID_URL in credits_text, "CREDITS.md missing bidirectional URLs")
     require("General Relativity Docking Scoreboard" in readme_text, "README.md missing General Relativity Docking Scoreboard")
 
-    # If docs/ is populated, verify all 10 expected Markdown monographs are present and bidirectionally linked
-    docs_dir = repo_root / "docs"
-    docs_checked = 0
-    if docs_dir.is_dir() and any(docs_dir.glob("*.md")):
-        for doc_name in EXPECTED_DOCS:
-            doc_path = docs_dir / doc_name
-            require(doc_path.is_file() and doc_path.stat().st_size > 0, f"Missing doc: docs/{doc_name}")
-            doc_text = doc_path.read_text(encoding="utf-8")
-            require(GITHUB_URL in doc_text, f"docs/{doc_name} missing GitHub URL {GITHUB_URL}")
-            require(ZENODO_ORCID_URL in doc_text, f"docs/{doc_name} missing Zenodo ORCID URL {ZENODO_ORCID_URL}")
-            if doc_name in ("BLIND_00_DETERMINANTAL_S2_MODEL.md", "BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md"):
-                require("General Relativity Docking Scoreboard" in doc_text, f"docs/{doc_name} missing General Relativity Docking Scoreboard")
-            docs_checked += 1
+    markdown = {"README.md": readme_text, "CONTRIBUTING.md": (repo_root / "CONTRIBUTING.md").read_text(),
+                "CREDITS.md": credits_text}
+    for doc_name in EXPECTED_DOCS:
+        relative_path = f"docs/{doc_name}"
+        doc_path = repo_root / relative_path
+        require(doc_path.is_file() and doc_path.stat().st_size > 0, f"Missing doc: {relative_path}")
+        doc_text = doc_path.read_text(encoding="utf-8")
+        require(GITHUB_URL in doc_text, f"{relative_path} missing GitHub URL {GITHUB_URL}")
+        require(ZENODO_ORCID_URL in doc_text, f"{relative_path} missing Zenodo ORCID URL {ZENODO_ORCID_URL}")
+        markdown[relative_path] = doc_text
+
+    for relative_path, doc_text in markdown.items():
+        doc_dir = (repo_root / relative_path).parent
+        for match in re.finditer(r"\]\(([^\s)]+)\)", doc_text):
+            target = match.group(1).partition("#")[0]
+            if target and ":" not in target:
+                require((doc_dir / target).exists(), f"{relative_path}: missing local link {target}")
 
     # Verify Hero Preview PNG (2560x1280)
-    hero_png = repo_root / "assets" / "hero_preview_determinantal_s2.png"
+    hero_png = repo_root / HERO
     require(hero_png.is_file() and hero_png.stat().st_size > 10000, "Missing or empty assets/hero_preview_determinantal_s2.png")
     hdr = hero_png.read_bytes()[:24]
     require(hdr[:8] == b"\x89PNG\r\n\x1a\n", "Hero preview is not a valid PNG")
@@ -445,14 +487,11 @@ def verify_repo_hygiene(repo_root):
             for m in math_span_re.finditer(raw_line):
                 require("|" not in m.group(1), f"README.md raw pipe in table math at line {lineno}: {m.group(0)}")
 
-    # Zero-email check across every tracked text file in the repository (skip .git/)
+    # Scan release text files, excluding Git metadata and local environment files.
     text_suffixes = {".md", ".json", ".cff", ".py", ".txt", ""}
     scanned = 0
-    for path in sorted(repo_root.rglob("*")):
-        if ".git" in path.parts:
-            continue
-        if not path.is_file():
-            continue
+    for name in RELEASE_FILES:
+        path = repo_root / name
         if path.suffix.lower() not in text_suffixes:
             continue
         content = path.read_text(encoding="utf-8")
@@ -460,98 +499,102 @@ def verify_repo_hygiene(repo_root):
         require(match is None, f"Email address found in {path.relative_to(repo_root)}: {match.group(0) if match else ''}")
         scanned += 1
 
-    return docs_checked, scanned
+    return len(EXPECTED_DOCS), scanned
+
+
+def verify_manifest(repo_root):
+    manifest = repo_root / "SHA256SUMS"
+    seen = set()
+    for line in manifest.read_text(encoding="utf-8").splitlines():
+        match = re.fullmatch(r"([0-9a-f]{64})  (\S+)", line)
+        require(match is not None, f"Malformed checksum entry: {line!r}")
+        digest, name = match.groups()
+        require(name in RELEASE_FILES and name not in seen, f"Unexpected or duplicate checksum entry: {name}")
+        path = repo_root / name
+        require(path.is_file() and not path.is_symlink(), f"Missing or nonregular release file: {name}")
+        require(hashlib.sha256(path.read_bytes()).hexdigest() == digest, f"SHA-256 mismatch: {name}")
+        seen.add(name)
+    require(seen == set(RELEASE_FILES), "Checksum manifest does not cover the full release")
 
 
 def run_all_checks(repo_root):
     audit_zero_asserts(repo_root / "verify_all.py")
+    docs_checked, files_scanned = verify_repo_hygiene(repo_root)
     data_dir = repo_root / "data"
     verify_sheet_dataset(data_dir)
     verify_one_eighteenth_dataset(data_dir)
     verify_milne_dataset(data_dir)
     verify_trapped_cones_dataset(data_dir)
-    docs_checked, files_scanned = verify_repo_hygiene(repo_root)
+    verify_manifest(repo_root)
     return docs_checked, files_scanned
 
 
+def mutate_json(path, transform):
+    data = json.loads(path.read_text(encoding="utf-8"))
+    transform(data)
+    path.write_text(json.dumps(data, indent=2), encoding="utf-8")
+
+
+def halve_crossing_delays(data):
+    for run in data["barbashov_chernikov_crossing_delay_alpha0"]["runs"]:
+        run["exact_delay"] *= 0.5
+        run["measured_delay"] *= 0.5
+
+
 def run_tamper_self_tests(repo_root):
-    probes = []
-    with tempfile.TemporaryDirectory(prefix="det_s2_tamper_") as tmp:
-        # Probe 1: Corrupt a primary JSON benchmark number
-        p1 = pathlib.Path(tmp) / "probe_json"
-        shutil.copytree(repo_root, p1, ignore=shutil.ignore_patterns(".git"))
-        target_json = p1 / "data" / "trapped_cones_and_sech_layers.json"
-        obj = json.loads(target_json.read_text(encoding="utf-8"))
-        obj["crossed_wave_quadratic_null"]["p0"] += 0.05
-        target_json.write_text(json.dumps(obj, indent=2), encoding="utf-8")
-        try:
-            run_all_checks(p1)
-            raise RuntimeError("TAMPER SELF-TEST FAILED: corrupted JSON was NOT rejected")
-        except RuntimeError as exc:
-            require("VERIFICATION FAILED" in str(exc), f"Unexpected error on probe 1: {exc}")
-            probes.append(("json_corrupt_p0", "REJECTED", str(exc)))
-
-        # Probe 2: Inject a fake email address into CREDITS.md
-        p2 = pathlib.Path(tmp) / "probe_email"
-        shutil.copytree(repo_root, p2, ignore=shutil.ignore_patterns(".git"))
-        credits_path = p2 / "CREDITS.md"
-        fake_addr = "fake.user" + chr(64) + "example.org"
-        credits_path.write_text(
-            credits_path.read_text(encoding="utf-8") + f"\nContact: {fake_addr}\n",
-            encoding="utf-8",
-        )
-        try:
-            run_all_checks(p2)
-            raise RuntimeError("TAMPER SELF-TEST FAILED: injected email was NOT rejected")
-        except RuntimeError as exc:
-            require("Email address found" in str(exc), f"Unexpected error on probe 2: {exc}")
-            probes.append(("email_injection", "REJECTED", str(exc)))
-
-        # Probe 3: Break a Zenodo Concept DOI in README.md
-        p3 = pathlib.Path(tmp) / "probe_doi"
-        shutil.copytree(repo_root, p3, ignore=shutil.ignore_patterns(".git"))
-        readme_path = p3 / "README.md"
-        readme_path.write_text(
-            readme_path.read_text(encoding="utf-8").replace("24793340", "99999999"),
-            encoding="utf-8",
-        )
-        try:
-            run_all_checks(p3)
-            raise RuntimeError("TAMPER SELF-TEST FAILED: broken Concept DOI was NOT rejected")
-        except RuntimeError as exc:
-            require("missing Concept DOI" in str(exc), f"Unexpected error on probe 3: {exc}")
-            probes.append(("broken_concept_doi", "REJECTED", str(exc)))
-
-        # Probe 4: Corrupt fa32127d1 GL(3) tensor virial upper bound
-        p4 = pathlib.Path(tmp) / "probe_fa32127d1_gl3"
-        shutil.copytree(repo_root, p4)
-        gl3_json = p4 / "data" / "stored_momentum_and_one_eighteenth.json"
-        gl3_obj = json.loads(gl3_json.read_text(encoding="utf-8"))
-        gl3_obj["corotating_gl3_tensor_virial_fa32127d1"]["exact_upper_bound"] = 0.35
-        gl3_json.write_text(json.dumps(gl3_obj, indent=2), encoding="utf-8")
-        try:
-            run_all_checks(p4)
-            raise RuntimeError("TAMPER SELF-TEST FAILED: corrupted fa32127d1 GL(3) ceiling was NOT rejected")
-        except RuntimeError as exc:
-            require("GL(3) upper bound" in str(exc), f"Unexpected error on probe 4: {exc}")
-            probes.append(("fa32127d1_gl3_ceiling_corrupt", "REJECTED", str(exc)))
-
-    return probes
+    sheet, stored, milne, trapped = (f"data/{name}" for name in DATA_FILES)
+    fake_email = "fake.user" + chr(64) + "example.org"
+    probes = (
+        ("crossed_wave_null", "crossed-wave null p0",
+         lambda d: mutate_json(d / trapped, lambda x: x["crossed_wave_quadratic_null"].__setitem__("p0", 1.56))),
+        ("email_injection", "Email address found",
+         lambda d: (d / "CREDITS.md").write_text((d / "CREDITS.md").read_text() + "\n" + fake_email)),
+        ("concept_doi", "missing Concept DOI",
+         lambda d: (d / "README.md").write_text((d / "README.md").read_text().replace("24793340", "99999999"))),
+        ("virial_ceiling", "GL(3) upper bound",
+         lambda d: mutate_json(d / stored, lambda x: x["corotating_gl3_tensor_virial_fa32127d1"].__setitem__("exact_upper_bound", 0.35))),
+        ("missing_docs", "Missing doc:",
+         lambda d: shutil.rmtree(d / "docs")),
+        ("missing_figure", "missing local link",
+         lambda d: (d / FIGURES[0]).unlink()),
+        ("empty_impedance", "impedance grid is incomplete",
+         lambda d: mutate_json(d / sheet, lambda x: x["exact_impedance_alpha0"].clear())),
+        ("changed_sparc", "SPARC 123 total sqrt median",
+         lambda d: mutate_json(d / sheet, lambda x: x["sparc_blind_5fold_cv_fa32127d1"]["cohorts"]["123"]["total"].__setitem__("M_bar_sqrt", 0.01))),
+        ("rescaled_delays", "crossing delay from profile",
+         lambda d: mutate_json(d / milne, halve_crossing_delays)),
+        ("changed_readme_number", "SHA-256 mismatch: README.md",
+         lambda d: (d / "README.md").write_text((d / "README.md").read_text().replace("0.07556", "9.99999"))),
+    )
+    for name, reason, mutate in probes:
+        with tempfile.TemporaryDirectory(prefix="det_s2_tamper_") as tmp:
+            replica = pathlib.Path(tmp)
+            for relative_path in (*RELEASE_FILES, "SHA256SUMS"):
+                destination = replica / relative_path
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(repo_root / relative_path, destination)
+            mutate(replica)
+            try:
+                run_all_checks(replica)
+            except RuntimeError as exc:
+                require(reason in str(exc), f"Unexpected error for {name}: {exc}")
+                print(f"TAMPER PROBE [{name}]: REJECTED -> {exc}")
+            else:
+                raise RuntimeError(f"TAMPER SELF-TEST FAILED: {name} was not rejected")
+    return len(probes)
 
 
 def main(argv):
     repo_root = pathlib.Path(__file__).resolve().parent
     docs_checked, files_scanned = run_all_checks(repo_root)
     print(
-        f"PASS: All analytical formulas, 4 JSON benchmarks, zero-assert AST audit, "
-        f"Concept DOIs ({len(CONCEPT_DOIS)}/9 + Paper XL + Paper XLI), and zero-email hygiene "
-        f"({files_scanned} files scanned, {docs_checked} docs checked) verified."
+        f"PASS: {len(RELEASE_FILES)} SHA-256 entries, selected numerical and formula checks "
+        f"for {len(DATA_FILES)} benchmark summaries, zero-assert AST audit, DOI text references, "
+        f"and local links ({files_scanned} text files scanned, {docs_checked} docs checked)."
     )
     if "--self-test-tamper" in argv:
         probes = run_tamper_self_tests(repo_root)
-        for name, status, detail in probes:
-            print(f"TAMPER PROBE [{name}]: {status} -> {detail}")
-        print(f"PASS: All {len(probes)}/4 tamper-detection probes rejected as expected.")
+        print(f"PASS: All {probes}/{probes} tamper-detection probes rejected as expected.")
     return 0
 
 

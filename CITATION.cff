@@ -7,20 +7,7 @@ authors:
     given-names: "Vladimir"
     affiliation: "Independent Researcher"
     orcid: "https://orcid.org/0009-0006-5973-0085"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.24793340"
-    description: "CERN Zenodo Concept DOI for the Manifesto and Complete Map (BLIND_00, resolves to all versions)"
-  - type: doi
-    value: "10.5281/zenodo.24867801"
-    description: "CERN Zenodo Record DOI for Paper XL"
-  - type: doi
-    value: "10.5281/zenodo.24872398"
-    description: "CERN Zenodo Record DOI for Paper XLI (Concept DOI 10.5281/zenodo.24872397)"
-  - type: url
-    value: "https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest"
-    description: "Complete CERN Zenodo index of all 19 live records by ORCID"
-license: "CC-BY-4.0"
+license: "MIT"
 repository-code: "https://github.com/zalivar71/determinantal-s2-sigma-model"
 url: "https://github.com/zalivar71/determinantal-s2-sigma-model"
 version: "2.0.0"
@@ -34,3 +21,22 @@ keywords:
   - "Milne wave memory"
   - "birefringence"
   - "reproducible verification"
+references:
+  - type: generic
+    title: "The Determinantal S² Sigma Model: Definition, First Principles, and Living Roadmap"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.24793340"
+  - type: generic
+    title: "Hyperboloid Barrier Breakdown, Constrained Fold Bifurcations, Two-Polarization Wave Budgets, Planar Layers, and Resonant Phase Currents in the Determinantal S² Sigma Model"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.24867801"
+  - type: generic
+    title: "Two-Regime π-Sheet Green Operator, Retarded Cosmological Memory Tower, Rank-≤2 Stored Wave Momentum, and Derrick 1/18 Limit in the Determinantal S² Sigma Model"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.24872398"

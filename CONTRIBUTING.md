@@ -49,6 +49,23 @@ To be eligible for independent re-verification, every Pull Request or Issue prop
 
 ---
 
+After an intentional change to the checked release files, regenerate `SHA256SUMS` and run the offline verifier. Preserve the source references when updating benchmark summaries.
+
+```sh
+python3 -B - <<'PYTHON'
+from hashlib import sha256
+from pathlib import Path
+from verify_all import RELEASE_FILES
+
+rows = [f"{sha256(Path(name).read_bytes()).hexdigest()}  {name}\n"
+        for name in sorted(RELEASE_FILES)]
+Path("SHA256SUMS").write_text("".join(rows), encoding="utf-8")
+PYTHON
+python3 -B -O verify_all.py --self-test-tamper
+```
+
+---
+
 ## 4. Preservation of Authorship & Discovery Credit
 
 Authorship and scientific priority are strictly preserved. Every contributor who discovers an additional theorem, verified benchmark, analytical refinement, or rigorous falsification retains **full named authorship and discovery credit** in [`CREDITS.md`](CREDITS.md), as well as in the relevant `docs/` monograph and subsequent CERN Zenodo version releases.

@@ -2,7 +2,7 @@
 
 This repository is released under a **dual license** depending on file type:
 
-1. **Documentation & Primary Benchmark Datasets (`*.md`, `docs/*.md`, `data/*.json`, `CITATION.cff`):**  
+1. **Documentation, Figures & Primary Benchmark Datasets (`*.md`, `assets/*.png`, `docs/*.png`, `data/*.json`, `CITATION.cff`):**
    Licensed under the **Creative Commons Attribution 4.0 International License (CC-BY-4.0)**.  
    You are free to share and adapt the material for any purpose, even commercially, provided you give appropriate attribution to **Vladimir Zuikov** (ORCID `0009-0006-5973-0085`) and any credited contributors listed in `CREDITS.md`, provide a link to the license, and indicate if changes were made.  
    Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
