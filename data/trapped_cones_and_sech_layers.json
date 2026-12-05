@@ -1,0 +1,119 @@
+{
+  "dataset": "trapped_cones_and_sech_layers",
+  "description": "Sharp inward reduced-energy flux lower bound c_* = (1 - |a|)/(1 + 2*alpha) across doubly trapped surfaces, future-cone alpha-only comoving phase lead Delta_chi_inf(1/2) = 0.0486756571, crossed-wave quadratic source null p0^2 = 1 + (2*alpha*s^3)^-1, and exact alpha=0 traveling sech phase-jump layer stress-energy vanishing (delta T^00 = delta T^0x = delta T^xx = 0).",
+  "sources": [
+    "nonlinearity_trapped_cones_submission/main_nonlinearity.tex",
+    "nonlinearity_trapped_cones_submission/data/{future_cone_scalar.json,resonant_null.json,layer_stress.json,cones_stabilized.json}"
+  ],
+  "sharp_flux_lower_bound": {
+    "formula": "c_* = (1 - |a|) / (1 + 2*alpha)",
+    "samples": [
+      {"a": 0.0, "alpha": 0.0, "c_star": 1.0},
+      {"a": 0.4, "alpha": 0.0, "c_star": 0.6},
+      {"a": 0.4, "alpha": 0.01, "c_star": 0.5882352941176471},
+      {"a": 0.4, "alpha": 0.5, "c_star": 0.3}
+    ],
+    "trapped_pulse_regularity_check": {
+      "case": "pulse",
+      "dx": 0.00125,
+      "t_end": 1.634,
+      "alpha0_min_D": 0.001511047319503911,
+      "alpha0_max_margin": 1.1843162847868642,
+      "alpha01_min_D": 0.0008872574853875381,
+      "alpha01_max_margin": 0.797528891052933
+    }
+  },
+  "future_cone_phase_lead": [
+    {
+      "alpha": 0.0,
+      "C": 1.0,
+      "dchi": 0.0,
+      "direct_dchi": 0.0,
+      "phase": 1.4021821053254655
+    },
+    {
+      "alpha": 0.1,
+      "C": 1.0,
+      "dchi": 0.014550669017733657,
+      "direct_dchi": 0.014550669017733657,
+      "phase": 1.413396253190849
+    },
+    {
+      "alpha": 0.5,
+      "C": 1.0,
+      "dchi": 0.048675657056427436,
+      "direct_dchi": 0.04867565705642744,
+      "phase": 1.4396135094223417
+    },
+    {
+      "alpha": 0.5,
+      "C": -8.0,
+      "dchi": 0.048675657056427436,
+      "direct_dchi": 0.04867565705642744,
+      "phase": -2.8792270188446834
+    },
+    {
+      "alpha": 1.0,
+      "C": 1.0,
+      "dchi": 0.06927398911497437,
+      "direct_dchi": 0.06927398911497439,
+      "phase": 1.4555146327684454
+    }
+  ],
+  "crossed_wave_quadratic_null": {
+    "a": 0.4,
+    "alpha": 0.5,
+    "p0": 1.5162176668636593,
+    "quadratic_slope": -12.68218707548516,
+    "fourth": 182.18257809078713,
+    "shift": 14.365233457480574,
+    "rows": [
+      {
+        "amplitude": 0.006,
+        "p": 1.5167356054842682,
+        "scaled_shift": 14.387183905802587,
+        "minimum_D": 0.8387947724197827
+      },
+      {
+        "amplitude": 0.00075,
+        "p": 1.5162257474956085,
+        "scaled_shift": 14.365567909556551,
+        "minimum_D": 0.8399811800096887
+      }
+    ]
+  },
+  "traveling_sech_phase_jump_layer": {
+    "a": 0.4,
+    "v": 0.5040833264451424,
+    "n": 48,
+    "rows": [
+      {
+        "alpha": 0.0,
+        "delta_E": 3.947395288804725e-15,
+        "delta_P": 2.2419209817506975e-15,
+        "delta_Txx": 2.117208296456842e-15,
+        "W": 0.6681317235390328,
+        "Q": -1.670329308847572,
+        "min_D": 0.8400006765985134
+      },
+      {
+        "alpha": 0.003095,
+        "delta_E": 0.00027802745119277013,
+        "delta_P": 0.0001401490024525799,
+        "delta_Txx": 7.064677537773256e-05,
+        "W": 0.6681314023440396,
+        "Q": -1.6696334372321169,
+        "min_D": 0.840000676817573
+      },
+      {
+        "alpha": 0.5,
+        "delta_E": 0.024986464323787868,
+        "delta_P": 0.012595260052437461,
+        "delta_Txx": 0.006349060584676313,
+        "W": 0.6675570204158123,
+        "Q": -1.6064263902300613,
+        "min_D": 0.8400006922038892
+      }
+    ]
+  }
+}

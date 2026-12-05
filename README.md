@@ -1,0 +1,161 @@
+# The Determinantal $S^2$ Sigma Model
+
+**Author:** Vladimir Zuikov (Independent Researcher · ORCID [`0009-0006-5973-0085`](https://orcid.org/0009-0006-5973-0085))  
+**Public GitHub Repository:** [`https://github.com/zalivar71/determinantal-s2-sigma-model`](https://github.com/zalivar71/determinantal-s2-sigma-model)  
+**Permanent CERN Zenodo Index:** [All 19 Live Records (`creators.orcid:0009-0006-5973-0085`)](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest)  
+**Journal Submissions Under Peer Review:** `RSPA-2026-1338` (*Proc. R. Soc. A*) · `JPhysA-126924` (*J. Phys. A*) · `NON-112071` (*Nonlinearity*)
+
+![Determinantal S² Sigma Model — Overview](assets/hero_preview_determinantal_s2.png)
+
+---
+
+## 1. Scientific Overview
+
+This repository is the canonical public benchmark, documentation, and verification hub for the **potential-free determinantal $S^2$ sigma model** on flat $(3+1)$-dimensional Minkowski spacetime $(\mathbb{R}^{1,3}, \eta)$, $\eta = \operatorname{diag}(-1, 1, 1, 1)$:
+
+$$\mathcal{L}_\alpha = -\bigl[F_\alpha(D) - F_\alpha(b)\bigr], \qquad F_\alpha(D) = \frac{\sqrt{D} + \alpha D}{1 + 2\alpha} \quad (\alpha \ge 0), \qquad D = -\det(\eta + dN^\top dN) > 0,$$
+
+for a unit-vector field $N : \mathbb{R}^{1,3} \to S^2 \subset \mathbb{R}^3$ ($|N| = 1$) over a homogeneous equatorial co-rotating background $N_{\mathrm{bg}}(t) = (\cos(at), \sin(at), 0)$ with $0 \le |a| < 1$ and $b = s^2 = 1 - a^2$.
+
+- **Zero potential term, zero gauge fields, zero free parameters added:** every localized topological soliton ($H = \pm 1, \pm 2$), traveling $H = 0$ vortex ring, birefringent characteristic cone, trapped-surface bound, late-time cosmological history ($\tau^3 j(a) = C$), and nonlinear wave-memory tail is derived strictly from $\mathcal{L}_\alpha$.
+- **Strict epistemological separation:** every monograph and benchmark distinguishes **PROVED** continuum theorems, **VERIFIED** multi-grid numerical certificates (`min D > 0`), **FALSIFIED / EXCLUDED** mechanisms, and **OPEN** walls.
+
+---
+
+## 2. Quick-Start Verification
+
+Zero external `pip` dependencies are required — only Python 3 standard library (`math`, `cmath`, `json`, `re`, `ast`, `pathlib`, `tempfile`, `shutil`).
+
+```bash
+# Clone the canonical public repository
+git clone https://github.com/zalivar71/determinantal-s2-sigma-model.git
+cd determinantal-s2-sigma-model
+
+# Full analytical + JSON benchmark + document integrity verification (bytecode-free, assert-free)
+python3 -B verify_all.py
+
+# Same under -O plus isolated tamper-detection self-test
+python3 -B -O verify_all.py --self-test-tamper
+```
+
+`verify_all.py` contains **zero `assert` statements** (enforced by AST self-audit), so it behaves identically under `python3 -B` and `python3 -B -O`.
+
+---
+
+## 3. Talk With Your Own AI About This World (Zero-Trust & Big-Picture Guide)
+
+> **Want to explore this yourself in 2 minutes?**  
+> **Clone or point your AI agent at this Git repository — or simply drop all 10 Markdown files from [`docs/`](docs/) into ChatGPT, Claude, Gemini, or DeepSeek** — and talk with your AI about what an astonishing physical world emerges from one potential-free unit-sphere field (and ask it to audit every equation with zero trust!).
+
+Try pasting any of these three starter prompts (full guide in [`docs/00_HOW_TO_DISCUSS_WITH_AI.md`](docs/00_HOW_TO_DISCUSS_WITH_AI.md)):
+1. **Big-Picture Wonder:** *"Walk me through what an astonishing physical world emerges from this single potential-free S² field — from why light has a speed limit without postulating one, knotted protons, 720° spin tethers, and four levels of spatial memory to zero-Λ cosmology — and show me honestly where the open walls still stand."*
+2. **Adversarial Zero-Trust Audit:** *"Act as a skeptical mathematical-physics referee. Audit the PROVED vs. FALSIFIED vs. OPEN separation across `docs/BLIND_00`–`BLIND_08` and `verify_all.py`. Are the proven theorems internally sound, and are any claims overstated?"*
+3. **Next Killer Test:** *"Given the exact open walls (a > 0 co-rotating core response vs. PPN γ = 1, dynamic π-sheet scale ℓ, seedless H = 0 ring birth, and ħ / Bell), what is the sharpest falsifiable next test?"*
+
+---
+
+## 4. Core Monographs in `docs/` (10 Markdown Documents)
+
+> [!NOTE]
+> **Living Documentation & Editorial Notice:** All primary benchmark datasets in [`data/`](data/) and core analytical identities are machine-checked on every update by [`verify_all.py`](verify_all.py). At the same time, the Markdown monographs in [`docs/`](docs/) (and narrative summaries in this `README.md`) are **living research documents** that are updated regularly as new continuum proofs, falsification controls, and multi-grid runs are sealed. Because of this active update cadence, the Markdown text may occasionally contain minor typographical, notation, or editorial slips. In any discrepancy, [`verify_all.py`](verify_all.py) and the primary JSON records in [`data/`](data/) take precedence — and bug/typo reports via Issues or Pull Requests are warmly welcomed (with full credit in [`CREDITS.md`](CREDITS.md)).
+
+The `docs/` directory houses the self-contained AI-discussion guide and all nine living monographs (`BLIND_00`–`BLIND_08`, v2.0), each permanently archived on CERN Zenodo under its Concept DOI (which always resolves to the latest version):
+
+| # | File in `docs/` | Topic | CERN Zenodo Concept DOI |
+|---|---|---|---|
+| — | [`docs/00_HOW_TO_DISCUSS_WITH_AI.md`](docs/00_HOW_TO_DISCUSS_WITH_AI.md) | Blind-Protocol Guide & Adversarial AI Audit Prompts | — |
+| 00 | [`docs/BLIND_00_DETERMINANTAL_S2_MODEL.md`](docs/BLIND_00_DETERMINANTAL_S2_MODEL.md) | Manifesto & Complete Map of the Determinantal $S^2$ Model | `10.5281/zenodo.24793340` |
+| 01 | [`docs/BLIND_01_PROTON.md`](docs/BLIND_01_PROTON.md) | Topological $H = \pm 1$ Hopf Solitons | `10.5281/zenodo.24791651` |
+| 02 | [`docs/BLIND_02_NEUTRINO.md`](docs/BLIND_02_NEUTRINO.md) | Neutral Chiral Waves & Achromatic $-I_2$ Holonomy | `10.5281/zenodo.24792304` |
+| 03 | [`docs/BLIND_03_NUCLEAR_BINDING.md`](docs/BLIND_03_NUCLEAR_BINDING.md) | Multi-Hopf Binding ($E(2) < 2E(1)$) & Mergers | `10.5281/zenodo.24792423` |
+| 04 | [`docs/BLIND_04_LIGHT_AND_CHARGE.md`](docs/BLIND_04_LIGHT_AND_CHARGE.md) | Causal Light Cones, Birefringence & Topological Charge | `10.5281/zenodo.24792542` |
+| 05 | [`docs/BLIND_05_SPIN_AND_QUANTUM_PHASE.md`](docs/BLIND_05_SPIN_AND_QUANTUM_PHASE.md) | $\pi_4(S^2) = \mathbb{Z}_2$ Spinor Holonomy & Open Quantum Walls | `10.5281/zenodo.24792696` |
+| 06 | [`docs/BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md`](docs/BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md) | Optical Metric, Trapped Cones, Light Bending & Open $1/r$ Walls | `10.5281/zenodo.24790699` |
+| 07 | [`docs/BLIND_07_LATE_COSMOLOGY.md`](docs/BLIND_07_LATE_COSMOLOGY.md) | Late-Time Cosmology ($\tau^3 j(a) = C$, 6 BAO/SN Surveys) & Early Horizon | `10.5281/zenodo.24792812` |
+| 08 | [`docs/BLIND_08_ELECTRON.md`](docs/BLIND_08_ELECTRON.md) | Traveling $H = 0$ Vortex-Ring Sector & Non-Axisymmetric Stability | `10.5281/zenodo.24793087` |
+
+**Complete CERN Zenodo Record Series (19 Live Records through `Paper XL` & `Paper XLI`):**  
+The 9 living monographs above plus 10 pure-PDE & audit records culminating in **`Paper XL` (`10.5281/zenodo.24867801`)** and **`Paper XLI` (`10.5281/zenodo.24872398`, Concept `10.5281/zenodo.24872397`)** — all indexed at [zenodo.org/search?q=creators.orcid:0009-0006-5973-0085](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest).
+
+---
+
+## 5. Core Exact Formulas & Verified Benchmarks (`data/*.json`)
+
+Every number in [`data/`](data/) is extracted directly from sealed primary runs and independently re-checked by [`verify_all.py`](verify_all.py):
+
+| Benchmark Dataset | Key Exact Formulas & Certified Values |
+|---|---|
+| [`data/sheet_crossover_and_impedance.json`](data/sheet_crossover_and_impedance.json) | Pure-root central $\pi$-sheet impedance $Z_{\mathrm{imp}} = q^2 \frac{\Gamma(z)\Gamma(w)}{2\Gamma(z+1/2)\Gamma(w+1/2)}$ matching Riccati ODE to $10^{-14}$ and finite differences; static crossover $1/R^2 \to 1/R$ at $R_\times = 1/a$ ($\alpha=0, 0 < a < 1$); exact transverse band edge $k_* = a\sqrt{1-a^2}$ ($\operatorname{sech}^{1-a^2}(z/\ell)$); zero-fit 44-galaxy SPARC test (`0.102 dex` vs `0.324 dex`); sealed `fa32127d1` blind 5-fold CV SPARC benchmark (`123 / 153` galaxies, `1,146 / 1,283` outer points, 0 per-galaxy params, $V_{\mathrm{flat}}$ excluded: `0.2966 dex` baryons vs `0.0408 / 0.0462 dex` at $\ell \propto \sqrt{M_{\mathrm{bar}}}$ and `0.0542 / 0.0540 dex` at $\ell \propto M_{\mathrm{bar}}^{1/3}$), constant-$Q$ edge slip (`-1.3194 / -1.2825 / -1.2621`), and exact reciprocity $\partial_a F_R = \partial_R Q$ (`4.94e-8`). |
+| [`data/stored_momentum_and_one_eighteenth.json`](data/stored_momentum_and_one_eighteenth.json) | Rank-$\le 2$ stored-momentum cancellation bound $\frac{1}{3} C_{\mathrm{stat}} \le \bar{C}_{\mathrm{mech}} \le \frac{2}{3} C_{\mathrm{stat}}$ (`63.8%–66.4%` cancelled on $H=1,2$ maps at $\alpha=0.01$); Derrick static virial ceiling $0 \le C_{\mathrm{fast}} \le C_s \le \min\bigl[\tfrac{2}{9}, \tfrac{2(1+2\alpha)}{27}\bigr]$ (`0.07556` at $\alpha=0.01$); single-scale limit $C_s \to 1/18 = 0.055555\ldots$ and $C_f \to 0$ as $\alpha \downarrow 0$ (`0.05555648` for $H=1$, `0.05555582` for $H=2$ at $\alpha=10^{-7}$); sealed `fa32127d1` $a > 0$ $GL(3)$ tensor virial $M \succeq W I_3$, $C_{\mathrm{mech}} \le (1+2\alpha)/(6s) = 0.1815$ vs optical target $0.31264$ ($2s^2 > 1 + 2\alpha s$), and 3D FE light-to-body ratios `11.40` ($H=1$) and `11.46` ($H=2$). |
+| [`data/milne_memory_and_crossing_shift.json`](data/milne_memory_and_crossing_shift.json) | Future-cone Milne spherical wave memory: primary $\tau^{-4}$ tail via ${}_2F_1(-2/3, 1/3; 2; e^{-6X})$ (`1.69409` theory vs `1.69406` PDE at $\alpha=0.01, \chi=0.5$); compensated $K_3 = 0$ secondary $\tau^{-7}\sinh(6\chi)/\sinh\chi$ law with positive prefactor $80(27d+1)c_1^2/[9(1+d)^2]$ and ${}_2F_1(-2/3, 4/3; 3; e^{-6X})$; nonlinear even $\varepsilon^2\tau^{-4}$ memory return plateau (`1.319` at $\alpha=0$, `1.287` at $\alpha=0.01$); exact Barbashov–Chernikov crossing delay $\Delta t = \mathcal{F}/(1-a^2)$ verified at $a \in \{0, 0.35, 0.75\}$ (`0.14100533`, `0.15052643`, `0.21318223`). |
+| [`data/trapped_cones_and_sech_layers.json`](data/trapped_cones_and_sech_layers.json) | Sharp inward reduced-energy flux lower bound $c_* = (1-\lvert a\rvert)/(1+2\alpha)$ across doubly trapped surfaces (ruling out stationary finite-energy closed trapped surfaces); $\alpha$-only future-cone phase lead $\Delta\chi_\infty(1/2) = 0.0486756571$; crossed-wave quadratic source null $p_0^2 = 1 + (2\alpha s^3)^{-1}$ ($p_0 = 1.5162176669$ at $a=0.4, \alpha=0.5$); exact $\alpha=0$ traveling $\operatorname{sech}$ phase-jump layer with $\delta T^{00} = \delta T^{0x} = \delta T^{xx} \equiv 0$. |
+
+---
+
+## 6. 12-Sector Internal Audit Scoreboard: What Is Covered vs. What Is Not Covered (`OPEN`)
+
+This table reflects our own strict internal audit as of **December 5, 2026** (through `Paper XL`, `Paper XLI`, `NON-112071`, `Package 145–146`, `991c94e3f`, and `fa32127d1`). Every sector is labeled honestly — nothing unproven is counted as solved:
+
+| # | Physical Sector | Internal Audit Status | What Is Covered (Proved Theorems & Verified 3D Runs) | What Is NOT Covered Yet (`OPEN` Walls) |
+|---|---|---|---|---|
+| 1 | **Causality & Speed of Light** | **COVERED** | Two nested cones inside $\mathcal{C}_\eta$, $\lvert\mathbf{P}\rvert \le E$, strict $\lvert\mathbf{P}\rvert < E$ for $H \neq 0$, exact Barbashov–Chernikov colliding-pulse arrival lag $\Delta t = \mathcal{F}/(1-a^2)$ at zero momentum exchange, crossed-wave resonance & exact quadratic null $p_0^2 = 1 + (2\alpha s^3)^{-1}$ | — |
+| 2 | **Special Relativity** | **COVERED** | Exact Lorentz-invariant action, exact contraction at $\alpha = 0$, Legendre identities $dW = v\,dP - Q\,da$, $M_{\mathrm{inert}} = K(0) - a^2 K_{qq}(0)$, helical Fermi vs. proper-time lag distinction | — |
+| 3 | **Proton ($H = \pm 1$) & Antiproton** | **MOSTLY COVERED** | $\pi_3(S^2) = \mathbb{Z}$, map-level $R_J W \ge 64\alpha\lvert H\rvert/(1+2\alpha)$, $Q_1(a)$ turnover ($a_* \approx 0.591 / 0.731$), exact dipole law $U_{q_i} = -4\pi f_b d_i$, 1st-moment self-orbit obstruction, universal slow-cone limit $C_s \to 1/18$ | Global continuum minimizer existence on $\mathbb{R}^3$; complete $(+1,-1) \to \text{waves}$ annihilation |
+| 4 | **Nuclear Binding ($H = 2, 3, 4$)** | **PARTIAL / STRONG BASE** | Barrierless 3D $1+1 \to 2$ merger (`128³`/`81³`, $E(2) < 2E(1)$); universal $H=1$ vs. $H=2$ slow-cone convergence $C_s(1), C_s(2) \to 1/18$ (`0.05555648` vs. `0.05555582` at $\alpha = 10^{-7}$) | Resolving $\sim 135\times$ static deuteron overbinding ($0.1185\%$); $H \ge 3$ binding spectrum |
+| 5 | **Neutrino ($C_3$-Neutral Sector)** | **PARTIAL / STRONG BASE** | Compact 3-tube packet $H = 0, \mathbf{Q} = \mathbf{0}$, exact $-I_2$ holonomy ($< 10^{-15}$), reproducible 3D chiral scattering contrast on `193³` | Sub-eV mass $m_\nu < 0.45\,\mathrm{eV}$, 3-flavor oscillations, weak $\beta$-decay emission |
+| 6 | **Late-Time Cosmology ($H(z)$)** | **COVERED (SHAPE)** | Exact comoving law $\tau^3 j(a) = C$ + zero-pole meridian branch $E_{\mathrm{mer}}$ beats flat $\Lambda\mathrm{CDM}$ in $\Delta\chi^2$ & $\Delta\mathrm{AIC}$ across all 6 BAO/SN compilations without $\Lambda$ | Dynamical derivation of $E_{\mathrm{mer}}$ from a soliton ensemble; early $r_d \approx 147\,\mathrm{Mpc}$ match |
+| 7 | **Optical Horizons ("BH")** | **PARTIAL / STRONG BASE** | All-tangent 3D trapping of both cones, sharp inward work flux $\ge (1-\lvert a\rvert)/(1+2\alpha)$ (no stationary finite-energy trapped surface), $\alpha = 0$ breakdown vs. $\alpha = 0.1$ smooth reopening ($D_{\mathrm{center}} = 1$), $D \sim \tau^6/(1+2\alpha)^2$ | Global 3D continuation past the first focus $D = 0$ |
+| 8 | **Light in Gravity (Lensing & PPN)** | **PARTIAL / PPN WALL** | Radiation-flux eikonal delay $+I/B$ & bending $-I/B^2$; closed weak optical orbit delay $\delta T/T_0 = \frac{2}{3}\rho$; exact rank-$\le 2$ stored-momentum & Derrick static ceiling $\chi_{\mathrm{light}}/C_s \ge 9/(1+2\alpha)^2 \approx 8.65$ (`12` as $\alpha \downarrow 0$); sealed `fa32127d1` $a > 0$ $GL(3)$ tensor virial $M \succeq W I_3$ ($C_{\mathrm{mech}} \le (1+2\alpha)/(6s)$, 3D FE ratios `11.40 / 11.46`) | Exact PPN $\gamma = 1$ (ratio $2$) beyond stationary $a \ge 0$ ray-ensemble & pure-phase classes |
+| 9 | **Slow-Body Gravity (`1/R²`, `SPARC`, LIGO)** | **NOT COVERED (MAIN `OPEN` WALL)** | Exact two-regime $1/R^2 \to 1/R$ $\pi$-sheet Green operator ($R_\times = 1/a$, Legendre $\Gamma$-impedance, $C_{++}<0$, $k_* = a\sqrt{1-a^2}$); sealed `fa32127d1` blind 5-fold CV SPARC (`0.0408 / 0.0462 dex` at $\ell \propto \sqrt{M_{\mathrm{bar}}}$ vs `0.0542 / 0.0540 dex` at $\ell \propto M_{\mathrm{bar}}^{1/3}$), exact reciprocity $\partial_a F_R = \partial_R Q$, normal-translation $j = \partial_Z U = 0$, and constant-$Q$ edge slip (`-1.3194 / -1.2825 / -1.2621`); universal $C_s \to 1/18$ limit | Autonomous normal load $j/M$ on free cores; universal $G_N$ & $1/R^2$ orbits; dynamic $\ell \propto \sqrt{M_{\mathrm{bar}}}$ law & sheet stability; free spin-2 TT waves (LIGO) |
+| 10 | **Electron ($H = 0$) & Coulomb** | **PARTIAL / `OPEN` SELECTION** | $P(v)$ fold cusp, twin $(P, Q)$ rings, non-axisymmetric $m \ge 2$ Hessian stability (`+0.3795`), stress-free $\alpha=0$ $\operatorname{sech}$ layer ($\delta T^{00}=\delta T^{0x}=\delta T^{xx}\equiv 0$), anisotropic ring inertia ($P_v < 0$ vs. $P/v > 0$) | Seedless $H = 0$ ring birth; discrete $(P_*, Q_*)$ & $m_p/m_e$; positive longitudinal rest inertia; sign-reversing $1/r^2$ Coulomb law |
+| 11 | **Quantum Mechanics ($\hbar$, Bell)** | **NOT COVERED (`OPEN`)** | Classical spin-$1/2$ $\pi_4(S^2) = \mathbb{Z}_2$ (`-I₂`) verified on 3D V100 lift ($0^\circ \to 360^\circ \to 720^\circ$, $D \ge 1$); adiabatic mode-action law $F(R,I) - F(R,0) = -\int_0^I \nabla_R\omega\,\mathrm{d}I'$ | Universal action quantum $\hbar$, single-photon discreteness, Born rule, Bell/CHSH violation |
+| 12 | **Early Universe (CMB, BBN)** | **PARTIAL (MEMORY) / `OPEN` CMB** | Finite future-cone horizon & $\alpha$-only phase lead `0.0486756571`; exact retarded memory tower: linear $\tau^{-4}$ (${}_2F_1$), compensated $\tau^{-7}$ ($K_3 = 0$, 113-bit verified), and nonlinear $\varepsilon^2\tau^{-4}$ return (`1.319 / 1.287`) | Shared decoupling epoch $\tau_{\mathrm{dec}}$, sound horizon $r_d \approx 147\,\mathrm{Mpc}$, CMB acoustic peaks, BBN |
+
+### 6B. General Relativity Docking Scoreboard: What Is Absorbed vs. What GR Still Holds (`OPEN`)
+
+| # | Classical GR Pillar / Empirical Test | Docking Status | What $\mathcal{L}_\alpha$ Already Reproduces on Flat Spacetime | What Remains Unabsorbed in GR (`OPEN` Docking Gate) |
+|---|---|---|---|---|
+| 1 | **Curved Light Cones, Gravitational Redshift & Shapiro Delay** | **ABSORBED (KINEMATICS)** | Woodbury nested optical metrics ($h^{-1}, k \preceq \eta^{-1}$), eikonal delay $\delta t \propto +I/B$ & bending $\Delta\vartheta \propto -I/B^2$, closed optical-clock dilation $\delta T/T_0 = \frac{2}{3}\rho$, Barbashov–Chernikov arrival lag $\Delta t = \mathcal{F}/(1-a^2)$ | Self-consistent stationary $1/R$ field normalization around a free body |
+| 2 | **Weak Equivalence Principle ($a_{\mathrm{grav}}$ independent of composition)** | **ABSORBED IN $\alpha \downarrow 0$ LIMIT** | Universal $W_*$-normalized slow-cone response $C_s \to 1/18$ ($0.0555565$ vs. $0.0555558$ for $H=1,2$) | Extending universal free-fall response to dynamically dressed / moving cores at finite $(a, \alpha)$ |
+| 3 | **Black-Hole Horizons & Singularity Resolution** | **ABSORBED (REGULARIZED)** | All-tangent 3D trapping of both cones, sharp inward flux $\ge (1-\lvert a\rvert)/(1+2\alpha)$ (no eternal static horizon), $\alpha > 0$ smooth reopening ($D_{\mathrm{center}} = 1$) replacing the $\alpha = 0$ singularity | Global 3D exterior + interior evolution past the first focus and ringdown spectrum |
+| 4 | **Late-Time Friedmann Expansion & Distance Duality (Zero $\Lambda$)** | **ABSORBED (LATE-TIME SHAPE)** | Exact $\tau^3 j(a) = C$, optical Etherington reciprocity $D_L = (1+z)^2 D_A$, beats flat $\Lambda\mathrm{CDM}$ across all 6 BAO/SN surveys without $\Lambda$ | Dynamical derivation of $H_t(z)$ from a soliton/wave sea; early-universe $r_d \approx 147\,\mathrm{Mpc}$ & CMB peaks |
+| 5 | **Newtonian $1/R^2$ Law & Active Gravitational Mass ($G_N$)** | **NOT YET ABSORBED (`OPEN`)** | Static $\pi$-sheet Green operator gives $1/R^2 \to 1/R$ ($R_\times = 1/a$) for prescribed loads; free pairs on a finite patch acquire finite-time inward impulse | Autonomous sustained $1/R^2$ attraction between free cores (static monopole $j = \partial_Z U = 0$) and first-principles formula for $G_N$ |
+| 6 | **Eddington / Cassini Light-Bending Factor $2$ ($\gamma_{\mathrm{PPN}} = 1$)** | **NOT YET ABSORBED (`OPEN` WALL)** | Exact rank-$\le 2$ stored-momentum & $GL(3)$ virial theorems prove equilibrium short-wave baths on static/co-rotating cores give ratio $\ge 8.65$ (`11.40 / 11.46` at $a = 0.35$) vs. GR's `2` | Escaping the static ray-bath ceiling via mode-dressed cores, coherent metric geodetics, or tail-reconstructed inertia ($\lvert\gamma - 1\rvert < 2.3\times 10^{-5}$) |
+| 7 | **Mercury Perihelion ($\beta_{\mathrm{PPN}} = 1$) & Frame Dragging (Lense–Thirring)** | **NOT YET ABSORBED (`OPEN`)** | Helical critical cylinder $r_{\mathrm{cyl}} = c_\psi/\lvert\Omega\rvert$, Fermi vs. proper-time lag, 1st-moment self-orbit obstruction | Nonlinear $O((GM/Rc^2)^2)$ two-body Lagrangian ($\beta_{\mathrm{PPN}} = 1$, $43''/\text{century}$) and gravitomagnetic spin-orbit coupling |
+| 8 | **LIGO/Virgo Quadrupole Waves ($+, \times$, $c_{\mathrm{GW}} = c$) & Binary Pulsars** | **NOT YET ABSORBED (`OPEN`)** | Strictly causal wave propagation ($\le 1$) and birefringence bounds | Emergent spin-2 TT interferometer strain ($+, \times$) with $\lvert c_{\mathrm{GW}}/c - 1\rvert < 10^{-15}$ and suppression of scalar/dipole radiation ($\propto v^5/c^5$) |
+| 9 | **Solar-System-to-Galaxy Crossover (`SPARC` $1/R^2 \to 1/R$)** | **EMPIRICALLY MATCHED / THEORY `OPEN`** | Blind 5-fold CV across 123 / 153 `SPARC` galaxies hits `0.0408 / 0.0462 dex` ($\sim 10\%$) at $\ell \propto \sqrt{M_{\mathrm{bar}}}$ (`0.0542 / 0.0540 dex` at cold $\ell \propto M_{\mathrm{bar}}^{1/3}$) with 1 global constant & zero dark matter | Dynamical stabilization of finite $\pi$-patch edges ($W_{\varepsilon\varepsilon}\rvert_Q < 0$ in statics) and mode-charge derivation of $\ell \propto \sqrt{M_{\mathrm{bar}}}$ |
+
+### Detailed Status Breakdown (`PROVED` vs `FALSIFIED / EXCLUDED` vs `OPEN`)
+
+### PROVED (Exact Continuum Theorems & Verified Certificates)
+- **Double-cone Lorentzian geometry & Woodbury factorization** ($h^{-1}$ slow cone, $k = (1-\theta)\eta^{-1} + \theta h^{-1}$ fast cone, strictly nested for $\alpha > 0$, sharp flux bound $c_* = (1-|a|)/(1+2\alpha)$).
+- **Spherical blow-up vs smooth reopening:** $\alpha = 0$ rules out global smooth $D>0$ evolution past $t_0 + r_0/c$ once $\lambda_+ \le -c < 0$; $\alpha > 0$ admits smooth local horizon reopening with $D_{\mathrm{center}} = 1$.
+- **Exact rank-$\le 2$ stored-momentum bound** ($\tfrac{1}{3} \le \bar{C}_{\mathrm{mech}}/C_{\mathrm{stat}} \le \tfrac{2}{3}$), **Derrick static virial ceiling** $C_s \le 2(1+2\alpha)/27$, **universal single-scale limit** $C_s \to 1/18$, $C_f \to 0$ as $\alpha \downarrow 0$, and **sealed `fa32127d1` $a > 0$ $GL(3)$ tensor virial** $M \succeq W I_3$, $C_{\mathrm{mech}} \le (1+2\alpha)/(6s)$ (excluding factor $2$ whenever $2s^2 > 1 + 2\alpha s$; 3D FE ratios `11.40 / 11.46`).
+- **Exact charge–force reciprocity & normal-translation no-monopole (`fa32127d1`):** $\partial_a F_R = \partial_R Q$ (`4.94e-8` relative check) and $j = \partial_Z U = 0$ on isolated quasistatic flat-sheet probes (leaving at most $R^{-3}$ planar dipole force).
+- **Exact Milne spherical wave memory hierarchy:** linear $\tau^{-4}$ law, compensated $K_3 = 0$ $\tau^{-7}$ law, and nonlinear $\varepsilon^2\tau^{-4}$ return; exact Barbashov–Chernikov crossing delay $\Delta t = \mathcal{F}/(1-a^2)$ at $\alpha=0$.
+- **Exact pure-root $\pi$-sheet Green impedance** $Z_{\mathrm{imp}}$ ($\Gamma$-function formula), strict monotonicity of $R|F_R|$, $R_\times = 1/a$ ($\alpha = 0, 0 < a < 1$), and exact transverse band edge $k_* = a\sqrt{1-a^2}$.
+- **Exact $\alpha=0$ traveling $\operatorname{sech}$ phase-jump layer** with pointwise $\delta T^{00} = \delta T^{0x} = \delta T^{xx} \equiv 0$ and $W_\Sigma = -a Q_\Sigma > 0$.
+
+### FALSIFIED / EXCLUDED (Ruled Out by Proof or Controlled PDE Runs)
+- **Stationary finite-energy closed trapped surfaces:** excluded for all $\alpha \ge 0$ by the fixed-surface lifetime ceiling $t_2 - t_1 \le (1+2\alpha)(W - W_{\mathrm{in}}(t_1))/[(1-|a|)|\Sigma|]$.
+- **Pure-root ($\alpha = 0$) static finite-size localized solitons:** excluded by the Derrick virial identity $9 W C_s = \alpha(G_4 - G_2) = 0$ vs $9 W C_s \ge V > 0$.
+- **Matching the observed light-bending-to-acceleration ratio $2$ via stationary $a \ge 0$ core shape tuning alone:** excluded in the fully populated ray-gradient class at $a = 0$ ($C_{\mathrm{body}} \le 2(1+2\alpha)/27 \approx 0.07556$, forcing $\chi_{\mathrm{light}}/C_{\mathrm{body}} \ge 9/(1+2\alpha)^2 \approx 8.65$) and at $a > 0$ whenever $2s^2 > 1 + 2\alpha s$ by the `fa32127d1` $GL(3)$ tensor virial (`0.1815` vs `0.31264`; 3D FE ratios `11.40 / 11.46`).
+- **Stabilization of a free meridional $\pi$-patch by total charge $Q$ conservation alone (`fa32127d1`):** excluded by the constant-$Q$ target-slip edge Hessian (`-1.3194 / -1.2825 / -1.2621` at $R/\ell = 1, 2.4, 6$).
+- **Permanent attraction from single colliding spherical wave bursts:** excluded in free 3D collisions (residual $\Delta P > 0$ outward at fourth order in amplitude).
+- **Universal stabilization of $\pi$-domain sheets by large radius $L$ or wall separation $d$ alone:** excluded by local hyperbolic convergence to the unstable flat band $0 < k < k_*$.
+
+### OPEN (Unresolved Mathematical & Physical Walls)
+- **Autonomous universal $1/R^2$ gravitational attraction** between free localized solitons (identifying a dynamical source of $\rho \propto 1/R$ and reconciling optical bending with mechanical acceleration).
+- **Dynamical derivation of the galaxy sheet scale $\ell$** (e.g., why $\ell = R_{\mathrm{eff}}$ gives `0.102 dex` on SPARC, and whether $\ell \propto \sqrt{M}$ emerges dynamically).
+- **Long-lived free curved-sheet or double-wall regimes** beyond finite transverse crossing times.
+- **Global continuum existence and non-perturbative late-time asymptotics** of multi-soliton bound states, free $H=0$ vortex-ring scattering, and arbitrary nonlinear spherical flashes in Milne spacetime.
+- **Derivation of Planck's constant $\hbar$, Born probabilities, and Bell-inequality violation** from the classical $\pi_4(S^2) = \mathbb{Z}_2$ spinor holonomy sector.
+
+---
+
+## 7. Contributing, Attribution & Licensing
+
+- **Governance & Independent Re-Verification:** See [`CONTRIBUTING.md`](CONTRIBUTING.md). Every proposed theorem, benchmark, or falsification must use the unaltered action $\mathcal{L}_\alpha$ and is independently re-derived and re-verified from scratch by the author (`Vladimir Zuikov`) before merging.
+- **Permanent Contributor Attribution:** See [`CREDITS.md`](CREDITS.md). Every contributor whose theorem, verified benchmark, refinement, or rigorous falsification is accepted retains full named authorship and discovery credit.
+- **Citation:** See [`CITATION.cff`](CITATION.cff).
+- **Licensing:** See [`LICENSE`](LICENSE) — dual notice (`CC-BY-4.0` for Markdown documentation and primary benchmark datasets; `MIT License` for `verify_all.py` and verification scripts).

@@ -1,0 +1,155 @@
+{
+  "dataset": "stored_momentum_and_one_eighteenth",
+  "description": "Rank<=2 stored-momentum cancellation (1/3 <= C_mech/C_stat <= 2/3; 63.8%-66.4% cancelled on H=1,2 maps), exact Derrick static virial ceiling 2(1+2*alpha)/27 = 0.07555556 at alpha=0.01, and single-scale convergence C_s(H=1), C_s(H=2) -> 1/18 and C_f -> 0 from alpha=1e-2 to 1e-7.",
+  "sources": [
+    "s2-curved-sheet-inertial-load-2026-12-05/{STORED-MOMENTUM.md,VIRIAL.md,ONE-EIGHTEENTH.md,result.json}"
+  ],
+  "stored_momentum_alpha001_mesh51": {
+    "alpha": 0.01,
+    "mesh": 51,
+    "max_boost_derivative_error": 5.2722493038e-11,
+    "rows": [
+      {
+        "H": 1,
+        "branch": "fast",
+        "canonical_static": 0.012087086028,
+        "mechanical_initial": 0.0043796260116,
+        "storage_correction": -0.0077074600163,
+        "fraction_cancelled": 0.63766072307,
+        "integral_anisotropy_over_excess": 0.087017830803
+      },
+      {
+        "H": 2,
+        "branch": "fast",
+        "canonical_static": 0.010612116573,
+        "mechanical_initial": 0.0036641671524,
+        "storage_correction": -0.0069479494208,
+        "fraction_cancelled": 0.65471853545,
+        "integral_anisotropy_over_excess": 0.035844393661
+      },
+      {
+        "H": 1,
+        "branch": "slow",
+        "canonical_static": 0.16745704275,
+        "mechanical_initial": 0.057278288647,
+        "storage_correction": -0.1101787541,
+        "fraction_cancelled": 0.65795234582,
+        "integral_anisotropy_over_excess": 0.026142962532
+      },
+      {
+        "H": 2,
+        "branch": "slow",
+        "canonical_static": 0.16986924708,
+        "mechanical_initial": 0.057100891405,
+        "storage_correction": -0.11276835568,
+        "fraction_cancelled": 0.6638538618,
+        "integral_anisotropy_over_excess": 0.0084384145904
+      }
+    ]
+  },
+  "derrick_virial_ceiling_alpha001": {
+    "alpha": 0.01,
+    "exact_ceiling_formula": "2*(1 + 2*alpha)/27",
+    "stationary_ceiling": 0.075555555556,
+    "light_bending_chi_slow": 0.6666666666666666,
+    "light_bending_chi_fast": 0.6535947712418301,
+    "quadrature_n": 192,
+    "cores": [
+      {
+        "H": 1,
+        "trial_scale": 0.96243677728,
+        "W": 36.699260739,
+        "isotropic_C_s": 0.056012494115,
+        "virial_estimate_of_C": 0.056012494115,
+        "dilation_residual_over_W": -2.0879755133e-15,
+        "finite_difference_virial": 1.4036889928e-10
+      },
+      {
+        "H": 2,
+        "trial_scale": 0.95935512298,
+        "W": 61.142286405,
+        "isotropic_C_s": 0.055679379516,
+        "virial_estimate_of_C": 0.055679379516,
+        "dilation_residual_over_W": -7.8613557113e-15,
+        "finite_difference_virial": 4.7065594845e-11
+      }
+    ]
+  },
+  "one_eighteenth_convergence_n192": {
+    "exact_slow_limit": 0.05555555555555555,
+    "exact_fast_limit": 0.0,
+    "quadrature_n": 192,
+    "rows": [
+      {
+        "alpha": 0.01,
+        "C_s_H1": 0.056012494115,
+        "C_s_H2": 0.055679379516,
+        "C_f_H1": 0.0042469395467,
+        "C_f_H2": 0.0034062265942
+      },
+      {
+        "alpha": 0.001,
+        "C_s_H1": 0.055685661493,
+        "C_s_H2": 0.055586223782,
+        "C_f_H1": 0.0021453997038,
+        "C_f_H2": 0.0014960703168
+      },
+      {
+        "alpha": 0.0001,
+        "C_s_H1": 0.055611558846,
+        "C_s_H2": 0.055564777563,
+        "C_f_H1": 0.0011859188622,
+        "C_f_H2": 0.00072316552244
+      },
+      {
+        "alpha": 1e-05,
+        "C_s_H1": 0.055578210692,
+        "C_s_H2": 0.055560189741,
+        "C_f_H1": 0.00063799612016,
+        "C_f_H2": 0.00036362537254
+      },
+      {
+        "alpha": 1e-06,
+        "C_s_H1": 0.055560912406,
+        "C_s_H2": 0.055556906802,
+        "C_f_H1": 0.0003263847744,
+        "C_f_H2": 0.00017616107859
+      },
+      {
+        "alpha": 1e-07,
+        "C_s_H1": 0.055556481209,
+        "C_s_H2": 0.055555816319,
+        "C_f_H1": 0.00015742760185,
+        "C_f_H2": 8.2326667571e-05
+      }
+    ]
+  },
+  "corotating_gl3_tensor_virial_fa32127d1": {
+    "sealed_commit": "fa32127d1",
+    "source": "s2-charge-patch-tully-fisher-and-mode-force-2026-12-05/{ROTATION.md,result.json}",
+    "a": 0.35,
+    "alpha": 0.01,
+    "exact_upper_bound_formula": "(1 + 2*alpha) / (6*s)",
+    "exact_upper_bound": 0.18147857431243208,
+    "short_wave_latitudinal_target_formula": "(1 + 2*alpha)*s / (3*(1 + 2*alpha*s))",
+    "short_wave_latitudinal_target": 0.31263763373,
+    "exclusion_condition": "2*s^2 > 1 + 2*alpha*s",
+    "min_D": 0.8775,
+    "fe_3d_nonaxisymmetric_fine": [
+      {
+        "H": 1,
+        "W": 36.664867542,
+        "C_mech": 0.054855769662,
+        "light_to_body_ratio": 11.398532393,
+        "identity_absolute_error": 9.2037488741e-14
+      },
+      {
+        "H": 2,
+        "W": 61.09346292,
+        "C_mech": 0.054540238231,
+        "light_to_body_ratio": 11.464476279,
+        "identity_absolute_error": 1.1141088052e-13
+      }
+    ]
+  }
+}

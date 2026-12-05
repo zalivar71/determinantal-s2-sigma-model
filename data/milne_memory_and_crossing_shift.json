@@ -1,0 +1,130 @@
+{
+  "dataset": "milne_memory_and_crossing_shift",
+  "description": "Milne spherical wave memory hierarchy: primary tau^-4 tail via 2F1(-2/3, 1/3; 2; exp(-6X)), compensated K3=0 secondary tau^-7 tail via 2F1(-2/3, 4/3; 3; exp(-6X)), nonlinear even eps^2*tau^-4 memory return plateau (1.319 / 1.287), and exact Barbashov-Chernikov crossing delay Delta_t = F/(1-a^2) at a in {0, 0.35, 0.75}.",
+  "sources": [
+    "milne-current-memory-and-ring-response/{RESULT.md,memory.json}",
+    "wall-green-free-orbit-and-compensated-memory/{RESULT.md,MEMORY.md,memory-data.json,measurements.json}",
+    "s2-curved-sheet-inertial-load-2026-12-05/{MEMORY-WAVE.md,result.json}"
+  ],
+  "primary_tau_minus_4": {
+    "chi": 0.5,
+    "tau0": 1.0,
+    "C_alpha0": 0.75,
+    "eta_sample": 6.0,
+    "alpha0_exact_Y3_factor": 1.0682197934756872,
+    "benchmarks": [
+      {
+        "alpha": 0.0,
+        "n": 256,
+        "compensated": false,
+        "theory_kernel": 1.7353387363393586,
+        "pde_scaled_eta6": 1.7353077635309762
+      },
+      {
+        "alpha": 0.0,
+        "n": 256,
+        "compensated": true,
+        "theory_kernel": 2.153792377798857e-15,
+        "pde_scaled_eta6": -3.3418041380951157e-07
+      },
+      {
+        "alpha": 0.01,
+        "n": 64,
+        "compensated": false,
+        "theory_kernel": 1.6940923547778322,
+        "pde_scaled_eta6": 1.6937108171091986
+      },
+      {
+        "alpha": 0.01,
+        "n": 128,
+        "compensated": false,
+        "theory_kernel": 1.6940923547778322,
+        "pde_scaled_eta6": 1.6939743526036348
+      },
+      {
+        "alpha": 0.01,
+        "n": 256,
+        "compensated": false,
+        "theory_kernel": 1.6940923547778322,
+        "pde_scaled_eta6": 1.6940624747228532
+      },
+      {
+        "alpha": 0.01,
+        "n": 256,
+        "compensated": true,
+        "theory_kernel": 2.102599985006199e-15,
+        "pde_scaled_eta6": -6.395063926727445e-07
+      }
+    ]
+  },
+  "secondary_tau_minus_7_and_nonlinear_return": {
+    "compensated_linear_alpha0": {
+      "alpha": 0.0,
+      "C": 0.75,
+      "tau0": 1.0,
+      "Y6_exact": 1.0456780962138368,
+      "Y6_ode": 1.0456780962138046,
+      "D2_exact_factor": 0.4389574759918925,
+      "K3": 0.0,
+      "K6": -68.17855282104814,
+      "predicted_scaled": -7.990908847311178,
+      "pde_scaled_n128_eta45": -7.991239493541691,
+      "characteristic_113bit_n128_eta50": -7.990015456134432
+    },
+    "nonlinear_even_eps2_tau_minus_4": [
+      {
+        "alpha": 0.0,
+        "n": 256,
+        "eps": 0.005,
+        "D_min": 0.631999400970816,
+        "nonlinear_plateau_eta6": 1.319285366012188,
+        "second_order_current_eta6": 1.319152444420965
+      },
+      {
+        "alpha": 0.01,
+        "n": 256,
+        "eps": 0.005,
+        "D_min": 0.631949135659743,
+        "nonlinear_plateau_eta6": 1.287175200378774,
+        "second_order_current_eta6": 1.287056094990638
+      }
+    ]
+  },
+  "barbashov_chernikov_crossing_delay_alpha0": {
+    "amplitude_A": 0.25,
+    "alpha": 0.0,
+    "formula": "Delta_t = F_left / (1 - a^2)",
+    "runs": [
+      {
+        "a": 0.0,
+        "h": 0.02,
+        "sign": 1,
+        "exact_delay": 0.14100531317,
+        "measured_delay": 0.14100533213,
+        "relative_waveform_error": 1.1557389218e-07,
+        "right_P_after_over_incoming": 0.99999999694,
+        "min_D_sampled": 0.5686911333
+      },
+      {
+        "a": 0.35,
+        "h": 0.029990627929,
+        "sign": 1,
+        "exact_delay": 0.1505261365,
+        "measured_delay": 0.15052642575,
+        "relative_waveform_error": 2.5936218795e-06,
+        "right_P_after_over_incoming": 0.99999996658,
+        "min_D_sampled": 0.33078043535
+      },
+      {
+        "a": 0.75,
+        "h": 0.029990627929,
+        "sign": 1,
+        "exact_delay": 0.21317999553,
+        "measured_delay": 0.21318222534,
+        "relative_waveform_error": 2.3137393969e-05,
+        "right_P_after_over_incoming": 0.99999987135,
+        "min_D_sampled": 0.11205215065
+      }
+    ]
+  }
+}

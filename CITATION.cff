@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "The Determinantal S^2 Sigma Model: Monographs, Exact Benchmarks, and Verification Suite"
+message: "If you use these monographs, benchmark datasets, or verification scripts in your research, please cite this work using the metadata below."
+type: software
+authors:
+  - family-names: "Zuikov"
+    given-names: "Vladimir"
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0006-5973-0085"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24793340"
+    description: "CERN Zenodo Concept DOI for the Manifesto and Complete Map (BLIND_00, resolves to all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24867801"
+    description: "CERN Zenodo Record DOI for Paper XL"
+  - type: doi
+    value: "10.5281/zenodo.24872398"
+    description: "CERN Zenodo Record DOI for Paper XLI (Concept DOI 10.5281/zenodo.24872397)"
+  - type: url
+    value: "https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest"
+    description: "Complete CERN Zenodo index of all 19 live records by ORCID"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/zalivar71/determinantal-s2-sigma-model"
+url: "https://github.com/zalivar71/determinantal-s2-sigma-model"
+version: "2.0.0"
+date-released: "2026-12-05"
+keywords:
+  - "determinantal sigma model"
+  - "S^2 wave maps"
+  - "quasilinear hyperbolic PDE"
+  - "Hopf solitons"
+  - "trapped surfaces"
+  - "Milne wave memory"
+  - "birefringence"
+  - "reproducible verification"

@@ -1,0 +1,264 @@
+{
+  "dataset": "sheet_crossover_and_impedance",
+  "description": "Exact pure-root pi-sheet central impedance (Legendre/Gamma vs Riccati ODE & finite differences), static 1/R^2 -> 1/R crossover profiles (R_cross = 1/a at alpha=0), exact transverse instability band edge k_* = a*sqrt(1-a^2), and zero-fit 44-galaxy SPARC outer-velocity test (309 points).",
+  "sources": [
+    "wall-green-free-orbit-and-compensated-memory/{WALL.md,green-data.json,band-data.json,force-data.json}",
+    "s2-curved-sheet-inertial-load-2026-12-05/{README.md,result.json}"
+  ],
+  "exact_impedance_alpha0": [
+    {
+      "a": 0.4,
+      "k_ell": 0.3,
+      "gamma": 0.1019968989095594,
+      "riccati": 0.10199689890955531,
+      "fd_grids": [
+        0.10201590179248854,
+        0.10200165060156766,
+        0.10199808689318643
+      ]
+    },
+    {
+      "a": 0.4,
+      "k_ell": 1.0,
+      "gamma": 0.8093927023510695,
+      "riccati": 0.8093927023510588,
+      "fd_grids": [
+        0.8094275109222917,
+        0.8094014002622661,
+        0.8093948765642983
+      ]
+    },
+    {
+      "a": 0.4,
+      "k_ell": 3.0,
+      "gamma": 3.139123107240636,
+      "riccati": 3.1391231072406396,
+      "fd_grids": [
+        3.139238473123223,
+        3.139151916853321,
+        3.139130307652044
+      ]
+    },
+    {
+      "a": 0.8,
+      "k_ell": 0.3,
+      "gamma": 0.22662256123901212,
+      "riccati": 0.22662256123899227,
+      "fd_grids": [
+        0.2267342670666437,
+        0.2266504933502815,
+        0.22662954462039367
+      ]
+    },
+    {
+      "a": 0.8,
+      "k_ell": 1.0,
+      "gamma": 1.465873057781994,
+      "riccati": 1.4658730577819954,
+      "fd_grids": [
+        1.466266140092514,
+        1.46597132102944,
+        1.465897623135305
+      ]
+    },
+    {
+      "a": 0.8,
+      "k_ell": 3.0,
+      "gamma": 4.9314439498925955,
+      "riccati": 4.931443949892627,
+      "fd_grids": [
+        4.932770750407772,
+        4.931775425958356,
+        4.931526804881729
+      ]
+    }
+  ],
+  "crossover_profiles": [
+    {
+      "a": 0.4,
+      "alpha": 0.0,
+      "sigma": 0.8000000000000012,
+      "R_cross": 2.5000000000000067,
+      "C_short": 0.4973591971621736,
+      "C_far": 0.19894367886486888,
+      "mass_frozen": 0.8472978603872052
+    },
+    {
+      "a": 0.4,
+      "alpha": 0.01,
+      "sigma": 0.7996025158518304,
+      "R_cross": 2.497786056596357,
+      "C_short": 0.4971657665056518,
+      "C_far": 0.19904257419993834,
+      "mass_frozen": 0.8468543458802882
+    },
+    {
+      "a": 0.4,
+      "alpha": 0.5,
+      "sigma": 0.7894446751579239,
+      "R_cross": 2.456850541477004,
+      "C_short": 0.49531008368109325,
+      "C_far": 0.20160366913622832,
+      "mass_frozen": 0.8355586667499894
+    },
+    {
+      "a": 0.8,
+      "alpha": 0.0,
+      "sigma": 1.6000000000000003,
+      "R_cross": 1.2500000000000002,
+      "C_short": 0.12433979929054323,
+      "C_far": 0.09947183943243457,
+      "mass_frozen": 2.1972245773362205
+    },
+    {
+      "a": 0.8,
+      "alpha": 0.01,
+      "sigma": 1.598493263866751,
+      "R_cross": 1.2259111774613038,
+      "C_short": 0.1220585836017864,
+      "C_far": 0.0995656013631862,
+      "mass_frozen": 2.19308648121828
+    },
+    {
+      "a": 0.8,
+      "alpha": 0.5,
+      "sigma": 1.5238460117208277,
+      "R_cross": 1.1033593720429846,
+      "C_short": 0.11523808620866206,
+      "C_far": 0.1044429304980541,
+      "mass_frozen": 2.049271526378325
+    }
+  ],
+  "rforce_monotonicity_a04_alpha0": {
+    "a": 0.4,
+    "alpha": 0.0,
+    "n": 80,
+    "span": 10,
+    "r_over_ell": [0.05, 0.1, 0.25, 0.5, 1.0, 2.0, 4.0, 8.0, 12.0],
+    "R_abs_F": [
+      4.502754665319458,
+      2.194926147615326,
+      0.8890525642847826,
+      0.47166412400816,
+      0.2836736384686004,
+      0.21503049652241538,
+      0.20006822364412719,
+      0.19895424875834725,
+      0.1989438098487946
+    ],
+    "exact_far_limit_1_over_2pi_sigma": 0.1989436788648692
+  },
+  "transverse_band_edge_alpha0": [
+    {
+      "a": 0.4,
+      "alpha": 0.0,
+      "n": 128,
+      "k_star_measured": 0.36660155522896565,
+      "ell": 2.29128784747792
+    },
+    {
+      "a": 0.68,
+      "alpha": 0.0,
+      "n": 128,
+      "k_star_measured": 0.4985543391244441,
+      "ell": 1.0782531046954915
+    }
+  ],
+  "sparc_zero_fit_no_vflat": {
+    "galaxies": 44,
+    "outer_points": 309,
+    "formula": "v^2 = (G*M/R)*exp(-R/ell) + G*M/ell (zero fit parameters; V_flat excluded from computation and selection)",
+    "summary": {
+      "R_eff": {
+        "beats_baryons": 39,
+        "median_absolute_dex": 0.10210067581,
+        "median_signed_dex": 0.07337295858
+      },
+      "R_disk": {
+        "beats_baryons": 39,
+        "median_absolute_dex": 0.1422316052,
+        "median_signed_dex": 0.1422316052
+      },
+      "R_HI": {
+        "beats_baryons": 44,
+        "median_absolute_dex": 0.23587666062,
+        "median_signed_dex": -0.23587666062
+      },
+      "baryons": {
+        "beats_baryons": 0,
+        "median_absolute_dex": 0.32449238099,
+        "median_signed_dex": -0.32449238099
+      }
+    }
+  },
+  "sparc_blind_5fold_cv_fa32127d1": {
+    "sealed_commit": "fa32127d1",
+    "source": "s2-charge-patch-tully-fisher-and-mode-force-2026-12-05/result.json",
+    "per_galaxy_parameters": 0,
+    "vflat_excluded": true,
+    "cold_patch_neutrality_secants": [
+      0.33370688989,
+      0.33342664168,
+      0.33335665517
+    ],
+    "cohorts": {
+      "123": {
+        "galaxies": 123,
+        "outer_points": 1146,
+        "baryons_median_abs_dex": 0.29663954729,
+        "local": {
+          "R_eff": 0.10192917588,
+          "M_bar_cube_root": 0.076480235661,
+          "M_bar_sqrt": 0.044850297219,
+          "sqrt_beats_cube_root_galaxies": 86
+        },
+        "total": {
+          "R_eff": 0.086850284012,
+          "M_bar_cube_root": 0.054160998872,
+          "M_bar_sqrt": 0.040765810802
+        }
+      },
+      "153": {
+        "galaxies": 153,
+        "outer_points": 1283,
+        "baryons_median_abs_dex": 0.29663954729,
+        "local": {
+          "R_eff": 0.10536317184,
+          "M_bar_cube_root": 0.079373028118,
+          "M_bar_sqrt": 0.048446123217,
+          "sqrt_beats_cube_root_galaxies": 103
+        },
+        "total": {
+          "R_eff": 0.088685597125,
+          "M_bar_cube_root": 0.053980328983,
+          "M_bar_sqrt": 0.046155242805
+        }
+      }
+    }
+  },
+  "constant_Q_patch_edge_slip_fa32127d1": {
+    "sealed_commit": "fa32127d1",
+    "a": 0.35,
+    "alpha": 0.01,
+    "elements_per_ell": 12,
+    "outer_buffer_ell": 5,
+    "min_D": 0.8775,
+    "rows": [
+      {
+        "R_over_ell": 1.0,
+        "lambda_times_ell2": -1.319398066,
+        "reciprocity_relative_error": 4.9387462812e-08
+      },
+      {
+        "R_over_ell": 2.4,
+        "lambda_times_ell2": -1.282486068,
+        "reciprocity_relative_error": 5.0123615547e-08
+      },
+      {
+        "R_over_ell": 6.0,
+        "lambda_times_ell2": -1.2620913547,
+        "reciprocity_relative_error": 5.1734392851e-08
+      }
+    ]
+  }
+}
