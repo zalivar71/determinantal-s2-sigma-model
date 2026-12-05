@@ -25,7 +25,7 @@ We investigate multi-soliton interaction, binding, merger, and radiative damping
 
 ### 1.1 Action, Metric Determinant, and Static Work Functional
 
-Let $(\mathbb{R}^{1,3}, \eta)$ be flat four-dimensional Minkowski spacetime with signature $\eta = \operatorname{diag}(-1, 1, 1, 1)$ and coordinates $(t, x^1, x^2, x^3)$. The sole dynamical degree of freedom is a smooth unit-vector field
+Let $(\mathbb{R}^{1,3}, \eta)$ be flat four-dimensional Minkowski spacetime with signature $\eta = \mathrm{diag}(-1, 1, 1, 1)$ and coordinates $(t, x^1, x^2, x^3)$. The sole dynamical degree of freedom is a smooth unit-vector field
 $$
 N : I \times \mathbb{R}^3 \to S^2 \subset \mathbb{R}^3, \qquad |N(t, x)|^2 = 1.
 $$
@@ -47,7 +47,7 @@ For static configurations ($u = 0$), $D = A_d \equiv A$ and the total static wor
 $$
 W[N] = \int_{\mathbb{R}^3} \bigl[F_\alpha(A) - F_\alpha(1)\bigr]\, d^3x = \frac{1}{1+2\alpha}\int_{\mathbb{R}^3} \Bigl[\sqrt{1 + \mathcal{I}_2 + \mathcal{I}_4} - 1 + \alpha(\mathcal{I}_2 + \mathcal{I}_4)\Bigr]\, d^3x,
 $$
-where $\mathcal{I}_2 = \sum_i |\partial_i N|^2$ is the quadratic Dirichlet density and $\mathcal{I}_4 = \sum_{i<j} |\partial_i N \times \partial_j N|^2$ is the quartic Faddeev–Skyrme density [Skyrme 1961, 1962; Faddeev & Niemi 1997]. Because $W[N]$ combines $\mathcal{I}_2$ and $\mathcal{I}_4$ with positive coefficients for all $\alpha > 0$, Derrick's scaling argument permits finite-energy static solitons with balanced quadratic and quartic contributions, while the Vakulenko–Kapitanskii topological lower bound [Vakulenko & Kapitanskii 1979] guarantees
+where $\mathcal{I}_2 = \sum_i |\partial_i N|^2$ is the quadratic Dirichlet density and $\mathcal{I}_4 = \sum_{i < j} |\partial_i N \times \partial_j N|^2$ is the quartic Faddeev–Skyrme density [Skyrme 1961, 1962; Faddeev & Niemi 1997]. Because $W[N]$ combines $\mathcal{I}_2$ and $\mathcal{I}_4$ with positive coefficients for all $\alpha > 0$, Derrick's scaling argument permits finite-energy static solitons with balanced quadratic and quartic contributions, while the Vakulenko–Kapitanskii topological lower bound [Vakulenko & Kapitanskii 1979] guarantees
 $$
 W[N] \ge c_{\mathrm{VK}}(\alpha)\, |H(N)|^{3/4}
 $$
@@ -59,7 +59,7 @@ Compactifying $\mathbb{R}^3 \cup \{\infty\} \cong S^3$ via the boundary conditio
 $$
 H(N) = \int_{\mathbb{R}^3} \mathcal{A} \wedge d\mathcal{A} \in \mathbb{Z}
 $$
-equals the oriented linking number $\operatorname{Lk}(N^{-1}(p_1), N^{-1}(p_2))$ of the preimage curves of any two distinct regular values $p_1, p_2 \in S^2$ [Hopf 1931; Manton & Sutcliffe 2004].
+equals the oriented linking number $\mathrm{Lk}(N^{-1}(p_1), N^{-1}(p_2))$ of the preimage curves of any two distinct regular values $p_1, p_2 \in S^2$ [Hopf 1931; Manton & Sutcliffe 2004].
 
 At the benchmark coupling $\alpha = 0.003095$, the axisymmetric $|H| = 1$ static soliton profile (meridional order 45) has static work
 $$
@@ -170,7 +170,7 @@ When two $|H| = 1$ solitons carry internal excitations (such as the narrow azimu
 
 *Proof.* By Rellich's uniqueness lemma for the exterior Helmholtz problem [Colton & Kress 2019, Thm. 3.1], a vanishing far-field pattern of $u_1 + u_2$ on $S^2$ forces $u_1 + u_2 \equiv 0$ outside a large ball containing $B_1 \cup B_2$. Since the common exterior $\mathbb{R}^3 \setminus (B_1 \cup B_2)$ is connected and Helmholtz solutions are real-analytic, unique continuation yields $u_1 = -u_2$ throughout $\mathbb{R}^3 \setminus (B_1 \cup B_2)$. Because $-u_2$ is a smooth homogeneous solution of $(\Delta + \omega^2)v = 0$ across all of $B_1$ and a collar neighborhood of $\partial B_1$, it extends $u_1$ to an entire solution of $(\Delta + \omega^2)U = 0$ on all of $\mathbb{R}^3$ that also satisfies the outgoing Sommerfeld radiation condition. No nonzero entire outgoing solution exists (since regular spherical Bessel functions $j_\ell(\omega r)$ contain equal incoming and outgoing waves), so $u_1 \equiv 0$ outside $B_1$ and $u_2 \equiv 0$ outside $B_2$. $\square$
 
-In the finite-dimensional subspace of translated single-soliton modes $T(c_1, c_2) = f(\hat{n})[c_1 e^{-i\omega R (\hat{n}\cdot e)/2} + c_2 e^{+i\omega R (\hat{n}\cdot e)/2}]$, the normalized power matrix has eigenvalues $1 \pm |g|$ where $g = \langle e^{i\omega R \hat{n}\cdot e}\rangle_{|f|^2}$. Strict positivity $1 - |g| > 0$ holds for every $R > 0$ whenever $|f|^2 > 0$ on an open set, with small-$R$ expansion $\frac{1}{2}(\omega R)^2 \operatorname{Var}_{|f|^2}(\hat{n}\cdot e) + O((\omega R)^4)$. Even in the enlarged 4-amplitude space combining both winding directions $k = +3$ and $k = -3$ on each center, multiplying a nonzero Laurent polynomial in $z = e^{i\varphi}$ by the transverse shift factor $\exp[ic(z + z^{-1})]$ ($c \neq 0$) introduces an essential singularity and can never cancel identically. Furthermore, under a bounded $L^2$-norm ceiling on the two compact sources and a positive lower bound on their individual powers, compactness of the trace operator guarantees a strictly positive minimum residual power fraction.
+In the finite-dimensional subspace of translated single-soliton modes $T(c_1, c_2) = f(\hat{n})[c_1 e^{-i\omega R (\hat{n}\cdot e)/2} + c_2 e^{+i\omega R (\hat{n}\cdot e)/2}]$, the normalized power matrix has eigenvalues $1 \pm |g|$ where $g = \langle e^{i\omega R \hat{n}\cdot e}\rangle_{|f|^2}$. Strict positivity $1 - |g| > 0$ holds for every $R > 0$ whenever $|f|^2 > 0$ on an open set, with small-$R$ expansion $\frac{1}{2}(\omega R)^2 \mathrm{Var}_{|f|^2}(\hat{n}\cdot e) + O((\omega R)^4)$. Even in the enlarged 4-amplitude space combining both winding directions $k = +3$ and $k = -3$ on each center, multiplying a nonzero Laurent polynomial in $z = e^{i\varphi}$ by the transverse shift factor $\exp[ic(z + z^{-1})]$ ($c \neq 0$) introduces an essential singularity and can never cancel identically. Furthermore, under a bounded $L^2$-norm ceiling on the two compact sources and a positive lower bound on their individual powers, compactness of the trace operator guarantees a strictly positive minimum residual power fraction.
 
 ---
 
@@ -252,7 +252,7 @@ Two critical lessons follow from Table 3:
 
 ## 4. Cooperative Radiation Suppression in Anti-Phase Pairs (Tier II)
 
-In the quiet background at $\alpha = 0.003095$, the isolated $|H| = 1$ soliton supports narrow outgoing resonances in azimuthal sectors $k = 2$ ($\operatorname{Re}\nu \approx 2.546$, $\gamma \approx 2.25 \times 10^{-4}$) and $k = 3$ ($\operatorname{Re}\nu \approx 3.5657$ on Q5 / $3.515$ on order-6 meridional basis, $\gamma \approx 4.24 \times 10^{-6}$ on Q5, quality factor $\operatorname{Re}\nu/(2\gamma) \approx 4.2 \times 10^5$, with $99.55\%$ of power in the $\ell = 2$ quadrupole channel).
+In the quiet background at $\alpha = 0.003095$, the isolated $|H| = 1$ soliton supports narrow outgoing resonances in azimuthal sectors $k = 2$ ($\mathrm{Re}\nu \approx 2.546$, $\gamma \approx 2.25 \times 10^{-4}$) and $k = 3$ ($\mathrm{Re}\nu \approx 3.5657$ on Q5 / $3.515$ on order-6 meridional basis, $\gamma \approx 4.24 \times 10^{-6}$ on Q5, quality factor $\mathrm{Re}\nu/(2\gamma) \approx 4.2 \times 10^5$, with $99.55\%$ of power in the $\ell = 2$ quadrupole channel).
 
 Evaluating the full two-polarization outgoing trace operator in the four-amplitude space ($k = +3$ and $k = -3$ independently on each center, normalized to the sum of individual powers at identical amplitudes) on the finest Q5 mesh ($\omega = 3.56567717$, $\alpha = 0.003095$) yields:
 
@@ -314,7 +314,7 @@ Comparing the determinantal $S^2$ binding fractions against the AME2020 atomic m
 2. **Exact Midplane Stress Balance:** Every stationary localized configuration satisfies $2\int w_T \le \int X \le (1+2\alpha)\alpha^{-1}\int w_T$ on every separating plane.
 3. **Far-Field $O(r^{-9})$ Gluing Obstruction (Theorem 1):** No finite-$R$ anti-phase or in-phase stereographic superposition of two exact dipolar $|H| = 1$ solitons is a stationary point of $W[N]$, for any $R > 0$ and any $\alpha > 0$.
 4. **Impossibility of Exact Dark States for Disjoint Compact Sources (Theorem 2):** Two disjoint compactly supported outgoing Helmholtz sources at any real $\omega > 0$ cannot cancel their joint radiation trace identically unless both individual traces vanish.
-5. **Universal $H = 1$ vs. $H = 2$ Slow-Cone Equivalence Convergence (`991c94e3f ONE-EIGHTEENTH.md`, v2.0 Stage 2):** For any smooth compact single-scale profile with nonzero area integral optimized by dilation in the quiet vacuum ($a = 0$), Derrick balance and $\operatorname{rank}(dN) \le 2$ stored wave momentum force the orientation-averaged slow-cone force response normalized by rest work $W_*$ to satisfy $C_s(1) \to 1/18 \leftarrow C_s(2)$ (and $C_f \to 0$) as $\alpha \downarrow 0$, independent of Hopf degree $H$ (with $M_{\mathrm{inert}} = W_*$ holding on genuine stationary solutions, and not separately proved for scale-only trial profiles).
+5. **Universal $H = 1$ vs. $H = 2$ Slow-Cone Equivalence Convergence (`991c94e3f ONE-EIGHTEENTH.md`, v2.0 Stage 2):** For any smooth compact single-scale profile with nonzero area integral optimized by dilation in the quiet vacuum ($a = 0$), Derrick balance and $\mathrm{rank}(dN) \le 2$ stored wave momentum force the orientation-averaged slow-cone force response normalized by rest work $W_*$ to satisfy $C_s(1) \to 1/18 \leftarrow C_s(2)$ (and $C_f \to 0$) as $\alpha \downarrow 0$, independent of Hopf degree $H$ (with $M_{\mathrm{inert}} = W_*$ holding on genuine stationary solutions, and not separately proved for scale-only trial profiles).
 
 ### Tier II — Numerically Verified Certificates (Reproducible from Primary Archive)
 5. **Unbounded $\mathbb{R}^3$ Binding Below $2W_1$:** Matched-tail side-by-side anti-phase pairs certify $U_0 < 0$ across $R/\sqrt{\alpha} \in \{9, 12, 15, 18\}$ ($-0.011866$ to $-0.001821$; $Q_{96}-Q_{64} \le 1.3 \times 10^{-5}$) with guaranteed unit local Hopf indices on each half-space.
@@ -333,7 +333,7 @@ Comparing the determinantal $S^2$ binding fractions against the AME2020 atomic m
 
 1. **`OPEN-1` (Canonical 3D Dynamical Fate of $H = 1+1$):** Whether an autonomous, unconstrained 3D canonical evolution of two $|H| = 1$ Hopfions in a sufficiently large causal domain ($t_{\mathrm{horizon}} \gg 1$) completes a radiative merger into the single-loop $H = 2$ soliton or stabilizes into a long-lived two-center orbital/vibrational state is not yet resolved.
 2. **`OPEN-2` (Completeness of $H = 2$ and $H = 3$ Static Minima):** We have not proved that the single-loop $W \approx 34.13\text{--}34.28$ configuration is the unique global minimum in $H = 2$, nor have we determined the global minimum in $H = 3$ or whether any $H = 3$ minimum lies strictly below the $W_2 + W_1 \approx 54.5$ breakup threshold.
-3. **`OPEN-3` (Intrinsic Two-Center Resonance Width $\gamma(R)$ and Mode Force):** For an overlapping two-center field, the true coupled Jacobi operator and its continuum-converged resonance width $\gamma(R)$ and frequency derivative $\partial_R \operatorname{Re}\nu(R)$ remain uncomputed; current $96^3/128^3$ 3D lattice releases suffer from strong lattice stiffness ($\operatorname{Re}\nu \approx 8.23$ vs continuum $3.515$).
+3. **`OPEN-3` (Intrinsic Two-Center Resonance Width $\gamma(R)$ and Mode Force):** For an overlapping two-center field, the true coupled Jacobi operator and its continuum-converged resonance width $\gamma(R)$ and frequency derivative $\partial_R \mathrm{Re}\nu(R)$ remain uncomputed; current $96^3/128^3$ 3D lattice releases suffer from strong lattice stiffness ($\mathrm{Re}\nu \approx 8.23$ vs continuum $3.515$).
 4. **`OPEN-4` (Quantitative Match to the $2.22457\,\text{MeV}$ Deuteron Binding Energy):** No mechanism within the potential-free determinantal $S^2$ model has yet reduced the $\sim 16\%$ static $H = 2$ binding defect down to the physical $0.1185\%$ deuteron binding energy, nor reproduced the $^3\text{H}$ ($8.4818\,\text{MeV}$) and $^3\text{He}$ ($7.7180\,\text{MeV}$) binding hierarchy.
 5. **`OPEN-5` (Spin–Isospin Quantization of Multi-Hopfions):** Collective-coordinate quantization of the $H = 2$ and $H = 3$ configurations (including Finkelstein–Rubinstein constraints for $J^P = 1^+$ deuteron quantum numbers) has not been derived from the determinantal action.
 

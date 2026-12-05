@@ -27,7 +27,7 @@ We investigate the emergence, spinor-holonomy structure, core-scattering parity 
 
 ### 1.1 Potential-Free Determinantal Action on $S^2$
 
-Let $(\mathbb{R}^{1,3}, \eta)$ be flat Minkowski spacetime with signature $\eta = \operatorname{diag}(-1, 1, 1, 1)$ and coordinates $x^\mu = (t, x^1, x^2, x^3)$. The sole dynamical field is a smooth map $N : I \times \mathbb{R}^3 \to S^2 \subset \mathbb{R}^3$ satisfying $|N(t,x)|^2 = 1$. Writing the pullback of the Euclidean metric on $S^2$ as $(dN^T dN)_{\mu\nu} = \partial_\mu N \cdot \partial_\nu N$, we define the four-dimensional determinantal invariant (analogous to the augmented Born–Infeld structure studied by Brenier [8]):
+Let $(\mathbb{R}^{1,3}, \eta)$ be flat Minkowski spacetime with signature $\eta = \mathrm{diag}(-1, 1, 1, 1)$ and coordinates $x^\mu = (t, x^1, x^2, x^3)$. The sole dynamical field is a smooth map $N : I \times \mathbb{R}^3 \to S^2 \subset \mathbb{R}^3$ satisfying $|N(t,x)|^2 = 1$. Writing the pullback of the Euclidean metric on $S^2$ as $(dN^T dN)_{\mu\nu} = \partial_\mu N \cdot \partial_\nu N$, we define the four-dimensional determinantal invariant (analogous to the augmented Born–Infeld structure studied by Brenier [8]):
 $$
 D := -\det\bigl(\eta + dN^T dN\bigr).
 $$
@@ -35,7 +35,7 @@ Because $dN$ maps $T_x\mathbb{R}^{1,3}$ into the two-dimensional tangent plane $
 $$
 D = A_d - u^T C_s u,
 $$
-where $u = \partial_t N \in T_N S^2$, $G_{ij} = \partial_i N \cdot \partial_j N$ ($i,j \in \{1,2,3\}$) is the spatial pullback Gram matrix, $A_d = \det(I_3 + G) = 1 + |\nabla N|^2 + |N \cdot (\partial_1 N \times \partial_2 N)|^2 + |N \cdot (\partial_2 N \times \partial_3 N)|^2 + |N \cdot (\partial_3 N \times \partial_1 N)|^2$ is the exact spatial area-plus-gradient determinant, and $C_s$ is the positive-definite spatial cofactor metric on $T_N S^2$ (satisfying $C_s = I_2 + (\operatorname{tr} G)I_2 - \nabla N\,\nabla N^T$ on $T_N S^2$).
+where $u = \partial_t N \in T_N S^2$, $G_{ij} = \partial_i N \cdot \partial_j N$ ($i,j \in \{1,2,3\}$) is the spatial pullback Gram matrix, $A_d = \det(I_3 + G) = 1 + |\nabla N|^2 + |N \cdot (\partial_1 N \times \partial_2 N)|^2 + |N \cdot (\partial_2 N \times \partial_3 N)|^2 + |N \cdot (\partial_3 N \times \partial_1 N)|^2$ is the exact spatial area-plus-gradient determinant, and $C_s$ is the positive-definite spatial cofactor metric on $T_N S^2$ (satisfying $C_s = I_2 + (\mathrm{tr}\,G)I_2 - \nabla N\,\nabla N^T$ on $T_N S^2$).
 
 On a quiet asymptotic background ($N \to e_1 = (1,0,0)$ at spatial infinity, $b = 1$) or a uniformly rotating equatorial background $N_{\mathrm{bg}}(t) = R_3(at)e_1 = (\cos at, \sin at, 0)$ ($b := 1 - a^2 > 0$, $s := \sqrt{b}$), the **potential-free determinantal $S^2$ Lagrangian density** is
 $$
@@ -125,17 +125,17 @@ $$
 
 **Proof.** Work in a parallel-transported orthonormal frame along the outgoing arc, where the symmetric $2\times 2$ matrix is $A_1(s)$ ($s \in [0, S/2]$). Across the mirror-synchronized returning arc, the parallel-transported frame at the corresponding point $S - s$ is rotated relative to the target-rotated outgoing frame by a constant quarter-turn $J = R_{\pm\pi/2}$ ($J^2 = -I_2$). For **any** real symmetric $2\times 2$ matrix $A$ and quarter-turn $J$, the algebraic identity
 $$
-J^{-1} A J = (\operatorname{tr} A)\, I_2 - A
+J^{-1} A J = (\mathrm{tr}\,A)\, I_2 - A
 $$
 holds identically. Therefore, under mirror-synchronized traversal ($ds_2 = ds_1$ at corresponding points),
 $$
-A_2(s) = \operatorname{tr}\!\bigl(A_1(S - s)\bigr)\, I_2 - A_1(S - s).
+A_2(s) = \mathrm{tr}\!\bigl(A_1(S - s)\bigr)\, I_2 - A_1(S - s).
 $$
-Since $\operatorname{tr}(A_1) I_2$ is scalar and commutes with all matrices, the path-ordered exponential along the returning arc factors as
+Since $\mathrm{tr}(A_1) I_2$ is scalar and commutes with all matrices, the path-ordered exponential along the returning arc factors as
 $$
-\mathcal{P}\exp\!\left(ik\int_{S/2}^S A_2(s)\,ds\right) = \exp\!\left(ik \int_0^{S/2} \operatorname{tr} A_1(s)\,ds\right) \cdot \mathcal{P}\exp\!\left(-ik\int_{S/2}^S A_1(S - s)\,ds\right).
+\mathcal{P}\exp\!\left(ik\int_{S/2}^S A_2(s)\,ds\right) = \exp\!\left(ik \int_0^{S/2} \mathrm{tr}\,A_1(s)\,ds\right) \cdot \mathcal{P}\exp\!\left(-ik\int_{S/2}^S A_1(S - s)\,ds\right).
 $$
-Reversing the order of traversal reverses the product order in the path-ordered exponential, making the second factor the **exact matrix inverse** of $\mathcal{P}\exp(ik\int_0^{S/2} A_1(s)\,ds)$ without requiring $A_1(s)$ at different points to commute! Combining this exact cancellation with the geometric frame holonomy $U_{\mathrm{geom}}(\pm\pi/2) = -I_2$ and noting that $\operatorname{tr} A_1(s) = (1 + \theta_0)|N_s|^2$ yields the stated formula. $\square$
+Reversing the order of traversal reverses the product order in the path-ordered exponential, making the second factor the **exact matrix inverse** of $\mathcal{P}\exp(ik\int_0^{S/2} A_1(s)\,ds)$ without requiring $A_1(s)$ at different points to commute! Combining this exact cancellation with the geometric frame holonomy $U_{\mathrm{geom}}(\pm\pi/2) = -I_2$ and noting that $\mathrm{tr}\,A_1(s) = (1 + \theta_0)|N_s|^2$ yields the stated formula. $\square$
 
 ### 3.3 Numerical Verification & Controls (Tier II)
 
@@ -206,7 +206,7 @@ A rigorous blind derivation must test whether competing neutral radiative phenom
 
 1. **Polarization-Axis Half-Turns in Ordinary Weak Neutral Radiation (`s2-free-emission-signs-2026-12-02/EMISSION.md`):** In 3D V100 evolutions of initially neutral $m=3, 4$ deformations of an $H=1$ core (energy additions $0.4\%$ and $6.4\%$ of $W_1$, $\alpha = 0.01$), the time-integrated polarization tensor $S(\hat k) = \int (\dot A)^2\,du$ exhibits a robust topological winding number $-1$ (a $\pm\pi$ half-turn of the linear-analyzer axis $\frac{1}{2}\arg S$, analogous to Berry–Dennis polarization singularities [6]) on $56/56$ processing variants for strong $m=4$ ($\theta \in [1.700, 2.730]$, $\phi \in [5.432, 6.480]$). However, two explicit controls prove this half-turn is **not** a neutrino mass or spin-$1/2$ particle detection:
    - Collecting the outgoing energy $E$ and momentum $\mathbf{P}$ inside a cone of half-angle $\delta \in \{0.04, 0.08, 0.16, 0.32\}\text{ rad}$ around the zero of $S$ yields an invariant mass $M/W_1 \le \sin\delta\,(E/W_1) \propto \delta^3$ (`Figure 1e`: $M/W_1$ drops from $1.4234\times 10^{-4}$ at $\delta=0.32$ to $1.886\times 10^{-7}$ at $\delta=0.04$), collapsing to zero with the aperture angle.
-   - An exact analytical $H=0$ control constructed from two time-separated weak spherical multipoles ($A_1 = \epsilon(1+s)f$, $A_2 = i\epsilon(1-s)f$, $s = \hat k_x + i\hat k_y$) satisfies $S = 4Cs$, $I = 2C(1+|s|^2)$, and pointwise $\int \operatorname{Im}(\bar A \dot A)\,du = 0$, reproducing $\pm 1/2$ polarization-axis singularities at arbitrarily small energy $\epsilon \to 0$ with zero net charge and zero mass.
+   - An exact analytical $H=0$ control constructed from two time-separated weak spherical multipoles ($A_1 = \epsilon(1+s)f$, $A_2 = i\epsilon(1-s)f$, $s = \hat k_x + i\hat k_y$) satisfies $S = 4Cs$, $I = 2C(1+|s|^2)$, and pointwise $\int \mathrm{Im}(\bar A \dot A)\,du = 0$, reproducing $\pm 1/2$ polarization-axis singularities at arbitrarily small energy $\epsilon \to 0$ with zero net charge and zero mass.
 2. **Absence of Spontaneous Isolated Daughters in Free Neutral $H=1$ Excitations (`s2-angular-neutral-release-2026-12-02/README.md`, `s2-neutral-harmonics-scale-2026-12-02/README.md`):** Across $65^3$ and $81^3$ V100 evolutions of zero-initial-charge $m=3, 4$ core excitations ($\alpha = 0.01$, up to $t=64$), the one-sided exterior axial charge for $r > 3$ remains bounded above by $0.2367\%\,W_1$ (below the conditional $0.4790\%\,W_1$ single-charge calibration threshold), the exterior field remains in a contractible northern cap ($n_1 > 0.9983$), and no autonomous bound daughter or isolated $C_3$ chiral packet separates from the core. Moreover, global affine deformations of the $H=1$ core cannot lower its mass by more than $0.00090\%$ (`s2-neutral-harmonics-scale-2026-12-02/README.md`).
 3. **Fixed-Spin Classical Threshold & Mirror-Spectrum Theorem (`s2-compensated-rotation-2026-12-02/DECAY.md`):** In unbounded quiet space, adding an arbitrarily wide smooth shell ($R < r < 2R$) carrying charge $q$ and zero linear/angular momentum ($\mathbf{P}=\mathbf{J}=\mathbf{0}$) costs energy $W = O(|q|/R) \to 0$, proving that the classical energy infimum at fixed $(H, \mathbf{J}, \mathbf{P})$ is identical for all total axial charges $Q$. Under Finkelstein–Rubinstein fermionic quantization [4, 9] at $H=1$, target reflection $(n_1, n_2, n_3) \mapsto (n_1, n_2, -n_3)$ preserves energy, $H$, and spatial spin $J$ while flipping the internal axial generator $K \mapsto -K$, conjugating the spectra of $K = \pm 1/2$. Consequently, an operational three-body $\beta$-decay channel ($n \to p^+ + e^- + \bar\nu_e$, Pauli/Fermi [1]) is **not** forced by conservation laws alone and remains `OPEN`.
 
