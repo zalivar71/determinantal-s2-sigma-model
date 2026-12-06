@@ -52,7 +52,7 @@ DATA_FILES = (
 FIGURES = tuple(f"docs/{name[:-3]}_FIG1.png" for name in EXPECTED_DOCS if name.startswith("BLIND_"))
 HERO = "assets/hero_preview_determinantal_s2.png"
 RELEASE_FILES = (
-    ".gitignore", "CITATION.cff", "CONTRIBUTING.md", "CREDITS.md", "LICENSE",
+    ".github/workflows/verify.yml", ".gitignore", "CITATION.cff", "CONTRIBUTING.md", "CREDITS.md", "LICENSE",
     "README.md", "verify_all.py", HERO, *FIGURES,
     *(f"docs/{name}" for name in EXPECTED_DOCS),
     *(f"data/{name}" for name in DATA_FILES),
@@ -480,15 +480,44 @@ def verify_repo_hygiene(repo_root):
     require("12-Sector Internal Audit Scoreboard" in readme_text, "README.md missing 12-Sector Internal Audit Scoreboard")
     for sector_idx in range(1, 13):
         require(f"| {sector_idx} |" in readme_text, f"README.md missing audit sector row {sector_idx}")
-    math_span_re = re.compile(r"\$([^$]+)\$")
-    for lineno, raw_line in enumerate(readme_text.splitlines(), 1):
-        stripped = raw_line.strip()
-        if stripped.startswith("|") and stripped.endswith("|"):
-            for m in math_span_re.finditer(raw_line):
-                require("|" not in m.group(1), f"README.md raw pipe in table math at line {lineno}: {m.group(0)}")
+    verbatim_math_re = re.compile(r"\$`([^`\n]+?)`\$")
+    bare_math_re = re.compile(r"(?<!\\)\$(?!\$)([^$\n]+?)(?<!\\)\$")
+    hyphen_math_re = re.compile(r"[A-Za-z0-9-]-\$")
+    scout_word_re = re.compile(r"\bscout\b", re.IGNORECASE)
+    scout_hashes = ("fa32127d1", "991c94e3f", "022c697e0", "6c2417ea0", "a40e37be9", "2326af1de")
+
+    audited_md = {"README.md": readme_text, **{f"docs/{name}": markdown[f"docs/{name}"] for name in EXPECTED_DOCS}}
+    for rel_path, md_text in audited_md.items():
+        require(r"\operatorname" not in md_text, f"{rel_path}: forbidden \\operatorname macro")
+        require(r"\left{" not in md_text and r"\right}" not in md_text, f"{rel_path}: unescaped \\left{{ or \\right}}")
+        require("$0" not in md_text, f"{rel_path}: unescaped $0 currency string")
+        require(scout_word_re.search(md_text) is None, f"{rel_path}: forbidden Scout reference")
+        for h in scout_hashes:
+            require(h not in md_text, f"{rel_path}: forbidden Scout commit hash {h}")
+        in_code = False
+        in_dd = False
+        for lineno, raw_line in enumerate(md_text.splitlines(), 1):
+            stripped = raw_line.strip()
+            if stripped.startswith("```"):
+                in_code = not in_code
+                continue
+            if in_code:
+                continue
+            if stripped == "$$":
+                in_dd = not in_dd
+                continue
+            if in_dd:
+                continue
+            require(hyphen_math_re.search(raw_line) is None, f"{rel_path}: hyphen-attached math prefix at line {lineno}")
+            if stripped.startswith("|") and stripped.endswith("|"):
+                for m in verbatim_math_re.finditer(raw_line):
+                    require("|" not in m.group(1), f"{rel_path} raw pipe in table math at line {lineno}: {m.group(0)}")
+                no_verbatim = verbatim_math_re.sub("", raw_line)
+                for m in bare_math_re.finditer(no_verbatim):
+                    require("|" not in m.group(1), f"{rel_path} raw pipe in table math at line {lineno}: {m.group(0)}")
 
     # Scan release text files, excluding Git metadata and local environment files.
-    text_suffixes = {".md", ".json", ".cff", ".py", ".txt", ""}
+    text_suffixes = {".md", ".json", ".cff", ".py", ".txt", ".yml", ""}
     scanned = 0
     for name in RELEASE_FILES:
         path = repo_root / name
