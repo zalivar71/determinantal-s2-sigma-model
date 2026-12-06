@@ -6,6 +6,12 @@
 **Journal Submissions:** `RSPA-2026-1338` (*Proc. R. Soc. A*) · `JPhysA-126924` (*J. Phys. A*) · `NON-112071` (*Nonlinearity*)  
 **Public Research Log & Popular Essays:** [Substack (`zalivar.substack.com`)](https://zalivar.substack.com) · [Medium (`medium.com/@zalivar`)](https://medium.com/@zalivar)
 
+> **New here? Quick Navigation (No Equations Needed First):**
+> - **Talk With Your Own AI (2 min):** [Drop `docs/` into ChatGPT, Claude, Gemini, or DeepSeek + 3 ready prompts](#3-talk-with-your-own-ai-about-this-world-zero-trust--big-picture-guide) · [Full AI Guide (`docs/00_HOW_TO_DISCUSS_WITH_AI.md`)](docs/00_HOW_TO_DISCUSS_WITH_AI.md)
+> - **Program Disposition (What Is Covered vs. Open):** [12-Sector Audit Scoreboard](#6-12-sector-internal-audit-scoreboard) · [General Relativity Docking Table](#6b-general-relativity-docking-scoreboard-scoped-results-and-open-questions) · [Proved / Excluded / Open Breakdown](#detailed-status-breakdown-proved-vs-falsified--excluded-vs-open)
+> - **Plain-Language Essays & Lab Logs:** [Substack (`zalivar.substack.com`)](https://zalivar.substack.com) · [Medium (`medium.com/@zalivar`)](https://medium.com/@zalivar)
+> - **Table of Contents:** [1. Overview & Action](#1-scientific-overview) · [2. Verify in 2s (`verify_all.py`)](#2-quick-start-verification) · [3. Talk With Your AI](#3-talk-with-your-own-ai-about-this-world-zero-trust--big-picture-guide) · [4. All 10 Monographs (`docs/`)](#4-core-monographs-in-docs-10-markdown-documents) · [5. Benchmark Data (`data/`)](#5-core-exact-formulas--verified-benchmarks-datajson) · [6. Scoreboards](#6-12-sector-internal-audit-scoreboard) · [7. Contributing & License](#7-contributing-attribution--licensing)
+
 ![Determinantal S² Sigma Model — Overview](assets/hero_preview_determinantal_s2.png)
 
 Panel (b) uses the archived spherical-shell measurements for the velocity scheme at radial step 0.0025 and time-step ratio 0.1. Panel (c) shows the analytical cold-limit force. Panel (d) plots the zero-pole meridian equation of state and an illustrative flat matter-plus-Λ curve. For the fitted likelihoods and separate optical-clock assumptions, see [BLIND_07 §2](docs/BLIND_07_LATE_COSMOLOGY.md#2-confrontation-with-late-time-bao-and-type-ia-supernovae).
