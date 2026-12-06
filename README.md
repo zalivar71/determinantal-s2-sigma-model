@@ -24,9 +24,9 @@ Panel (b) uses the archived spherical-shell measurements for the velocity scheme
 
 This repository is the canonical public benchmark, documentation, and verification hub for the **potential-free determinantal $`S^2`$ sigma model** on flat $`(3+1)`$-dimensional Minkowski spacetime $`(\mathbb{R}^{1,3}, \eta)`$, $`\eta = \mathrm{diag}(-1, 1, 1, 1)`$:
 
-$$
+```math
 \mathcal{L}_\alpha = -\bigl[F_\alpha(D) - F_\alpha(b)\bigr], \qquad F_\alpha(D) = \frac{\sqrt{D} + \alpha D}{1 + 2\alpha} \quad (\alpha \ge 0), \qquad D = -\det(\eta + dN^\top dN) > 0,
-$$
+```
 
 for a unit-vector field $`N : \mathbb{R}^{1,3} \to S^2 \subset \mathbb{R}^3`$ ($`|N| = 1`$) over a homogeneous equatorial co-rotating background $`N_{\mathrm{bg}}(t) = (\cos(at), \sin(at), 0)`$ with $`0 \le |a| < 1`$ and $`b = s^2 = 1 - a^2`$.
 

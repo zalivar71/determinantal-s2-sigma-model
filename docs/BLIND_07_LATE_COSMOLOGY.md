@@ -27,21 +27,21 @@ We investigate late-time cosmological distance–redshift relations, local optic
 
 Consider a smooth map $`N : I \times \mathbb{R}^3 \to S^2 \subset \mathbb{R}^3`$ ($`|N|^2 = 1`$) on flat Minkowski spacetime $`(\mathbb{R}^{1,3}, \eta)`$ with signature $`\eta = \mathrm{diag}(-1, 1, 1, 1)`$. The induced metric pullback is $`g_{\mu\nu} = \eta_{\mu\nu} + \partial_\mu N \cdot \partial_\nu N`$, whose negative determinant defines the fundamental Lorentz-invariant scalar
 
-$$
+```math
 D \equiv -\det(\eta + dN^T dN) > 0,
-$$
+```
 
 where in a local orthonormal frame of $`T_N S^2`$ with gradients $`g_1, g_2 \in \mathbb{R}^{1,3}`$ and Gram matrix $`X_{AB} = g_A \cdot g_B`$ ($`A, B \in \{1, 2\}`$), one has the exact algebraic identity
 
-$$
+```math
 D = 1 + \mathrm{tr}\,X + \det X.
-$$
+```
 
 The potential-free determinantal $`S^2`$ sigma model is defined by the one-parameter ($`\alpha > 0`$) Lagrangian density
 
-$$
+```math
 \mathcal{L}_\alpha = -\bigl[F_\alpha(D) - F_\alpha(b)\bigr], \qquad F_\alpha(D) = \frac{\sqrt{D} + \alpha D}{1 + 2\alpha}, \qquad b = 1 - a^2 > 0, \qquad s = \sqrt{b}.
-$$
+```
 
 No potential term $`V(N)`$ is added anywhere in the action; the constant $`F_\alpha(b)`$ merely normalizes the background energy density on a spatially homogeneous reference state with speed $`a = |\dot{N}| \in [0, 1)`$. Throughout this monograph we test the two benchmark couplings $`\alpha = 0.003095`$ and $`\alpha = 0.003258`$ fixed a priori prior to all cosmological likelihood evaluations.
 
@@ -49,33 +49,33 @@ No potential term $`V(N)`$ is added anywhere in the action; the constant $`F_\al
 
 Consider a spatially homogeneous co-rotating background on a flat expanding spatial slice with scale factor $`A(t)`$ normalized to $`A(t_0) = 1`$ today ($`x \equiv 1/A = 1 + z_A`$):
 
-$$
+```math
 N(t) = \bigl(\cos\theta_0,\, \sin\theta_0 \cos\phi(t),\, \sin\theta_0 \sin\phi(t)\bigr), \qquad a(t) \equiv |\dot{N}(t)| = |\dot{\phi}|\sin\theta_0 \in [0, 1).
-$$
+```
 
 For this homogeneous trajectory, spatial gradients vanish and $`D = 1 - a^2 = s^2 > 0`$. The conjugate angular momentum density associated with global $`SO(3)`$ target-space symmetry is
 
-$$
+```math
 j(a) = \frac{\partial \mathcal{L}_\alpha}{\partial a} = \frac{a}{1+2\alpha}\left(\frac{1}{\sqrt{1-a^2}} + 2\alpha\right) = \frac{u(1 + 2\alpha s)}{1 + 2\alpha}, \qquad u \equiv \frac{a}{s} = \frac{a}{\sqrt{1-a^2}}.
-$$
+```
 
 On a spatially flat expanding background with volume element $`A^3`$, target-space $`SO(3)`$ invariance enforces exact conservation of the comoving Noether charge $`J_3 = A^3 j(a) = \mathrm{const}`$, yielding the exact algebraic scaling law
 
-$$
+```math
 u(z_A)\bigl(1 + 2\alpha s(z_A)\bigr) = u_0\bigl(1 + 2\alpha s_0\bigr)(1 + z_A)^3, \qquad s(z_A) = \frac{1}{\sqrt{1 + u(z_A)^2}},
-$$
+```
 
 where $`a_0 = a(t_0)`$, $`s_0 = \sqrt{1 - a_0^2}`$, and $`u_0 = a_0/s_0`$. Since $`u \ge u_0 (1+2\alpha s_0)/(1+2\alpha) (1+z_A)^3`$ and $`s = (1+u^2)^{-1/2} < u^{-1}`$, the speed factor obeys the strict analytical upper bound for all $`z_A \ge 0`$ and $`|a_0| > 0`$:
 
-$$
+```math
 \frac{s(z_A)}{s_0} \le \frac{1 + 2\alpha}{|a_0|(1 + 2\alpha s_0)(1 + z_A)^3}.
-$$
+```
 
 Linearizing $`\mathcal{L}_\alpha`$ around the homogeneous rotor separates small perturbations into two orthogonal polarizations on $`T_N S^2`$: a latitudinal mode ($`\chi`$, orthogonal to $`\dot{N}`$) and an azimuthal phase mode ($`\phi`$, parallel to $`\dot{N}`$). Their exact eikonal characteristic speeds in coordinate time $`t`$ are
 
-$$
+```math
 c_\perp(z_A) = c_\chi(z_A) = s(z_A), \qquad c_\phi(z_A) = s(z_A)\sqrt{\frac{1 + 2\alpha s(z_A)}{1 + 2\alpha s(z_A)^3}}.
-$$
+```
 
 Notice that $`c_\phi \ge c_\perp`$ for all $`\alpha > 0`$ and $`s \in (0, 1)`$, with fractional polarization splitting $`c_\phi/c_\perp - 1 \approx \alpha a^2`$ at small $`a`$.
 
@@ -83,30 +83,30 @@ Notice that $`c_\phi \ge c_\perp`$ for all $`\alpha > 0`$ and $`s \in (0, 1)`$, 
 
 To connect the local optical cone $`c_\perp(z_A) = s(z_A)`$ to cosmological distance observables, consider the effective homogeneous null line element $`-s(t)^2\,dt^2 + A(t)^2\,d\chi^2`$. Along radial null rays ($`d\chi = \pm s(t)\,dt/A(t)`$), comoving wavenumber is conserved. Defining the dimensionless expansion rate $`E(z_A) \equiv H_t(z_A)/H_0`$ in coordinate time $`t`$, the dimensionless comoving distance in units of $`c_\perp(0)/H_0 = s_0/H_0`$ is
 
-$$
+```math
 \chi(z_A) = \int_0^{z_A} \frac{C(z')}{E(z')}\,dz', \qquad C(z') \equiv \frac{c_\perp(z')}{c_\perp(0)} = \frac{s(z')}{s_0}.
-$$
+```
 
 Assuming photon-number conservation, transparent propagation, and identical local atomic frequency standards at emission and observation, two distinct clock identifications arise:
 
 1. **Optical-clock branch ($`d\tau \propto s\,dt`$):** If both emitter and observer clocks tick in optical proper time $`d\tau = C(t)\,dt`$, the observed frequency ratio satisfies $`1 + z = 1/A = 1 + z_A`$. Photon arrival rate and photon energy each contribute one factor of $`(1+z)`$, so
 
-   $$
+   ```math
    D_L(z) = (1 + z)\chi(z), \qquad D_A(z) = \frac{\chi(z)}{1 + z}, \qquad D_L(z) = (1 + z)^2 D_A(z),
-   $$
+   ```
 
    preserving Etherington distance-duality exactly, with radial BAO distance $`D_H(z) = d\chi/dz = C(z)/E(z)`$ (in units of $`s_0/H_0`$) and transverse comoving distance $`D_M(z) = \chi(z)`$.
 2. **Material-clock branch ($`dt`$):** If atomic transitions instead track coordinate time $`dt`$ while light propagates with speed $`s(t)`$, the observed redshift acquires an extra cone factor:
 
-   $$
+   ```math
    1 + z = (1 + z_A)\,C(z_A) = (1 + z_A)\frac{s(z_A)}{s_0}, \qquad \frac{D_L(z)}{D_A(z)} = (1 + z)^2 \frac{s_0}{s_{\mathrm{em}}}.
-   $$
+   ```
 
    Differentiating $`y(x) = x\,s(x)/s_0`$ with respect to $`x = 1 + z_A`$ gives
 
-   $$
+   ```math
    \frac{dy}{dx} = \frac{s(x)}{s_0}\left[1 - 3(1 - s^2)\frac{1 + 2\alpha s}{1 + 2\alpha s^3}\right].
-   $$
+   ```
 
    For any $`|a_0| > 0`$, the bracketed slope vanishes at a finite turnaround $`s_{\mathrm{peak}} \approx \sqrt{2/3} \approx 0.8165`$, imposing a hard **redshift ceiling** beyond which $`1+z`$ decreases into the past. The radial BAO observable requires the Jacobian $`D_H(z) = [C(z_A)/E(z_A)] \cdot (dz_A/dz)`$.
 
@@ -114,13 +114,13 @@ Assuming photon-number conservation, transparent propagation, and identical loca
 
 In the late-time phenomenological tests below, the coordinate-time expansion rate $`E(z_A) = H_t(z_A)/H_0`$ is taken from the zero-pole ($`b_{\mathrm{mer}} = 0`$) meridian elliptic-integral family parameterized by $`m_0 \in [0, 1)`$:
 
-$$
+```math
 q(m) \equiv \frac{2\bigl(K(m) - E_{\mathrm{ell}}(m)\bigr)}{\pi \sqrt{m}}, \qquad q\bigl(m(z_A)\bigr) = q(m_0)(1 + z_A)^2,
-$$
+```
 
-$$
+```math
 E_{\mathrm{mer}}^2(z_A; m_0) \equiv \frac{H_t^2(z_A)}{H_0^2} = (1 + z_A)\frac{K\bigl(m(z_A)\bigr)}{K(m_0)},
-$$
+```
 
 where $`K(m)`$ and $`E_{\mathrm{ell}}(m)`$ are the complete elliptic integrals of the first and second kind. Its effective equation of state is $`w_{\mathrm{mer}}(z_A) = -\frac{2}{3} E_{\mathrm{ell}}(m(z_A)) / K(m(z_A))`$, interpolating smoothly from dust-like $`w \to 0`$ at high $`z_A`$ ($`m \to 1`$) to $`w \to -2/3`$ as $`m \to 0`$. **Epistemic boundary:** combining $`E_{\mathrm{mer}}(z_A; m_0)`$ with the homogeneous co-rotating cone $`C(z_A)`$ follows a kinematic dictionary; a self-consistent dynamical derivation identifying the gravitational expansion $`H_t(z_A)`$ of the co-rotating sector with $`E_{\mathrm{mer}}`$ is **not proved** and is recorded as `OPEN-1` in Section 5.
 
@@ -207,9 +207,9 @@ When Pantheon+ is included in training without Ly$`\alpha`$, the hold-out discre
 
 High-redshift molecular absorption spectra tightly constrain variations in the proton-to-electron mass ratio $`\mu = m_p/m_e`$ (Murphy et al. 2008; Bagdonaite et al. 2013). If the proton mass were held fixed while the electron mass scaled directly with the homogeneous background speed, $`m_e(z) \propto |\bar a(z)|`$, then
 
-$$
+```math
 \frac{\Delta\mu}{\mu} = \frac{|a_0|}{|\bar a(z)|} - 1.
-$$
+```
 
 Along the conserved homogeneous rotor with $`|a_0| = 0.008`$, $`|\bar a(z)|`$ rises to $`0.05358`$ at $`z = 0.88582`$, predicting $`\Delta\mu/\mu \approx -0.8507`$. By contrast, methanol ($`\mathrm{CH_3OH}`$) transitions in the lensing galaxy toward **PKS1830$`-`$211** at $`z = 0.88582`$ measure $`\Delta\mu/\mu = (-1.0 \pm 0.8_{\mathrm{stat}} \pm 1.0_{\mathrm{sys}})\times 10^{-7}`$ (Bagdonaite et al. 2013), restricting $`|\bar a(0.88582)|`$ under direct proportionality to the narrow $`95\%`$ interval $`[0.00799999879,\, 0.00800000281]`$. Five additional $`\mathrm{NH_3}`$ and $`\mathrm{H_2/HD}`$ sightlines at $`z = 0.6847`$ (B0218+357, Murphy et al. 2008), $`z = 2.059`$, $`2.811`$, $`3.025`$, and $`4.224`$ give consistent null results at the $`10^{-6}`$–$`10^{-5}`$ level, where the homogeneous rotor would predict $`\Delta\mu/\mu \in [-0.989, -0.791]`$. Consequently, **a conserved homogeneous rotor history and direct proportionality $`m_e \propto |\bar a|`$ are jointly ruled out.** Only a universal frequency multiplier $`\nu_i(z) = L(z) f_i(\mu, \alpha_{\mathrm{EM}}, \dots)`$ with internally constant $`\mu`$ and $`\alpha_{\mathrm{EM}}`$ survives this null test—and such a universal factor cancels identically out of intra-cloud frequency ratios.
 
@@ -217,23 +217,23 @@ Along the conserved homogeneous rotor with $`|a_0| = 0.008`$, $`|\bar a(z)|`$ ri
 
 Extending the conserved homogeneous rotor ($`|a_0| = 0.008`$) backward to recombination ($`z_* \approx 1090`$, $`z_d \approx 1060`$) produces a catastrophic suppression of the optical cone: $`J_3(z_*) \approx 1.039\times 10^7`$ and $`s(z_*) \approx 9.56\times 10^{-8}`$. Even if one holds the standard $`\Lambda\mathrm{CDM}`$ expansion history ($`h = 0.6736`$, $`\omega_b = 0.02223`$, $`\omega_m = 0.14208`$, FULL HyRec-2 reference $`r_d = 147.307\,\mathrm{Mpc}`$, $`\theta_* = 0.0103986`$) and replaces only the acoustic speed numerator by $`c_{\mathrm{ac}} = (s/s_0)c/\sqrt{3(1+R)}`$, the sound horizon collapses to $`r_d = 2.94\times 10^{-6}\,\mathrm{Mpc}`$ (at $`|a_0| = 0.0078355`$). More generally, for any expansion rate $`H_t \ge H_{100}\sqrt{\omega_r} x^2`$ and $`c_{\mathrm{ac}} \le c\,s/s_0`$, integrating the upper bound $`s/s_0 \le (1+2\alpha)/[|a_0|(1+2\alpha s_0)x^3]`$ from $`x_d = 1060.58`$ to $`\infty`$ yields the conditional ceiling
 
-$$
+```math
 r_d \le \frac{c(1+2\alpha)}{400\sqrt{\omega_r}\,|a_0|(1+2\alpha s_0)\,x_d^4} \le 1.145\times 10^{-5}\,\mathrm{Mpc} \qquad (|a_0| = 0.008),
-$$
+```
 
 requiring $`|a_0| \lesssim 6.3\times 10^{-10}`$ to reach $`147\,\mathrm{Mpc}`$.
 
 An even stronger obstruction emerges when the recombination and drag surfaces themselves are recomputed in optical proper time $`d\tau = C(t)\,dt`$ (Peebles 1993). Bounding the free-electron number density by **$`100\%`$ ionized baryons**, $`n_e \le \rho_b/m_p = n_{b0} x^3`$ ($`n_{b0} = 0.24964\,\mathrm{m^{-3}}`$), gives exact upper integrals for the Thomson and baryon-drag optical depths:
 
-$$
+```math
 \tau_T \le \int_1^\infty n_{b0}\sigma_T c\,\frac{x^2 C(x)}{H_t(x)}\,dx, \qquad \tau_{\mathrm{drag}} \le \int_1^\infty n_{b0}\sigma_T c\,\frac{x^2 C(x)}{H_t(x)}\cdot \frac{4\omega_\gamma x}{3\omega_b}\,dx.
-$$
+```
 
 Integrating up to $`x = 10^7`$ and bounding the tail analytically via $`H_t \ge H_{100}\sqrt{\omega_r} x^2`$ yields, for both $`\alpha = 0.003095`$ and $`\alpha = 0.003258`$,
 
-$$
+```math
 \tau_T \le 0.05151 < 1, \qquad \tau_{\mathrm{drag}} \le 0.000741 < 1
-$$
+```
 
 ($`\tau_T \le 0.05150`$ and $`\tau_{\mathrm{drag}} \le 0.000719`$ already by $`z = 1400`$). **Neither last scattering ($`\tau_T = 1`$) nor baryon drag ($`\tau_{\mathrm{drag}} = 1`$) can ever be reached in the atomic era**, regardless of the ionization history $`x_e(z)`$, and FULL HyRec-2 exits its atomic domain without a root.
 
@@ -248,22 +248,22 @@ Two model-independent inequalities—requiring no choice of $`r_d`$ or $`H_0`$�
 
 1. **Bound A (Convex LP Lower Bound on Optical Deceleration):** If the optical deceleration parameter satisfies $`q_{\mathrm{opt}}(z) \equiv -1 + d\ln H_{\mathrm{opt}}/d\ln(1+z) \ge q_{\min}`$ on $`[0, z_{\max}]`$, then $`D_H(x)\,x^\beta`$ ($`\beta = 1 + q_{\min}`$, $`x = 1+z`$) is non-increasing. Across adjacent DESI BAO redshifts this generates exact linear inequalities on $`(D_M/r_d, D_H/r_d)`$ that are invariant under rescaling by any $`r_d > 0`$. Minimizing $`r^T r`$ subject to $`A(y + L r) \ge 0`$ (where $`LL^T = \Sigma_{\mathrm{BAO}}`$ on the 12 paired Gaussian entries) with certified primal–dual gap $`< 10^{-6}`$ gives:
 
-   $$
+   ```math
    q_{\mathrm{opt}} \ge \frac{1}{2} \implies \chi^2_{\mathrm{BAO}} \ge 1355.26 \quad (\text{all 12}), \qquad \chi^2_{\mathrm{BAO}} \ge 560.69 \quad (\text{10 without Ly}\alpha),
-   $$
+   ```
 
    whereas $`q_{\mathrm{opt}} \ge 0`$ drops the lower bound to $`\chi^2_{\mathrm{BAO}} \ge 11.46`$. Matching even the reference Pantheon+ $`\Lambda\mathrm{CDM}`$ BAO score ($`14.03`$) requires $`q_{\mathrm{opt}} \le 0.01392`$ somewhere in $`z \in [0, 2.33]`$; if coordinate-time gravity has non-negative pressure ($`q_t \ge 1/2`$ in flat Friedmann without $`\Lambda`$), then $`q_{\mathrm{opt}} = q_t - d\ln C/d\ln x`$ forces $`d\ln C/d\ln x \ge 0.486`$ somewhere on the interval—meaning $`C(z)`$ must *increase* into the past, the exact opposite of a conserved homogeneous rotor ($`d\ln C/d\ln x \le 0`$).
 2. **Bound B (Two-Point Clock-Drift Range Inequality):** For any $`q_t \ge 1/2`$ (so $`H_t(u) \le H_t(z)[(1+u)/(1+z)]^{3/2}`$ for $`u \le z`$) and any $`C(u) > 0`$ of arbitrary derivative sign, integrating $`D_M(z) = \int_0^z [C(u)/H_t(u)]\,du`$ yields the exact lower bound
 
-   $$
+   ```math
    \frac{C(z)}{\min_{0 \le u \le z} C(u)} \ge 2\bigl[(1+z)^{3/2} - (1+z)\bigr]\frac{D_H(z)}{D_M(z)}.
-   $$
+   ```
 
    Evaluating the single correlated Ly$`\alpha`$ block at $`z = 2.33`$ ($`\rho = +0.225`$) gives $`1.2015`$ at the central values and a one-sided $`95\%`$ lower bound
 
-   $$
+   ```math
    \frac{C(2.33)}{\min_{0 \le u \le 2.33} C(u)} \ge 1.1818 \quad (95\%\text{ CL}),
-   $$
+   ```
 
    with an even tighter $`95\%`$ bound $`\ge 1.2040`$ at $`z = 0.934`$. If $`C \propto \sqrt{1-a^2}`$, this forces $`|a| \ge 0.533`$ somewhere in $`z \in [0, 2.33]`$ ($`|a| \ge 0.556`$ at $`z = 0.934`$).
 
@@ -278,43 +278,43 @@ On the conserved Milne-cone rotor $`\tau^3 j(a) = C \neq 0`$ (hyperbolic spatial
 1. **Future-Cone Comoving Horizon & Universal $`\alpha`$-Only Phase Lead (`Paper XXXIX` / `NON-112071`):** Future-cone comoving horizons scale as $`\chi \sim \tau^3/[3(1 + 2\alpha)|C|]`$, and the cumulative asymptotic longitudinal-to-transverse comoving phase lead $`\Delta\chi_\infty(\alpha)`$ depends solely on $`\alpha`$ (evaluating to **`0.0486756571`** at $`\alpha = 1/2`$). In the canonical mode equation $`v'' + (p^2 - V(\eta))v = 0`$ ($`v = h\psi_p`$, $`V = h''/h - 1`$), the potential $`V(\eta)`$ strictly decreases from $`+\infty`$ to $`0`$ for every $`\alpha \ge 0`$ when $`C \neq 0`$ (and vanishes identically at $`C = 0`$). Each Fourier wavenumber $`p > 0`$ therefore crosses from frozen to oscillatory evolution at its own unique turning time ($`\tau_{\mathrm{turn}}^3 = \sqrt{10}|C|/p`$ at $`\alpha = 0`$, or $`\tau_{\mathrm{turn}}(p) = \mathrm{asinh}(\sqrt{10}/p)/3`$ in normalized units), with no shared decoupling epoch $`\tau_{\mathrm{dec}}`$.
 2. **Primary $`\tau^{-4}`$ Retarded Wake (`Package 145` `04658a790`):** For arbitrary smooth compactly supported spherical initial data at $`\tau_0 > 0`$ ($`C \neq 0`$), the odd continuation $`u = h\sinh\chi\,\psi`$ obeys $`u_{\eta\eta} - u_{\chi\chi} = V(\eta)u`$ and leaves an exact late-time retarded memory wake at fixed $`\chi`$:
 
-   $$
+   ```math
    \psi(\tau, \chi) \propto \frac{\sinh(3\chi)}{\sinh\chi}\,K_3\,\tau^{-4} + o(\tau^{-4}), \qquad \frac{\sinh(3\chi)}{\sinh\chi} = 3 + 4\sinh^2\chi,
-   $$
+   ```
 
    governed by a single explicit linear functional $`K_3`$ of the initial displacement and velocity, with exact $`\alpha = 0`$ transfer kernel $`{}_2F_1(-2/3, 1/3; 2; e^{-6x})`$. At $`\alpha = 0.01`$, $`\chi = 0.5`$, direct PDE evolution matches the analytic coefficient **`1.69406`** vs. **`1.69409`** (while $`K_3`$-compensated initial data fall below $`10^{-6}`$ at the same slice).
 3. **Second Universal Linear Memory Law when $`K_3 = 0`$ (`Package 146 MEMORY.md`):** Setting $`H_\infty = \lim_{\eta\to\infty}\tau e^{-\eta}`$ and $`z = e^{-6\eta}`$, the rotor history $`ds/d\eta = 3(1-s^2)\sqrt{(1+ds)/(1+ds^3)}`$ yields the analytic late-time expansions $`1 - s = c_1 z + \frac{d-1}{2(1+d)}c_1^2 z^2 + O(z^3)`$ ($`c_1 > 0`$) and $`V = v_1 z + v_2 z^2 + O(z^3)`$ with $`v_1 = 20c_1/(1+d)`$ and $`v_2 = 20(12d+1)c_1^2/(1+d)^2`$. Shifting the Fourier-sine contour across the simple Jost poles $`p = 3in`$ to $`\mathrm{Im}\,p = 7`$ proves that whenever the primary moment vanishes ($`K_3 = 0`$), the exact next retarded wake on any compact $`\chi`$-interval is
 
-   $$
+   ```math
    \psi(\tau, \chi) = \frac{H_\infty^6}{72}\!\left(v_2 - \frac{v_1^2}{36}\right)\frac{\sinh(6\chi)}{\sinh\chi}\,K_6\,\tau^{-7} + o(\tau^{-7}),
-   $$
+   ```
 
    where $`K_\kappa = Y_\kappa(0) M_{\kappa,1} - Y_\kappa'(0) M_{\kappa,0}`$ ($`M_{\kappa,j} = \int_0^\infty \sinh(\kappa x)u_j(x)\,dx`$) and the bracketed prefactor is strictly positive for all $`\alpha \ge 0`$, $`C \neq 0`$:
 
-   $$
+   ```math
    v_2 - \frac{v_1^2}{36} = \frac{80(27d + 1)c_1^2}{9(1 + d)^2} > 0.
-   $$
+   ```
 
    At $`\alpha = 0`$ ($`X = \mathrm{asinh}(\tau^3/|C|)/3`$, $`\zeta = e^{-6X}`$, $`V = 10/\sinh^2(3X)`$), the exact all $`\kappa`$ Jost solution is
 
-   $$
+   ```math
    Y_\kappa(\eta) = e^{-\kappa\eta}(1 - \zeta)^{-2/3}\,{}_2F_1\!\left(-\frac{2}{3},\, \frac{\kappa}{3} - \frac{2}{3};\, 1 + \frac{\kappa}{3};\, \zeta\right),
-   $$
+   ```
 
    independently verified for $`\kappa = 6`$ by backward ODE integration and a **113-bit** characteristic grid (`Pkg 146 MEMORY.md`).
 4. **Nonlinear $`O(\varepsilon^2\tau^{-4})`$ Re-Excitation Plateau, Critical Sign-Flip $`s_c`$, & Outgoing-Front Split (`Package 146` `9f584ee70` `RESULT.md` & `MEMORY.md`):** In the exact reflection-invariant great-circle sector $`\partial_\tau[\tau^3 f(D)A] = \tau\sinh^{-2}\chi\,\partial_\chi[\sinh^2\chi f(D)S]`$ ($`D = 1 - A^2 + S^2/\tau^2`$), finite-amplitude initial data with exact linear compensation $`K_3 = 0`$ quadratically re-excite the primary $`\tau^{-4}`$ wake at order $`O(\varepsilon^2 \tau^{-4})`$. The even-amplitude observable $`e^{3\eta}h[\psi(+\varepsilon) + \psi(-\varepsilon)]/(2\varepsilon^2)`$ locks onto a stable plateau of **`1.319`** at $`\alpha = 0`$ and **`1.287`** at $`\alpha = 0.01`$, independently reproduced by solving the forced second-order current-variation PDE (`quadratic.cpp`). Furthermore, `Package 146` (`9f584ee70`) proves two exact structural laws for the second-order source:
    - **Exact Initial-Excitation Sign-Flip Polynomial:** For zero initial displacement and smooth velocity $`u_1(\chi)`$, the initial rate of change of the quadratic Wronskian $`K_3^{(2)}(\eta)`$ is proportional to $`-T''(a)\int_0^\infty \frac{\sinh(3\chi)}{\sinh\chi}u_1(\chi)^2\,d\chi`$, where $`T(a) = j(a)/j'(a)`$ and
 
-     $$
+     ```math
      T''(a) = \frac{3a\,p_d(s)}{s(1 + ds^3)^3}, \qquad p_d(s) = d^2 s^3(3s^2 - 5) + d(4s^4 - 9s^2 + 1) - 2s.
-     $$
+     ```
 
      Because $`p_d'(s) < 0`$ on $`[0, 1]`$, $`p_d(0) = d > 0`$, and $`p_d(1) = -2(d+1)^2 < 0`$, there is a **unique critical speed $`s_c`$** ($`s_c \sim d/2`$ as $`d \downarrow 0`$, evaluating to **`s_c \simeq 0.009991`** at $`\alpha = 0.01`$) at which the initial quadratic re-excitation changes sign.
    - **Exact Outgoing-Front Decomposition:** Under the outgoing-front limits $`u_2(t, t+\xi) \to A_2(\xi)`$ and $`e^{6t}G(t, t+\xi) \to B(\xi)`$, the exact d'Alembert integral yields
 
-     $$
+     ```math
      \lim_{\eta\to\infty} e^{3\eta} u_2(\eta, \chi) = \frac{\sinh(3\chi)}{6}\int_{-\infty}^\infty e^{3\xi}\bigl[v_1 A_2(\xi) + B(\xi)\bigr]\,d\xi,
-     $$
+     ```
 
      where the first term matches the free-continuation Wronskian prediction and the second term (`B(\xi)`, carrying **`42%`** of the late-time plateau in the benchmark run) arises directly from the continuing quadratic source along the outgoing front. A uniform global-in-time nonlinear remainder theorem and latitude-mode exchange remain honestly `OPEN`.
 
@@ -368,6 +368,6 @@ On the conserved Milne-cone rotor $`\tau^3 j(a) = C \neq 0`$ (hyperbolic spatial
 8. **Murphy, M. T., Flambaum, V. V., Muller, S., & Henkel, C.** (2008), *Strong Limit on a Variable Proton-to-Electron Mass Ratio from Molecules in the Distant Universe*, Science **320**, 1611–1613, doi:`10.1126/science.1156352`.
 9. **Peebles, P. J. E.** (1993), *Principles of Physical Cosmology*, Princeton University Press, Princeton, NJ.
 10. **Herrmann, S., Senger, A., Möhle, K., Nagel, M., Kovalchuk, E. V., & Peters, A.** (2009), *Rotating optical cavity experiment testing Lorentz invariance at the $`10^{-17}`$ level*, Phys. Rev. D **80**, 105011, doi:`10.1103/PhysRevD.80.105011`.
-11. **Nagel, M., Parker, S. R., Kovalchuk, E. V., Stanwix, P. L., Hartnett, J. G., Ivanov, E. N., Peters, A., & Tobar, M. E.** (2015), *Direct terrestrial test of Lorentz symmetry in electrodynamics to $`10^{-18}`$*, Nat. Commun. **6**, 8174, doi:`10.1038/ncomms9174`.
+11. **Nagel, M., Parker, S. R., Kovalchuk, E. V., Stanwix, P. L., Hartnett, J. G., Ivanov, E. N., Peters, A., & Tobar, M. E.** (2015), *Direct terrestrial test of Lorentz symmetry in electrodynamics to* $`10^{-18}`$, Nat. Commun. **6**, 8174, doi:`10.1038/ncomms9174`.
 12. **Sanner, C., Huntemann, N., Lange, R., Tamm, C., Peik, E., Safronova, M. S., & Porsev, S. G.** (2019), *Optical clock comparison for Lorentz symmetry testing*, Nature **567**, 204–208, doi:`10.1038/s41586-019-0972-2`.
 13. **Abbott, B. P., et al.** (LIGO Scientific Collaboration, Virgo Collaboration, Fermi-GBM, and INTEGRAL, 2017), *Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A*, Astrophys. J. Lett. **848**, L13, doi:`10.3847/2041-8213/aa920c`.

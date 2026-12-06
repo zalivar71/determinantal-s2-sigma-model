@@ -29,21 +29,21 @@ We investigate the emergence and hard obstructions of a light charged particle s
 
 On flat Minkowski spacetime $`(\mathbb{R}^{1,3}, \eta)`$ with signature $`\eta = \mathrm{diag}(-1, 1, 1, 1)`$ and coordinates $`x^\mu = (t, x^1, x^2, x^3)`$, consider a smooth map $`N : I \times \mathbb{R}^3 \to S^2 \subset \mathbb{R}^3`$ satisfying $`|N(t,x)|^2 = 1`$. Define the pullback metric $`g_{\mu\nu} = \eta_{\mu\nu} + \partial_\mu N \cdot \partial_\nu N`$ and its negated determinant
 
-$$
+```math
 D := -\det(\eta + dN^T dN) = A_d - u^T C_s u > 0,
-$$
+```
 
 where $`u = \partial_t N`$, $`A_d = 1 + |\nabla N|^2 + |N \cdot (\nabla N \times \nabla N)|^2`$ encodes the spatial singular-value invariants of the rank $`\le 2`$ spherical map, and $`C_s`$ is the cofactor matrix of the spatial pullback. The action of the potential-free determinantal $`S^2`$ sigma model is
 
-$$
+```math
 S_\alpha[N] = \int \mathcal{L}_\alpha(D)\, d^4x, \qquad \mathcal{L}_\alpha(D) = -\bigl[F_\alpha(D) - F_\alpha(b)\bigr], \qquad F_\alpha(D) = \frac{\sqrt{D} + \alpha D}{1 + 2\alpha},
-$$
+```
 
 with a single dimensionless coupling $`\alpha > 0`$ and a vacuum subtraction constant $`b = 1 - a^2 \in (0, 1]`$, $`s = c = \sqrt{b}`$. No potential term $`V(N)`$ is added. The Born–Infeld-type square root $`\sqrt{D}`$ enforces the causal hyperbolicity bound $`D > 0`$ (cf. Brenier [1]), while the $`\alpha D`$ term supplies quartic derivative stabilization (Skyrme–Faddeev-type scaling) that prevents Derrick collapse in three spatial dimensions. Setting $`f(D) := 2 F_\alpha'(D) = (D^{-1/2} + 2\alpha)/(1 + 2\alpha)`$, the canonical tangent momentum and global $`SO(3)`$ internal angular momentum density are
 
-$$
+```math
 \pi = \frac{\partial \mathcal{L}_\alpha}{\partial \dot N}, \qquad J = N \times \pi.
-$$
+```
 
 For any spatially uniform configuration $`N(t)`$ with $`|u| < 1`$, we have $`D = 1 - |u|^2`$, $`\pi = f(D) u`$, and $`\dot J = 0`$.
 
@@ -51,9 +51,9 @@ For any spatially uniform configuration $`N(t)`$ with $`|u| < 1`$, we have $`D =
 
 **Theorem 1.1 (Homogeneous Classification, Tier I).** *Every smooth spatially homogeneous solution $`N(t) \in S^2`$ with $`|\dot N| < 1`$ has constant internal angular momentum density $`J = N \times \pi`$ and constant speed $`a = |\dot N|`$ uniquely fixed by $`|J| = j(a)`$, where*
 
-$$
+```math
 j(a) = \frac{a\bigl((1-a^2)^{-1/2} + 2\alpha\bigr)}{1 + 2\alpha}, \qquad j'(a) = \frac{(1-a^2)^{-3/2} + 2\alpha}{1 + 2\alpha} > 0.
-$$
+```
 
 *If $`J \neq 0`$, then $`\dot N = (J \times N)/f(1-a^2)`$ uniformly traverses a great circle in one direction. If $`\langle J\rangle = 0`$, then $`J = 0`$ identically and $`N(t)`$ is constant. Consequently, no homogeneous standing-arc background with zero mean angular momentum exists.*
 
@@ -63,9 +63,9 @@ $$
 
 Fix the uniformly rotating equatorial vacuum $`N_b(t) = (\cos at, \sin at, 0)`$ with $`0 < a < 1`$, $`b = 1 - a^2`$, $`c = \sqrt{b}`$, $`f_b = 2F_\alpha'(b)`$, $`j_b = a f_b`$, and $`m_b = dj_b/da = (b^{-3/2} + 2\alpha)/(1 + 2\alpha)`$. Expanding longitude $`\theta = at + \psi`$ and latitude $`z = N_3`$ to quadratic order (after removing the constant and linear time divergence) yields
 
-$$
+```math
 2\mathcal{L}_2 = m_b \dot\psi^2 - f_b |\nabla\psi|^2 + f_b\bigl(\dot z^2 - b |\nabla z|^2 - a^2 z^2\bigr).
-$$
+```
 
 Thus small perturbations split into two decoupled linear branches:
 - a **massless phase (Goldstone) mode** with dispersion $`\omega_\psi^2 = c_\varphi^2 |k|^2`$, where $`c_\varphi^2 = f_b / m_b = b \cdot \frac{1 + 2\alpha\sqrt{b}}{1 + 2\alpha b^{3/2}} \ge b = c^2`$;
@@ -81,23 +81,23 @@ Why must any light charged carrier reside in the $`H = 0`$ topological sector? M
 
 Consider a profile moving uniformly along the $`z`$-axis with speed $`v \in (0, c)`$, Lorentz factor $`\Gamma = (1 - v^2)^{-1/2}`$, and comoving coordinates $`z' = \Gamma(z - vt)`$, $`t' = \Gamma(t - vz)`$. Writing total longitude as $`a' t' + q z' + \phi(x')`$ with $`a' = a\Gamma < 1`$ and $`q = a v \Gamma`$, the laboratory longitude is $`at + \phi`$. By Schur complement on the time row of $`\eta + dN^T dN`$, $`D \ge 1 - a'^2 > 0`$ holds uniformly for arbitrary spatial gradients whenever $`v < c`$. For axisymmetric maps ($`\partial_\varphi N = 0`$) with latitude $`l(r, z')`$, $`h = \cos^2 l`$, $`g = \nabla l`$, and $`k = \nabla \phi`$,
 
-$$
+```math
 D = b + 2q k_z + S, \qquad S = a^2\sin^2 l - 2q\sin^2 l\, k_z + h|k|^2 + (1 - a'^2 h)|g|^2 + h\bigl[g_r(q + k_z) - g_z k_r\bigr]^2.
-$$
+```
 
 Subtracting the linear divergence $`2 F_\alpha'(b) q k_z`$ produces the reduced comoving work functional
 
-$$
+```math
 I[N] = \frac{1}{\Gamma}\int_{\mathbb{R}^3} \bigl[F_\alpha(D) - F_\alpha(b) - 2 F_\alpha'(b) q k_z\bigr]\, d^3x' = W - v P, \qquad W := \Delta E - a Q,
-$$
+```
 
 where $`P = -\partial_v I`$, $`Q = -\partial_a I|_v`$, and $`\Delta E = I + a Q + v P`$.
 
 Two detuning parameters are used in the bundled numerical datasets to resolve the narrow near-cone window $`v \to c^-`$:
 
-$$
+```math
 \rho_{\mathrm{cone}} := 1 - \frac{v}{c}, \qquad \rho_{\mathrm{det}} := 1 - \frac{a^2}{1 - v^2} = 1 - a'^2.
-$$
+```
 
 Near $`v \to c^-`$, they are related cleanly by $`\rho_{\mathrm{det}} \simeq 2 c^2 \rho_{\mathrm{cone}} / a^2`$ (for $`a = 0.00784`$, $`\rho_{\mathrm{det}} / \rho_{\mathrm{cone}} \approx 3.253\times 10^4`$).
 
@@ -111,9 +111,9 @@ Continuing the branch toward the characteristic cone $`v \to c^-`$ uncovers a **
 
 On the two sides of this minimum, $`dP/dv`$ has opposite signs—verified both by secant differences and by the implicit linear-response identity $`P' = -I_{vv} + I_{vN}(I_{NN})^{-1} I_{Nv}`$. At the shared momentum $`P_* = 6`$, the slow ($`v_- \simeq 0.9999691520`$, $`\max|l| \simeq 0.00315`$) and fast ($`v_+ \simeq 0.9999692563`$, $`\max|l| \simeq 0.00221`$) branches obey the exact work-integral identity
 
-$$
+```math
 W(v_+) - W(v_-) = \int_{v_-}^{v_+} \bigl[P_* - P(v)\bigr]\, dv = 4.8627\times 10^{-8},
-$$
+```
 
 showing that the faster branch has strictly higher work at the same momentum.
 
@@ -125,9 +125,9 @@ By the Grillakis–Shatah–Strauss spectral mechanism [4], if the unconstrained
 
 Linear waves around the rotating equatorial vacuum satisfy $`\nu_z = \sqrt{a^2 + c^2 k^2} > c|k|`$ and $`\nu_\psi = c_\varphi |k| \ge c|k|`$. Summing harmonic works $`\nu I`$ and momenta $`k I`$ by the triangle inequality proves that any dispersed collection of weak linear waves obeys $`W_{\mathrm{rad}} \ge c |P|`$, with infimum approached by narrow high $`|k|`$ latitudinal packets while any charge mismatch is carried away by a wide soft phase wave of arbitrarily small work. Thus the strict inequality
 
-$$
+```math
 W - cP = J - (c - v) P < 0, \qquad c - v = \frac{a^2 \rho_{\mathrm{det}}}{(1 - \rho_{\mathrm{det}})(c + v)}
-$$
+```
 
 energetically forbids complete dispersion into weak linear radiation at fixed $`(P, Q)`$.
 
@@ -142,9 +142,9 @@ Across three Galerkin bases (21, 40, 110 functions), the radiation-protection cr
 
 **Theorem 2.1 (Exact Charge-Sign Theorem Below the Weak-Wave Floor, Tier I).** *Let $`a > 0`$, $`c = \sqrt{1 - a^2}`$, $`\Delta E > P \ge 0`$, and $`M = \sqrt{\Delta E^2 - P^2} > 0`$. If $`W = \Delta E - aQ < cP`$, then*
 
-$$
+```math
 Q > M > 0.
-$$
+```
 
 *Proof.* Minimizing $`\sqrt{P^2 + M^2} - cP`$ over $`P \ge 0`$ gives the exact minimum $`a M`$ at $`P = cM/a`$. Therefore $`aQ = \Delta E - W > \sqrt{P^2 + M^2} - cP \ge aM > 0`$. Dividing by $`a > 0`$ yields $`Q > M > 0`$. $`\square`$
 
@@ -160,25 +160,25 @@ Furthermore, dropping the timelike condition $`\Delta E > P`$, explicit smooth c
 
 **Theorem 3.1 (Transverse Scaling Instability and Static Axisymmetric Prohibition, Tier I).** *For any smooth localized axisymmetric profile ($`\partial_\varphi N = 0`$) with finite action integrals, consider the transverse dilation $`x_\perp \mapsto \lambda x_\perp`$ with $`u = \lambda^2`$. Because the spatial jet has only one radial direction in the transverse plane, $`D = B + C/u`$ with $`C \ge 0`$ ($`C > 0`$ for any nontrivial profile), and the linear subtracted divergence $`d_0`$ is independent of $`u`$. Thus*
 
-$$
+```math
 I(u) = \frac{1}{\Gamma}\int_{\mathbb{R}^3} u\bigl[F_\alpha(B + C/u) - F_\alpha(b) - d_0\bigr]\, d^3x', \qquad I''(u) = \frac{1}{\Gamma}\int_{\mathbb{R}^3} \frac{C^2}{u^3} F_\alpha''(B + C/u)\, d^3x' < 0.
-$$
+```
 
 *Consequently:*
 1. *Every nontrivial critical point at fixed $`0 < v < c`$ has unconstrained Morse index $`\ge 1`$.*
 2. *At $`v = 0`$ ($`q = 0`$, $`d_0 = 0`$, $`B \ge b`$), the first variation is*
 
-$$
+```math
 I'(1) = \int_{\mathbb{R}^3} \Bigl(\bigl[F_\alpha(B) - F_\alpha(b)\bigr] + \bigl[F_\alpha(B + C) - F_\alpha(B) - C F_\alpha'(B + C)\bigr]\Bigr)\, d^3x' > 0,
-$$
+```
 
 *by strict concavity of $`\sqrt{D}`$. Therefore **no nontrivial finite-energy static ($`v = 0`$) axisymmetric ($`\partial_\varphi N = 0`$) localized solution exists**.*
 
 In addition, for every fixed $`0 < v < c`$, an explicit smooth compactly supported $`H = 0`$ family of vortex rings of radius $`R`$ (passing smoothly through the north pole $`N = e_3`$ and cut off outside $`3R`$) yields
 
-$$
+```math
 I(R) = -\frac{4\pi^2 F_\alpha'(b) q}{\Gamma a^2} R^2 + O_{\alpha, a, v}(R \log R) \longrightarrow -\infty \qquad (R \to \infty),
-$$
+```
 
 proving that the reduced functional $`I`$ is unbounded below at every nonzero sub-cone velocity.
 
@@ -188,15 +188,15 @@ Continuing the full-PDE $`H = 0`$ saddle branch to slower speeds in stereographi
 
 Let $`K = 4\pi^2 F_\alpha'(b)/a`$. If the optimized cross-section work of a large ring satisfies $`\Gamma I / K = R(\log R + C) - \Gamma v R^2 + o(R)`$ with $`\Gamma \partial_R I / K = \log R + C + 1 - 2\Gamma v R + o(1)`$, stationarity $`\partial_R I = 0`$ yields two parameter-free asymptotic laws:
 
-$$
+```math
 2\Gamma v R = \log R + O(1) \implies \frac{\Delta(\Gamma v R)}{\Delta \log R} \longrightarrow \frac{1}{2}, \qquad \frac{\Gamma I}{K R} - \Gamma v R \longrightarrow -1.
-$$
+```
 
 Full-PDE continuation from $`R = 4`$ ($`v = 0.454514`$) through $`R = 160`$ ($`v = 0.02411947`$, verified on three grids) to $`R = 1700`$ ($`v = 0.00296572888`$ at order 6 and $`0.00296572870`$ at order 7, strong residual $`< 5.7\times 10^{-6}`$) confirms both laws with extraordinary precision: between $`R = 1250`$ and $`R = 1700`$,
 
-$$
+```math
 \frac{\Delta(\Gamma v R)}{\Delta \log R} = 0.4999968, \qquad \frac{\Gamma I}{K R} - \Gamma v R = -0.9999985.
-$$
+```
 
 As $`v \to 0^+`$, the ring radius and total work diverge logarithmically/linearly rather than approaching a finite rest particle—providing a concrete dynamical realization of Theorem 3.1.
 
@@ -214,9 +214,9 @@ Because the phase perturbation $`\psi`$ decays as a dipole $`\psi = \frac{d}{4\p
 
 **Theorem 4.1 (Exact Far-Dipole Identity, Tier I).** *For any smooth traveling profile with velocity $`v`$ along $`z`$, symmetric energy-momentum tensor, and dipole far field $`\psi = \frac{d}{4\pi} z (\lambda r_\perp^2 + z^2)^{-3/2} + o(r^{-2})`$ (no monopole or outgoing waves), the variationally subtracted excesses $`(E, P, Q)`$ satisfy*
 
-$$
+```math
 P - v E = j_b d = a f_b d, \qquad \tfrac{1}{2}\, d(E^2 - P^2) = a E\, dQ - j_b d\, dP.
-$$
+```
 
 *Proof.* In the comoving frame, $`U_i = \Delta T^{i0} - v\delta_{iz} \Delta T^{00}`$ is divergence-free with far-field asymptotics $`U = -j_b C \nabla\psi + o(r^{-3})`$, $`C = \mathrm{diag}(1,1,\lambda)`$. Integrating $`\mathrm{div}(z U) = U_z`$ on a ball of radius $`R \to \infty`$ gives $`P_{\mathrm{ball}} - v E_{\mathrm{ball}} = -j_b \lim \oint z C \nabla\psi \cdot n\, dA`$. Accounting for the ball-vs-variational surface shift $`(Q_{\mathrm{ball}}, P_{\mathrm{ball}}, E_{\mathrm{ball}}) = (Q - m_b v B, P - j_b B, E - a m_b v B)`$ with $`B = \lim \oint \psi n_z\, dA`$ removes all surface-shape dependence via Green's identity: $`P - v E = -j_b \lim \oint (z C \nabla\psi - \psi C \nabla z)\cdot n\, dA = j_b d`$. Combining this with the first law $`dE = a\,dQ + v\,dP`$ immediately yields $`\frac{1}{2} d(E^2 - P^2) = aE\,dQ - j_b d\,dP`$. $`\square`$
 
@@ -226,29 +226,29 @@ This identity is verified across 17 full-PDE states to relative error $`2.51\tim
 
 In the small-background limit $`a \to 0`$ at fixed $`0 < q = a v / \sqrt{1 - v^2} < 1`$ and fixed $`\alpha > 0`$, rescaling $`(l, \phi) = (a/q)(u, p)`$ and spatial coordinates by $`a`$ reduces the full determinantal action to the universal weak-field normal form
 
-$$
+```math
 I = a^2 \frac{L}{2 q^3} + o(a^2), \qquad L = \int_{\mathbb{R}^3} \Bigl(u^2 + |\nabla_\perp u|^2 + x u_z^2 + |\nabla_\perp p|^2 + y p_z^2 - 2 u^2 p_z\Bigr)\, d^3y,
-$$
+```
 
 where $`x = 1 - q^2`$, $`\epsilon = 2\alpha/(1 + 2\alpha)`$, and $`y = \epsilon + (1 - \epsilon) x`$. Here $`u`$ and $`p`$ may depend on all three spatial coordinates (no axisymmetry assumed).
 
 **Theorem 4.2 (Universal 3D Weak-Field Sign and Mass Lower Bound, Tier I).** *For every smooth localized nontrivial critical point $`(u, p)`$ of $`L`$ on $`\mathbb{R}^3`$ (including non-axisymmetric and nodal profiles), the leading charge coefficient $`Q_0 = \lim_{a\to 0} Q/a`$ is strictly positive, and the leading mass-to-background ratio $`M_0 = \lim_{a\to 0} \sqrt{E^2 - P^2}/a`$ satisfies*
 
-$$
+```math
 M_0 \ge \frac{2\pi \sqrt{3\epsilon(1 - \epsilon)}}{h^{12}}, \qquad h^{12} = \frac{(4/3)^{9/2}}{8}.
-$$
+```
 
 *Proof.* Let $`m = \int u^2`$, $`A_z = \int u_z^2`$, $`B_z = \int p_z^2`$, and $`T = \int u^2 p_z`$. Amplitude and spatial scaling variations give $`T = 2m`$, $`x A_z + y B_z = 3m`$, and $`L = 2m`$. Differentiating along the stationary family gives $`D_x := A_z + (1 - \epsilon) B_z > 0`$, $`P_0 = q D_x + 3m/q`$, $`Q_0 = D_x/q + m/q^3 > 0`$, and $`M_0 = \sqrt{P_0 Q_0} \ge D_x`$. From $`y B_z \le T = 2m`$ and Cauchy–Schwarz $`T^2 \le B_z \int u^4`$, we obtain $`2 y m \le \int u^4`$. Rescaling $`U(X,Y,Z) = u(X,Y,\sqrt{x}Z)`$ yields $`m' = \int U^2 = m/\sqrt{x}`$ and $`\int |\nabla U|^2 = 3m'`$. Applying Beckner's sharp Hausdorff–Young inequality [10] at $`p = 4/3`$ together with Hölder's inequality with weight $`(1 + |k|^2)^{-2}`$ ($`\int_{\mathbb{R}^3} (1 + |k|^2)^{-2} d^3k = \pi^2`$) gives
 
-$$
+```math
 \int |U|^4 \le \frac{h^{12}}{(2\pi)^3}\|\widehat U\|_{4/3}^4 \le \frac{h^{12}}{8\pi}\left(\int U^2 + |\nabla U|^2\right)^2 = \frac{2 h^{12}}{\pi} m'^2.
-$$
+```
 
 Hence $`m \ge \pi y \sqrt{x} / h^{12}`$. Since $`x D_x = 3m - \epsilon B_z \ge m(3 - 2\epsilon/y)`$, substituting gives
 
-$$
+```math
 M_0 \ge D_x \ge \frac{\pi}{h^{12}} \frac{\epsilon + 3(1 - \epsilon)x}{\sqrt{x}} \ge \frac{2\pi \sqrt{3\epsilon(1 - \epsilon)}}{h^{12}},
-$$
+```
 
 minimized over $`x > 0`$ at $`x = \epsilon / [3(1 - \epsilon)]`$. $`\square`$
 
@@ -296,15 +296,15 @@ A distinct candidate for a light indivisible $`H = 0`$ carrier is a time-periodi
 1. *At least one time slice satisfies $`\|j(t)\|_{3/2} \ge 1/2`$.*
 2. *For any free periodic solution on the rotating vacuum (where $`W = \Delta E - a Q`$ is conserved),*
 
-$$
+```math
 W \ge \frac{K_{\alpha, b}}{\sqrt{8}}, \qquad K_{\alpha, b} = \frac{2\sqrt{\alpha(1 + 2\alpha\sqrt{b})}}{1 + 2\alpha}.
-$$
+```
 
 3. *On the quiet background ($`a = 0`$), comparing against the exact stereographic Hopf trial map $`E_{H=1} \le 32\pi^2 \sqrt{2\alpha/(1 + 2\alpha)}`$ yields the parameter-free ceiling*
 
-$$
+```math
 \frac{\inf_{H=1} W}{W_{\mathrm{odd}}} \le 64\pi^2 \approx 631.6547 \qquad (\forall\, \alpha > 0).
-$$
+```
 
 *Proof sketch.* If $`\sup_t \|j(t)\|_{3/2} < 1/2`$, construct the $`\mathfrak{so}(3)`$ connection $`A_s = -s\, n \times dn`$ ($`s \in [0, 1]`$) with curvature $`\|F_s\|_{3/2} \le 1/2`$. Passing to Coulomb gauge $`B = \mathrm{Ad}_g A - dg\, g^{-1}`$ ($`\mathrm{div}\,B = 0`$), the Biot–Savart kernel combined with Lieb's sharp Hardy–Littlewood–Sobolev inequality [12] ($`n = 3`$, $`\lambda = 2`$, $`p = 3/2`$, constant $`C = (\pi/16)^{1/3} \approx 0.581224`$) yields $`x = \|B\|_3 \le C(1/2 + x^2/\sqrt{3})`$. At $`x = 2/5`$, the right-hand side is strictly below $`2/5`$ by $`> 0.05569`$, while the gauge-fixing operator $`-\mathrm{div}(d\eta + [B, \eta])`$ remains coercive with margin $`> 0.66914`$. At $`s = 1`$, $`m = gn`$ obeys $`\|dm\|_3 < 2/5`$, so ball averages $`\bar m_r`$ satisfy $`1 - |\bar m_r|^2 < 0.36945 < 1`$, giving a uniform homotopy to the constant vacuum—contradicting oddness in $`\pi_4(S^2)`$. For the action, velocity convexity gives $`w \ge F_\alpha(D_a) - F_\alpha(b) \ge K_{\alpha, b} j^{3/2}`$, so $`\sup_t W \ge K_{\alpha, b} (1/2)^{3/2} = K_{\alpha, b}/\sqrt{8}`$. $`\square`$
 
@@ -316,15 +316,15 @@ A striking numerical coincidence appears directly in the two-mode spectrum of th
 
 Under the rotating-frame Hamiltonian $`K = H - a J_z`$, two excitations of equal laboratory energy $`M_{\mathrm{spectr}}`$ carrying opposite $`\Delta J_z = \pm 1`$ charges must differ in comoving frequency by $`\nu_H - \nu_L = 2a`$. Imposing $`(\epsilon + s) - (\epsilon - s) = 2s(k_*) = 2a`$ **uniquely fixes** the wavenumber and common laboratory energy without any adjustable parameter:
 
-$$
+```math
 k_* = \frac{a}{c_\phi} \simeq 0.0078402395, \qquad M_{\mathrm{spectr}} = \frac{\nu_H + \nu_L}{2} = a\sqrt{1 + \frac{b}{c_\phi^2}} \simeq 1.41421343\, a \approx \sqrt{2}\,a,
-$$
+```
 
 with $`\nu_L \simeq 0.00324743`$ and $`\nu_H \simeq 0.01892743`$. Comparing against the reference $`H = 1`$ scale $`W_1 = 20.3412216`$ gives
 
-$$
+```math
 \frac{W_1}{M_{\mathrm{spectr}}} = 1834.61953,
-$$
+```
 
 which lies within **$`0.0835\%`$** of the CODATA 2022/2025 proton-to-electron mass ratio $`m_p/m_e = 1836.152673426(32)`$ [2] (on the pure square-root limit $`\alpha = 0`$, $`c_\phi^2 = b`$ so $`M_{\mathrm{spectr}}/a = \sqrt{2}`$ exactly).
 
@@ -333,9 +333,9 @@ which lies within **$`0.0835\%`$** of the CODATA 2022/2025 proton-to-electron ma
 2. **Continuum (no isolated pole) at $`\nu_H`$:** Both dispersion slopes at $`k_*`$ are finite and nonzero ($`d\nu_L/dk = -0.29288`$, $`d\nu_H/dk = +1.70705`$). Integrating the 3D free spectral measure $`k^2 dk / [8\pi^2 s(k)\epsilon(k)]`$ over windows of width $`0.1a`$, $`0.05a`$, $`0.025a`$, and $`0.0125a`$ centered on $`\nu_H`$ yields weights $`4.11294\times 10^{-6}`$, $`2.05661\times 10^{-6}`$, $`1.02832\times 10^{-6}`$, and $`5.14162\times 10^{-7}`$—halving linearly to $`0.05\%`$ precision at each step, confirming a continuous spectrum rather than a discrete particle pole.
 3. **Algebraic Clebsch–Gordan suppression for a polarized collective rotor:** For any $`SO(3)`$-invariant Hamiltonian in finite volume with polarized ground state $`|j, j\rangle`$ (where $`[K, J_\pm] = \mp a J_\pm`$, consistent with the finite-density Goldstone theorem of Watanabe, Brauner & Murayama [14]), two $`q = \pm 1`$ components of an irreducible rank $`L`$ tensor reaching the same final multiplet $`j' = j + s`$ ($`1 \le s \le L`$) obey the exact Clebsch–Gordan ratio (verified by exact rational arithmetic across 40 combinations)
 
-$$
+```math
 \frac{Z_-}{Z_+} = \frac{[L(L+1)]^2}{s(s+1)(2j+s)(2j+s+1)} \longrightarrow 0 \qquad (j \propto V \to \infty).
-$$
+```
 
 At $`j = 10000`$, the $`n_x \pm i n_y`$ probe yields $`Z_+ = 0.99995`$ vs. $`Z_- = 5.0\times 10^{-9}`$, and the $`n_z(n_x \pm i n_y)`$ probe yields $`Z_+ = 5.00\times 10^{-5}`$ vs. $`Z_- = 7.50\times 10^{-13}`$.
 
@@ -347,28 +347,28 @@ Two further verified structural results sharpen both the exact traveling-layer g
 
 1. **Exact Stress-Free $`\alpha = 0`$ Traveling $`\mathrm{sech}`$ Phase-Jump Layer & General $`\alpha \ge 0`$ Kinematic Identities (`Paper XL` `10.5281/zenodo.24867801` / `NON-112071` / `Pkg 144`):** In the pure-root limit ($`\alpha = 0`$), the exact traveling $`\mathrm{sech}`$ phase-jump layer carries identically vanishing laboratory energy-momentum excess everywhere,
 
-   $$
+   ```math
    \delta T^{00} = \delta T^{0x} = \delta T^{xx} \equiv 0,
-   $$
+   ```
 
    while carrying strictly positive co-rotating work supported purely by its negative background-relative charge, $`W_\Sigma = -a Q_\Sigma > 0`$. For general $`\alpha \ge 0`$, traveling phase-jump layers obey the exact kinematic stress-energy identities
 
-   $$
+   ```math
    \delta T^{0x} = v\,\delta T^{00}, \qquad \delta T^{xx} = v^2\,\delta T^{00}.
-   $$
+   ```
 
 2. **Full Anisotropic $`H = 0`$ Vortex-Ring Inertia Tensor & Jet-Boosted Gradient Response (`Pkg 145` `04658a790`, `Pkg 146 RING.md`):** On a homogeneous background, spatial isotropy implies $`\mathbf{P} = P(v, a)\hat{\mathbf{v}}`$, so infinitesimal transitions along the stationary branch obey $`d\mathbf{P} = M\,d\mathbf{v}`$ with the exact anisotropic inertia tensor
 
-   $$
+   ```math
    M = P_v\,\hat{\mathbf{v}}\otimes\hat{\mathbf{v}} + \frac{P}{v}\bigl(I - \hat{\mathbf{v}}\otimes\hat{\mathbf{v}}\bigr).
-   $$
+   ```
 
    On the wide branch, the two principal eigenvalues carry **opposite signs**: longitudinally **$`P_v \approx -1.153\times 10^7 < 0`$** (free opposite-kick PDE evolutions on $`T \in [88, 120]`$, $`S = 9`$ yield `-11.567` / `-11.527` million on grids 12/16 at $`\varepsilon = 0.0125`$, and `-11.552` / `-11.525` million at $`\varepsilon = 0.025`$, within $`\sim 2\%`$ of the stationary tangent $`dP/dv \approx -11.775\text{--}-11.776`$ million) versus transversely **$`P/v \approx +5.86 > 0`$**. Moreover, adding $`+0.06`$ to initial $`P`$ at fixed total $`Q`$ leaves a persistent remnant momentum $`+0.04422 / +0.04434`$ (grids 12/16, $`S = 9`$, $`T = 120`$) and improved-charge shift $`+0.000313 / +0.000333`$ (formed after subtracting boundary-phase contributions 4–5 orders of magnitude larger, e.g. $`-21.671206 + 21.671539`$).
 3. **Jet-Boosted Gradient Equation & Full-Angle $`m \ge 1`$ Evolution (`Pkg 146 RING.md`):** When a ring traverses an inhomogeneous phase wave with local rate shift $`\delta A`$ and spatial phase gradient $`\mathbf{q}`$, boosting the variational sheet Lagrangian $`L_0(\mathbf{v}, A)`$ introduces the first-order jet coupling $`\mathbf{K}(\mathbf{v}, A)\cdot\mathbf{q}`$ with $`\mathbf{K} = (\mathbf{P} - W\mathbf{v})/A`$, yielding the effective center balance
 
-   $$
+   ```math
    \frac{d}{dt}\!\left[\mathbf{P}(\mathbf{v}, a) + \mathbf{P}_A\,\delta A + (D_{\mathbf{v}}\mathbf{K})^\top \mathbf{q}\right] = L_{0,A}\nabla\delta A + (\nabla\mathbf{q})^\top \mathbf{K} + \cdots.
-   $$
+   ```
 
    Consequently, during wave passage $`P_v`$ alone does not fix the instantaneous sign of window-center acceleration; testing pure branch inertia requires wave separation, window stabilization, and return to the stationary sheet. Both longitudinal axisymmetric evolution and an independent full-angle periodic $`\varphi`$ operator (retaining all $`m \ge 1`$ harmonics without azimuthal truncation) have been verified across $`T \in [16, 36]`$. Seedless nucleation, discrete $`(P_*, Q_*)`$ selection, and positive effective longitudinal inertia remain honestly `OPEN`.
 

@@ -9,9 +9,9 @@
 
 This archive contains **9 self-contained Markdown monographs (`BLIND_00`–`BLIND_08`, Version 2.0 — Stage 2)** documenting a potential-free quasilinear hyperbolic field theory on the unit two-sphere $`S^2`$,
 
-$$
+```math
 \mathcal{L}_\alpha = -\bigl[F_\alpha(D) - F_\alpha(b)\bigr], \qquad F_\alpha(D) = \frac{\sqrt{D} + \alpha D}{1 + 2\alpha}, \qquad D = -\det(\eta + dN^\top dN) > 0.
-$$
+```
 
 Every result was produced under a **strict blind-protocol AI-assisted discovery workflow**:
 - **Tier I (Exact continuum theorems)**, **Tier II (Verified numerical/3D GPU certificates)**, and an explicit **`OPEN` ledger** (unresolved walls, negative results, and falsified branches) are strictly separated in every file.

@@ -29,23 +29,23 @@ We investigate the emergence, spinor-holonomy structure, core-scattering parity 
 
 Let $`(\mathbb{R}^{1,3}, \eta)`$ be flat Minkowski spacetime with signature $`\eta = \mathrm{diag}(-1, 1, 1, 1)`$ and coordinates $`x^\mu = (t, x^1, x^2, x^3)`$. The sole dynamical field is a smooth map $`N : I \times \mathbb{R}^3 \to S^2 \subset \mathbb{R}^3`$ satisfying $`|N(t,x)|^2 = 1`$. Writing the pullback of the Euclidean metric on $`S^2`$ as $`(dN^T dN)_{\mu\nu} = \partial_\mu N \cdot \partial_\nu N`$, we define the four-dimensional determinantal invariant (analogous to the augmented Born–Infeld structure studied by Brenier [8]):
 
-$$
+```math
 D := -\det\bigl(\eta + dN^T dN\bigr).
-$$
+```
 
 Because $`dN`$ maps $`T_x\mathbb{R}^{1,3}`$ into the two-dimensional tangent plane $`T_{N(x)}S^2`$, the matrix $`dN^T dN`$ has rank at most $`2`$. Expanding the $`4\times 4`$ determinant in canonical spatial/temporal blocks yields the exact identity
 
-$$
+```math
 D = A_d - u^T C_s u,
-$$
+```
 
 where $`u = \partial_t N \in T_N S^2`$, $`G_{ij} = \partial_i N \cdot \partial_j N`$ ($`i,j \in \{1,2,3\}`$) is the spatial pullback Gram matrix, $`A_d = \det(I_3 + G) = 1 + |\nabla N|^2 + |N \cdot (\partial_1 N \times \partial_2 N)|^2 + |N \cdot (\partial_2 N \times \partial_3 N)|^2 + |N \cdot (\partial_3 N \times \partial_1 N)|^2`$ is the exact spatial area-plus-gradient determinant, and $`C_s`$ is the positive-definite spatial cofactor metric on $`T_N S^2`$ (satisfying $`C_s = I_2 + (\mathrm{tr}\,G)I_2 - \nabla N\,\nabla N^T`$ on $`T_N S^2`$).
 
 On a quiet asymptotic background ($`N \to e_1 = (1,0,0)`$ at spatial infinity, $`b = 1`$) or a uniformly rotating equatorial background $`N_{\mathrm{bg}}(t) = R_3(at)e_1 = (\cos at, \sin at, 0)`$ ($`b := 1 - a^2 > 0`$, $`s := \sqrt{b}`$), the **potential-free determinantal $`S^2`$ Lagrangian density** is
 
-$$
+```math
 \mathcal{L}_\alpha = -\bigl[F_\alpha(D) - F_\alpha(b)\bigr], \qquad F_\alpha(D) = \frac{\sqrt{D} + \alpha D}{1 + 2\alpha} \qquad (\alpha > 0,\; D > 0).
-$$
+```
 
 There is **no potential term** $`V(N)`$ added to $`\mathcal{L}_\alpha`$. The normalization factor $`(1+2\alpha)^{-1}`$ fixes $`F_\alpha'(1) = 1/2`$, so that in the small-amplitude quiet-vacuum limit ($`D = 1 + |\nabla N|^2 - |\partial_t N|^2 + O(\partial^4)`$), $`\mathcal{L}_\alpha = \frac{1}{2}(|\partial_t N|^2 - |\nabla N|^2) + O(\partial^4)`$ reduces canonically to the massless $`O(3)`$ nonlinear sigma model while retaining nonlinear stabilization through the quadratic area terms inside $`D`$.
 
@@ -53,15 +53,15 @@ There is **no potential term** $`V(N)`$ added to $`\mathcal{L}_\alpha`$. The nor
 
 Let $`f(D) := 2 F_\alpha'(D) = (\frac{1}{\sqrt{D}} + 2\alpha)/(1 + 2\alpha) > 0`$. The canonical momentum $`\pi \in T_N S^2`$ conjugate to $`N`$ is
 
-$$
+```math
 \pi = \frac{\partial \mathcal{L}_\alpha}{\partial (\partial_t N)} = f(D)\, C_s u,
-$$
+```
 
 and the conserved quiet-vacuum energy (work) density $`w = \pi \cdot u - \mathcal{L}_\alpha`$ is strictly non-negative for $`D > 0`$. Because $`\mathcal{L}_\alpha`$ is strictly invariant under global target rotations $`SO(3)_{\mathrm{int}}`$ ($`N \mapsto R N`$, $`R \in SO(3)`$) with zero explicit symmetry-breaking potential, Noether's theorem yields an exact conserved three-vector of internal charges:
 
-$$
+```math
 \mathbf{Q} = \int_{\mathbb{R}^3} N \times \pi \, d^3x \in \mathbb{R}^3, \qquad \frac{d\mathbf{Q}}{dt} = \mathbf{0}.
-$$
+```
 
 In addition, finite-energy configurations approaching a constant unit vector $`e_1`$ as $`|x| \to \infty`$ compactify $`\mathbb{R}^3 \cup \{\infty\} \cong S^3`$, partitioning smooth configurations into homotopy classes labeled by the integer Hopf invariant $`H \in \pi_3(S^2) = \mathbb{Z}`$ (Hopf [2]). Nonzero sectors $`|H| \ge 1`$ carry knotted field lines (baryonic soliton cores), whereas the **neutral trivial-topology sector** $`H = 0`$ contains all contractible wave packets and radiative excitations.
 
@@ -101,15 +101,15 @@ In spherical coordinates $`N = (\cos f, \sin f \cos\phi, \sin f \sin\phi)`$ rela
 
 Let $`C : e_1 \to -e_1`$ be any smooth curve on $`S^2`$ from the north pole to the south pole, and let $`P_C : T_{e_1}S^2 \to T_{-e_1}S^2`$ denote Levi-Civita parallel transport along $`C`$. Construct the returning arc as the reverse of the target-rotated copy $`R_\theta C`$, where $`R_\theta \in SO(3)`$ rotates by angle $`\theta`$ around $`e_1`$. The resulting closed-loop parallel transport holonomy on $`T_{e_1}S^2`$ is
 
-$$
+```math
 U_{\mathrm{geom}}(\theta) = R_\theta\big|_{e_1}\, P_C^{-1}\, R_{-\theta}\big|_{-e_1}\, P_C = R_{2\theta}\big|_{e_1}.
-$$
+```
 
 The factor of $`2\theta`$ arises because the induced tangent-plane orientation at the south pole $`-e_1`$ is opposite to that at $`e_1`$ in fixed Cartesian coordinates, while $`P_C`$ preserves intrinsic orientation on $`S^2`$. Consequently, at $`\theta = \pm\pi/2`$,
 
-$$
+```math
 U_{\mathrm{geom}}\!\left(\pm\frac{\pi}{2}\right) = R_{\pm\pi}\big|_{e_1} = -I_2,
-$$
+```
 
 whereas the planar control $`\theta = 0`$ yields $`U_{\mathrm{geom}}(0) = +I_2`$. Note that if the second arc is deformed independently of the first by inserting a small loop of signed spherical area $`\Omega_{\mathrm{loop}}`$, the Gauss–Bonnet theorem shifts the holonomy angle by $`\Omega_{\mathrm{loop}}`$; the antipodal endpoints alone do not lock $`-I_2`$.
 
@@ -117,51 +117,51 @@ whereas the planar control $`\theta = 0`$ yields $`U_{\mathrm{geom}}(0) = +I_2`$
 
 To test whether the geometric sign $`-I_2`$ survives dynamically at nonzero probe frequency $`k \neq 0`$, we linearize the full determinantal action around a planar null wave $`N = N(s)`$ in light-cone coordinates $`s = x - t`$, $`v = x + t`$. For one-dimensional propagation in $`x`$, the determinant takes the exact form
 
-$$
+```math
 D = 1 + 4\,N_s \cdot N_v - 4\,|N_s \wedge N_v|^2.
-$$
+```
 
 Expanding the action to second order in a geodesic tangent perturbation $`\xi(s, v) \in T_{N(s)}S^2`$ (the curvature term proportional to $`N_v`$ vanishes identically on $`N = N(s)`$) gives the quadratic Lagrangian density (up to an overall constant):
 
-$$
+```math
 \mathcal{L}^{(2)} = -2\,\langle \nabla_s \xi,\, \partial_v \xi \rangle + 2\,\langle \partial_v \xi,\, A(s)\,\partial_v \xi \rangle,
-$$
+```
 
 where the symmetric $`2\times 2`$ background operator on $`T_{N(s)}S^2`$ is
 
-$$
+```math
 A(s) = |N_s|^2 I_2 - (1 - \theta_0)\, N_s \otimes N_s, \qquad \theta_0 := \frac{1}{1 + 2\alpha}.
-$$
+```
 
 For a counter-propagating Fourier probe $`\xi(s, v) = \hat\xi(s) e^{ikv}`$ with $`k \neq 0`$, the Euler–Lagrange equation reduces to the first-order covariant transport system
 
-$$
+```math
 \nabla_s \hat\xi = i k\, A(s)\,\hat\xi.
-$$
+```
 
 **Theorem 2.** *Suppose the returning arc ($`s \in [S/2, S]`$) is the exact mirror-synchronized, $`\theta = \pm\pi/2`$-rotated reversal of an arbitrary (possibly curved) outgoing arc ($`s \in [0, S/2]`$). Then for every probe frequency $`k \neq 0`$, the full non-Abelian ordered-exponential transfer matrix $`U(k)`$ in the fixed vacuum frame $`T_{e_1}S^2`$ collapses to an exact frequency-independent spinor sign flip times a single scalar phase shift:*
 
-$$
+```math
 U(k) = -\exp\!\left(i k (1 + \theta_0) \int_{\mathrm{arc\,1}} |N_s|^2\,ds\right) I_2, \qquad \theta_0 = (1 + 2\alpha)^{-1}.
-$$
+```
 
 **Proof.** Work in a parallel-transported orthonormal frame along the outgoing arc, where the symmetric $`2\times 2`$ matrix is $`A_1(s)`$ ($`s \in [0, S/2]`$). Across the mirror-synchronized returning arc, the parallel-transported frame at the corresponding point $`S - s`$ is rotated relative to the target-rotated outgoing frame by a constant quarter-turn $`J = R_{\pm\pi/2}`$ ($`J^2 = -I_2`$). For **any** real symmetric $`2\times 2`$ matrix $`A`$ and quarter-turn $`J`$, the algebraic identity
 
-$$
+```math
 J^{-1} A J = (\mathrm{tr}\,A)\, I_2 - A
-$$
+```
 
 holds identically. Therefore, under mirror-synchronized traversal ($`ds_2 = ds_1`$ at corresponding points),
 
-$$
+```math
 A_2(s) = \mathrm{tr}\!\bigl(A_1(S - s)\bigr)\, I_2 - A_1(S - s).
-$$
+```
 
 Since $`\mathrm{tr}(A_1) I_2`$ is scalar and commutes with all matrices, the path-ordered exponential along the returning arc factors as
 
-$$
+```math
 \mathcal{P}\exp\!\left(ik\int_{S/2}^S A_2(s)\,ds\right) = \exp\!\left(ik \int_0^{S/2} \mathrm{tr}\,A_1(s)\,ds\right) \cdot \mathcal{P}\exp\!\left(-ik\int_{S/2}^S A_1(S - s)\,ds\right).
-$$
+```
 
 Reversing the order of traversal reverses the product order in the path-ordered exponential, making the second factor the **exact matrix inverse** of $`\mathcal{P}\exp(ik\int_0^{S/2} A_1(s)\,ds)`$ without requiring $`A_1(s)`$ at different points to commute! Combining this exact cancellation with the geometric frame holonomy $`U_{\mathrm{geom}}(\pm\pi/2) = -I_2`$ and noting that $`\mathrm{tr}\,A_1(s) = (1 + \theta_0)|N_s|^2`$ yields the stated formula. $`\square`$
 
@@ -207,29 +207,29 @@ In an independent $`193^3`$ FP64 3D scattering simulation at $`\alpha = 0.01`$ (
 
 On a uniformly rotating equatorial background $`N_{\mathrm{bg}}(t) = R_3(at)e_1`$ ($`b = 1 - a^2 > 0`$), parameterizing perturbations as $`N = (\sqrt{1-z^2}\cos(at+\psi), \sqrt{1-z^2}\sin(at+\psi), z)`$ gives the exact determinant
 
-$$
+```math
 D = 1 + (1-z^2)p^2 + \frac{v^2}{1-z^2} + p^2 v^2 - (p \cdot v)^2, \qquad p_\mu = \partial_\mu(at + \psi),\quad v_\mu = \partial_\mu z.
-$$
+```
 
 Expanding $`\mathcal{L}_\alpha`$ to quadratic order around $`p = (a, \mathbf{0})`$, $`z = 0`$ yields two linearly decoupled wave channels (`open-dipole-and-neutral-transport/ROTATING.md`):
 
-$$
+```math
 \mathcal{L}^{(2)}_{\mathrm{rot}} = \frac{1}{2}\Bigl[m\,\psi_t^2 - f\,|\nabla\psi|^2 + f\bigl(z_t^2 - b\,|\nabla z|^2 - a^2 z^2\bigr)\Bigr],
-$$
+```
 
 where $`f = f(b) = (b^{-1/2} + 2\alpha)/(1+2\alpha)`$ and $`m = f(b) - 2a^2 f'(b) = (b^{-3/2} + 2\alpha)/(1+2\alpha) > 0`$. This establishes two exact linearized propagation laws:
 1. **Gapped latitude channel ($`z`$):** Dispersion $`\omega^2 = a^2 + b\,|\mathbf{k}|^2`$, with high-frequency cone speed
 
-   $$
+   ```math
    c_\perp(a) = \sqrt{b} = \sqrt{1 - a^2},
-   $$
+   ```
 
    and rest gap $`|a|`$ (decay length $`\sqrt{b/(a^2 - \nu^2)}`$ for $`0 < |\nu| < |a|`$).
 2. **Gapless phase channel ($`\psi`$):** Dispersion $`\omega^2 = c_\parallel^2 |\mathbf{k}|^2`$, with exact cone speed
 
-   $$
+   ```math
    c_\parallel(a, \alpha) = \sqrt{\frac{f(b)}{m(b)}} = \sqrt{1 - a^2}\,\sqrt{\frac{1 + 2\alpha\sqrt{1 - a^2}}{1 + 2\alpha(1 - a^2)^{3/2}}}.
-   $$
+   ```
 
 At benchmark parameters $`\alpha = 0.003095`$ (`Figure 1d`), $`c_\parallel/c_\perp - 1 \simeq 1.900\times 10^{-7}`$ at $`a = 0.007859`$ ($`c_\parallel \simeq 0.999969310`$) and $`3.867\times 10^{-7}`$ at $`a = 0.011213`$ ($`c_\parallel \simeq 0.999937519`$). Note carefully that these speeds govern **linearized background waves**; the exact asymptotic propagation speed of a finite-amplitude nonlinear $`C_3`$ neutral packet on a rotating background remains `OPEN`.
 

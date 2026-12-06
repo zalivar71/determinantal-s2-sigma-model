@@ -27,41 +27,41 @@ We investigate multi-soliton interaction, binding, merger, and radiative damping
 
 Let $`(\mathbb{R}^{1,3}, \eta)`$ be flat four-dimensional Minkowski spacetime with signature $`\eta = \mathrm{diag}(-1, 1, 1, 1)`$ and coordinates $`(t, x^1, x^2, x^3)`$. The sole dynamical degree of freedom is a smooth unit-vector field
 
-$$
+```math
 N : I \times \mathbb{R}^3 \to S^2 \subset \mathbb{R}^3, \qquad |N(t, x)|^2 = 1.
-$$
+```
 
 Pulling back the Euclidean metric on $`S^2`$ and adding it to $`\eta`$ defines the induced tensor $`M_{\mu\nu} = \eta_{\mu\nu} + \partial_\mu N \cdot \partial_\nu N`$. Its negated determinant is
 
-$$
+```math
 D = -\det(\eta + dN^T dN) = A_d - u^T C_s u > 0,
-$$
+```
 
 where $`u = \partial_t N \in T_N S^2`$, $`B_i = \partial_i N \in T_N S^2`$ ($`i \in \{1,2,3\}`$), $`G_{ab} = \delta_{ab} + \sum_{i=1}^3 B_{i,a} B_{i,b}`$ on $`T_N S^2`$, and
 
-$$
+```math
 A_d = \det G = 1 + \sum_{i=1}^3 |B_i|^2 + \sum_{1 \le i < j \le 3} |B_i \times B_j|^2, \qquad C_s = A_d G^{-1}.
-$$
+```
 
 The potential-free determinantal Lagrangian density with a single dimensionless parameter $`\alpha > 0`$ is
 
-$$
+```math
 \mathcal{L}_\alpha = -\bigl[F_\alpha(D) - F_\alpha(b)\bigr], \qquad F_\alpha(D) = \frac{\sqrt{D} + \alpha D}{1 + 2\alpha},
-$$
+```
 
 where $`b = 1 - a^2 > 0`$ ($`s = \sqrt{b}`$) is the uniform background determinant. In the quiet vacuum sector ($`a = 0`$, $`b = 1`$, $`N(x) \to e_1 = (1,0,0)`$ as $`|x| \to \infty`$), $`F_\alpha(1) = (1 + \alpha)/(1 + 2\alpha)`$ and $`F'_\alpha(1) = 1/2`$. No potential $`V(N)`$, no pion-like mass term, and no auxiliary gauge or meson field is added.
 
 For static configurations ($`u = 0`$), $`D = A_d \equiv A`$ and the total static work (energy) functional is
 
-$$
+```math
 W[N] = \int_{\mathbb{R}^3} \bigl[F_\alpha(A) - F_\alpha(1)\bigr]\, d^3x = \frac{1}{1+2\alpha}\int_{\mathbb{R}^3} \Bigl[\sqrt{1 + \mathcal{I}_2 + \mathcal{I}_4} - 1 + \alpha(\mathcal{I}_2 + \mathcal{I}_4)\Bigr]\, d^3x,
-$$
+```
 
 where $`\mathcal{I}_2 = \sum_i |\partial_i N|^2`$ is the quadratic Dirichlet density and $`\mathcal{I}_4 = \sum_{i < j} |\partial_i N \times \partial_j N|^2`$ is the quartic Faddeev–Skyrme density [Skyrme 1961, 1962; Faddeev & Niemi 1997]. Because $`W[N]`$ combines $`\mathcal{I}_2`$ and $`\mathcal{I}_4`$ with positive coefficients for all $`\alpha > 0`$, Derrick's scaling argument permits finite-energy static solitons with balanced quadratic and quartic contributions, while the Vakulenko–Kapitanskii topological lower bound [Vakulenko & Kapitanskii 1979] guarantees
 
-$$
+```math
 W[N] \ge c_{\mathrm{VK}}(\alpha)\, |H(N)|^{3/4}
-$$
+```
 
 for maps of finite energy and nonzero Hopf invariant $`H(N) \in \pi_3(S^2) \cong \mathbb{Z}`$ [Hopf 1931]. Under a spatial rescaling $`x = \sqrt{\alpha}\, \tilde{x}`$, the small $`\alpha`$ core radius scales as $`\sqrt{\alpha}`$, which provides the natural dimensionless separation variable $`R/\sqrt{\alpha}`$.
 
@@ -69,23 +69,23 @@ for maps of finite energy and nonzero Hopf invariant $`H(N) \in \pi_3(S^2) \cong
 
 Compactifying $`\mathbb{R}^3 \cup \{\infty\} \cong S^3`$ via the boundary condition $`N(x) \to e_1`$, the pullback of the normalized area two-form $`\omega_{S^2} = \frac{1}{4\pi} N \cdot (dN \wedge dN)`$ is closed and exact on $`\mathbb{R}^3`$: $`N^*\omega_{S^2} = d\mathcal{A}`$. The Hopf invariant
 
-$$
+```math
 H(N) = \int_{\mathbb{R}^3} \mathcal{A} \wedge d\mathcal{A} \in \mathbb{Z}
-$$
+```
 
 equals the oriented linking number $`\mathrm{Lk}(N^{-1}(p_1), N^{-1}(p_2))`$ of the preimage curves of any two distinct regular values $`p_1, p_2 \in S^2`$ [Hopf 1931; Manton & Sutcliffe 2004].
 
 At the benchmark coupling $`\alpha = 0.003095`$, the axisymmetric $`|H| = 1`$ static soliton profile (meridional order 45) has static work
 
-$$
+```math
 W_1 = 20.34122159
-$$
+```
 
 (compared to $`20.34298329`$ at order 35), with an anti-vacuum ring ($`N_1 = -1`$) of scaled diameter $`4.06837\sqrt{\alpha}`$ and an asymptotic dipolar tail of strength $`4\pi d_\infty^2 \approx 0.00188`$ in action units. When translating dimensionless work into physical MeV for nuclear comparison, we adopt the conditional single-nucleon calibration
 
-$$
+```math
 E_0 = \frac{m_p}{W_1} = \frac{938.27208943\,\text{MeV}}{20.34122159} = 46.1266343\,\text{MeV per unit work}.
-$$
+```
 
 All dimensionless inequalities and ratios ($`W/(2W_1)`$, $`U_0/W_1`$, power fractions) are completely independent of $`E_0`$.
 
@@ -97,35 +97,35 @@ All dimensionless inequalities and ratios ($`W/(2W_1)`$, $`U_0/W_1`$, power frac
 
 In the quiet vacuum $`e_1 = (1, 0, 0)`$, introduce the stereographic coordinate
 
-$$
+```math
 w = \frac{n_2 + i n_3}{1 + n_1} \in \mathbb{C} \cup \{\infty\}.
-$$
+```
 
 Expanding the static work density to quadratic order in $`w`$ using the round-sphere metric $`4|dw|^2/(1 + |w|^2)^2`$ and $`F'_\alpha(1) = 1/2`$ yields the leading Euclidean Dirichlet density $`2|\nabla w|^2`$. For a free stationary axisymmetric $`|H| = 1`$ soliton aligned along $`\hat{z}`$, the far field ($`r \to \infty`$) is a harmonic circular dipole in the two transverse polarizations:
 
-$$
+```math
 w(x) = \frac{p \cdot x}{r^3} + O(r^{-3}), \qquad p = d(\hat{x} + i\hat{y}), \qquad d \neq 0,
-$$
+```
 
 up to an overall target rotation $`w \mapsto e^{i\chi} w`$ around $`e_1`$.
 
 Consider two parallel-axis $`|H| = 1`$ solitons located at $`x_1 = -\frac{1}{2} R u`$ and $`x_2 = +\frac{1}{2} R u`$ ($`|u| = 1`$, $`R \gg \sqrt{\alpha}`$) with relative target phase $`\chi`$ and angle $`\beta`$ between the symmetry axis $`\hat{z}`$ and the separation unit vector $`u`$ (so $`\sin\beta = \sqrt{u_x^2 + u_y^2}`$). For a single real scalar harmonic component $`\psi_j(x) = p_j \cdot (x - x_j)/|x - x_j|^3`$ ($`j = 1, 2`$), the cross-term normal stress density across the midplane $`\{x \cdot u = 0\}`$ is
 
-$$
+```math
 \sigma_{uu}^{\mathrm{cross}} = 2(\partial_u \psi_1)(\partial_u \psi_2) - \nabla\psi_1 \cdot \nabla\psi_2.
-$$
+```
 
 Because $`\psi_1`$ and $`\psi_2`$ are harmonic away from $`x_1, x_2`$, the cross-stress tensor is divergence-free outside $`\{x_1, x_2\}`$ and satisfies $`\nabla \cdot \sigma^{\mathrm{cross}} = -\nabla\psi_1\, \Delta\psi_2 = -4\pi \nabla\psi_1\, (p_2 \cdot \nabla\delta_{x_2})`$ in the half-space containing $`x_2`$. Integrating by parts over the half-space $`\{x \cdot u > 0\}`$ transfers the midplane flux onto an infinitesimal sphere around $`x_2`$, giving the exact dipole force along $`u`$:
 
-$$
+```math
 F_u = -\frac{12\pi}{R^4}\, p_1 \cdot (I - 3 u u^T)\, p_2.
-$$
+```
 
 Integrating from $`R = \infty`$ with $`F_u = -dU/dR`$ yields the pair potential for one polarization, $`U_1(R) = -4\pi p_1 \cdot (I - 3uu^T) p_2 / R^3`$. Summing both transverse polarizations of the circular dipole $`p_1 = d(\hat{x} + i\hat{y})`$, $`p_2 = e^{i\chi} p_1`$ gives the exact leading interaction law:
 
-$$
+```math
 U(R) = -4\pi d^2 (2 - 3\sin^2\beta)\cos\chi\, R^{-3} + o(R^{-3}).
-$$
+```
 
 **Immediate physical consequences:**
 - **Side-by-side orientation ($`\beta = \pi/2`$):** $`2 - 3\sin^2\beta = -1`$, so $`U(R) = +4\pi d^2 \cos\chi\, R^{-3}`$. Anti-phase ($`\chi = \pi`$) is **attractive** ($`U < 0`$, force inward), while in-phase ($`\chi = 0`$) is **repulsive** ($`U > 0`$).
@@ -137,39 +137,39 @@ This orientation-dependent sign reversal is the exact analog of the dipole–dip
 
 For any smooth, localized static critical point of $`W[N]`$, conservation of spatial momentum implies that the integrated normal stress flux across every plane $`\{x = s\}`$ vanishes identically:
 
-$$
+```math
 \int_{\{x=s\}} \Pi_{xx}\, dy\, dz = 0,
-$$
+```
 
 where the normal momentum flux density into the right half-space is
 
-$$
+```math
 \Pi_{xx} = F'_\alpha(A)\Bigl[\Bigl(1 + \sum_{i=1}^3 |B_i|^2\Bigr)|B_x|^2 - \sum_{i=1}^3 (B_x \cdot B_i)^2\Bigr] - \bigl[F_\alpha(A) - F_\alpha(1)\bigr].
-$$
+```
 
 Decompose $`A = A_T + X`$ into purely tangential and normal-gradient parts on the plane:
 
-$$
+```math
 A_T = 1 + |B_y|^2 + |B_z|^2 + |B_y \times B_z|^2 \ge 1, \qquad X = |B_x|^2 + |B_x \times B_y|^2 + |B_x \times B_z|^2 \ge 0.
-$$
+```
 
 A direct algebraic identity rewrites $`\Pi_{xx}`$ as
 
-$$
+```math
 (1 + 2\alpha)\Pi_{xx} = 1 - \frac{A_T}{\sqrt{A_T + X}} + \alpha(X - A_T + 1).
-$$
+```
 
 For fixed tangential trace $`A_T`$, $`\Pi_{xx}(X)`$ is strictly increasing in $`X`$, with $`\Pi_{xx}(0) = -[F_\alpha(A_T) - F_\alpha(1)] \equiv -w_T \le 0`$ and derivative $`\partial \Pi_{xx} / \partial X`$ bounded everywhere by
 
-$$
+```math
 \frac{\alpha}{1 + 2\alpha} \le \frac{\partial \Pi_{xx}}{\partial X} \le \frac{1}{2}.
-$$
+```
 
 Setting $`\int \Pi_{xx}\, dy\, dz = 0`$ therefore enforces the exact two-sided integral necessary condition for any stationary cross-section:
 
-$$
+```math
 2 \int_{\{x=s\}} w_T\, dy\, dz \le \int_{\{x=s\}} X\, dy\, dz \le \frac{1 + 2\alpha}{\alpha} \int_{\{x=s\}} w_T\, dy\, dz.
-$$
+```
 
 Topologically linking two centers does not automatically satisfy this stress balance; any candidate two-center static equilibrium must balance its normal-gradient budget $`X`$ against its tangential work $`w_T`$ on every separating plane.
 
@@ -181,31 +181,31 @@ Can a stereographic superposition of two exact stationary dipolar $`|H| = 1`$ so
 
 *Proof.* Dividing the static Euler–Lagrange equation of $`W[N]`$ in stereographic coordinates by its leading Euclidean elliptic coefficient gives
 
-$$
+```math
 \Delta w = \frac{2\bar{w}}{1 + |w|^2}\sum_{i=1}^3 (\partial_i w)^2 + O\!\left(|\nabla w|^2 |\nabla^2 w| + |\nabla w|^4\right),
-$$
+```
 
 where the complex gradient square $`(\partial_i w)^2`$ carries no complex conjugation, and the $`\alpha`$-dependent quartic terms enter strictly at $`O(|\nabla w|^2|\nabla^2 w| + |\nabla w|^4) = O(r^{-10})`$. Substituting $`w = D + O(r^{-3})`$ yields
 
-$$
+```math
 \Delta w = S_D + O_{C^1}(r^{-9}), \qquad S_D(x) = 2\bar{D}(x)\sum_{i=1}^3 \bigl(\partial_i D(x)\bigr)^2.
-$$
+```
 
 Explicit differentiation gives $`\sum_i (\partial_i D)^2 = [p \cdot p + 3(p \cdot \hat{x})^2]/r^6`$. This cannot vanish identically on $`\mathbb{R}^3 \setminus \{0\}`$ because $`p \cdot p + 3(p \cdot \hat{x})^2 \equiv 0`$ would require $`p p^T`$ to be proportional to the $`3 \times 3`$ identity matrix, impossible for rank-1 $`p \neq 0`$. Thus $`S_D`$ is a non-identically-zero homogeneous function of degree $`-8`$.
 
 For the anti-phase difference $`w_-`$, subtracting the two translated single-soliton equations gives
 
-$$
+```math
 \Delta w_-(x) = R\, \partial_u S_D(x) + O(r^{-10}).
-$$
+```
 
 The directional derivative $`\partial_u S_D`$ cannot vanish identically: if it did, $`S_D`$ would be constant along every line parallel to $`u`$, forcing $`S_D \equiv 0`$ since $`S_D(x) \to 0`$ as $`r \to \infty`$. On the other hand, $`w_- = O(r^{-3})`$ and $`\nabla w_- = O(r^{-4})`$, so the intrinsic nonlinear right-hand side of the static Euler–Lagrange equation evaluated on $`w_-`$ is $`O(r^{-11})`$. Hence the Euler–Lagrange residual of $`w_-`$ has a non-vanishing $`O(r^{-9})`$ leading cone along infinity, detectable by compactly supported variations in that cone. For the in-phase sum $`w_+`$, the obstruction appears even earlier at $`O(r^{-8})`$: $`\Delta w_+ = 2S_D + O(r^{-9})`$ whereas the intrinsic nonlinear term is $`8S_D + O(r^{-9})`$, leaving a non-vanishing $`-6S_D`$ residual. $`\square`$
 
 **Explicit analytical check:** For the circular dipole $`p = (1, i, 0)`$ with $`Z = x + iy`$ and $`D = Z/r^3`$, one has $`S_D = 6 Z^2 \bar{Z} / r^{11}`$, solved exactly by the homogeneous correction
 
-$$
+```math
 h(x) = \frac{Z^2 \bar{Z}}{3 r^9} - \frac{2 Z}{21 r^7}, \qquad \Delta h = S_D,
-$$
+```
 
 using $`\Delta(Z^2 \bar{Z}) = 8Z`$. Finite-difference verification of $`\Delta h = S_D`$ achieves relative error $`3.24 \times 10^{-8}`$, and the $`O(r^{-9})`$ normalized residual amplitude of $`w_-`$ converges monotonically to unity ($`0.99753`$ at $`r = 10`$, $`0.99938`$ at $`r = 20`$, $`0.99985`$ at $`r = 40`$). Thus any genuine stationary two-center configuration must undergo nonlinear far-field restructuring beyond stereographic superposition.
 
@@ -270,9 +270,9 @@ By contrast, an autonomous $`128^3`$ ($`B = 48\sqrt{\alpha}`$) evolution of an e
 
 For the stereographic anti-phase gluing of two axisymmetric $`|H| = 1`$ profiles ($`\alpha = 0.003095`$), the initial excess midplane stress flux $`\int_{\{x=0\}} \Pi_{xx}^{\mathrm{excess}}\, dy\, dz`$ crosses zero at
 
-$$
+```math
 R_0 / \sqrt{\alpha} = 8.7935286 \qquad (\text{quadrature } Q_{80};\; 8.7920468 \text{ at } Q_{40}),
-$$
+```
 
 which exceeds the single-soliton anti-vacuum ring diameter $`4.06837\sqrt{\alpha}`$. However, consistent with Theorem 1, this flux root is **not** a stationary point: even at $`R = R_0`$, the work derivative with respect to separation is $`-0.0235\text{ to }-0.0237`$ (grids C1, C2) and the free tangent-space gradient norm is $`\approx 0.051`$.
 
@@ -329,9 +329,9 @@ Key findings from Table 4 and independent scalar coaxial benchmarks:
 
 In the $`H = 3`$ sector at $`\alpha = 0.003095`$, the separated three-nucleon threshold is $`3W_1 = 61.02366`$. Tight equilateral configurations constructed as the product of three smooth lifts with target phases $`(0, 2\pi/3, 4\pi/3)`$ at $`R/\sqrt{\alpha} = 5`$ achieve continuum-continued work
 
-$$
+```math
 W_3 = 59.67685 \; (96^3) \quad \text{and} \quad W_3 = 60.09505 \; (128^3),
-$$
+```
 
 corresponding to $`62.12\,\text{MeV}`$ and $`42.83\,\text{MeV}`$ below $`3W_1`$ (certified total $`|H| = 3`$). However, being below $`3W_1`$ is **insufficient** for genuine three-body binding because of the competing breakup channel $`[H=2] + [H=1]`$:
 - Even using the constrained compact $`H = 2`$ trial maps ($`37.771\text{--}37.887`$) plus one isolated $`W_1 = 20.341`$, the $`[2]+[1]`$ breakup threshold is already $`58.112`$ ($`96^3`$) and $`58.228`$ ($`128^3`$), strictly **below** the tight triad $`W_3 = 59.677\text{--}60.095`$.
@@ -406,7 +406,7 @@ Comparing the determinantal $`S^2`$ binding fractions against the AME2020 atomic
 6. R. A. Battye and P. M. Sutcliffe, *Knots as stable soliton solutions in a three-dimensional classical field theory*, Phys. Rev. Lett. **81**, 4798–4801 (1998). https://doi.org/10.1103/PhysRevLett.81.4798
 7. R. A. Battye and P. M. Sutcliffe, *Solitons, links and knots*, Proc. R. Soc. Lond. A **455**, 4305–4331 (1999). https://doi.org/10.1098/rspa.1999.0502
 8. J. Hietarinta and P. Salo, *Faddeev–Hopf knots: dynamics of linked un-knots*, Phys. Lett. B **451**, 60–67 (1999). https://doi.org/10.1016/S0370-2693(99)00054-4
-9. R. S. Ward, *Hopf solitons on $`S^3`$ and $`\mathbb{R}^3`$*, Nonlinearity **12**, 241–246 (1999). https://doi.org/10.1088/0951-7715/12/2/005
+9. R. S. Ward, *Hopf solitons on* $`S^3`$ *and* $`\mathbb{R}^3`$, Nonlinearity **12**, 241–246 (1999). https://doi.org/10.1088/0951-7715/12/2/005
 10. N. Manton and P. Sutcliffe, *Topological Solitons*, Cambridge University Press (2004). https://doi.org/10.1017/CBO9780511617034
 11. F. Hang, F. Lin, and Y. Yang, *Existence of static multi-soliton solutions in the Faddeev model*, Commun. Math. Phys. **288**, 789–813 (2009). https://doi.org/10.1007/s00220-009-0752-1
 12. D. Colton and R. Kress, *Inverse Acoustic and Electromagnetic Scattering Theory*, 4th ed., Springer (2019). https://doi.org/10.1007/978-3-030-30351-8

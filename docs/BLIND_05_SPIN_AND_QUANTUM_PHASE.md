@@ -27,55 +27,55 @@ We analyze spacetime topological parity, half-period spin selection, canonical c
 
 Let $`(\mathbb{R}^{1,3}, \eta)`$ be flat Minkowski spacetime with signature $`\eta = \mathrm{diag}(-1,1,1,1)`$ and coordinates $`(t, x^1, x^2, x^3)`$. The sole dynamical field is a smooth unit-vector map $`N : I \times \mathbb{R}^3 \to S^2 \subset \mathbb{R}^3`$, $`|N|^2 = 1`$, governed by the potential-free determinantal Lagrangian density
 
-$$
+```math
 \mathcal{L}_\alpha(N, dN) = -\bigl[F_\alpha(D) - F_\alpha(b)\bigr], \qquad F_\alpha(D) = \frac{\sqrt{D} + \alpha D}{1 + 2\alpha}, \qquad \alpha > 0,
-$$
+```
 
 where $`b = 1 - a^2 > 0`$ ($`|a| < 1`$), $`s = \sqrt{b} \in (0, 1]`$, and $`D`$ is the negative spacetime determinant of the induced metric $`g_{\mu\nu} = \eta_{\mu\nu} + \partial_\mu N \cdot \partial_\nu N`$:
 
-$$
+```math
 D := -\det\bigl(\eta + dN^T dN\bigr) > 0.
-$$
+```
 
 No potential term $`V(N)`$ is added. Because $`N`$ takes values in the two-dimensional manifold $`S^2`$, the pullback $`dN^T dN`$ has rank at most $`2`$, so the $`4\times 4`$ determinant expands algebraically without higher-order terms. Writing $`u := \partial_t N \in T_N S^2`$, spatial gradient energy $`S := \sum_{i=1}^3 |\partial_i N|^2`$, and spatial area-squared $`J^2 := \sum_{1 \le i < j \le 3} |\partial_i N \times \partial_j N|^2`$, we define
 
-$$
+```math
 A := 1 + S + J^2, \qquad C := (1 + S) I_{T_N S^2} - \sum_{i=1}^3 \partial_i N \otimes \partial_i N.
-$$
+```
 
 By the Cauchy–Binet identity on $`T_N S^2`$, $`C`$ is symmetric positive definite with $`I_{T_N S^2} \le C \le A\,I_{T_N S^2}`$ and
 
-$$
+```math
 D = A - u \cdot C u = A\bigl(1 - |C^{1/2} A^{-1/2} u|^2\bigr).
-$$
+```
 
 A configuration is called **normal** (strictly hyperbolic / subluminal) when $`D > 0`$ everywhere. The canonical momentum conjugate to $`N`$ is
 
-$$
+```math
 \pi := \frac{\partial \mathcal{L}_\alpha}{\partial u} = f(D)\,C u, \qquad f(D) := 2 F_\alpha'(D) = \frac{D^{-1/2} + 2\alpha}{1 + 2\alpha} > 0,
-$$
+```
 
 and the Hamiltonian density relative to the homogeneous rotating vacuum orbit $`N_\infty(t) = (\cos at, \sin at, 0)`$ (which has $`u_\infty = a e_3 \times N_\infty`$, $`D = 1 - a^2 = b`$, and constant axial charge density $`j_b = a f(b)`$) is $`\mathcal{H} = \pi \cdot u - \mathcal{L}_\alpha`$.
 
 Passing to the **corotating frame** $`n(t, x) := R_3(-at) N(t, x)`$ with far-field limit $`n(t, x) \to e := e_1`$ uniformly in $`t`$, the laboratory velocity splits as $`u = \xi + a Z`$, where $`\xi := \partial_t n`$ and $`Z := e_3 \times n`$. The reduced (corotating) work functional is
 
-$$
+```math
 W := \Delta H - a Q_3 = \int_{\mathbb{R}^3} w\,d^3x, \qquad w := F_\alpha(D) - F_\alpha(b) + \pi \cdot \xi,
-$$
+```
 
 where $`Q_3 = \int_{\mathbb{R}^3} \bigl[(N \times \pi)_3 - j_b\bigr]\,d^3x`$ is the excess axial $`SO(3)`$ charge. For any time-periodic corotating history of period $`T = 2\pi/\nu`$ ($`\tau = \nu t \in [0, 2\pi]`$), the **canonical cycle action** is defined by
 
-$$
+```math
 I_{\mathrm{loop}} := \frac{1}{2\pi} \oint_0^T \int_{\mathbb{R}^3} \pi \cdot \partial_t n\,d^3x\,dt = \left\langle \int_{\mathbb{R}^3} \pi \cdot \partial_\tau n\,d^3x \right\rangle_\tau,
-$$
+```
 
 where $`\langle \cdot \rangle_\tau := (2\pi)^{-1}\int_0^{2\pi} (\cdot)\,d\tau`$ (analogous to the closed-loop geometric phase integral in adiabatic dynamics; Berry 1984). Subtracting the constant background covector $`\pi_\infty`$ changes the integrand by an exact time derivative and leaves $`I_{\mathrm{loop}}`$ invariant on closed loops.
 
 **Proposition 1.1 (Variational Cycle Identity).** *Stationarity of $`\langle W \rangle - \nu I_{\mathrm{loop}} - \lambda \langle Q_3 \rangle`$ with respect to independent tangent variations $`(\delta n, \delta \pi)`$ yields the corotating Hamilton equations with additional rotation rate $`\lambda Z`$. For any smooth localized critical point with far-field limit $`u \to a Z`$, $`\partial_\tau n \to 0`$, and $`Z(e) = e_2 \ne 0`$, the multiplier satisfies $`\lambda = 0`$. Along any smooth one-parameter family of true periodic solutions with conserved work $`W = \langle W \rangle`$,*
 
-$$
+```math
 \frac{d W}{d I_{\mathrm{loop}}} = \nu.
-$$
+```
 
 *Proof.* Direct integration by parts in $`\tau`$ gives $`\delta(\langle W \rangle - \nu I_{\mathrm{loop}} - \lambda \langle Q_3 \rangle) = \langle \int [(\partial \mathcal{H}/\partial \pi - aZ - \lambda Z - \nu \partial_\tau n)\cdot \delta \pi + (\partial \mathcal{H}/\partial n + \nu \partial_\tau \pi + a e_3\times \pi + \lambda e_3\times \pi)\cdot \delta n]\rangle`$. Evaluating the first equation as $`|x|\to\infty`$ forces $`\lambda Z(e) = 0`$, hence $`\lambda = 0`$. Differentiating $`\langle W \rangle - \nu I_{\mathrm{loop}}`$ along a smooth family of solutions removes the bulk variation and leaves $`d\langle W \rangle = \nu\,d I_{\mathrm{loop}}`$. $`\square`$
 
@@ -85,9 +85,9 @@ $$
 
 With uniform far-field limit $`n(t, x) \to e`$ as $`|x| \to \infty`$, each time slice compactifies to a based map $`n(t, \cdot) : (S^3, \infty) \to (S^2, e)`$, classified by the Hopf invariant $`H(n_t) \in \pi_3(S^2) \cong \mathbb{Z}`$ (Hopf 1931). A time-periodic history $`n : S^1_T \times \mathbb{R}^3 \to S^2`$ defines a loop in the connected component $`\mathrm{Map}_*(S^3, S^2)_H`$, whose fundamental group is
 
-$$
+```math
 \pi_1\bigl(\mathrm{Map}_*(S^3, S^2)_H\bigr) \cong \pi_4(S^2) \cong \mathbb{Z}_2.
-$$
+```
 
 In the Finkelstein–Rubinstein topological quantization framework (Finkelstein & Rubinstein 1968; Wilczek & Zee 1983), a loop representing the nontrivial element $`1 \in \pi_4(S^2) = \mathbb{Z}_2`$ carries the fermionic sign $`(-1)`$ under $`2\pi`$ framing rotation.
 
@@ -97,23 +97,23 @@ Identify $`\mathbb{R}^3`$ with pure imaginary quaternions and set $`e = i`$. Def
 
 Take two **same-degree** copies $`U_+`$, $`U_-`$ with disjoint spherical supports of radius $`r_+`$, and set
 
-$$
+```math
 q(t) := \cos\left(\frac{\pi t}{T}\right) + i \sin\left(\frac{\pi t}{T}\right), \qquad N_{\mathrm{cor}}(t, x) := h\bigl(q(t)\,U_+(x)\,q(t)^{-1}\,U_-(x)^{-1}\bigr).
-$$
+```
 
 At every instant $`t`$, the spatial degree of $`q U_+ q^{-1} U_-^{-1}`$ is $`\deg U_+ - \deg U_- = 0`$, so $`H = 0`$ identically. Translating the basepoint of the lifted loop to $`1 \in SU(2)`$ by right multiplication yields the commutator loop
 
-$$
+```math
 K(t, x) = q(t)\,U_+(x)\,q(t)^{-1}\,U_+(x)^{-1} = \bigl(\cos\theta + i \sin\theta\bigr)\bigl(\cos\theta - h(U_+(x))\sin\theta\bigr), \qquad \theta = \frac{\pi t}{T}.
-$$
+```
 
 On the unreduced suspension $`S^4`$, the first factor is contractible along $`[0, \pi]`$, while the second factor is the suspension of the Hopf map $`h \circ U_+`$, whose regular preimage is a framed circle with odd normal framing (pushing off a Hopf fiber by an adjacent fiber has linking number $`1`$; Vogel 2018). Hence $`[K]`$ generates $`\pi_4(S^3) \cong \mathbb{Z}_2`$. By the long exact homotopy sequence of the $`S^1`$-fibration $`S^1 \to S^3 \xrightarrow{h} S^2`$, $`h_* : \pi_4(S^3) \to \pi_4(S^2)`$ is an isomorphism, certifying $`[N_{\mathrm{cor}}] = 1 \in \pi_4(S^2)`$.
 
 On the first ball, quaternion conjugation by $`q(t)`$ acts as a spatial rotation of angular rate $`2\pi/T`$, so $`u = a Z + B v`$ with $`|v| \le 2\pi r_+/T`$ (where $`B`$ is the spatial Jacobian). Since $`C \le A\,I`$, the subluminality condition gives
 
-$$
+```math
 D = A\bigl(1 - |A^{-1/2} C^{1/2} u|^2\bigr) \ge 1 - \left(|a| + \frac{2\pi r_+}{T}\right)^2.
-$$
+```
 
 Choosing $`r_+ \le (1 - |a|)T/(4\pi)`$ guarantees $`D \ge 1 - \bigl[(1+|a|)/2\bigr]^2 > 0`$ uniformly on the entire spacetime cylinder $`S^1_T \times \mathbb{R}^3`$. The same $`\pi_4(S^2)`$ class is also represented by the vacuum-based commutator loop $`N_{\mathrm{base}}(t,x) = h(q(t) U(x) q(t)^{-1} U(x)^{-1})`$, which starts and ends at the vacuum $`N_{\mathrm{base}}(0,x) = N_{\mathrm{base}}(T,x) \equiv e`$ and has relative speed $`|\xi| \le 4\pi/T`$.
 
@@ -121,15 +121,15 @@ Choosing $`r_+ \le (1 - |a|)T/(4\pi)`$ guarantees $`D \ge 1 - \bigl[(1+|a|)/2\bi
 
 **Theorem 2.1 (Half-Period Reflection Parity Law).** *Let $`S = \mathrm{diag}(1, 1, -1) = -\mathrm{Ad}_k`$ denote latitude reflection on $`S^2`$. Any smooth time-periodic corotating history $`n : S^1_T \times \mathbb{R}^3 \to S^2`$ in spatial Hopf sector $`H \in \mathbb{Z}`$ satisfying the exact half-period reflection symmetry*
 
-$$
+```math
 n(t + T/2, x) = S\,n(t, x) \qquad \forall\,(t, x) \in \mathbb{R} \times \mathbb{R}^3
-$$
+```
 
 *has spacetime parity strictly fixed by*
 
-$$
+```math
 [n] = H \bmod 2 \quad \text{in } \pi_4(S^2) \cong \mathbb{Z}_2.
-$$
+```
 
 *In particular, at $`H=0`$, half-period $`S`$-symmetry strictly excludes odd $`\pi_4(S^2)`$ parity, whereas at $`|H|=1`$ it forces odd parity and requires a spatial point $`x_*`$ where $`n(0, x_*) = e_3`$ and $`n(T/2, x_*) = -e_3`$ (path length $`\ge \pi`$).*
 
@@ -149,17 +149,17 @@ Thus the vacuum-based odd commutator loop $`N_{\mathrm{base}}`$ of Section 2.1 c
 
 At any normal spacetime point, decompose the reduced work density as $`w = w_0 + w_k`$, where $`w_0 := F_\alpha(D_a) - F_\alpha(b) \ge 0`$ is the static corotating work density at velocity $`v = aZ`$ ($`D_a = b + S + J^2 + a^2(n_3^2 - |\nabla n_3|^2)`$), and $`w_k := w - w_0`$ is the Legendre remainder of the strictly convex velocity function $`u \mapsto F_\alpha(A - u\cdot C u)`$ expanded around $`aZ`$. The linear-in $`D`$ term $`\alpha D/(1+2\alpha)`$ contributes exactly $`\alpha \xi \cdot C \xi / (1+2\alpha)`$ to $`w_k`$, while the square-root remainder is strictly nonnegative on the convex subluminal ellipsoid $`u \cdot C u < A`$. Using $`S - a^2|\nabla n_3|^2 \ge b S`$ and $`\xi \cdot C \xi = |\xi|^2 + \sum_{i=1}^3 |\xi \times \partial_i n|^2`$, we obtain the pointwise lower bound
 
-$$
+```math
 \frac{1 + 2\alpha}{\alpha}\,w \;\ge\; b S + |\xi|^2 + J^2 + \sum_{i=1}^3 |\xi \times \partial_i n|^2.
-$$
+```
 
 The last two terms sum all six components of the pullback spacetime area 2-form $`n^*\omega`$, where $`\omega(v, w) = n \cdot (v \times w)`$ is the unit-sphere area form.
 
 **Theorem 3.1 (Fixed-Period $`L^2`$-Curvature Work Floor).** *There exists an absolute constant $`c > 0`$ such that for every smooth normal odd $`\pi_4(S^2)`$ loop $`n : S^1_T \times \mathbb{R}^3 \to S^2`$ with uniform vacuum far-field limit,*
 
-$$
+```math
 \langle W \rangle \;\ge\; c\,\frac{\alpha}{(1 + 2\alpha)\,T}\,\min\!\left(1,\,b\,\Bigl(\frac{T}{64}\Bigr)^2\right).
-$$
+```
 
 *Moreover, for $`T \le T_0 := 64/\sqrt{b}`$, repeating the loop the smallest odd integer $`m`$ times so that $`mT \in [T_0, 3T_0]`$ preserves both $`[n] \in \mathbb{Z}_2`$ and $`\langle W \rangle`$, separating $`\langle W \rangle`$ uniformly from zero as $`T \downarrow 0`$. Conversely, for fixed $`\alpha, a`$ and $`T \to \infty`$, $`\langle W \rangle = O(1/T)`$ is achieved from above by the slow vacuum-based loop of Section 2.1.*
 
@@ -176,9 +176,9 @@ On the trivial oriented $`\mathbb{R}^3`$-bundle over $`S^1_{64} \times \mathbb{R
 
 **Theorem 3.2 (Canonical Action–Work Bound).** *Set $`c_\alpha := \alpha/(1+2\alpha)`$ and $`f_b := f(b)`$. For every smooth normal periodic history of frequency $`\nu > 0`$ with canonical momentum $`\pi = f(D)Cu`$,*
 
-$$
+```math
 \nu |I_{\mathrm{loop}}| \;\le\; C(\alpha, a, \nu)\,\langle W \rangle, \qquad C(\alpha, a, \nu) = 1 + \frac{1}{s} + \frac{|a| f_b}{\nu c_\alpha} + \frac{|a| f_b}{2 c_\alpha s} + \frac{|a|}{2}\sqrt{\frac{f_b}{c_\alpha b (1 + 2\alpha s)}}.
-$$
+```
 
 *At $`a = 0`$ ($`s = 1`$), $`C(\alpha, 0, \nu) = 2`$, yielding $`\langle W \rangle \ge \frac{1}{2}\nu |I_{\mathrm{loop}}|`$ independently of $`\alpha`$ and $`\nu`$, and this factor $`1/2`$ is **sharp** across smooth kinematic $`H=0`$ loops.*
 
@@ -196,35 +196,35 @@ While $`\langle W \rangle`$ can be made $`O(1/T)`$ on kinematic loops by waiting
 
 **(ii)** *Consequently, every smooth normal odd $`\pi_4(S^2)`$ loop has a time slice satisfying*
 
-$$
+```math
 \sup_{t \in S^1_T} W(t) \;\ge\; W_{\mathrm{odd}}(\alpha, a) := \frac{\sqrt{\alpha\bigl(1 + 2\alpha\sqrt{1 - a^2}\bigr)}}{\sqrt{2}\,(1 + 2\alpha)}.
-$$
+```
 
 *In particular, every smooth conserved autonomous periodic odd $`\pi_4(S^2)`$ solution with zero far-field flux obeys $`W \ge W_{\mathrm{odd}}(\alpha, a)`$ **independently of its period $`T`$**.*
 
 **(iii)** *At $`a = 0`$, comparing $`W_{\mathrm{odd}}(\alpha, 0)`$ with the exact stereographic $`H=1`$ Hopf-map upper trial $`W_{H=1}^{\mathrm{trial}}(\alpha) = 32\pi^2 \sqrt{2\alpha/(1+2\alpha)}`$ yields the $`\alpha`$-independent ratio ceiling*
 
-$$
+```math
 \frac{W_{H=1}^{\mathrm{trial}}(\alpha)}{W_{\mathrm{odd}}(\alpha, 0)} = 64\pi^2 \approx 631.65468 \qquad \forall\,\alpha > 0.
-$$
+```
 
 *Proof.* Let $`X \ge Y \ge 0`$ be the squared singular values of $`\nabla n`$, so $`S = X + Y`$, $`j = \sqrt{XY}`$, and $`|\nabla n_3|^2 \le X`$. Then $`D_a \ge b + bX + Y + j^2 \ge (\sqrt{b} + j)^2`$ (since $`bX + Y \ge 2\sqrt{b}\,j`$). By velocity convexity $`w \ge F_\alpha(D_a) - F_\alpha(b)`$,
 
-$$
+```math
 w \;\ge\; \frac{(1 + 2\alpha s) j + \alpha j^2}{1 + 2\alpha} \;\ge\; \frac{2\sqrt{\alpha(1 + 2\alpha s)}}{1 + 2\alpha}\,j^{3/2} =: K(\alpha, a)\,j^{3/2}.
-$$
+```
 
 To prove the sharp topological threshold $`\sup_t \|j(t)\|_{3/2} < 1/2`$, reduce as in Theorem 3.1 to compactly supported deviations on $`\mathbb{R}^3`$ and introduce $`A_s = -s\,n \times dn`$ with $`F_s = (s^2-2s)\,n\,(n^*\omega)`$, so $`\|F_s\|_{3/2} \le \varepsilon = 1/2`$. In Coulomb gauge $`B = \mathrm{Ad}_g A_s - dg\,g^{-1}`$ ($`\mathrm{div}\,B = 0`$, $`g(\infty) = I`$), the curvature equation $`\mathrm{curl}\,B = *\mathrm{Ad}_g F_s - \mathrm{cof}\,B`$ satisfies $`|\mathrm{cof}\,B| \le |B|^2/\sqrt{3}`$. Applying the Biot–Savart kernel $`(4\pi|x-y|^2)^{-1}`$ together with Lieb's sharp Hardy–Littlewood–Sobolev constant on $`\mathbb{R}^3`$ for $`\lambda = 2`$, $`p = 3/2`$ (Lieb 1983), namely $`C_{\mathrm{HLS}} = (\pi/16)^{1/3} \in [0.5812236, 0.5812237]`$, yields
 
-$$
+```math
 x := \|B\|_{L^3(\mathbb{R}^3)} \;\le\; C_{\mathrm{HLS}}\!\left(\varepsilon + \frac{x^2}{\sqrt{3}}\right).
-$$
+```
 
 At $`x = 2/5`$, the right-hand side is strictly below $`2/5`$ with certified margin $`> 0.055697`$, isolating the small branch $`x < 2/5`$ from the large branch. The linearized gauge operator $`-\mathrm{div}(d\eta + [B, \eta])`$ on homogeneous $`\dot{H}^1(\mathbb{R}^3)`$ ($`\eta \in L^6`$) is coercive with margin $`1 - S_{\mathrm{iso}} x > 0.669146`$, where $`S_{\mathrm{iso}} = 4/(36\pi)^{1/3} < 0.827134`$ is the Euclidean isoperimetric Sobolev constant. Continuation in $`s \in [0, 1]`$ (openness by Lax–Milgram + elliptic regularity, closedness by uniform $`H^k`$ Hodge bounds, and uniqueness on the small branch) produces a globally smooth periodic gauge $`g(s, t, x) \to I`$ at $`\infty`$. At $`s = 1`$, $`m = g(1,t)n`$ obeys $`dm = -B \times m`$ with $`\|dm\|_3 < 2/5`$. Averaging $`m`$ over Euclidean balls $`B_r(x)`$ gives
 
-$$
+```math
 1 - |\bar{m}_r(x)|^2 = \frac{1}{2}\mathbb{E}|m(X) - m(Y)|^2 \le \frac{6 r^2}{|B_r|} \int_{B_r} |dm|^2 \le 6\left(\frac{3}{4\pi}\right)^{2/3} \|dm\|_3^2 < 0.369442 < 1,
-$$
+```
 
 so $`\bar{m}_r / |\bar{m}_r|`$ never vanishes and contracts $`m`$ (and hence $`n`$) to $`e`$ as $`r : 0 \to \infty`$ uniformly in $`t`$. Contraposition gives $`\sup_t \int j^{3/2} \ge (1/2)^{3/2} = 8^{-1/2}`$, whence $`\sup_t W(t) \ge K(\alpha, a)/\sqrt{8} = W_{\mathrm{odd}}(\alpha, a)`$. Finally, at $`a = 0`$, the stereographic Hopf map $`S^3 \to S^2`$ of scale $`L`$ (cf. Faddeev–Skyrme knot energy bounds in Lin & Yang 2004; Hang, Lin & Yang 2009) has equal singular values $`u_1 = u_2 = 4L/(r^2+L^2)`$ and exact energy $`16\pi^2 L + 32\pi^2\alpha/[(1+2\alpha)L]`$, minimized at $`L_* = \sqrt{2\alpha/(1+2\alpha)}`$ with value $`W_{H=1}^{\mathrm{trial}}(\alpha) = 32\pi^2 \sqrt{2\alpha/(1+2\alpha)}`$, whose ratio to $`W_{\mathrm{odd}}(\alpha, 0)`$ is identically $`64\pi^2`$. $`\square`$
 
@@ -244,21 +244,21 @@ so $`\bar{m}_r / |\bar{m}_r|`$ never vanishes and contracts $`m`$ (and hence $`n
 
 Global $`SO(3)`$ target rotational invariance of $`\mathcal{L}_\alpha`$ gives the exact laboratory Noether conservation law (Hélein 2002)
 
-$$
+```math
 \partial_t\bigl(N_{\mathrm{lab}} \times \pi_{\mathrm{lab}}\bigr) + \partial_i\left(N_{\mathrm{lab}} \times \frac{\partial \mathcal{L}_\alpha}{\partial(\partial_i N_{\mathrm{lab}})}\right) = 0.
-$$
+```
 
 **Theorem 4.1 (Exact $`SO(3)`$ Frequency Quantization and Half-Period Oddness).** *Let $`(N_{\mathrm{lab}}, \pi_{\mathrm{lab}})`$ be a smooth global solution of the Euler–Lagrange equations with finite conserved excess charge vector $`Q = (Q_1, Q_2, Q_3) := \int_{\mathbb{R}^3} [(N_{\mathrm{lab}} \times \pi_{\mathrm{lab}}) - j_b e_3]\,d^3x`$ and vanishing integrated boundary flux at spatial infinity on every finite time interval. If the corotating canonical pair $`(n, \tilde{\pi})`$ is time-periodic with primitive period $`T = 2\pi/\nu`$, then*
 
-$$
+```math
 \bigl(1 - e^{-i a T}\bigr)(Q_1 + i Q_2) = 0.
-$$
+```
 
 *Consequently, whenever $`|a| > 0`$ and the transverse charge satisfies $`|Q_\perp| := \sqrt{Q_1^2 + Q_2^2} > 0`$, the corotating frequency is strictly quantized:*
 
-$$
+```math
 \nu = \frac{|a|}{m}, \qquad m \in \mathbb{Z}_{\ge 1} \qquad \left(T = \frac{2\pi m}{|a|}\right).
-$$
+```
 
 *Furthermore, if the solution satisfies the exact half-period reflection symmetry $`n(t+T/2, x) = S n(t, x)`$ ($`S = \mathrm{diag}(1,1,-1)`$, optionally composed with a constant spatial orthogonal map), then $`e^{-iaT/2} = -1`$ and $`m`$ must be **odd** ($`m \in \{1, 3, 5, \dots\}`$), excluding $`\nu = |a|/2`$.*
 
@@ -266,9 +266,9 @@ $$
 
 **Important Caveat (Charge Return Does Not Imply Field Return).** Theorem 4.1 is a necessary condition, not an existence theorem, and does not fix $`I_{\mathrm{loop}}`$. Preparing initial data $`n(0) = e_1`$, $`\pi(0) = j_b e_2 + h(x) e_3`$ with smooth compact $`h`$ gives exact nonzero transverse charge $`Q_\perp = -e_2 \int h\,d^3x`$ at arbitrarily small work $`W = O(R^{-3})`$. In the linear limit, the global integral $`(Q_1, Q_2)`$ sees only the $`k=0`$ mode and returns **exactly** at every $`T_m = 2\pi m/|a|`$, while the continuous spectrum $`\omega(k) = \sqrt{a^2 + b|k|^2}`$ disperses the field with squared relative phase-space distance
 
-$$
+```math
 d^2(mT) = \frac{2\int |\hat{h}(k)|^2 [1 - \cos(\omega(k) T_m)]\,d^3k}{\int |\hat{h}(k)|^2\,d^3k} > 0.
-$$
+```
 
 Nonlinear radial simulations at $`a = 0.00784`$ and $`a = 0.05`$ across four full periods ($`n = 1280`$, $`1024`$ steps/period; Figure 1b) confirm laboratory $`Q_\perp`$ conservation to $`\le 5.63\times 10^{-10}`$ while $`d^2(4T) \approx 2.0015`$ and the work fraction inside $`|a|r < 2`$ decays from $`1.66\times 10^{-3}`$ to $`1.85\times 10^{-5}`$.
 
@@ -290,15 +290,15 @@ Nonlinear radial simulations at $`a = 0.00784`$ and $`a = 0.05`$ across four ful
 
 **Step 1 (Necessary Resonance via Spectral Sign-Filter).** In equatorial coordinates $`q = (\psi, \chi)`$ ($`n = (\cos\chi\cos\psi, \cos\chi\sin\psi, \sin\chi)`$), subtracting the vacuum density and total derivative $`a f_b \psi_t`$ yields $`\mathcal{L}_{\mathrm{rel}} = \mathcal{L}_2 + R_3`$, where $`\mathcal{L}_2 = \frac{1}{2}[M\psi_t^2 + f_b \chi_t^2 - f_b|\nabla\psi|^2 - b f_b|\nabla\chi|^2 - f_b a^2 \chi^2]`$ ($`M = f_b - 2a^2 f'(b)`$). Let $`K, G, V`$ denote the spacetime integrals over $`S^1_T \times \mathbb{R}^3`$ of the kinetic, gradient, and mass quadratic forms (without $`1/2`$), and $`E := K + G + V`$. Smoothness near $`D = b > 0`$ gives $`|\int R_3| \le C\delta E`$ and $`|\int R_3'[v]| \le C\delta \sqrt{E}\sqrt{E(v)}`$. Testing with $`q`$ (via Hardy's inequality on $`\psi \to 0`$ at $`\infty`$) and spatial dilation $`\int(3\mathcal{L}_{\mathrm{rel}} - \mathcal{L}_{\nabla q}\cdot \nabla q) = 0`$ gives
 
-$$
+```math
 |K - G - V| \le C\delta E, \qquad \left|\frac{3}{2}(K - G - V) + G\right| \le C\delta E \quad \Longrightarrow \quad G \le C\delta E.
-$$
+```
 
 At $`a = 0`$, $`V = 0`$, so $`K \le G + C\delta E \le C'\delta E \implies E = 0`$ for small $`\delta`$, excluding all periods. For $`a > 0`$, choose the spectral test $`v = (\psi, \sum_n \mathrm{sign}(n^2\nu^2 - a^2)\chi_n e^{in\nu t})`$ (with $`0`$ at exact zeros). Then $`E(v) \le E(q)`$ and Parseval's identity gives
 
-$$
+```math
 M\int \psi_t^2 + f_b T \sum_{n\in\mathbb{Z}} |n^2\nu^2 - a^2|\int |\chi_n|^2 \;\le\; G + C\delta E.
-$$
+```
 
 Since the left-hand side is $`\ge g(\nu, a)(K + V)`$ with $`g(\nu, a) := \inf_{n \ge 0} |n^2\nu^2 - a^2|/(n^2\nu^2 + a^2)`$, any nontrivial solution satisfies $`g(\nu, a) \le C(\alpha, a)\delta`$. Hence as $`\delta \downarrow 0`$ with $`\nu \ge \nu_{\min}`$, $`\omega := m\nu`$ must approach $`a`$ for one of finitely many integers $`m \in \{1, \dots, \lfloor a/\nu_{\min} \rfloor + 1\}`$.
 
@@ -306,21 +306,21 @@ Since the left-hand side is $`\ge g(\nu, a)(K + V)`$ with $`g(\nu, a) := \inf_{n
 
 **Step 3 (Free Detuning $`\sigma = a - m\nu \ne 0`$).** Factor out the detuning drift in the laboratory frame via $`n(t, x) = R_3(\sigma t)\,U(x)\,n'(t, x)`$, where $`\omega T = 2\pi m`$ makes $`n'`$ strictly $`T`$-periodic relative to $`n_\omega = (\cos\omega t, \sin\omega t, 0)`$ and $`U(x)`$ solves $`\int_0^T n_\omega \times n'\,dt = 0`$. In the body frame of $`U`$, the physical velocity is $`n'_t + \sigma k' \times n'`$ ($`k' := U^{-1} e_3`$). Setting $`\vartheta := |k' - e_3|`$ and $`S_{\mathrm{tilt}} := T\int \vartheta^2\,d^3x`$, the exact squared speed at $`q = 0`$ is
 
-$$
+```math
 |u|_{q=0}^2 = a^2 - \omega\sigma\vartheta^2 - \sigma^2(k'\cdot n_\omega)^2,
-$$
+```
 
 giving a homogeneous tilt-action cost $`-B/2 + O(\sigma^2 S_{\mathrm{tilt}})`$ with $`B := f_b\,\omega\sigma S_{\mathrm{tilt}}`$ (of either sign!) and radial $`\log U`$ derivative $`-B + O((\delta+|\sigma|)|\sigma| S_{\mathrm{tilt}})`$. Define $`\mathcal{E} := G + |\sigma| S_{\mathrm{tilt}}`$ and $`u_* := \delta + \sqrt{|\sigma|}`$. Because $`n_\omega`$ is an exact homogeneous orbit at $`k' = e_3`$, the mixed $`(q, \vartheta)`$ error is bounded by $`C|\sigma|\sqrt{S_{\mathrm{tilt}} E_q} \le C\sqrt{|\sigma|}(|\sigma|S_{\mathrm{tilt}} + E_q)`$, and the sign-filtered $`q`$-test outside $`\mathcal{K}`$ gives $`E_q \le C\mathcal{E}`$. Evaluating the **three independent variations**—(i) $`q`$-variation at fixed $`U`$, (ii) radial $`\log U`$-variation at fixed $`q`$, and (iii) spatial dilation of the entire map—yields
 
-$$
+```math
 H_t = G_n + O(u_*\mathcal{E}), \qquad -B = G_{\mathrm{tan}} + O(u_*\mathcal{E}), \qquad 3(H_t - B) - G = O(u_*\mathcal{E}).
-$$
+```
 
 The second equation implies $`|\sigma| S_{\mathrm{tilt}} \le C G + C u_*\mathcal{E}`$, hence $`\mathcal{E} \le C G`$. Adding the first two equations gives $`H_t - B = G + O(u_*\mathcal{E})`$; substituting into the third leaves
 
-$$
+```math
 2 G = O(u_* G) \quad \Longrightarrow \quad G = 0
-$$
+```
 
 for $`u_*`$ sufficiently small, uniformly on **both** sides ($`\sigma > 0`$ and $`\sigma < 0`$) of every resonance $`m\nu = a`$. $`\square`$
 
@@ -330,15 +330,15 @@ In any spatial Hopf sector $`H`$, minimizing $`w`$ pointwise over $`\pi`$ shows 
 
 **Theorem 5.2 (Virial-Charge Floor and $`Q_3 = +1/2`$ Non-Attainment).** *Write $`z = N_3`$, $`\tau = \sqrt{D_a}`$, $`w_s = (\tau - s)/(1+2\alpha)`$, and $`w_d = \alpha(D_a - b)/(1+2\alpha)`$. For every smooth finite-work static corotating map,*
 
-$$
+```math
 \frac{b Q_3}{a} = \int_{\mathbb{R}^3}\!\Bigl\{w_d - w_s\!\left(1 - \frac{s}{\tau}\right) - f(D_a)\bigl[S - |\nabla z|^2 + (1+a^2)z^2\bigr]\Bigr\}\,d^3x + V,
-$$
+```
 
 *where $`V := \int_{\mathbb{R}^3} \{3(w_s + w_d) - f(D_a)(S - a^2|\nabla z|^2 + 2J^2)\}\,d^3x`$ is the logarithmic spatial-scale virial. At any smooth stationary critical form ($`V = 0`$, $`a > 0`$, $`H \ne 0`$),*
 
-$$
+```math
 \frac{b Q_3}{a} \;<\; \int_{\mathbb{R}^3} w_d\,d^3x \;<\; W.
-$$
+```
 
 *Evaluating the explicit cutoff stereographic $`H=1`$ upper trial ($`f(r) = 2\arctan(\lambda/r)`$, $`\lambda = \sqrt{2\alpha/(1+2\alpha)}`$, smooth cutoff on $`[R, 2R]`$ with $`R = 50`$) yields $`e_1(a) \le U(\alpha, a)`$ and proves $`U(\alpha, a) < b Q_3/a`$—strictly excluding attainment of the global bottom $`e_1(a)`$ at $`Q_3 = +1/2`$—for all six parameter pairs $`\alpha \in \{0.0031, 0.01\}`$, $`a \in \{0.00784, 0.0095, 0.01107\}`$.*
 
@@ -403,4 +403,4 @@ Numerical boundary-value and Cauchy-evolution diagnostics corroborate these obst
 8. F. Hélein, *Harmonic Maps, Conservation Laws and Moving Frames*, 2nd ed., Cambridge Tracts in Mathematics, Vol. 150, Cambridge University Press (2002). DOI: `10.1017/CBO9780511543036`.
 9. F. Lin and Y. Yang, *Existence of energy minimizers as stable knotted solitons in the Faddeev model*, Commun. Math. Phys. **249** (2004), 273–303. DOI: `10.1007/s00220-004-1110-y`.
 10. F. Hang, F. Lin, and Y. Yang, *Existence of Faddeev knots in general Hopf dimensions*, in *Surveys in Differential Geometry*, Vol. 13, International Press (2009), pp. 89–109. DOI: `10.4310/SDG.2008.v13.n1.a4`.
-11. T. Vogel, *Non-loose unknots, overtwisted discs and the contact mapping class group of $`S^3`$*, Geom. Funct. Anal. **28** (2018), 228–288. DOI: `10.1007/s00039-018-0435-1`.
+11. T. Vogel, *Non-loose unknots, overtwisted discs and the contact mapping class group of* $`S^3`$, Geom. Funct. Anal. **28** (2018), 228–288. DOI: `10.1007/s00039-018-0435-1`.

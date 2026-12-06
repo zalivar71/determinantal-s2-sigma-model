@@ -30,34 +30,34 @@ We investigate effective optical geometry, moving-rod Lorentz contraction, labor
 
 Let $`(\mathbb{R}^{1,3}, \eta)`$ denote flat $`(3+1)`$-dimensional Minkowski spacetime with metric signature $`\eta = \mathrm{diag}(-1, 1, 1, 1)`$ and bare invariant speed $`c_{\mathrm{base}} = 1`$. The sole dynamical degree of freedom is a unit-sphere field $`N : I \times \mathbb{R}^3 \to S^2 \subset \mathbb{R}^3`$, satisfying $`|N(t, \mathbf{x})|^2 = 1`$ everywhere. The potential-free determinantal $`S^2`$ sigma model is defined by the action
 
-$$
+```math
 S_\alpha[N] = \int_{I \times \mathbb{R}^3} \mathcal{L}_\alpha(dN)\,dt\,d^3x, \qquad
 \mathcal{L}_\alpha = -\bigl[F_\alpha(D) - F_\alpha(b)\bigr],
-$$
+```
 
 where the constitutive function is the strictly increasing, strictly concave one-parameter family
 
-$$
+```math
 F_\alpha(D) = \frac{\sqrt{D} + \alpha D}{1 + 2\alpha} \qquad (\alpha > 0,\ b = 1 - a^2 > 0,\ s = \sqrt{b}),
-$$
+```
 
 normalized so that $`F_\alpha'(1) = \frac{1}{2}`$ for every $`\alpha \ge 0`$, and the determinantal invariant is
 
-$$
+```math
 D = -\det(\eta + dN^T dN) > 0.
-$$
+```
 
 No potential term $`V(N)`$ is added. In canonical variables with spatial metric $`G_{ij} = \partial_i N \cdot \partial_j N`$, spatial determinant $`A_d = \det(I_3 + G) = 1 + \mathrm{tr}\,G + \frac{1}{2}[(\mathrm{tr}\,G)^2 - \mathrm{tr}(G^2)]`$, velocity $`u = \partial_t N \in T_N S^2`$, and cofactor matrix $`C_s = (1 + \mathrm{tr}\,G)I_3 - \sum_{i=1}^3 (\partial_i N)(\partial_i N)^T`$ acting on $`T_N S^2`$, the determinantal invariant takes the explicit form
 
-$$
+```math
 D = A_d - u^T C_s u > 0.
-$$
+```
 
 Because $`dN`$ maps $`\mathbb{R}^{1,3}`$ into the two-dimensional tangent plane $`T_N S^2`$, the pullback matrix $`dN^T dN`$ has rank at most $`2`$. Choosing any local orthonormal frame $`\{e_1(N), e_2(N)\}`$ of $`T_N S^2`$ and denoting the two component gradient 4-vectors by $`g_A^\mu = \eta^{\mu\nu} e_A \cdot \partial_\nu N`$ ($`A \in \{1,2\}`$) with Gram matrix $`X_{AB} = g_A \cdot g_B = \eta_{\mu\nu} g_A^\mu g_B^\nu`$, Sylvester's determinant identity yields the exact rank $`\le 2`$ reduction:
 
-$$
+```math
 D = -\det(\eta + dN^T dN) = \det(I_2 + X) = 1 + \mathrm{tr}\,X + \det X.
-$$
+```
 
 The Euler–Lagrange equations form a quasilinear second-order hyperbolic system on the domain $`D > 0`$, where $`F_\alpha'(D) = \frac{1}{2}(D^{-1/2} + 2\alpha)/(1+2\alpha) > 0`$ and $`F_\alpha''(D) = -\frac{1}{4} D^{-3/2}/(1+2\alpha) < 0`$. Local-in-time well-posedness in Sobolev spaces $`H^s`$ ($`s > 5/2`$) follows from the general theory of quasilinear symmetric hyperbolic systems (Kato 1975; see also Brenier 2004 for Born–Infeld-type determinantal systems). Because the principal symbol depends nonlinearly on $`dN`$, smooth perturbations around any non-trivial background propagate along state-dependent characteristic cones—an analogue-gravity or optical-metric structure (Gordon 1923; Barceló, Liberati, and Visser 2011) arising solely from self-interaction on flat Minkowski space.
 
@@ -69,41 +69,41 @@ The Euler–Lagrange equations form a quasilinear second-order hyperbolic system
 
 Expand $`F_\alpha(D) - F_\alpha(1)`$ around the static vacuum $`N = \text{const}`$ ($`X = 0`$, $`D = 1`$). Setting $`Y = \mathrm{tr}\,X`$ and $`t_\alpha = (1 + 2\alpha)^{-1} \in (0, 1]`$, we obtain to quartic order in the field gradients:
 
-$$
+```math
 F_\alpha(D) - F_\alpha(1) = \frac{1}{2}\mathrm{tr}\,X + \frac{1}{2}\det X - \frac{t_\alpha}{8}(\mathrm{tr}\,X)^2 + O(g^6).
-$$
+```
 
 Taking the second variation of $`2[F_\alpha(D) - F_\alpha(1)]`$ with respect to the tangent-frame gradients $`g_A^\mu`$ yields the exact quadratic-order principal symbol (Hessian with respect to $`\partial_\mu N^A`$):
 
-$$
+```math
 P^{\mu\nu}_{AC} = \delta_{AC}\eta^{\mu\nu}\!\left[1 + \left(1 - \frac{t_\alpha}{2}\right)Y\right] - X_{AC}\eta^{\mu\nu} + (2 - t_\alpha)g_A^\mu g_C^\nu - g_C^\mu g_A^\nu - \delta_{AC}\sum_{B=1}^{2} g_B^\mu g_B^\nu.
-$$
+```
 
 Now consider a weak, isotropic, unpolarized ensemble of linear travelling waves with scale separation between the background wavepackets and a long-wavelength probe. Let $`I = \langle |\partial_t N|^2 \rangle`$ denote the mean squared time derivative. For linear waves on the flat vacuum, the virial relation gives $`\langle X_{AB}\rangle = 0`$ (hence $`\langle Y \rangle = 0`$), while isotropy and unpolarized equipartition across the two target directions give
 
-$$
+```math
 \langle g_A^\mu g_B^\nu \rangle = \frac{1}{2}\delta_{AB}\,T^{\mu\nu}, \qquad T^{\mu\nu} = \mathrm{diag}\!\left(I,\ \frac{I}{3},\ \frac{I}{3},\ \frac{I}{3}\right).
-$$
+```
 
 Substituting these averages into $`P^{\mu\nu}_{AC}`$, the first two terms reduce to $`\delta_{AC}\eta^{\mu\nu}`$, and the remaining three terms combine identically as
 
-$$
+```math
 \left(\frac{2 - t_\alpha}{2} - \frac{1}{2} - 1\right)\delta_{AC}T^{\mu\nu} = -\frac{1 + t_\alpha}{2}\,\delta_{AC}T^{\mu\nu}.
-$$
+```
 
 This proves the **Weak-Disorder Optical Metric Theorem**:
 
 **Theorem 2.1 (Weak-Disorder Effective Optical Metric).** *Under scale separation in a weak, isotropic, unpolarized ensemble of linear waves with time-gradient intensity $`I = \langle |\partial_t N|^2 \rangle`$, the averaged principal symbol of the potential-free determinantal $`S^2`$ sigma model is diagonal in target polarization and takes the Gordon optical-metric form*
 
-$$
+```math
 \langle P^{\mu\nu}_{AC}\rangle = \delta_{AC}\bigl(\eta^{\mu\nu} - g\,T^{\mu\nu}\bigr), \qquad g = \frac{1 + t_\alpha}{2} = \frac{1 + \alpha}{1 + 2\alpha} \in \left(\frac{1}{2}, 1\right].
-$$
+```
 
 *Since scattering off coefficient fluctuations enters at $`O(I^2)`$, the squared phase speed of a long-wavelength probe obeys*
 
-$$
+```math
 c_{\mathrm{eff}}^2 = \frac{1 - \frac{1}{3}gI}{1 + gI} = 1 - \frac{4}{3}gI + O(I^2).
-$$
+```
 
 For $`\alpha = 0.003095`$, $`g = 0.996924`$; for $`\alpha = 0.003258`$, $`g = 0.996763`$; in the pure-root Born–Infeld limit $`\alpha \downarrow 0`$, $`g \to 1`$ and $`c_{\mathrm{eff}}^2 = 1 - \frac{4}{3}I + O(I^2)`$.
 
@@ -137,18 +137,18 @@ Because Scale 2 violates the $`10\%`$ constant-coefficient acoustic tolerance ($
 
 Consider the exact spatially homogeneous equatorial rotor $`N_0(t) = R_3(at)e_1 = (\cos at, \sin at, 0)`$ with constant rotation rate $`0 < |a| < 1`$, $`b = 1 - a^2 > 0`$, $`s = \sqrt{b}`$, and conserved Noether current $`j(a) = a(s^{-1} + 2\alpha)/(1+2\alpha)`$. Expanding $`N`$ in longitude fluctuation $`\psi`$ and height $`z = N_3`$ around $`N_0(t)`$ yields the exact quadratic Lagrangian
 
-$$
+```math
 2\mathcal{L}_2 = m\dot\psi^2 - f_b|\nabla\psi|^2 + f_b\bigl(\dot z^2 - b|\nabla z|^2 - a^2 z^2\bigr), \qquad
 f_b = \frac{b^{-1/2} + 2\alpha}{1+2\alpha}, \quad m = \frac{b^{-3/2} + 2\alpha}{1+2\alpha}.
-$$
+```
 
 Consequently, the two perturbation channels possess distinct exact asymptotic characteristic speeds:
 
-$$
+```math
 c_z = s = \sqrt{1-a^2}, \qquad
 c_\psi = \sqrt{\frac{f_b}{m}} = s\sqrt{\frac{1 + 2\alpha s}{1 + 2\alpha s^3}}, \qquad
 c_\psi - c_z = \frac{\alpha}{1+2\alpha}a^2 + O(a^4).
-$$
+```
 
 For every $`\alpha > 0`$ and $`0 < |a| < 1`$, $`c_\psi > c_z`$ strictly. Moreover, $`\psi`$ is gapless ($`\omega_\psi = c_\psi|\mathbf{k}|`$), whereas the height mode $`z`$ is gapped ($`\omega_z^2 = c_z^2|\mathbf{k}|^2 + a^2`$). At $`\alpha = 0.003095`$ and $`a = 0.008`$, $`c_z = 0.9999679995`$, $`c_\psi = 0.9999681963`$, and $`c_\psi - c_z = 1.96848926\times 10^{-7}`$.
 
@@ -156,31 +156,31 @@ For every $`\alpha > 0`$ and $`0 < |a| < 1`$, $`c_\psi > c_z`$ strictly. Moreove
 
 When $`a = 0`$, the vacuum $`N_0 = e_1`$ is Lorentz invariant, so boosting any static localized solution contracts all material marks identically by $`\sqrt{1-v^2}`$ with $`c_r = c_p = 1`$. When $`a \ne 0`$, the homogeneous rotor breaks Lorentz boost invariance. A localized profile moving at velocity $`\mathbf{v} = v\hat{\mathbf{u}}`$ while matching the fixed laboratory asymptotic history $`N \to R_3(at)e_1`$ takes the form $`N(t,\mathbf{x}) = R_3(at)n_v(\mathbf{x} - \mathbf{v}t)`$. Transforming to the comoving rest frame $`(t', \mathbf{x}')`$ induces an asymptotic phase $`At' + q x'_\parallel`$ with
 
-$$
+```math
 A = \frac{a}{\sqrt{1-v^2}}, \qquad q = \frac{av}{\sqrt{1-v^2}}, \qquad A^2 = a^2 + q^2.
-$$
+```
 
 Stripping the background phase gives $`m(\mathbf{x}')`$ with $`B_i = \partial_i m`$, $`B_u = \sum_i u_i B_i`$, $`Z = e_3 \times m`$, and exact rest-frame determinant
 
-$$
+```math
 D_q = D_0 - a^2 h + 2q L_u - q^2 |Z \times B_u|^2,
-$$
+```
 
 where $`D_0 = \det(I + B B^T)`$, $`h = |Z|^2 + \sum_i |Z\times B_i|^2`$, and $`L_u = Z\cdot B_u + \sum_i (B_u\times B_i)\cdot(Z\times B_i)`$.
 
 **Theorem 3.1 (Exact Pure-Root Equal-Phase Contraction and Positive $`\alpha`$ Obstruction).** *Restrict to the equatorial sector $`N = (\cos\Phi, \sin\Phi, 0)`$ with $`0 < |a| < 1`$.*
 1. *For $`\alpha = 0`$ and $`q^2 < b`$, the stationary action is proportional to the area of the graph $`Y = (q x'_\parallel + \chi)/\sqrt{b - q^2}`$. A Euclidean rotation in the $`(X_\parallel, Y_0)`$ plane ($`Y_0 = \psi_0/\sqrt{b}`$) by angle $`\vartheta = \arcsin(q/\sqrt{b})`$ maps any stationary profile $`\psi_0(X)`$ to an exact moving solution wherever the rotated surface remains a graph:*
 
-$$
+```math
 x'_\parallel = \sqrt{1 - \frac{q^2}{b}}\,X_\parallel - \frac{q}{b}\psi_0(X), \qquad x'_\perp = X_\perp, \qquad \chi(x') = \psi_0(X).
-$$
+```
 
 *In laboratory coordinates relative to the center, $`\xi_\parallel = \sqrt{1 - v^2/b}\,X_\parallel - (av/b)\psi_0(X)`$. For any two marks at equal phase $`\psi_0(X_1) = \psi_0(X_2)`$, the velocity-odd shift cancels identically and the separation contracts by the exact Lorentz factor $`\sqrt{1 - v^2/c^2}`$ with $`c = \sqrt{b} = \sqrt{1-a^2}`$.*
 2. *For any $`\alpha > 0`$, no uniform shift parameter $`\lambda(\alpha, a)`$ in $`\partial_q\chi = \lambda\psi_0\partial_u\psi_0`$ preserves stationarity across slopes. Evaluating the linearized Euler–Lagrange equation at any point where $`p_u = 0`$ and $`p\cdot\nabla p_u \ne 0`$ ($`p = \nabla\psi_0`$) forces*
 
-$$
+```math
 \lambda_{\mathrm{req}}(|p|) = \frac{1}{b + 2\alpha(b + |p|^2)^{3/2}}.
-$$
+```
 
 *On the exact local solution $`\psi_0 = k\arctan(y/x)`$ in $`x > 0`$ along the positive $`x`$-axis ($`u = \hat{\mathbf{x}}`$, $`p_u = 0`$, $`|p| = k/x`$, $`p\cdot\nabla p_u = -k^2/x^3`$), distinct radii have identical phase $`\psi_0 = 0`$ but require different coefficients $`\lambda_{\mathrm{req}}(k/x)`$ whenever $`\alpha > 0`$.*
 
@@ -190,15 +190,15 @@ In the sealed numerical verification at $`a = 0.008`$, $`\alpha = 0.003095`$, $`
 
 For a localized moving core with $`|v| < c_z`$, the exterior stationary height equation $`-(b - v^2)\partial_\parallel^2 z - b\Delta_\perp z + a^2 z = 0`$ has Green's-function decay exponent $`-|a|\sqrt{x_\parallel^2/(b-v^2) + |x_\perp|^2/b}`$. Therefore, any ruler defined by the exponential height tail contracts with exact speed $`c_{r,\mathrm{tail}} = c_z = s`$. Relative to the gapless longitude wave speed $`c_\psi`$, the mismatch is exact:
 
-$$
+```math
 c_{r,\mathrm{tail}} - c_\psi = s\!\left(1 - \sqrt{\frac{1 + 2\alpha s}{1 + 2\alpha s^3}}\right) = -\frac{\alpha}{1+2\alpha}a^2 + O(a^4) = -1.96849\times 10^{-7} \quad (\alpha = 0.003095,\ a = 0.008).
-$$
+```
 
 Furthermore, if a stationary core carries a nonvanishing dipolar longitude tail $`\psi_d = \mathbf{d}\cdot\mathbf{x}/r^3`$, keeping the profile rigid at $`O(q)`$ leaves a nonzero $`r^{-7}`$ equation residual $`2f'(b)\partial_u|\nabla\psi_d|^2`$ in every direction $`u`$, forcing a velocity-odd deformation whose inhomogeneous far-field part is
 
-$$
+```math
 \chi_{\mathrm{part}} = \frac{\partial_u(\psi_d^2)}{2b(1 + 2\alpha\sqrt{b})}.
-$$
+```
 
 Inside the finite core of a 3D localized configuration (sealed archive on compactified 3D grids at $`\alpha = 0.003095, a = 0.008`$), the rest-frame aspect ratio $`S(q) = L'_x/L'_t`$ ($`t \in \{y, z\}`$) determines the even contraction speed via $`c_{r,\mathrm{even}}^{-2} = 1 - a^2 S''(0)/S(0)`$. Matching $`c_\psi`$ requires $`S''(0)/S(0) = -0.9939119`$. Direct third-order quadrature on the highest compactified grid (`lever` level 2, $`q = 0.006, 0.012`$) yields $`S''(0)/S(0) = -0.01758\ (y)`$ and $`-0.01661\ (z)`$ for weight $`N_3^4`$, corresponding to $`c_{r,\mathrm{even}} - c_\psi = +(3.124\text{--}3.133)\times 10^{-5}`$. Moreover, changing the core weight from $`N_3^4`$ to $`(1-m_1)^2`$ flips the sign of the velocity-odd derivative $`S'(0)/S(0)`$ from $`(+0.01841, +0.03069)`$ to $`(-0.03751, -0.02091)`$ (Table 2). Thus, the contraction factor of a moving core depends explicitly on which field mark defines the ruler; a universal bound-solid contraction speed $`c_r`$ remains `OPEN`.
 
@@ -220,18 +220,18 @@ Inside the finite core of a 3D localized configuration (sealed archive on compac
 
 Consider an orthogonal two-arm optical or microwave resonator moving at velocity $`\beta = v/c_{\mathrm{base}}`$ through a homogeneous background with nondispersive probe speed $`c_p`$ and rod contraction speed $`c_r`$, so that $`L_\parallel = L\sqrt{1-\beta^2/c_r^2}`$ and $`L_\perp = L`$ in the background rest frame. The round-trip travel times along and perpendicular to $`\mathbf{v}`$ are $`T_\parallel = 2L_\parallel c_p/(c_p^2 - \beta^2)`$ and $`T_\perp = 2L/\sqrt{c_p^2 - \beta^2}`$, yielding the exact ratio
 
-$$
+```math
 \frac{T_\parallel}{T_\perp} = \sqrt{\frac{1 - \beta^2/c_r^2}{1 - \beta^2/c_p^2}}.
-$$
+```
 
 When $`c_r = c_p`$, two-way anisotropy cancels identically at every subluminal velocity $`\beta < c_p`$. When $`c_r \ne c_p`$, a fractional frequency modulation appears. Evaluating at the CMB dipole velocity $`v = 399\text{ km\,s}^{-1}`$ ($`\beta = 399/299792.458 \approx 1.33092\times 10^{-3}`$):
 
 - **Bare Minkowski rod ($`c_r = 1`$) vs. latitude cone ($`c_p = s`$):** At $`|a_0| = 0.0078355`$, the full orientation contrast is $`|T_\parallel/T_\perp - 1| = 5.4380\times 10^{-11}`$. Confronting modern optical cavity limits at $`\sim 10^{-17}`$ (Herrmann et al. 2009) and cryogenic sapphire microwave oscillator limits at $`\sim 10^{-18}`$ (Nagel et al. 2015; see Will 2014 for framework review) gives the conditional upper bounds
 
-$$
+```math
 |a_0| \lesssim 3.360\times 10^{-6}\quad (10^{-17}\ \text{ceiling}), \qquad
 |a_0| \lesssim 1.063\times 10^{-6}\quad (10^{-18}\ \text{ceiling}).
-$$
+```
 
 - **Phase-cone rod ($`c_r = c_\psi`$) vs. latitude probe ($`c_p = s`$):** Because $`c_\psi \ne c_z`$ for $`\alpha > 0`$, a single rod speed cannot simultaneously cancel both asymptotic cones. At $`|a_0| = 0.0078355`$, the residual contrast is $`3.345\times 10^{-13}`$ ($`\alpha = 0.003095`$) and $`3.520\times 10^{-13}`$ ($`\alpha = 0.003258`$).
 - **Optical-gap caveat:** Under proton-scale dimensional calibration, the gapped height mode $`z`$ has a rest-frame gap of $`0.362497\text{ MeV}`$ at $`|a_0| = 0.008`$, far above eV optical energies; it does not propagate as a second optical photon polarization. Deriving the actual solid-state dielectric response and atomic transition spectrum inside the $`S^2`$ model remains `OPEN`.
@@ -240,15 +240,15 @@ $$
 
 For a rigid closed optical loop translated uniformly at velocity $`\mathbf{v}`$ through a homogeneous nondispersive medium with speed $`c_p`$, the counter-propagating travel-time difference on an element $`d\boldsymbol{\ell}`$ is $`2\mathbf{v}\cdot d\boldsymbol{\ell}/(c_p^2 - v^2)`$, whose closed-loop integral vanishes identically:
 
-$$
+```math
 \Delta t_{\mathrm{trans}} = \oint \frac{2\mathbf{v}\cdot d\boldsymbol{\ell}}{c_p^2 - v^2} = 0.
-$$
+```
 
 Under steady platform rotation $`\mathbf{\Omega}`$ in the stationary medium, Stokes' theorem recovers the standard first-order Sagnac delay (Post 1967):
 
-$$
+```math
 \Delta t_{\mathrm{Sagnac}} = \frac{4\,\mathbf{\Omega}\cdot\mathbf{A}}{c_p^2} + O(\Omega^2),
-$$
+```
 
 where $`\mathbf{A}`$ is the oriented loop area. General non-uniform motion or comoving dielectric dispersion requires a full path integral with the medium's constitutive drag.
 
@@ -256,15 +256,15 @@ where $`\mathbf{A}`$ is the oriented loop area. General non-uniform motion or co
 
 The joint detection of binary neutron-star merger `GW170817` and short gamma-ray burst `GRB 170817A` (Abbott et al. 2017) measured an arrival-time offset of $`+1.74 \pm 0.05\text{ s}`$ over $`\sim 40\text{ Mpc}`$, constraining the fractional speed difference between gravitational waves and photons to
 
-$$
+```math
 -3\times 10^{-15} \le \frac{v_g - v_\gamma}{c} \le +7\times 10^{-16}.
-$$
+```
 
 Under the conditional assignment $`v_g = c_{\mathrm{base}} = 1`$ and $`v_\gamma = s = \sqrt{1-a_0^2}`$ along a homogeneous path, the positive bound $`1 - s \le 7\times 10^{-16}`$ yields
 
-$$
+```math
 |a_0| \le \sqrt{1.4\times 10^{-15}} \approx 3.742\times 10^{-8} \qquad (|a_0| \lesssim 3.74\times 10^{-8}).
-$$
+```
 
 Two caveats are mandatory. First, if gravitational and electromagnetic waves share a single effective cone $`c_p`$, the kinematic delay vanishes identically. Second, the determinantal $`S^2`$ action on fixed Minkowski space does not yet possess a derived dynamical spin-2 tensor sector, so this bound is strictly conditional on an external $`v_g = 1`$ gravitational channel (Table 3).
 
@@ -290,21 +290,21 @@ We test whether the static determinantal $`S^2`$ field equations can reproduce t
 
 **Theorem 5.2 (Rank-1 Meridian Flux Obstruction).** *On an exact rank-1 rotating meridian ($`D = s^2 + p^2`$), the dimensionless radial flux is*
 
-$$
+```math
 j(p) = \frac{p}{1 + 2\alpha}\!\left(\frac{1}{\sqrt{s^2 + p^2}} + 2\alpha\right).
-$$
+```
 
 *For every $`\alpha > 0`$, $`s > 0`$, and $`p > 0`$, the ratio $`j(p)/p`$ is strictly decreasing in $`p`$, since*
 
-$$
+```math
 \frac{d}{dp}\!\left(\frac{j(p)}{p}\right) = -\frac{p}{(1 + 2\alpha)(s^2 + p^2)^{3/2}} < 0.
-$$
+```
 
 *Consequently,*
 
-$$
+```math
 0 < \frac{d\ln j}{d\ln p} \le 1 \quad \Longleftrightarrow \quad \frac{d\ln p}{d\ln j} \ge 1.
-$$
+```
 
 *Therefore, under any dimensional conversion identifying $`j \propto g_{\mathrm{bar}}`$ and $`g_{\mathrm{pred}} \propto p`$, the log-ratio $`\log_{10} p - \log_{10} j`$ is monotonically non-decreasing in $`g_{\mathrm{bar}}`$. Calibrating the additive normalization on high-acceleration points guarantees that low-acceleration predictions can never exceed the linear control $`g_{\mathrm{pred}} = A g_{\mathrm{bar}}`$.*
 
@@ -348,34 +348,34 @@ On a planar rotating $`\pi`$-sheet with meridional angle $`f(z) \in (0, \pi)`$ (
 
 - **Friedrichs Spectral Kernel & Strict Monotonicity (`Pkg 146 WALL.md`):** Letting $`K = -T^{-1}\partial_z P\partial_z`$ be the Friedrichs operator in $`L^2(T\,dz)`$, partial Fourier transformation in $`X`$ ($`k = |\mathbf{k}_\parallel| > 0`$) yields the exact central compliance kernel
 
-  $$
+  ```math
   G_k(0,0) = \frac{1}{\sigma k^2} + \int_{0^+}^\infty \frac{d\mu(\lambda)}{k^2 + \lambda}, \qquad d\mu(\lambda) \ge 0.
-  $$
+  ```
 
   Inverse 2D transformation gives the exact pairwise force between central height loads $`(f_1, f_2)`$ at separation $`R`$:
 
-  $$
+  ```math
   \frac{R|F_R|}{|f_1 f_2|} = \frac{1}{2\pi}\!\left(\frac{1}{\sigma} + \int_{0^+}^\infty R\sqrt{\lambda}\,K_1(R\sqrt{\lambda})\,d\mu(\lambda)\right).
-  $$
+  ```
 
   Because $`\partial_R\bigl[R\sqrt{\lambda}\,K_1(R\sqrt{\lambda})\bigr] = -R\lambda\,K_0(R\sqrt{\lambda}) < 0`$ pointwise and $`d\mu \neq 0`$, for $`0 < a < 1`$ the product $`R|F_R|/|f_1 f_2|`$ is **strictly monotonically decreasing** for all $`R > 0`$, diverging as $`C_{\mathrm{short}}/R`$ as $`R \downarrow 0`$ — so $`R^2|F_R|/|f_1 f_2| \to 1/(4\pi\sqrt{P_0 T_0})`$ ($`F_R \propto -1/R^2`$) as $`R \downarrow 0`$ and $`R|F_R|/|f_1 f_2| \to 1/(2\pi\sigma)`$ ($`F_R \propto -1/R`$) as $`R \to \infty`$ — with exact crossover radius
 
-  $$
+  ```math
   R_\times = \frac{\sigma}{2\sqrt{P_0 T_0}}, \qquad R_\times\big|_{\alpha=0,\ 0 < a < 1} = \frac{1}{a} \quad (P_0 = a^2 s,\ T_0 = a^2/s,\ \sigma = 2a).
-  $$
+  ```
 
 - **Exact Associated-Legendre / $`\Gamma`$-Function Central Impedance (independently derived in `Pkg 146` and verified benchmark):** At $`\alpha = 0`$ with $`\ell = s/a`$, $`\rho = k\ell`$, $`q = \rho/s`$, $`\mu = \sqrt{1 + \rho^2}`$, and $`\lambda(\lambda+1) = -(aq)^2`$, the exact normal-flux ODE reduces to $`h_1'' - [\mu^2 + (aq)^2\mathrm{sech}^2(z/\ell)]h_1 = 0`$, solved by $`P_\lambda^{-\mu}(\tanh(z/\ell))`$ and yielding
 
-  $$
+  ```math
   Z_{\mathrm{imp}} = -\frac{u_x(0)}{u(0)} = q^2\frac{\Gamma(z)\,\Gamma(w)}{2\,\Gamma(z + 1/2)\,\Gamma(w + 1/2)}, \qquad z = \frac{\mu - \lambda}{2},\quad w = \frac{1 + \mu + \lambda}{2},
-  $$
+  ```
 
   with $`G_k(0,0) = \ell/(2 P_0 Z_{\mathrm{imp}})`$, verified independently by Riccati tail shooting and direct finite-element Hessian inversion.
 - **Exact Cold-Limit Unified Force Law (`DERIVATION.md`):** Holding $`x = R/\ell`$ fixed as $`a \to 0`$ ($`\alpha \ge 0`$), $`m \to \sqrt{1+K^2}`$ and exact 2D Fourier inversion yields the unified two-regime static force for angle-conjugate loads $`j_1, j_2`$:
 
-  $$
+  ```math
   F_R = -\frac{j_1 j_2}{4\pi\sqrt{1 - a^2}\,R^2}\bigl[e^{-R/\ell} + R/\ell + o(1)\bigr].
-  $$
+  ```
 
 - **All-Amplitude Concavity, Transverse Saddle Threshold, Closed Shells & Causal Collar Zero-Control (`Pkg 146 WALL.md`):**
   - For two identical smooth sheet imprints $`h(x,y)`$ with midplane gradients $`(u, v)`$ and $`(-u, v)`$ ($`S = u^2 + v^2`$), the exact subtracted interaction flux density $`C_{++} = -V(4v^2) - 4u^2 V'(S) + 2V(S)`$ ($`V(S) = \int [F(D_0+BS) - F(D_0)]\,d\zeta`$) is **strictly negative for all $`S > 0`$ at arbitrary amplitude** by concavity of $`V`$.
@@ -394,42 +394,42 @@ Three continuum theorems (`STORED-MOMENTUM.md`, `VIRIAL.md`, `ONE-EIGHTEENTH.md`
 
 1. **Stored Wave Momentum & Rank $`\le 2`$ Recoil Bound (`STORED-MOMENTUM.md`):** Boosting the inverse optical metric $`h^{-1}(x - X)`$ of a static core to small velocity $`V`$ shifts ray frequencies by $`\omega = H + V\cdot B + O(V^2)`$, where $`B = p - Hv = (1 - h^{-1})p`$ is the stored wave momentum. The total canonical momentum $`P_X = MV - \int f B\,dx\,dp`$ splits the mechanical force into static optical-volume gradient minus stored-momentum recoil:
 
-   $$
+   ```math
    M\dot V = -\int f\,\partial_X H\,dx\,dp + \frac{d}{dt}\int f B\,dx\,dp = \frac{1}{3}\!\left(\int \bigl[(\sqrt{\det h})\,h^{-1} - I\bigr]\,d^3x\right)\nabla u.
-   $$
+   ```
 
    Because $`dN_{\mathrm{sp}}`$ has rank $`\le 2`$, $`h`$ has eigenvalues $`(1, X^2, Y^2)`$ ($`X, Y \ge 1`$). Setting $`V = XY - 1`$ and $`A = (X-Y)^2/(XY) \ge 0`$ yields $`3M C_{\mathrm{stat}} = \int V\,d^3x`$ and $`9M\bar C_{\mathrm{mech}} = \int (V + A)\,d^3x`$, proving the exact orientation-averaged recoil bound
 
-   $$
+   ```math
    \frac{1}{3}C_{\mathrm{stat}} \le \bar C_{\mathrm{mech}} \le \frac{2}{3}C_{\mathrm{stat}}.
-   $$
+   ```
 
    Direct quadrature on $`H = 1, 2`$ ($`\alpha = 0.01`$, $`51^3`$) confirms that **`63.8%–66.4%`** of the static clock-gradient force is cancelled by stored wave momentum (`63.8%` / `65.5%` fast branch; `65.8%` / `66.4%` slow branch).
 2. **Derrick Scale-Virial Ceiling (`VIRIAL.md`):** Differentiating the exact rest work $`W`$ of any quiet ($`a = 0`$) static core under spatial dilation $`N(x/\lambda)`$ yields the exact identity
 
-   $$
+   ```math
    (1 + 2\alpha)\left.\frac{\partial W}{\partial\ln\lambda}\right|_{\lambda=1} = 9 W C_s - \alpha(G_4 - G_2) = 0,
-   $$
+   ```
 
    where $`G_2 = \int (u + v)\,d^3x`$ and $`G_4 = \int uv\,d^3x`$ ($`u, v`$ are squared singular values of $`dN_{\mathrm{sp}}`$). Combined with $`(1+2\alpha)W = V + 2\alpha G_2 + 9WC_s`$ and $`9WC_s \le 2V`$, this proves the universal shape- and $`H`$-independent ceiling
 
-   $$
+   ```math
    0 \le C_{\mathrm{fast}} \le C_s \le \min\!\left\{\frac{2}{9},\ \frac{2(1+2\alpha)}{27}\right\}.
-   $$
+   ```
 
    At $`\alpha = 0.01`$, the ceiling is **`0.07556`** (`0.07555556`; scale-minimized $`192^3`$ profiles give $`0.05601`$ for $`H=1`$ and $`0.05568`$ for $`H=2`$). Since isotropic equatorial noise bends light with $`\chi_{\mathrm{light}} = 2/3`$ (first cone) or $`2/[3(1+2\alpha)]`$ (second cone), **every quiet static $`a = 0`$ core obeys $`\chi_{\mathrm{light}}/C_{\mathrm{body}} \ge 9/(1+2\alpha)^2 \approx 8.65`$** versus Einstein's $`2`$: changing static soliton shape alone cannot reach $`\gamma_{\mathrm{PPN}} = 1`$.
 3. **Single-scale $`\alpha\downarrow0`$ normalized response limit $`1/18`$ (`ONE-EIGHTEENTH.md`):** For any smooth compact single-scale profile with $`A = \int\sqrt{uv}\,d^3x > 0`$ minimized in scale $`\lambda_* \sim \sqrt{\alpha B/A}`$ ($`B = \int uv\,d^3x`$), the excess slow optical volume obeys $`V_s/W_* \to 1/2`$ while the anisotropy contribution $`(\lambda_*^3/W_*)\int (X/Y + Y/X - 2)\,d^3x`$ vanishes, proving for the force response normalized by rest work $`W_*`$ (note that equality of the inertial mass tensor to $`W_*\mathbf{1}`$ holds on genuine stationary solutions by boost invariance and stress–energy conservation, and is not separately established for a trial profile optimized only over single-scale dilation $`\lambda`$):
 
-   $$
+   ```math
    C_s \longrightarrow \frac{1}{18} = 0.0555555\dots, \qquad C_f \longrightarrow 0 \qquad (\alpha \downarrow 0).
-   $$
+   ```
 
    Direct $`192^3`$ verification at $`\alpha = 10^{-7}`$ yields **`0.05555648`** ($`H=1`$) and **`0.05555582`** ($`H=2`$) for $`C_s`$ (with $`C_f = 0.00015743`$ and $`0.00008233`$). Thus the quiet $`a=0`$ single-scale family has an $`H`$-independent $`W_*`$-normalized response as $`\alpha\downarrow0`$. This limit gives the short-wave lensing-to-response ratio at **$`\chi_{\mathrm{light}}/C_s = 12`$** (or $`12/p`$ if slow rays carry fraction $`p < 1`$ of the energy) versus Einstein's $`2`$.
 4. **Full 9-Component $`GL(3)`$ Tensor Virial on $`a > 0`$ Co-Rotating Cores (archived 3D FE audit, `ROTATION.md`):** Extending the virial identity to all 9 linear spatial deformations on a stationary co-rotating ($`a > 0`$) core proves that the instantaneous translational inertia tensor obeys **$`M \succeq W I_3`$**, and for a populated slow-ray bath the orientation-averaged mechanical response obeys
 
-   $$
+   ```math
    C_{\mathrm{mech}} = \frac{1}{3}\mathrm{tr}(M^{-1} S) \le \frac{1 + 2\alpha}{6s} \qquad \left(\text{and } C_{\mathrm{mech}} \le \frac{2(1+2\alpha)}{27s}\ \text{when } S \succeq 0\right).
-   $$
+   ```
 
    Comparing against the short-wavelength latitudinal-ray optical target $`C_{2\times} = (1+2\alpha)s/[3(1+2\alpha s)]`$ proves that **$`2s^2 > 1 + 2\alpha s`$ strictly excludes Einstein's factor of $`2`$** for every stationary free co-rotating core regardless of $`H`$ or shape (at $`a = 0.35, \alpha = 0.01`$: ceiling **`0.1815`** vs. target **`0.31264`**). Only dense collective restructuring, non-equilibrium mode occupancy, or long-time tail-reconstructed inertia remain outside this ceiling.
 

@@ -79,27 +79,27 @@ We define from first principles the **potential-free determinantal $`S^2`$ sigma
 
 Let $`(\mathbb{R}^{1,3}, \eta)`$ be flat $`(3+1)`$-dimensional Minkowski spacetime with coordinates $`(x^0, x^1, x^2, x^3) = (t, \mathbf{x})`$ and metric signature $`\eta = \mathrm{diag}(-1, +1, +1, +1)`$ (natural wave-speed units $`c_0 = 1`$). The sole dynamical variable is a smooth unit-vector field
 
-$$
+```math
 N : I \times \mathbb{R}^3 \to S^2 = \{ N \in \mathbb{R}^3 : |N|^2 = 1 \}, \qquad I \subset \mathbb{R}.
-$$
+```
 
 Let $`dN`$ denote the $`3 \times 4`$ Jacobian matrix with columns $`\partial_\mu N \in T_N S^2`$ ($`\mu \in \{0, 1, 2, 3\}`$), and write $`u := \partial_t N`$ and $`\nabla N := (\partial_1 N, \partial_2 N, \partial_3 N)`$. The pullback of the Euclidean target metric adds to $`\eta`$ to form the symmetric $`4 \times 4`$ spacetime tensor
 
-$$
+```math
 g_{\mu\nu} := \eta_{\mu\nu} + \partial_\mu N \cdot \partial_\nu N = (\eta + dN^T dN)_{\mu\nu}, \qquad D := -\det(\eta + dN^T dN).
-$$
+```
 
 **Definition 1 (Action Functional).** *For a constitutive parameter $`\alpha > 0`$ and a homogeneous background parameter $`b = 1 - a^2 = s^2 > 0`$ ($`a \in [0, 1)`$, $`s = \sqrt{1 - a^2} \in (0, 1]`$), the potential-free determinantal $`S^2`$ sigma model is defined on the admissible domain $`D > 0`$ by the action*
 
-$$
+```math
 S_\alpha[N] = \int_{I \times \mathbb{R}^3} \mathcal{L}_\alpha(dN)\, dt\, d^3x, \qquad \mathcal{L}_\alpha = -\bigl[ F_\alpha(D) - F_\alpha(b) \bigr],
-$$
+```
 
 *with strictly increasing, strictly concave constitutive function*
 
-$$
+```math
 F_\alpha(D) := \frac{\sqrt{D} + \alpha D}{1 + 2\alpha}, \qquad f(D) := F_\alpha'(D) = \frac{1 + 2\alpha\sqrt{D}}{2(1 + 2\alpha)\sqrt{D}} > 0, \qquad f'(D) = -\frac{1}{4(1 + 2\alpha) D^{3/2}} < 0.
-$$
+```
 
 Two structural properties follow immediately from Definition 1:
 1. **Zero Potential Terms:** No target potential $`V(N)`$ is introduced anywhere; the constant $`F_\alpha(b)`$ merely normalizes $`\mathcal{L}_\alpha = 0`$ on the homogeneous equatorial rotor $`N_0(t) = (\cos at, \sin at, 0)`$ (where $`D \equiv b`$).
@@ -111,9 +111,9 @@ Because $`N`$ maps into the two-dimensional sphere $`S^2`$, the four tangent vec
 
 **Proposition 1 (Exact Determinant Identities).** *For every smooth map $`N : I \times \mathbb{R}^3 \to S^2`$, define the spatial induced metric $`G_{ij} := \delta_{ij} + \partial_i N \cdot \partial_j N`$, its determinant $`A_d := \det(G)`$, the positive-definite operator $`C_s := A_d I_3 - (\nabla N)(\mathrm{adj}\,G)(\nabla N)^T`$ on $`T_N S^2`$, and the pullback area $`2`$-form $`F_{\mu\nu} := N \cdot (\partial_\mu N \times \partial_\nu N)`$ with spatial components $`B_k = \frac{1}{2}\epsilon_{kij} F_{ij}`$ and $`E_i = F_{0i} = N \cdot (u \times \partial_i N)`$. Then:*
 
-$$
+```math
 D = -\det(\eta + dN^T dN) = A_d - u^T C_s u = 1 + \partial_\mu N \cdot \partial^\mu N + \frac{1}{2} F_{\mu\nu} F^{\mu\nu},
-$$
+```
 
 *where $`A_d = 1 + |\nabla N|^2 + |\mathbf{B}|^2 \ge 1`$ and $`u^T C_s u = |u|^2 + |\mathbf{E}|^2 \ge 0`$.*
 
@@ -127,21 +127,21 @@ The action $`S_\alpha[N]`$ is invariant under the full direct product symmetry g
 
 By Jacobi's determinant variation formula $`\delta D = D (g^{-1})^{\mu\nu} \delta g_{\mu\nu} = 2 D (g^{-1})^{\mu\nu} \partial_\nu N \cdot \delta(\partial_\mu N)`$, the covariant conjugate momentum tangent to $`S^2`$ is
 
-$$
+```math
 \Pi^\mu := \frac{\partial \mathcal{L}_\alpha}{\partial (\partial_\mu N)} = -2 D f(D) (g^{-1})^{\mu\nu} \partial_\nu N \in T_N S^2, \qquad \pi := \Pi^0 = 2 f(D) C_s u.
-$$
+```
 
 Because $`\Pi^\mu \cdot N = 0`$ identically, the constrained Euler–Lagrange equation $`P_N^\perp(\partial_\mu \Pi^\mu) = 0`$ is **algebraically equivalent** to exact conservation of the $`SO(3)`$ Noether current $`\mathbf{J}^\mu := N \times \Pi^\mu`$:
 
-$$
+```math
 \partial_\mu \Pi^\mu \parallel N \quad \Longleftrightarrow \quad \partial_\mu \mathbf{J}^\mu = \partial_\mu \bigl( N \times \Pi^\mu \bigr) = 0.
-$$
+```
 
 Spacetime translation invariance yields the canonical stress–energy tensor $`T^{\mu\sigma} := -\Pi^\mu \cdot \partial^\sigma N + \eta^{\mu\sigma} \mathcal{L}_\alpha`$. Using $`(g^{-1})^{\mu\rho}(\partial_\rho N \cdot \partial_\nu N) = \delta^\mu{}_\nu - (g^{-1})^{\mu\rho}\eta_{\rho\nu}`$, $`T^{\mu\sigma}`$ collapses to a manifestly symmetric closed form:
 
-$$
+```math
 T^{\mu\sigma} = \bigl[ 2 D f(D) + \mathcal{L}_\alpha \bigr]\eta^{\mu\sigma} - 2 D f(D) (g^{-1})^{\mu\sigma}, \qquad \partial_\mu T^{\mu\sigma} = 0.
-$$
+```
 
 Integrating the zeroth components over $`\mathbb{R}^3`$ for finite-energy fields yields the exact conserved global charges:
 - **Internal $`SO(3)`$ charge:** $`\mathbf{Q} = \int_{\mathbb{R}^3} (N \times \pi)\, d^3x = \int_{\mathbb{R}^3} 2 f(D)(N \times C_s u)\, d^3x`$.
@@ -158,9 +158,9 @@ On a static configuration ($`u = 0`$, $`a = 0`$, $`b = 1`$), the work functional
 
 Finite-work configurations approaching a constant vacuum vector $`N_\infty \in S^2`$ as $`|\mathbf{x}| \to \infty`$ compactify $`\mathbb{R}^3 \cup \{\infty\} \cong S^3`$ and fall into homotopy classes indexed by the integer **Hopf invariant** $`H[N] \in \pi_3(S^2) = \mathbb{Z}`$ [1]. Writing the pullback area $`2`$-form as $`F = dA`$ (in Coulomb gauge $`\nabla \cdot \mathbf{A} = 0`$ with $`\nabla \times \mathbf{A} = \mathbf{B}`$), the Hopf charge admits the Biot–Savart representation
 
-$$
+```math
 H[N] = \frac{1}{16\pi^2} \int_{\mathbb{R}^3} \mathbf{A} \cdot \mathbf{B}\, d^3x \in \mathbb{Z}.
-$$
+```
 
 For static data on the quiet background $`a=0`$ with $`\alpha>0`$, the Vakulenko–Kapitanskii estimate [6] bounds the helicity integral using $`\|\mathbf A\|_6\|\mathbf B\|_{6/5}`$. In Coulomb gauge $`\|\mathbf A\|_6\lesssim\|\mathbf B\|_2`$ and $`\|\mathbf B\|_{6/5}\le\|\mathbf B\|_1^{2/3}\|\mathbf B\|_2^{1/3}`$, with $`\|\mathbf B\|_1\lesssim\|\nabla N\|_2^2`$. The positive quadratic and quartic terms then give $`W[N]\ge C_{\mathrm{VK}}(\alpha)|H|^{3/4}`$ with $`C_{\mathrm{VK}}(\alpha)>0`$. At $`\alpha=0`$ the work of a smooth compact representative $`N(x/\lambda)`$ tends to zero as $`\lambda\downarrow0`$ at fixed $`H`$. Furthermore, each connected component $`\mathcal{C}_H`$ of the finite-work configuration space has fundamental group $`\pi_1(\mathcal{C}_H) = \pi_4(S^2) = \mathbb{Z}_2`$, enabling the **Finkelstein–Rubinstein** spinor holonomy $`-I_2`$ under $`2\pi`$ spatial rotations for odd $`H`$ solitons and odd $`\pi_4`$ loops [4].
 
@@ -172,34 +172,34 @@ Inside any compact region where $`D \ge \delta > 0`$, the strict concavity $`f(D
 
 Linearizing around the homogeneous equatorial rotor $`N_0(t) = (\cos at, \sin at, 0)`$ ($`D_0 = b = 1 - a^2 = s^2 > 0`$) via $`N = (\sqrt{1 - z^2}\cos(at + \psi), \sqrt{1 - z^2}\sin(at + \psi), z)`$ gives
 
-$$
+```math
 D - b = -2a\dot{\psi} + a^2 z^2 - \dot{\psi}^2 - \dot{z}^2 + |\nabla\psi|^2 + b|\nabla z|^2 + O(3).
-$$
+```
 
 Expanding $`\mathcal{L}_\alpha = -f(b)(D-b) - \frac{1}{2}f'(b)(D-b)^2 + O(3)`$ decouples the two tangent modes cleanly:
 1. **Transverse (gapped latitude) mode $`z`$:** $`\omega^2 = a^2 + b|\mathbf{k}|^2`$, with exact high-frequency characteristic speed
 
-   $$
+   ```math
    c_\perp(a) = \sqrt{b} = s = \sqrt{1 - a^2}.
-   $$
+   ```
 
 2. **Longitudinal (gapless phase) mode $`\psi`$:** $`\omega^2 = c_\parallel^2 |\mathbf{k}|^2`$, with exact characteristic speed
 
-   $$
+   ```math
    c_\parallel(\alpha, a) = \sqrt{\frac{f(b)}{f(b) - 2a^2 f'(b)}} = s\sqrt{\frac{1 + 2\alpha s}{1 + 2\alpha s^3}}.
-   $$
+   ```
 
 **Theorem 1 (Universal Speed-Ratio Peak).** *For every $`\alpha > 0`$, the characteristic speed ratio $`r(s) := c_\parallel(\alpha, s) / c_\perp(s) = \sqrt{(1 + 2\alpha s)/(1 + 2\alpha s^3)}`$ satisfies*
 
-$$
+```math
 \frac{d(r^2)}{ds} = \frac{2\alpha\bigl(1 - 3s^2 - 4\alpha s^3\bigr)}{(1 + 2\alpha s^3)^2}.
-$$
+```
 
 *Hence $`r(s)`$ attains a unique global maximum on $`s \in (0, 1)`$ at the unique positive root $`s_*(\alpha) \in (0, 1/\sqrt{3})`$ of $`1 - 3s_*^2 - 4\alpha s_*^3 = 0`$. At $`s = s_*(\alpha)`$, the longitudinal characteristic speed assumes the universal, $`\alpha`$-independent value*
 
-$$
+```math
 c_\parallel\bigl(\alpha, s_*(\alpha)\bigr) = \frac{1}{\sqrt{3}}, \qquad r_{\max}(\alpha) = \frac{1}{\sqrt{3}\, s_*(\alpha)} > 1.
-$$
+```
 
 *Proof.* Substituting $`2\alpha s_*^3 = \frac{1}{2}(1 - 3s_*^2)`$ into $`c_\parallel^2 = s_*^2(1 + 2\alpha s_*)/(1 + 2\alpha s_*^3)`$ yields numerator $`s_*^2 + \frac{1}{2}(1 - 3s_*^2) = \frac{1}{2}(1 - s_*^2)`$ and denominator $`1 + \frac{1}{2}(1 - 3s_*^2) = \frac{3}{2}(1 - s_*^2)`$, whose ratio is identically $`1/3`$. $`\square`$
 

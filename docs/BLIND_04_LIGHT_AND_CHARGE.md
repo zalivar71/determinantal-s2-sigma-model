@@ -29,33 +29,33 @@ We investigate light propagation, global charge transport, and electromagnetic r
 
 On flat Minkowski spacetime $`(\mathbb{R}^{1,3}, \eta)`$ with signature $`\eta = \mathrm{diag}(-1,1,1,1)`$, consider smooth maps $`N : I \times \mathbb{R}^3 \to S^2 \subset \mathbb{R}^3`$ ($`|N|^2 = 1`$). The induced pullback metric $`\eta + dN^T dN`$ has negative determinant
 
-$$
+```math
 D = -\det(\eta + dN^T dN) = A_d - u^T C_s u > 0,
-$$
+```
 
 where $`u = \partial_t N \in T_N S^2`$, $`A_d = 1 + S + J^2`$ is the spatial determinantal factor built from $`S = |\nabla N|^2`$ and $`J^2 = \sum_{i < j}|\partial_i N \times \partial_j N|^2`$, and $`C_s = (1 + S) I_3 - \nabla N \nabla N^T`$ is the positive-definite spatial cofactor operator on $`T_N S^2`$ (Born & Infeld 1934; Boillat 1970; Gibbons 2003; Brenier 2004). No potential term $`V(N)`$ is added. Fixing $`\alpha > 0`$ and a background phase rate $`a \in (-1,1)`$ with $`b = 1 - a^2 > 0`$ and $`s = \sqrt{b}`$, the potential-free determinantal Lagrangian density relative to the rotating equatorial vacuum $`N_b(t) = (\cos at, \sin at, 0)`$ is
 
-$$
+```math
 \mathcal{L}_\alpha = -\bigl[F_\alpha(D) - F_\alpha(b)\bigr], \qquad F_\alpha(D) = \frac{\sqrt{D} + \alpha D}{1 + 2\alpha}.
-$$
+```
 
 Let $`f(D) = 2 F_\alpha'(D) = (D^{-1/2} + 2\alpha)/(1+2\alpha) > 0`$. The canonical momentum $`\pi = \partial \mathcal{L}_\alpha / \partial u \in T_N S^2`$ satisfies
 
-$$
+```math
 \pi = f(D)\, C_s u, \qquad \mathcal{H} = \pi \cdot u - \mathcal{L}_\alpha = f(D)\, u^T C_s u + F_\alpha(D) - F_\alpha(b).
-$$
+```
 
 Because $`\mathcal{L}_\alpha`$ is strictly invariant under global target rotations $`N \mapsto R N`$ ($`R \in SO(3)`$), Noether's theorem yields the exact conserved $`SO(3)`$ charge density and spatial current
 
-$$
+```math
 \mathbf{j}^0 = N \times \pi, \qquad \partial_t \mathbf{j}^0 + \nabla \cdot \mathbf{j} = \mathbf{0}, \qquad \mathbf{Q} = \int_{\mathbb{R}^3} \bigl(N \times \pi - \mathbf{j}_b\bigr)\, d^3x,
-$$
+```
 
 where $`\mathbf{j}_b = a f(b)\, \mathbf{e}_3`$ is the homogeneous background axial charge density on $`N_b(t)`$. Subtracting the background rotation rate defines the co-rotating free work density and total work:
 
-$$
+```math
 w = e - a q_3, \qquad W = \int_{\mathbb{R}^3} w\, d^3x = \Delta H - a Q_3,
-$$
+```
 
 where $`e = \mathcal{H} - \mathcal{H}_b`$ and $`q_3 = j^0_3 - a f(b)`$ are the laboratory energy and axial-charge excesses above $`N_b(t)`$. By Kato's theory of quasilinear symmetric hyperbolic systems (Kato 1975; Shatah & Struwe 1998), the Cauchy problem is locally well-posed whenever $`D`$ remains bounded away from zero.
 
@@ -63,60 +63,60 @@ where $`e = \mathcal{H} - \mathcal{H}_b`$ and $`q_3 = j^0_3 - a f(b)`$ are the l
 
 Parametrize small perturbations around $`N_b(t)`$ by longitude shift $`\psi(t,x)`$ and latitude $`z(t,x) = N_3(t,x)`$:
 
-$$
+```math
 N = \bigl(\sqrt{1-z^2}\cos(at + \psi),\; \sqrt{1-z^2}\sin(at + \psi),\; z\bigr).
-$$
+```
 
 Expanding $`D = b - 2a\psi_t + |\nabla\psi|^2 - \psi_t^2 + a^2 z^2 + |\nabla z|^2 - z_t^2 + O(3)`$ to quadratic order decouples the two tangent modes completely:
 
-$$
+```math
 \mathcal{L}_\alpha^{(2)} = \frac{1}{2}\Bigl[K(b)\,\psi_t^2 - f(b)\,|\nabla\psi|^2\Bigr] + \frac{f(b)}{2}\Bigl[z_t^2 - b\,|\nabla z|^2 - a^2 z^2\Bigr],
-$$
+```
 
 where $`f'(b) = -\frac{1}{2} s^{-3}(1+2\alpha)^{-1} < 0`$ and the longitudinal inertia is
 
-$$
+```math
 K(b) = f(b) - 2a^2 f'(b) = \frac{s^{-1} + 2\alpha + (1-s^2)s^{-3}}{1+2\alpha} = \frac{1 + 2\alpha s^3}{s^3(1+2\alpha)}.
-$$
+```
 
 The two exact linearized dispersion relations are therefore:
 1. **Massless longitudinal phase channel ($`\psi`$):**
 
-   $$
+   ```math
    \omega_\parallel(k) = c_\parallel(s)\, k, \qquad c_\parallel^2(s) = \frac{f(b)}{K(b)} = s^2\, \frac{1 + 2\alpha s}{1 + 2\alpha s^3}.
-   $$
+   ```
 
 2. **Gapped transverse latitude channel ($`z`$):**
 
-   $$
+   ```math
    \omega_\perp(k) = \sqrt{a^2 + b k^2} = \sqrt{a^2 + c_\perp^2(s)\, k^2}, \qquad c_\perp(s) = s = \sqrt{1 - a^2}, \qquad \Delta = |a|.
-   $$
+   ```
 
 At $`\alpha = 0`$ (the pure Born–Infeld square root), $`c_\parallel(s) = c_\perp(s) = s`$ identically (Boillat 1970; Plebański 1970). For any $`\alpha > 0`$ and $`0 < |a| < 1`$, we have $`0 < s < 1`$, hence $`s > s^3`$ and strictly $`c_\parallel(s) > c_\perp(s)`$: the massless phase channel is strictly faster than the asymptotic latitude speed, while remaining strictly subluminal ($`c_\parallel(s) < 1`$ because $`(1+2\alpha s^3) - s^2(1+2\alpha s) = 1 - s^2 = a^2 > 0`$).
 
 **Theorem 1 (Unique Speed-Ratio Peak and Universal Value $`1/\sqrt{3}`$).** *For every $`\alpha > 0`$, the ratio $`R_\alpha(s) = c_\parallel(s)/c_\perp(s) = \sqrt{(1+2\alpha s)/(1+2\alpha s^3)}`$ attains a unique strict maximum on $`s \in (0,1)`$ at the unique positive root $`s_*(\alpha) \in (0, 1/\sqrt{3})`$ of the cubic equation*
 
-$$
+```math
 1 - 3 s^2 - 4\alpha s^3 = 0.
-$$
+```
 
 *Moreover, at this unique peak, the longitudinal phase speed takes the $`\alpha`$-independent universal value*
 
-$$
+```math
 c_\parallel\bigl(s_*(\alpha)\bigr) = \frac{1}{\sqrt{3}} \approx 0.5773502692 \qquad (\forall\, \alpha > 0).
-$$
+```
 
 *Proof.* Differentiating $`R_\alpha(s)^2 = (1+2\alpha s)/(1+2\alpha s^3)`$ with respect to $`s`$ gives
 
-$$
+```math
 \frac{d}{ds}\!\left(\frac{1 + 2\alpha s}{1 + 2\alpha s^3}\right) = \frac{2\alpha\bigl[(1 + 2\alpha s^3) - 3s^2(1 + 2\alpha s)\bigr]}{(1 + 2\alpha s^3)^2} = \frac{2\alpha\bigl(1 - 3s^2 - 4\alpha s^3\bigr)}{(1 + 2\alpha s^3)^2}.
-$$
+```
 
 Let $`P_\alpha(s) = 1 - 3s^2 - 4\alpha s^3`$. Since $`P_\alpha(0) = 1 > 0`$, $`P_\alpha(1/\sqrt{3}) = -4\alpha/(3\sqrt{3}) < 0`$, and $`P_\alpha'(s) = -6s - 12\alpha s^2 < 0`$ on $`(0,1)`$, $`P_\alpha`$ has a unique root $`s_*(\alpha) \in (0, 1/\sqrt{3})`$, at which $`R_\alpha(s)`$ attains its unique strict maximum on $`(0,1)`$. Rearranging $`1 - 3s_*^2 - 4\alpha s_*^3 = 0`$ gives
 
-$$
+```math
 3 s_*^2 (1 + 2\alpha s_*) = 3 s_*^2 + 6\alpha s_*^3 = (1 - 4\alpha s_*^3) + 6\alpha s_*^3 = 1 + 2\alpha s_*^3.
-$$
+```
 
 Dividing by $`3(1 + 2\alpha s_*^3)`$ yields $`c_\parallel^2(s_*) = s_*^2 (1+2\alpha s_*)/(1+2\alpha s_*^3) = 1/3`$, hence $`c_\parallel(s_*) = 1/\sqrt{3}`$ identically for every $`\alpha > 0`$. $`\square`$
 
@@ -136,29 +136,29 @@ How much co-rotating work is required to confine a prescribed relative $`SO(3)`$
 
 **Theorem 2 (Sharp Shrinking-Tube Legendre-Duality Limit).** *Let $`U \subset \mathbb{R}^3`$ be any open measuring region of volume $`V = |U|`$, and let $`I_{a,U} = \int_U w\,d^3x`$ denote the co-rotating work in $`U`$ of a smooth canonical pair $`(N,\pi)`$ carrying relative charge $`\mathbf{q} = \int_U (N \times \pi - \mathbf{j}_b)\,d^3x`$. Then without any assumption on boundary trace or spatial rank,*
 
-$$
+```math
 I_{a,U} \ge |\mathbf{q}| - a q_3 - C V, \qquad C = F_\alpha(b) - F_\alpha(0) + (1 + |a|)\,|\mathbf{j}_b|.
-$$
+```
 
 *Conversely, for a shrinking tube $`U_R`$ of cross-sectional radius $`2R \downarrow 0`$ around a fixed circle with free boundary trace and trivial exterior linking ($`H_\mathrm{ext} = 0`$), smooth normal configurations attain the lower bound in the limit:*
 
-$$
+```math
 \lim_{R \downarrow 0} \inf I_{a, U_R} = |\mathbf{q}| - a q_3.
-$$
+```
 
 *In particular, confining a purely negative axial charge ($`q_1 = q_2 = 0`$, $`q_3 < 0`$) in vanishing volume costs exactly $`(1 + a)|q_3|`$, whereas fixing only the transverse component $`q_1`$ while leaving $`q_3`$ free yields the sharp limit $`s|q_1|`$ (attained at $`q_3 = a|q_1|/s`$).*
 
 *Proof.* For any constant vector $`\lambda \in \mathbb{R}^3`$ satisfying $`|a\mathbf{e}_3 + \lambda| < 1`$, introduce the trial velocity $`u_\lambda = (a\mathbf{e}_3 + \lambda) \times N \in T_N S^2`$. Using the Schur-complement bound $`D(N, u_\lambda) = A_d - u_\lambda^T C_s u_\lambda \ge 1 - |u_\lambda|^2 \ge 1 - |a\mathbf{e}_3 + \lambda|^2 > 0`$ valid for arbitrary spatial gradients $`\nabla N`$, convex Legendre duality $`\mathcal{H}(N,\pi) \ge \pi \cdot u_\lambda - \mathcal{L}_\alpha(N, u_\lambda)`$ and the monotonicity of $`F_\alpha`$ yield
 
-$$
+```math
 w = \mathcal{H} - \mathcal{H}_b - a(N\times\pi - \mathbf{j}_b)\cdot\mathbf{e}_3 \ge \lambda\cdot(N\times\pi - \mathbf{j}_b) + \lambda\cdot\mathbf{j}_b + F_\alpha\bigl(1 - |a\mathbf{e}_3 + \lambda|^2\bigr) - F_\alpha(b).
-$$
+```
 
 Integrating over $`U`$ gives
 
-$$
+```math
 I_{a,U} \ge \lambda \cdot \mathbf{q} + V\Bigl[\lambda\cdot\mathbf{j}_b + F_\alpha\bigl(1 - |a\mathbf{e}_3 + \lambda|^2\bigr) - F_\alpha(b)\Bigr].
-$$
+```
 
 Because $`F_\alpha`$ is continuous up to $`0`$ ($`F_\alpha(0) = 0`$) and $`|a\mathbf{e}_3 + \lambda| < 1`$ implies $`|\lambda| < 1 + |a|`$, the bracket is uniformly bounded below by $`-C`$. Taking the supremum over $`|a\mathbf{e}_3 + \lambda| < 1`$ yields $`\sup_{|a\mathbf{e}_3+\lambda|<1} \lambda\cdot\mathbf{q} = |\mathbf{q}| - a q_3`$, proving the lower bound. Minimizing $`|\mathbf{q}| - a q_3`$ over $`q_3 \in \mathbb{R}`$ at fixed $`q_1`$ ($`q_2=0`$) gives $`q_3/\sqrt{q_1^2+q_3^2} = a \implies q_3 = a|q_1|/s`$ and minimum value $`\sqrt{1-a^2}|q_1| = s|q_1|`$.
 
@@ -176,9 +176,9 @@ In Maxwell electrodynamics, a localized charge $`Q`$ sources a static $`1/r`$ Co
 
 **Theorem 3 (Periodic Monopole Vanishing).** *Let $`(N,\pi)`$ be a smooth $`T`$-periodic solution on $`\mathbb{R}^3`$ with finite period-averaged work $`\langle W \rangle < \infty`$ and a regular stationary-on-average far-field expansion $`\langle \psi \rangle = c/r + o(1/r)`$ (with differentiable remainder) around $`N_b(t)`$. Then*
 
-$$
+```math
 4\pi f(b)\, c = 0 \implies c = 0,
-$$
+```
 
 *regardless of whether the total axial charge $`Q_3`$ is zero or nonzero.*
 
@@ -191,16 +191,16 @@ For a pure static spherical phase profile $`\psi(r)`$ outside a ball of radius $
 **Proposition 4 (Stationary Virial Floor and Rotating-Shell Symmetry).**
 1. *For any finite prescribed total charge $`Q`$, the global infimum of co-rotating work satisfies $`\inf W = e_H(a)`$, where $`e_H(a)`$ is the infimum over maps carrying purely synchronous momentum $`\pi = a f(D_a) C_s (\mathbf{e}_3 \times N)`$. Any momentum excess above synchronous admits a work-lowering variation at fixed $`Q`$. For a stationary critical configuration with $`H \neq 0`$ and $`a > 0`$, the axial charge obeys the strict virial floor*
 
-   $$
+   ```math
    \frac{b Q_3}{a} < \int_{\mathbb{R}^3} w_d\, d^3x < W,
-   $$
+   ```
 
    *where $`w_d`$ is the $`\alpha D`$ contribution to the static work density.*
 2. *Consider a rigidly rotating azimuthal pattern in the co-rotating frame, $`\tilde{N}(\sigma, y, \theta, \varphi) = n(y, \theta, \varphi - \Omega\sigma)`$ ($`\sigma = at`$, $`y = ar`$). Because both the scalar axial charge density $`q_3`$ and radial current $`j_{3,r}`$ depend on $`(\sigma,\varphi)`$ only through $`\varphi - \Omega\sigma`$, the spherical average $`\oint_{S^2(y)} q_3\, d\Omega`$ is strictly independent of $`\sigma`$ at every radius $`y`$. By charge conservation and regularity at the origin, the net monopole axial current through every sphere vanishes identically:*
 
-   $$
+   ```math
    I_{\ell=0}(y, \sigma) = \oint_{S^2(y)} j_{3,r}\, y^2\, d\Omega \equiv 0,
-   $$
+   ```
 
    *even while local counter-propagating currents between regions of the same sphere remain nonzero.*
 
@@ -214,21 +214,21 @@ Can the potential-free model separate opposite axial charges $`+Q`$ and $`-Q`$ o
 
 In the planar equatorial reduction ($`z \equiv 0`$, $`D = 1 + \varphi_x^2 - \varphi_t^2`$) at $`\alpha = 0`$, any smooth simple wave $`\varphi(t,x) = at + \theta(x \mp \sqrt{b}\,t)`$ solves the exact nonlinear Euler–Lagrange equation as long as $`D > 0`$. Setting $`y = \varphi_t - a`$ and $`\theta' = \mp y/\sqrt{b}`$, we have $`\sqrt{D} = \sqrt{b} - ay/\sqrt{b}`$ and the exact canonical identities
 
-$$
+```math
 q = \frac{y}{b\sqrt{b}\,(1 - ay/b)}, \qquad w = y q, \qquad e = (a + y)q, \qquad q - a e = \frac{y}{\sqrt{b}}.
-$$
+```
 
 Note that $`q(y)`$ is strictly increasing and strictly convex on $`y < b/a`$. Take a smooth even bump $`g > 0`$ supported on $`(-1,1)`$ and set $`f(x) = x g(x)`$ (odd). On two initially disjoint compact supports—a right-moving packet and a left-moving packet—prescribe
 
-$$
+```math
 y_R(\xi) = A f(\xi) - \delta g(\xi), \qquad y_L(\xi) = -\delta g(\xi).
-$$
+```
 
 Because $`\int y_R = \int y_L = -\delta \int g`$, the net far-field phase jump $`\int(\theta_R' + \theta_L')\,dx = -\frac{1}{\sqrt{b}}\int(y_R - y_L)\,dx = 0`$ vanishes identically. At $`\delta = 0`$, convexity of $`q`$ implies $`\int q(Af) > 0`$; at $`\delta = A`$, $`y_R, y_L \le 0`$ so $`\int(q_R + q_L) < 0`$. By strict monotonicity in $`\delta`$, a unique $`\delta(A) \in (0, A)`$ enforces exact global neutrality $`\int(q_R + q_L)\,dx = 0`$, with small $`A`$ expansion
 
-$$
+```math
 \delta(A) = \frac{a A^2}{2b}\,\frac{\int f^2}{\int g} + O(A^3), \qquad Q_R = -Q_L = O(A^2).
-$$
+```
 
 For $`t \ge 0`$ the two packets separate without overlapping, so their sum is an exact global nonlinear solution. Both packets have strictly positive co-rotating work ($`W_R > 0`$, $`W_L > 0`$), while the negative-charge packet has negative laboratory energy excess ($`E_L < 0`$) relative to the rotating background because the background supplies the reservoir of internal angular momentum.
 
@@ -236,9 +236,9 @@ For $`t \ge 0`$ the two packets separate without overlapping, so their sum is an
 
 For $`\alpha > 0`$, writing $`v = \varphi_t`$, $`s_x = \varphi_x`$, the equatorial equations $`s_{x,t} = v_x`$ and $`(f v)_t - (f s_x)_x = 0`$ yield the characteristic speed equation
 
-$$
+```math
 f(\lambda^2 - 1) - 2 f'(v\lambda + s_x)^2 = 0,
-$$
+```
 
 with right-moving simple wave $`v = v_+(s_x)`$, $`v_+' = -\lambda_+`$, $`v_+(0) = a`$, and left-moving partner $`v_-(s_x) = v_+(-s_x)`$. Along the right characteristic curve, $`j'(0) = -K c_\parallel`$ and $`j''(0) = -4a f'(b) + f(b)\lambda_+'(0)/c_\parallel^2 > 0`$ for $`a > 0`$, where $`\lambda_+'(0) = 2a^3 [f f'' - 3(f')^2]/K^2`$ and $`f f'' - 3(f')^2 = \frac{3\alpha}{2} D^{-5/2}/(1+2\alpha)^2`$. Prescribing $`s_{x,R} = (Ax + \delta)g(x)`$ and $`s_{x,L} = -\delta g(x)`$ gives $`\int(s_{x,R} + s_{x,L}) = 0`$ and a unique $`\delta(A) > 0`$ solving $`\int(q_R + q_L) = 0`$ with $`Q_R = -Q_L \propto A^2`$. Bounding $`\sup|\lambda'|`$ yields a guaranteed conservative smooth lifespan $`T_\mathrm{reg} = [L A (1 + 16/e)]^{-1}`$ before any characteristic crossing.
 
@@ -260,9 +260,9 @@ Furthermore, multiplying $`\theta_0(x)`$ and $`q_0(x)`$ by a smooth radial cutof
 
 For any weak harmonic mode of action $`I = M\nu\langle \chi^2 \rangle`$ and frequency $`\nu(a,k)`$ at fixed mean background phase rate, differentiating the quadratic Lagrangian with respect to $`a`$ gives the universal response identities:
 
-$$
+```math
 \langle q \rangle = -I\, \partial_a \nu, \qquad \langle w \rangle = I\,\nu, \qquad \langle e \rangle = I(\nu - a\,\partial_a \nu).
-$$
+```
 
 For the latitude branch ($`\nu = \sqrt{bk^2 + a^2}`$), this gives $`\langle q \rangle / \langle e \rangle = a(1 - 1/k^2)`$: short waves ($`k > 1`$) and long waves ($`k < 1`$) induce *opposite* axial charge signs on the same background, vanishing at $`k = 1`$. For the longitudinal phase branch at $`\alpha = 0.003095`$, $`\langle q \rangle / \langle e \rangle = C/(K + aC)`$ with $`C = a f'(b)(c_\parallel^{-2} - 3) + 2a^3 f''(b)`$, giving $`0.532117`$ at $`a = 0.53326061878`$ (verified to $`< 10^{-7}`$ in `identities.json`).
 
@@ -284,9 +284,9 @@ In the axially compensated release (`axialNeutral`, $`a = 0.00784`$, $`R = 2.930
 
 For the complex latitude observable $`Z = N_z + i P_z/f(b)`$ with dispersion $`\omega(k) = \sqrt{1 + b k^2}`$ in $`(\sigma,y)`$ units, stationary-phase inversion around the zero-group-velocity point $`k = 0`$ yields
 
-$$
+```math
 Z(\sigma, 0) \approx e^{-i\sigma - 3\pi i/4}\,(2\pi b\sigma)^{-3/2}\, U_0, \qquad U_0 = \int (\chi + i\chi_\sigma)\, d^3y = -\frac{a^2(Q_1 + i Q_2)}{f(b)}.
-$$
+```
 
 When the transverse charge vector $`Q_\perp = (Q_1, Q_2)`$ is nonzero, the coherent core amplitude decays as $`\sigma^{-3/2}`$ across four orders of magnitude in initial work ($`a W_0 \in [0.00206, 24.27]`$). When both transverse components are cancelled telecopically ($`U_0 = 0`$), the leading Fourier term becomes $`\hat{U}(k) = -k^2 U_2/6 + O(k^4)`$, shifting the decay law to $`\sigma^{-5/2}`$ (`darkWeak`, `darkStrong`, `darkFine`), with residual work in $`y < R`$ dropping by $`> 3\times`$ under mesh refinement ($`5.00\times 10^{-8} \to 1.53\times 10^{-8}`$), confirming no grid-resolved bound mass.
 
@@ -304,9 +304,9 @@ When the transverse charge vector $`Q_\perp = (Q_1, Q_2)`$ is nonzero, the coher
 
 In the exterior massless phase channel $`\psi = A(\sigma - y/c_\parallel)/y`$, the radial current $`I = -4\pi f R^2 \psi_y`$ and outgoing work flux $`P_R = -4\pi f R^2 \psi_y \psi_\sigma`$ satisfy for a harmonic of frequency $`\omega`$:
 
-$$
+```math
 \langle P_R \rangle = \frac{\omega^2 \langle I^2 \rangle}{4\pi f c_\parallel (1 + \omega^2 R^2 / c_\parallel^2)}.
-$$
+```
 
 Since $`I = -dQ(< R)/d\sigma`$, any non-zero oscillation of the net charge enclosed by $`R`$ incurs a strictly positive radiative power proportional to $`\omega^4 \langle \delta Q^2 \rangle`$ at $`\omega R/c_\parallel \ll 1`$. Direct measurement on three spheres ($`y \approx 8, 16, 24`$ in `core_shell/radiation.json`) reproduces the current with RMS error $`3.96\times 10^{-6}`$ (`farSmall`) and $`7.50\times 10^{-7}`$ (`farSmallFine`), and explains $`84.6\%`$ of total radiated work in `farRotating` ($`0.030\%`$ current RMS error) and $`54.0\%`$ in `farDark` ($`0.064\%`$ current RMS error; the remainder is carried by the latitude channel).
 

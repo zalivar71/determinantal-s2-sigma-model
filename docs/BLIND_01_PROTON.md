@@ -29,53 +29,53 @@ We investigate the proton sector from first principles in the **potential-free d
 
 Let $`(\mathbb{R}^{1,3}, \eta)`$ denote flat Minkowski spacetime with signature $`\eta = \mathrm{diag}(-1, +1, +1, +1)`$ and coordinates $`(t, x^1, x^2, x^3)`$. The sole dynamical variable is a smooth unit-vector map
 
-$$
+```math
 N : I \times \mathbb{R}^3 \to S^2 \subset \mathbb{R}^3, \qquad |N(t, x)|^2 = 1.
-$$
+```
 
 Writing $`u = \partial_t N`$ and $`b_i = \partial_i N`$ ($`i = 1, 2, 3`$), the induced spacetime pullback tensor $`\eta + dN^T dN`$ has negative determinant
 
-$$
+```math
 D = -\det(\eta + dN^T dN) = A_d - u^T C_s u,
-$$
+```
 
 where, on the two-dimensional tangent plane $`T_N S^2`$,
 
-$$
+```math
 g = \sum_{i=1}^3 b_i \otimes b_i, \qquad A_d = \det(I + g) = 1 + \mathrm{tr}\,g + J^2, \qquad C_s = \mathrm{adj}(I + g),
-$$
+```
 
 and $`J = |\star (N^* \omega)| = \bigl(\sum_{i < j} |b_i \times b_j|^2\bigr)^{1/2}`$ is the Euclidean norm of the pullback of the area two-form $`\omega`$ on $`S^2`$. Notice that $`A_d \ge 1`$ pointwise and $`D > 0`$ is the strict hyperbolicity (normal-slice) domain.
 
 For a coupling constant $`\alpha > 0`$ and a spatially homogeneous equatorial background rotating at angular frequency $`a \in (-1, 1)`$ around a fixed axis $`e_3 \in S^2`$ (with $`b = 1 - a^2 > 0`$ and $`s = \sqrt{b} \in (0, 1]`$), the potential-free determinantal Lagrangian density is
 
-$$
+```math
 \mathcal{L}_\alpha = -\bigl[F_\alpha(D) - F_\alpha(b)\bigr], \qquad F_\alpha(D) = \frac{\sqrt{D} + \alpha D}{1 + 2\alpha}.
-$$
+```
 
 There is no potential $`V(N)`$ anywhere in $`\mathcal{L}_\alpha`$: the vacuum subtraction $`F_\alpha(b)`$ is a pure constant fixed by the asymptotic background. At $`a = 0`$ ($`s = 1`$, static vacuum $`N \to e_3`$ at spatial infinity), $`F_\alpha(1) = (1+\alpha)/(1+2\alpha)`$ and the static energy density is
 
-$$
+```math
 w(N) = F_\alpha(A_d) - F_\alpha(1) = \frac{A_d - 1}{1 + 2\alpha}\left(\frac{1}{1 + \sqrt{A_d}} + \alpha\right) \ge 0.
-$$
+```
 
 Defining $`f(D) = 2 F'_\alpha(D) = (D^{-1/2} + 2\alpha)/(1 + 2\alpha)`$, the canonical momentum conjugate to $`N`$ is $`\pi = f(D) C_s u`$, and the Hamiltonian density in the co-rotating frame is strictly convex in $`u`$ throughout $`D > 0`$ (as required for local well-posedness of quasilinear symmetric hyperbolic systems; Kato 1975). On a stationary slice minimizing $`H_{\mathrm{can}} - a J_3`$, where $`Z = e_3 \times N`$ is the residual $`SO(2)`$ generator, strict convexity selects $`u = a Z`$, giving the exact identities
 
-$$
+```math
 U = A_d - Z^T C_s Z = N_3^2(1 + \mathrm{tr}\,g) + J^2 + Z^T g Z, \qquad D_a = s^2 A_d + a^2 U.
-$$
+```
 
 The reduced static work functional on a constant $`a`$ background is therefore
 
-$$
+```math
 I_a[N] = \int_{\mathbb{R}^3} \bigl[F_\alpha(D_a) - F_\alpha(s^2)\bigr]\, d^3x.
-$$
+```
 
 At $`a = 0`$ ($`s = 1`$), $`I_0[N] = W[N] = \int_{\mathbb{R}^3} w(N)\, d^3x`$ is the rest work of the soliton. The small-amplitude dispersion relation around the $`a`$-background in co-rotating longitude $`\psi`$ and latitude $`z`$ yields two sound speeds,
 
-$$
+```math
 c_\perp = s, \qquad c_\parallel^2 = s^2 \frac{1 + 2\alpha s}{1 + 2\alpha s^3},
-$$
+```
 
 so the weak-field anisotropy $`c_\parallel / c_\perp - 1`$ vanishes as $`a \to 0`$ and remains bounded by $`O(\alpha a^2)`$ for small $`a`$.
 
@@ -83,17 +83,17 @@ so the weak-field anisotropy $`c_\parallel / c_\perp - 1`$ vanishes as $`a \to 0
 
 Finite-work configurations approaching a constant vacuum $`N_\infty`$ as $`|x| \to \infty`$ compactify $`\mathbb{R}^3 \cup \{\infty\} \cong S^3`$, partitioning smooth maps into homotopy classes $`\pi_3(S^2) = \mathbb{Z}`$ classified by the Hopf invariant $`H \in \mathbb{Z}`$ (Hopf 1931; Faddeev & Niemi 1997). Because the pullback two-form $`F = N^* \omega`$ is closed on $`\mathbb{R}^3`$ ($`dF = N^* d\omega = 0`$ since $`\dim S^2 = 2`$), the dual divergence-free vector field $`B = \star(N^* \omega)`$ with $`|B| = J`$ admits a Coulomb-gauge vector potential $`A = (-\Delta)^{-1} \mathrm{curl}\,B`$, and the Hopf invariant is given by the Biot–Savart helicity integral
 
-$$
+```math
 H = \frac{1}{16\pi^2} \int_{\mathbb{R}^3} A \cdot B\, d^3x = \frac{1}{64\pi^3} \iint_{\mathbb{R}^3 \times \mathbb{R}^3} \frac{(x - y) \cdot \bigl(B(x) \times B(y)\bigr)}{|x - y|^3}\, d^3x\, d^3y.
-$$
+```
 
 As in the Skyrme model (Skyrme 1961), the $`H = +1`$ topological sector is the minimal non-trivial localized soliton sector and is identified in this monograph as the baryon-number-one candidate for the proton.
 
 To examine fermionic statistics and spin without adding external spinor fields, consider the configuration space $`\mathcal{C}_H`$ of based smooth maps $`S^3 \to S^2`$ of Hopf degree $`H`$. Its fundamental group is $`\pi_1(\mathcal{C}_H) \cong \pi_4(S^2) = \mathbb{Z}_2`$ (Finkelstein & Rubinstein 1968; Krusch & Speight 2006). Under a continuous spatial $`2\pi`$ rotation loop $`\gamma_{2\pi}`$ of an axisymmetric $`H`$-soliton, the homotopy class of $`\gamma_{2\pi}`$ in $`\pi_1(\mathcal{C}_H) = \mathbb{Z}_2`$ is
 
-$$
+```math
 [\gamma_{2\pi}] \equiv H \pmod{2}.
-$$
+```
 
 For odd $`H`$ (in particular $`H = +1`$), the $`2\pi`$ rotation loop is non-contractible in $`\mathcal{C}_1`$, whereas the $`4\pi`$ loop is contractible. Lifting to the universal double cover $`\widetilde{\mathcal{C}}_1`$ therefore admits two one-dimensional unitary characters $`\chi_\pm : \pi_1(\mathcal{C}_1) \to \{\pm 1\}`$:
 - the trivial character $`\chi_+([\gamma_{2\pi}]) = +1`$ (bosonic quantization, integer spins), and
@@ -111,39 +111,39 @@ The potential-free determinantal action admits two elementary, exact, coordinate
 
 **Theorem 1.** *Let $`N : \mathbb{R}^3 \to S^2`$ be a finite-work map in the Coulomb-helicity class with Hopf invariant $`H \in \mathbb{Z}`$, coupling $`\alpha > 0`$, and background speed $`a \in (-1, 1)`$ ($`s = \sqrt{1-a^2} > 0`$). Then*
 
-$$
+```math
 I_a[N] \ge \frac{2\sqrt{\alpha}}{1 + 2\alpha}\left(\frac{16\pi^2 |H|}{c}\right)^{3/4}\left(\frac{1 - s}{|a|}\right)^{3/2}, \qquad c = \left(\frac{3}{4\pi}\right)^{1/3}.
-$$
+```
 
 *In the quiet limit $`a \to 0`$ ($`s \to 1`$), $`(1-s)/|a| \to 0`$ is replaced directly by the $`a = 0`$ estimate $`D_0 = 1 + \mathrm{tr}\,g + J^2 \ge (1 + J)^2`$ via AM–GM, yielding the quiet Vakulenko–Kapitanskii-type bound (cf. Vakulenko & Kapitanskii 1979; Hang, Lin & Yang 2009):*
 
-$$
+```math
 W[N] \ge \frac{2\sqrt{\alpha}}{1 + 2\alpha}\left(\frac{16\pi^2 |H|}{c}\right)^{3/4} \implies \frac{(1 + 2\alpha) W[N]}{\sqrt{\alpha}} \ge 2\left(\frac{16\pi^2 |H|}{c}\right)^{3/4} \ge 127.456 \quad (|H| = 1).
-$$
+```
 
 **Proof.** Set $`h = |a N_3|`$ and $`m_s(N) = h / \sqrt{s^2 + h^2} \in [0, 1]`$. Its average over $`S^2`$ is
 
-$$
+```math
 \bar{m}_s = \frac{1}{4\pi}\int_{S^2} m_s\, d\omega = \frac{1}{2}\int_{-1}^{1} \frac{|a u|}{\sqrt{s^2 + a^2 u^2}}\, du = \frac{1 - s}{|a|}.
-$$
+```
 
 By Cauchy–Schwarz in $`\mathbb{R}^2`$, $`\sqrt{s^2 + h^2 + J^2} \ge s + m_s J`$, because $`(s + m_s J)^2 \le (s^2 + h^2)(1 + J^2/(s^2 + h^2))`$ with equality when $`J = h\sqrt{s^2 + h^2}/s`$. Moreover, $`D_a - s^2 = s^2 \mathrm{tr}\,g + J^2 + a^2[N_3^2(1 + \mathrm{tr}\,g) + Z^T g Z] \ge h^2 + J^2`$, so
 
-$$
+```math
 (1 + 2\alpha) I_a[N] \ge \int_{\mathbb{R}^3} m_s J\, d^3x + \alpha \int_{\mathbb{R}^3} J^2\, d^3x.
-$$
+```
 
 Define the weighted flux $`B' = \star(N^*(m_s \omega))`$. On $`S^2`$, $`m_s \omega - \bar{m}_s \omega = d\lambda`$ for a bounded one-form $`\lambda`$ (approximated uniformly by smooth forms). Pulling back to $`\mathbb{R}^3`$, $`v = N^* \lambda \in L^2`$ satisfies $`dv = N^* d\lambda`$ distributionally and $`v \cdot B = v \cdot \mathrm{curl}\,v = 0`$ pointwise since $`\mathrm{rank}(dN) \le 2`$. Integration by parts against the Coulomb potential $`A \in L^2 \cap H(\mathrm{curl})`$ eliminates all cross terms, leaving the exact helicity identity
 
-$$
+```math
 \int_{\mathbb{R}^3} A' \cdot B'\, d^3x = 16\pi^2 \bar{m}_s^2 H.
-$$
+```
 
 Applying the Biot–Savart $`L^1`$–$`L^2`$ interpolation bound $`16\pi^2 \bar{m}_s^2 |H| \le c (\|B'\|_1 \|B'\|_2^2)^{2/3}`$ with $`c = (3/(4\pi))^{1/3}`$ and using $`m_s \le 1`$ so $`\|B'\|_2 \le \|J\|_2`$ and $`\|B'\|_1 = \int m_s J`$, we obtain
 
-$$
+```math
 \left(\int m_s J\right) \left(\int J^2\right) \ge \left(\frac{16\pi^2 \bar{m}_s^2 |H|}{c}\right)^{3/2}.
-$$
+```
 
 Minimizing $`X + \alpha Y`$ subject to $`XY \ge M`$ gives $`X + \alpha Y \ge 2\sqrt{\alpha M}`$, which yields the stated inequality. At $`a = 0`$, $`D_0 = 1 + \mathrm{tr}\,g + J^2 \ge 1 + 2J + J^2 = (1+J)^2`$ gives $`(1+2\alpha)W \ge \int J + \alpha \int J^2`$, repeating the last step with $`\bar{m}_s = 1`$. $`\square`$
 
@@ -153,27 +153,27 @@ Minimizing $`X + \alpha Y`$ subject to $`XY \ge M`$ gives $`X + \alpha Y \ge 2\s
 
 **Theorem 2.** *For any finite-work map $`N : \mathbb{R}^3 \to S^2`$ with Hopf invariant $`H \ne 0`$, any center $`x_0 \in \mathbb{R}^3`$, and any background speed $`a \in (-1, 1)`$, let the area-weighted radius be $`R_J = \bigl(\int |x - x_0| J(x)^2\, d^3x\bigr) / \bigl(\int J(x)^2\, d^3x\bigr)`$. Then*
 
-$$
+```math
 R_J I_a[N] \ge \frac{64\alpha |H|}{1 + 2\alpha}.
-$$
+```
 
 **Proof.** Translate $`x_0`$ to the origin and rewrite the Biot–Savart helicity integral using $`u(x) = |x|^{1/2} J(x)`$:
 
-$$
+```math
 16\pi^2 |H| \le \iint_{\mathbb{R}^3 \times \mathbb{R}^3} K(x, y)\, u(x)\, u(y)\, d^3x\, d^3y, \qquad K(x, y) = \frac{1}{4\pi |x|^{1/2} |y|^{1/2} |x - y|^2}.
-$$
+```
 
 Apply Schur's test with the radial weight $`w(x) = |x|^{-3/2}`$. Using Feynman parametrization,
 
-$$
+```math
 \int_{\mathbb{R}^3} \frac{d^3y}{|x - y|^2 |y|^2} = \int_0^1 dt \int_{\mathbb{R}^3} \frac{d^3z}{\bigl(|z|^2 + t(1-t)|x|^2\bigr)^2} = \frac{\pi^2}{|x|}\int_0^1 \frac{dt}{\sqrt{t(1-t)}} = \frac{\pi^3}{|x|}.
-$$
+```
 
 Hence $`\int K(x, y) w(y)\, d^3y = \frac{1}{4\pi |x|^{1/2}} \cdot \frac{\pi^3}{|x|} = \frac{\pi^2}{4} w(x)`$, proving that the symmetric kernel $`K`$ has $`L^2`$-operator norm at most $`\pi^2 / 4`$. Therefore
 
-$$
+```math
 16\pi^2 |H| \le \frac{\pi^2}{4} \int_{\mathbb{R}^3} |x| J(x)^2\, d^3x = \frac{\pi^2}{4} R_J \int_{\mathbb{R}^3} J(x)^2\, d^3x.
-$$
+```
 
 Since $`(1 + 2\alpha) I_a[N] \ge \alpha \int J^2\, d^3x`$, dividing both sides yields $`R_J I_a[N] \ge 64\alpha |H|/(1 + 2\alpha)`$. $`\square`$
 
@@ -205,15 +205,15 @@ As $`\alpha \to 0`$, the scaled work approaches the universal asymptote $`(1+2\a
 
 Setting the physical energy and length scales $`(E_0, \ell_0)`$ by anchoring the rest work to the CODATA proton mass $`m_p c^2 = 938.272089\ \mathrm{MeV}`$ (Tiesinga et al. 2021; Mohr et al. 2025) and $`\hbar c = 197.326980\ \mathrm{MeV\cdot fm}`$,
 
-$$
+```math
 W_1 E_0 = m_p c^2, \qquad E_0 \ell_0 = \hbar c,
-$$
+```
 
 gives at the canonical reference point $`\alpha = 0.003095`$ (paired with the optical-clock background speed $`a \approx 0.0078\text{–}0.0086`$):
 
-$$
+```math
 E_0 = 46.1266\ \mathrm{MeV}, \qquad \ell_0 = 4.27794\ \mathrm{fm}, \qquad r_0 \ell_0 = 0.7993\ \mathrm{fm}, \qquad R_{50}\ell_0 = 0.4868\ \mathrm{fm}, \qquad r_{\mathrm{rms},w} = 0.57004\ \mathrm{fm}.
-$$
+```
 
 If instead one enforces the radius-lock condition $`W_1 E_0 = m_p c^2`$ and $`r_0 \ell_0 = r_p^{\mathrm{CODATA}} = 0.84075\ \mathrm{fm}`$, interpolation selects $`\alpha = 0.003258`$ ($`W_1 = 20.8720`$, $`I_\parallel = 0.17556`$, $`r_0 = 0.19156`$, $`\ell_0 = 4.38901\ \mathrm{fm}`$, $`r_{\mathrm{rms},w} = 0.60014\ \mathrm{fm}`$), where $`E_0 \ell_0 / (\hbar c) = 0.99987`$.
 
@@ -231,9 +231,9 @@ Because the static $`H = +1`$ soliton has zero canonical charge ($`\pi = 0`$) an
 
 **Exact Cusp Theorem for $`F_Q(k)`$.** Because the static dipole tail decays as $`N_\perp \sim d_\infty \sin\theta\, e^{i\varphi}/r^2`$, the susceptibility density decays as $`\rho_I \sim d_\infty^2 \sin^2\theta / r^4`$. Its total integral $`I_\parallel`$ is finite, but its second moment $`\int r^2 \rho_I\, d^3x`$ diverges linearly with aperture radius. Using $`\int_0^\infty (1 - \mathrm{sinc}\,x)\, dx/x^2 = \pi/4`$, the low-momentum expansion of $`F_Q`$ is non-analytic:
 
-$$
+```math
 F_Q(k) = 1 - \frac{2\pi^2 d_\infty^2}{3 I_\parallel} |k| + o(|k|) \qquad (k \to 0).
-$$
+```
 
 Consequently, the linear $`\omega \to 0`$ susceptibility has an *infinite* quadratic charge radius at every $`\alpha > 0`$; a finite electric charge radius requires either a finite $`\omega`$ self-consistent rotating tail or a distinct derived electromagnetic current operator.
 
@@ -256,15 +256,15 @@ Across the entire PRad momentum-transfer window up to $`Q^2 = 0.058188\ \mathrm{
 
 For the residual global $`SO(2)`$ symmetry generated by $`X = e_3 \times N`$, Noether's theorem gives the conserved current $`(q, j_{\hat{i}})`$:
 
-$$
+```math
 q = f(D) X^T C_s u, \qquad j_{\hat{i}} = -f(D) X^T \bigl[C_s - (|u|^2 I - u u^T)\bigr] b_{\hat{i}}, \qquad \partial_t q + \nabla \cdot j = 0.
-$$
+```
 
 On an axisymmetric equivariant static map ($`u = 0`$, $`b_{\hat{\varphi}} = m X / \rho`$), the charge density vanishes ($`q = 0`$, $`Q = 0`$), yet a non-zero azimuthal circulation persists: $`\rho j_{\hat{\varphi}} = -m \chi`$, where $`\chi = f(A_d) X^T C_s X \ge 0`$ is the rotational inertia density. Integrating over any axisymmetric region (and over $`\mathbb{R}^3`$ whenever convergent) yields the **exact identity** linking the magnetic-like current dipole moment $`\mu_{j,z}`$ to the axial moment of inertia $`I = \int \chi\, d^3x`$:
 
-$$
+```math
 \mu_{j,z} = \frac{1}{2} \int \rho j_{\hat{\varphi}}\, d^3x = -\frac{m}{2} I.
-$$
+```
 
 For an instantaneous rigid rotation $`u = \omega X`$ inside $`D > 0`$, this generalizes nonlinearly to $`\mu_{j,z} = -m Q / (2\omega)`$. Target reflection fixing $`e_3`$ reverses both $`m`$ and $`\mu_{j,z}`$ while preserving $`W_1`$, whereas reversing $`\omega \mapsto -\omega`$ on a fixed map flips $`Q`$ while keeping $`\mu_{j,z}`$ fixed in the laboratory orientation. Thus the model naturally carries a neutral circulating $`Q = 0`$ state (neutron-like current topology) alongside $`Q \ne 0`$ rotating slices (proton-like), verified numerically to $`< 3 \times 10^{-6}`$ quadrature error across five archived $`H = +1`$ maps (e.g., at $`\alpha = 0.01`$, $`I = 0.93480`$, $`\mu_{j,z} = -0.46740`$; at $`\alpha = 0.003095`$, $`I_\parallel = 0.16290`$, $`\mu_{j,z} = -0.08145`$). However, converting $`\mu_{j,z}`$ into physical nuclear magnetons $`\mu_p, \mu_n`$ and deriving the mass splitting $`m_n - m_p`$ remain open (`OPEN-3`).
 
@@ -272,30 +272,30 @@ For an instantaneous rigid rotation $`u = \omega X`$ inside $`D > 0`$, this gene
 
 A central mathematical question is whether the hyperbolicity (normal-slice) domain $`D_\Omega > 0`$ even admits an $`H = +1`$ configuration with unit canonical charge $`Q = 1`$ on $`\mathbb{R}^3`$ without violating $`D_\Omega > 0`$. On an axisymmetric slice rotating at frequency $`\Omega`$ about $`e_1`$,
 
-$$
+```math
 h = |Z|^2 + |\nabla N_1|^2, \qquad D_\Omega = 1 + |b_r|^2 + |b_\theta|^2 + |b_r \times b_\theta|^2 + (\rho^{-2} - \Omega^2) h,
-$$
+```
 
 and the matrix order $`I + g \succeq I + Z Z^T / \rho^2`$ implies the exact pointwise normality criterion
 
-$$
+```math
 \frac{A_d}{h} \ge |Z|^{-2} + \rho^{-2} \ge |Z|^{-2} + r^{-2} \qquad (Z \ne 0).
-$$
+```
 
 Taking a concrete mirror-symmetrized biquadratic interpolant of the $`\alpha = 0.0031`$, $`H = +1`$ profile (with compactified exterior $`1 - (R/r)^2`$ covering all of $`\mathbb{R}^3`$):
 **Step 1 — Exact Rational Bernstein Normality Certificate:** Bounding the numerator norm from below and $`|Z|^2`$ from above via the convex hull of Bernstein coefficients in exact rational arithmetic (subdividing patches by exact bisection where needed) across **$`8766`$ final patches** proves
 
-$$
+```math
 \min \left(\frac{A_d}{h} - \Omega^2\right) > 0.00040918 \qquad \text{at } \Omega = \frac{451}{100} = 4.51,
-$$
+```
 
 establishing $`D_\Omega > 0`$ everywhere on $`\mathbb{R}^3`$ for all $`\Omega \in [0, 4.51]`$.
 
 **Step 2 — Interval-Arithmetic Charge Enclosure:** Since the integrand $`2\pi r^2 \sin\theta\, \Omega f(D_\Omega) h \ge 0`$, dropping the exterior tail and summing certified lower bounds on interior patches (using IEEE-754 binary64 interval arithmetic without fast-math, $`10^{-11}`$ coefficient-expansion margin, $`3\times 10^{-15}(1+\max|x|)`$ per-operation outward rounding, degree 11/13 alternating Taylor bounds for $`\sin\theta`$, and $`2n\epsilon_{\mathrm{mach}}`$ summation error) yields strictly increasing lower sums (rounded conservatively downward):
 
-$$
+```math
 Q_{\mathrm{low}}(4) = 0.74712196, \quad Q_{\mathrm{low}}(8) = 0.87241561, \quad Q_{\mathrm{low}}(16) = 0.94575325, \quad Q_{\mathrm{low}}(32) = 0.98600501, \quad Q_{\mathrm{low}}(64) = 1.00724300 > 1.
-$$
+```
 
 By strict monotonicity of $`Q(\Omega)`$ with $`Q(0) = 0`$, every charge $`Q \in [0, 1]`$ (including $`Q = 1/2`$ and $`Q = 1`$, numerically near $`\Omega \approx 4.46246`$) is realized inside the normal-slice domain $`D_\Omega > 0`$.
 

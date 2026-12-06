@@ -483,32 +483,41 @@ def verify_repo_hygiene(repo_root):
     verbatim_math_re = re.compile(r"\$`([^`\n]+?)`\$")
     bare_math_re = re.compile(r"(?<!\\)\$(?!\$)([^$\n]+?)(?<!\\)\$")
     hyphen_math_re = re.compile(r"[A-Za-z0-9-]-\$")
+    italic_math_re = re.compile(r"(?<!\*)\*\$|\$\*(?!\*)")
+    unescaped_delim_re = re.compile(r"\\(?:bigl|Bigl|biggl|Biggl|bigr|Bigr|biggr|Biggr|left|right)\s*[{}]")
+    double_underscore_re = re.compile(r"[A-Za-z]__")
     scout_word_re = re.compile(r"\bscout\b", re.IGNORECASE)
     scout_hashes = ("fa32127d1", "991c94e3f", "022c697e0", "6c2417ea0", "a40e37be9", "2326af1de")
 
     audited_md = {"README.md": readme_text, **{f"docs/{name}": markdown[f"docs/{name}"] for name in EXPECTED_DOCS}}
     for rel_path, md_text in audited_md.items():
         require(r"\operatorname" not in md_text, f"{rel_path}: forbidden \\operatorname macro")
-        require(r"\left{" not in md_text and r"\right}" not in md_text, f"{rel_path}: unescaped \\left{{ or \\right}}")
+        require(unescaped_delim_re.search(md_text) is None, f"{rel_path}: unescaped brace after delimiter sizing macro")
         require("$0" not in md_text, f"{rel_path}: unescaped $0 currency string")
         require(scout_word_re.search(md_text) is None, f"{rel_path}: forbidden Scout reference")
         for h in scout_hashes:
             require(h not in md_text, f"{rel_path}: forbidden Scout commit hash {h}")
         in_code = False
-        in_dd = False
+        in_math_fence = False
         for lineno, raw_line in enumerate(md_text.splitlines(), 1):
             stripped = raw_line.strip()
             if stripped.startswith("```"):
-                in_code = not in_code
+                if not in_code:
+                    in_code = True
+                    in_math_fence = stripped.startswith("```math")
+                else:
+                    in_code = False
+                    in_math_fence = False
                 continue
             if in_code:
+                if in_math_fence:
+                    require(double_underscore_re.search(raw_line) is None, f"{rel_path}: double underscore in math block at line {lineno}")
                 continue
-            if stripped == "$$":
-                in_dd = not in_dd
-                continue
-            if in_dd:
-                continue
+            require("$$" not in raw_line, f"{rel_path}: bare $$ display math at line {lineno} (use ```math fenced block)")
             require(hyphen_math_re.search(raw_line) is None, f"{rel_path}: hyphen-attached math prefix at line {lineno}")
+            require(italic_math_re.search(raw_line) is None, f"{rel_path}: italic-math *$ or $* collision at line {lineno}")
+            for m in verbatim_math_re.finditer(raw_line):
+                require(double_underscore_re.search(m.group(1)) is None, f"{rel_path}: double underscore in inline math at line {lineno}")
             if stripped.startswith("|") and stripped.endswith("|"):
                 for m in verbatim_math_re.finditer(raw_line):
                     require("|" not in m.group(1), f"{rel_path} raw pipe in table math at line {lineno}: {m.group(0)}")
