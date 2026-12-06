@@ -4,7 +4,7 @@
 
 **Author:** Vladimir Zuikov (Independent Researcher · ORCID [`0009-0006-5973-0085`](https://orcid.org/0009-0006-5973-0085))  
 **Public GitHub Repository:** [`https://github.com/zalivar71/determinantal-s2-sigma-model`](https://github.com/zalivar71/determinantal-s2-sigma-model)  
-**Permanent CERN Zenodo Index:** [All 19 Live Records (`creators.orcid:0009-0006-5973-0085`)](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest)  
+**Permanent CERN Zenodo Index:** [All 20 Live Records (`creators.orcid:0009-0006-5973-0085`)](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest)  
 **Journal Submissions:** `RSPA-2026-1338` (*Proc. R. Soc. A*) · `JPhysA-126924` (*J. Phys. A*) · `NON-112071` (*Nonlinearity*)  
 **Public Research Log & Popular Essays:** [Substack (`zalivar.substack.com`)](https://zalivar.substack.com) · [Medium (`medium.com/@zalivar`)](https://medium.com/@zalivar)
 
@@ -12,6 +12,9 @@
 > - **Talk With Your Own AI (2 min):** [Drop `docs/` into ChatGPT, Claude, Gemini, or DeepSeek + 3 ready prompts](#3-talk-with-your-own-ai-about-this-world-zero-trust--big-picture-guide) · [Full AI Guide (`docs/00_HOW_TO_DISCUSS_WITH_AI.md`)](docs/00_HOW_TO_DISCUSS_WITH_AI.md)
 > - **Program Disposition (What Is Covered vs. Open):** [12-Sector Audit Scoreboard](#6-12-sector-internal-audit-scoreboard) · [General Relativity Docking Table](#6b-general-relativity-docking-scoreboard-scoped-results-and-open-questions) · [Proved / Excluded / Open Breakdown](#detailed-status-breakdown-proved-vs-falsified--excluded-vs-open)
 > - **Plain-Language Essays & Lab Logs:** [Substack (`zalivar.substack.com`)](https://zalivar.substack.com) · [Medium (`medium.com/@zalivar`)](https://medium.com/@zalivar)
+>   - **Full Cosmic Cycle (Post #12):** [Medium](https://medium.com/@zalivar/no-big-bang-singularity-no-dark-matter-no-eternal-black-holes-the-entire-life-cycle-of-the-22df30852059) · [Substack](https://zalivar.substack.com/p/from-smooth-reopening-to-black-holes)
+>   - **Dark Matter / 153 SPARC Galaxies (Post #11):** [Medium](https://medium.com/@zalivar/where-did-dark-matter-go-09f2d9055abe) · [Substack](https://zalivar.substack.com/p/where-did-dark-matter-go-how-a-phase)
+>   - **Flat Spacetime & Optical Gravity (Post #7):** [Medium](https://medium.com/@zalivar/our-world-actually-is-flat-and-einsteins-curved-spacetime-might-just-be-an-optical-illusion-318193ff6c93) · [Substack](https://zalivar.substack.com/p/our-world-actually-is-flat-and-einsteins)
 > - **Table of Contents:** [1. Overview & Action](#1-scientific-overview) · [2. Verify in 2s (`verify_all.py`)](#2-quick-start-verification) · [3. Talk With Your AI](#3-talk-with-your-own-ai-about-this-world-zero-trust--big-picture-guide) · [4. All 10 Monographs (`docs/`)](#4-core-monographs-in-docs-10-markdown-documents) · [5. Benchmark Data (`data/`)](#5-core-exact-formulas--verified-benchmarks-datajson) · [6. Scoreboards](#6-12-sector-internal-audit-scoreboard) · [7. Contributing & License](#7-contributing-attribution--licensing)
 
 ![Determinantal S² Sigma Model — Overview](assets/hero_preview_determinantal_s2.png)
@@ -87,8 +90,8 @@ The `docs/` directory houses the self-contained AI-discussion guide and all nine
 | 07 | [`docs/BLIND_07_LATE_COSMOLOGY.md`](docs/BLIND_07_LATE_COSMOLOGY.md) | Late-Time Cosmology ($`\tau^3 j(a) = C`$, 6 BAO/SN Surveys) & Early Horizon | `10.5281/zenodo.24792812` |
 | 08 | [`docs/BLIND_08_ELECTRON.md`](docs/BLIND_08_ELECTRON.md) | Traveling $`H = 0`$ Vortex-Ring Sector & Non-Axisymmetric Stability | `10.5281/zenodo.24793087` |
 
-**Complete CERN Zenodo Record Series (19 Live Records through `Paper XL` & `Paper XLI`):**  
-The 9 living monographs above plus 10 pure-PDE & audit records culminating in **`Paper XL` (`10.5281/zenodo.24867801`)** and **`Paper XLI` (`10.5281/zenodo.24872398`, Concept `10.5281/zenodo.24872397`)** — all indexed at [zenodo.org/search?q=creators.orcid:0009-0006-5973-0085](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest).
+**Complete CERN Zenodo Record Series (20 Live Records through `Paper XL`, `Paper XLI` & `Paper XLII`):**  
+The 9 living monographs above plus 11 pure-PDE & audit records culminating in **`Paper XL` (`10.5281/zenodo.24867801`)**, **`Paper XLI` (`10.5281/zenodo.24872398`, Concept `10.5281/zenodo.24872397`)**, and **[`Paper XLII`](https://zenodo.org/records/24889253) (`10.5281/zenodo.24889253`, Concept `10.5281/zenodo.24889252`)** — all indexed at [zenodo.org/search?q=creators.orcid:0009-0006-5973-0085](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest).
 
 ---
 
@@ -107,7 +110,7 @@ The JSON files contain benchmark summaries exported from the cited sources. The 
 
 ## 6. 12-Sector Internal Audit Scoreboard
 
-This table reflects our own strict internal audit as of **December 5, 2026** (through `Paper XL`, `Paper XLI`, `NON-112071`, `Package 145–146`, and the independent verification benchmarks). The physical names label candidate comparisons. The results and open conditions apply to the model classes specified in the table and linked monographs.
+This table reflects our own strict internal audit as of **December 5, 2026** (through `Paper XL`, `Paper XLI`, `Paper XLII`, `NON-112071`, `Package 145–146`, and the independent verification benchmarks). The physical names label candidate comparisons. The results and open conditions apply to the model classes specified in the table and linked monographs.
 
 | # | Physical Sector | Internal Audit Status | What Is Covered (Proved Theorems & Verified 3D Runs) | What Is NOT Covered Yet (`OPEN` Walls) |
 |---|---|---|---|---|
