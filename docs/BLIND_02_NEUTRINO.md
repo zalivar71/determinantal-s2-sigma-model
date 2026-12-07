@@ -9,7 +9,7 @@
 **License:** CC-BY-4.0  
 
 > **What Changed in Version 2.0 — Stage 2 (December 5, 2026):**
-> - Synchronized all **19 live CERN Zenodo records** through `Note E13` (`10.5281/zenodo.24845806`), `Paper XXXVIII` (`10.5281/zenodo.24845966`), `Paper XXXIX` (`10.5281/zenodo.24854030`), **`Paper XL`** (`10.5281/zenodo.24867801`, Concept `10.5281/zenodo.24867800`), and **`Paper XLI`** (`10.5281/zenodo.24872398`, Concept `10.5281/zenodo.24872397`), together with **3 formal peer-reviewed journal submissions** (`RSPA-2026-1338`, `JPhysA-126924`, `NON-112071`).
+> - Synchronized all **19 live CERN Zenodo records** through `Note E13` (`10.5281/zenodo.24845806`), `Paper XXXVIII` (`10.5281/zenodo.24845966`), `Paper XXXIX` (`10.5281/zenodo.24854030`), **`Paper XL`** (`10.5281/zenodo.24867801`, Concept `10.5281/zenodo.24867800`), and **`Paper XLI`** (`10.5281/zenodo.24872398`, Concept `10.5281/zenodo.24872397`), together with **peer-reviewed journal submissions** (`RSPA-2026-1338`, `NON-112071`).
 > - Confirmed that the neutral $`C_3`$ chiral packet ($`\mathbf{Q} = \mathbf{0}, H = 0`$, exact $`-I_2`$ holonomy, $`193^3`$ chiral scattering contrast) remains consistent with the open-space fixed $`(H, P)`$ charge-infimum invariance theorem (`Paper XXXIX`), while sub-eV mass ($`m_\nu < 0.45\,\text{eV}`$), three-flavor oscillations, and $`\beta`$-decay emission remain explicitly `OPEN`.
 > - Enforced strict GFM table math hygiene (`\lvert...\rvert`, `\lVert...\rVert`) across Tables 1–3 and zero personal email addresses.
 

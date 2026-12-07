@@ -48,6 +48,7 @@ DATA_FILES = (
     "stored_momentum_and_one_eighteenth.json",
     "milne_memory_and_crossing_shift.json",
     "trapped_cones_and_sech_layers.json",
+    "unified_branch_pregeometry_and_solitons_v3.json",
 )
 FIGURES = tuple(f"docs/{name[:-3]}_FIG1.png" for name in EXPECTED_DOCS if name.startswith("BLIND_"))
 HERO = "assets/hero_preview_determinantal_s2.png"
@@ -432,6 +433,351 @@ def verify_trapped_cones_dataset(data_dir):
             require_close(row["delta_Txx"], (v ** 2) * row["delta_E"], 1e-10, f"delta_Txx = v^2*delta_E alpha={row['alpha']}")
 
 
+def simpson_integrate(func, a, b, panels=4000):
+    require(panels % 2 == 0 and panels >= 100, "simpson_integrate requires even panels >= 100")
+    h = (b - a) / panels
+    acc = func(a) + func(b)
+    for idx in range(1, panels):
+        w = 4.0 if (idx % 2 == 1) else 2.0
+        acc += w * func(a + idx * h)
+    return (h / 3.0) * acc
+
+
+def exact_sargent_fermi(xi):
+    require(xi > 1.0, f"Sargent-Fermi endpoint must exceed 1, got {xi}")
+    sq = math.sqrt(xi * xi - 1.0)
+    return sq * (2.0 * (xi ** 4) - 9.0 * (xi ** 2) - 8.0) / 60.0 + 0.25 * xi * math.log(xi + sq)
+
+
+def verify_unified_v3_dataset(data_dir):
+    data = json.loads((data_dir / "unified_branch_pregeometry_and_solitons_v3.json").read_text(encoding="utf-8"))
+    require(data["version"] == "3.0.0", "unified v3 dataset version mismatch")
+
+    c = data["constants"]
+    alpha = c["alpha"]
+    alpha_em_inv = c["alpha_em_inv"]
+    alpha_em = 1.0 / alpha_em_inv
+    hbar_dimless = 16.0 * math.pi / alpha_em_inv
+    require_close(alpha, 0.003095, 1e-15, "v3 unified alpha")
+    require_close(c["hbar_dimless"], hbar_dimless, 1e-15, "v3 hbar_dimless = 16*pi/alpha_EM^-1")
+
+    # 1. Pre-geometric (epsilon_eta = 0 vs epsilon_eta = 1) saddle, Schur-complement, and alpha_G identities
+    pg = data["pregeometric_emergent_metric"]
+    e1 = pg["epsilon_eta_1_explicit_minkowski"]
+    x_max = e1["x_max"]
+    require(x_max > 1.0, "eps_eta=1 turning point x_max must exceed 1")
+    bd_turn = 1.0 + 6.0 * alpha * (x_max ** 2) - 4.0 * alpha * (x_max ** 3)
+    require_close(bd_turn, 0.0, 1e-13, "eps_eta=1 turning-point polynomial 1 + 6*a*x^2 - 4*a*x^3 = 0")
+    sig2_max = (x_max + 2.0 * alpha * (x_max ** 3)) / (1.0 + 2.0 * alpha)
+    rho_max = (1.0 + 2.0 * alpha) * (x_max - 1.0) / (x_max + 2.0 * alpha * (x_max ** 3))
+    require_close(e1["sigma2_max"], sig2_max, 1e-13, "eps_eta=1 sigma2_max")
+    require_close(e1["rho_max"], rho_max, 1e-13, "eps_eta=1 rho_max")
+
+    st = e1["stable_branch_rho_0p25"]
+    xs = st["x_star"]
+    require(1.0 < xs < x_max, "eps_eta=1 stable x_star must lie in (1, x_max)")
+    sig2_s = (xs + 2.0 * alpha * (xs ** 3)) / (1.0 + 2.0 * alpha)
+    rho_s = (1.0 + 2.0 * alpha) * (xs - 1.0) / (xs + 2.0 * alpha * (xs ** 3))
+    require_close(st["sigma2_star"], sig2_s, 1e-13, "eps_eta=1 stable sigma2_star")
+    require_close(st["rho_vac"], rho_s, 1e-13, "eps_eta=1 stable rho_vac")
+    mg2_s = 2.0 / sig2_s
+    bd_num_s = 1.0 + 6.0 * alpha * (xs ** 2) - 4.0 * alpha * (xs ** 3)
+    mbd2_s = 2.0 * bd_num_s / (1.0 + 6.0 * alpha * (xs ** 2) + 2.0 * alpha * (xs ** 3))
+    require(mg2_s > 0.0 and bd_num_s > 0.0 and mbd2_s > 0.0, "eps_eta=1 stable branch must have nonzero spin-2 & BD poles")
+    require_close(st["m_g_phys_sq_MPl1"], mg2_s, 1e-13, "eps_eta=1 nonzero spin-2 gap m_g^2")
+    require_close(st["boulware_deser_numerator_1_plus_6ax2_minus_4ax3"], bd_num_s, 1e-13, "eps_eta=1 BD numerator")
+    require_close(st["m_BD_coord_sq_MPl1"], mbd2_s, 1e-13, "eps_eta=1 BD pole m_BD^2")
+
+    un = e1["unstable_branch_rho_0p25"]
+    xu = un["x_star"]
+    require(xu > x_max, "eps_eta=1 unstable x_star must exceed x_max")
+    sig2_u = (xu + 2.0 * alpha * (xu ** 3)) / (1.0 + 2.0 * alpha)
+    rho_u = (1.0 + 2.0 * alpha) * (xu - 1.0) / (xu + 2.0 * alpha * (xu ** 3))
+    require_close(un["sigma2_star"], sig2_u, 1e-11, "eps_eta=1 unstable sigma2_star")
+    require_close(un["rho_vac"], rho_u, 1e-13, "eps_eta=1 unstable rho_vac")
+    bd_num_u = 1.0 + 6.0 * alpha * (xu ** 2) - 4.0 * alpha * (xu ** 3)
+    mbd2_u = 2.0 * bd_num_u / (1.0 + 6.0 * alpha * (xu ** 2) + 2.0 * alpha * (xu ** 3))
+    require(bd_num_u < 0.0 and mbd2_u < 0.0 and un["is_tachyonic_BD"], "eps_eta=1 unstable branch must be tachyonic")
+    require_close(un["boulware_deser_numerator_1_plus_6ax2_minus_4ax3"], bd_num_u, 1e-11, "eps_eta=1 tachyonic BD numerator")
+    require_close(un["m_BD_coord_sq_MPl1"], mbd2_u, 1e-13, "eps_eta=1 tachyonic m_BD^2")
+
+    e0 = pg["epsilon_eta_0_pregeometric_tdiff"]
+    tp = e0["tensor_projector_residues_pkg156"]
+    require_close(tp["T_traceless_bK_TT"], 1.0 / 12.0, 1e-15, "Pkg156 T_TT bK residue")
+    require_close(tp["T_traceless_bK_scalar"], -1.0 / 6.0, 1e-15, "Pkg156 T_s bK residue")
+    require_close(tp["T_traceless_bK_scalar"] / tp["T_traceless_bK_TT"], -2.0, 1e-14, "Pkg156 T scalar/TT ratio -2")
+    require_close(tp["T_scalar_to_TT_ratio"], -2.0, 1e-15, "Pkg156 recorded T ratio -2")
+    require_close(tp["O_full_bK_TT"], 1.0 / 12.0, 1e-15, "Pkg156 O_TT bK residue")
+    require_close(tp["O_full_bK_scalar"], 5.0 / 24.0, 1e-15, "Pkg156 O_s bK residue")
+    require_close(tp["O_full_bK_scalar"] / tp["O_full_bK_TT"], 2.5, 1e-14, "Pkg156 O scalar/TT ratio 5/2")
+    require_close(tp["O_scalar_to_TT_ratio"], 2.5, 1e-15, "Pkg156 recorded O ratio 5/2")
+    # Exact 2x2 Schur complement with off-diagonal -sqrt(3)*u: M = [[-X/2 - 3u, -sqrt(3)u], [-sqrt(3)u, -u]]
+    for X_val, u_val in ((0.7, 0.25), (3.5, 19.0)):
+        m11 = -0.5 * X_val - 3.0 * u_val
+        m12 = -math.sqrt(3.0) * u_val
+        m22 = -u_val
+        det_m = m11 * m22 - m12 * m12
+        require_close(det_m, 0.5 * X_val * u_val, 1e-13, "Schur 2x2 determinant X*u/2")
+        inv_11 = m22 / det_m
+        require_close(inv_11, -2.0 / X_val, 1e-13, "Schur 2x2 (1,1) inverse -2/X independent of u")
+
+    for row in e0["samples"]:
+        rho = row["rho_vac"]
+        require(0.0 < rho < 1.0 + 2.0 * alpha, f"eps_eta=0 rho_vac out of condensate domain: {rho}")
+        x0 = math.sqrt((1.0 + 2.0 * alpha - rho) / (2.0 * alpha * rho))
+        sig2_0 = x0 / rho
+        sig2_saddle = (x0 + 2.0 * alpha * (x0 ** 3)) / (1.0 + 2.0 * alpha)
+        alpha_eff = (1.0 + 2.0 * alpha - rho) / (2.0 * rho)
+        require_close(row["x_star"], x0, 1e-12, f"eps_eta=0 x_star rho={rho}")
+        require_close(row["sigma2_star"], sig2_0, 1e-11, f"eps_eta=0 sigma2_star rho={rho}")
+        require_close(sig2_0, sig2_saddle, 1e-11, f"eps_eta=0 saddle identity rho={rho}")
+        require_close(row["alpha_eff"], alpha_eff, 1e-13, f"eps_eta=0 alpha_eff rho={rho}")
+        require_close(alpha * (x0 ** 2), alpha_eff, 1e-12, f"eps_eta=0 alpha*x_*^2 == alpha_eff rho={rho}")
+        require_close(
+            2.0 * alpha_eff / (1.0 + 2.0 * alpha_eff),
+            1.0 - rho / (1.0 + 2.0 * alpha),
+            1e-14,
+            f"eps_eta=0 rescaling identity rho={rho}",
+        )
+        require(row["m_g_phys_sq"] == 0.0 and row["m_BD_phys_sq"] == 0.0, "eps_eta=0 spin-2 and spin-0 mass gaps must vanish")
+        # Transverse contraction: D2*(S:T - (1/3)trS trT) + D0s*((1/3)trS trT) with D0s/D2 = -1/2
+        d2 = -4.0 / sig2_0
+        d0s = 2.0 / sig2_0
+        ratio_res = d0s / d2
+        require_close(row["transverse_residue_ratio_D0s_over_D2"], ratio_res, 1e-15, "eps_eta=0 D0s/D2 = -1/2")
+        amp_mm = d2 * ((1.0 - 1.0 / 3.0) + ratio_res * (1.0 / 3.0))
+        amp_ml = d2 * (1.0 + ratio_res * 0.0)
+        gamma_exact = (amp_ml / amp_mm) - 1.0
+        require_close(gamma_exact, 1.0, 1e-14, "eps_eta=0 exact PPN gamma = 1")
+        require_close(row["A_mass_light_20x20"] / row["A_mass_mass_20x20"], 2.0, 1e-11, "20x20 light/mass ratio = 2")
+        require_close(row["gamma_PPN"], 1.0, 1e-11, f"eps_eta=0 20x20 gamma_PPN rho={rho}")
+
+    ag = e0["alpha_G_hierarchy_at_alpha_eff_preserved"]
+    w_ref = ag["W_H1_2D_ref"]
+    rho_ag = ag["rho_vac_in_M0_units"]
+    g2d_exact = w_ref * math.sqrt((1.0 + 2.0 * alpha) / (2.0 * alpha))
+    require_close(ag["g_2D_ref"], g2d_exact, 1e-11, "g_2D invariant at alpha=0.003095")
+    require_close(ag["canonical_kinetic_coeff"], 0.5, 1e-15, "canonical kinetic coefficient 1/2")
+    lam_ratio = ag["required_Lambda_UV_over_M0"]
+    alpha_g_calc = (
+        6.0 * math.pi * (g2d_exact ** 2) / ((hbar_dimless ** 2) * (lam_ratio ** 2) * rho_ag)
+    ) * (1.0 - rho_ag / (1.0 + 2.0 * alpha))
+    require_close(alpha_g_calc, c["alpha_G_exp"], 1e-50, "alpha_G exact pre-geometric formula")
+    require_close(ag["alpha_G_recomputed"], c["alpha_G_exp"], 1e-50, "recorded alpha_G")
+    require_close(ag["S_RG_ln_Lambda_UV_over_M0"], math.log(lam_ratio), 1e-13, "S_RG = ln(Lambda_UV / M_0)")
+    mp_cond = ag["monopole_pair_condensate_nzm16"]
+    require(mp_cond["n_zm_collective"] == 16, "monopole pair collective zero-mode count n_zm = 16")
+    require_close(mp_cond["S_Landau_1loop_4D"], (3.0 * math.pi / 8.0) * alpha_em_inv, 1e-12, "4D 1-loop Landau pole (3*pi/8)*alpha_EM^-1")
+    lb_pre = data["helical_electron_ring_and_drift"]["lattice_bianchi_loop_and_clock_window"]
+    for cg_pt, seff_rec in (
+        (lb_pre["clock_window_c_geom"][0], mp_cond["clock_window_S_eff"][0]),
+        (lb_pre["midpoint_c_geom"], mp_cond["clock_midpoint_S_eff"]),
+        (lb_pre["clock_window_c_geom"][1], mp_cond["clock_window_S_eff"][1]),
+    ):
+        sl_pt = cg_pt * alpha_em_inv
+        seff_calc = 0.5 * sl_pt - (mp_cond["n_zm_collective"] / 4.0) * math.log(math.sqrt(sl_pt / (2.0 * math.pi)))
+        require_close(seff_rec, seff_calc, 1e-12, f"monopole-pair S_eff at c_geom={cg_pt}")
+    require(
+        mp_cond["clock_window_S_eff"][0] < ag["S_RG_ln_Lambda_UV_over_M0"] < mp_cond["clock_window_S_eff"][1],
+        "8A clock window S_eff [49.27, 50.00] must strictly bracket S_RG = 49.49",
+    )
+
+    # 2. Helical H = 0 electron vortex ring exact g = 2 identity, 1-loop radiative floor, and clock window
+    er = data["helical_electron_ring_and_drift"]
+    require(er["frozen_prediction_doi"] == "10.5281/zenodo.24918345", "missing frozen prediction DOI in v3 JSON")
+    vp = er["exact_g2_virial_point"]
+    require(vp["m_azimuthal"] == 1 and vp["D_min"] > 0.99, "electron ring D_min or m_azimuthal invalid")
+    # Pointwise radial cancellation: (dL/dA_phi)/(dL/dA_0) = -m/(omega*rho) => mu_z/q_e = m/(2*omega)
+    for rho_probe in (0.35, 1.0, 2.38515583):
+        current_ratio = -vp["m_azimuthal"] / (vp["omega"] * rho_probe)
+        pointwise_mu_over_q = -0.5 * rho_probe * current_ratio
+        require_close(pointwise_mu_over_q, vp["m_azimuthal"] / (2.0 * vp["omega"]), 1e-15, "radial rho cancellation in mu_z")
+    require_close(vp["Q_ax"] / hbar_dimless, 0.5, 1e-11, "single-quantum I_ring / hbar = 0.5")
+    require_close(vp["I_ring_over_hbar"], 0.5, 1e-11, "recorded I_ring / hbar = 0.5")
+    require_close(vp["W_tot"] - vp["omega"] * vp["Q_ax"], -vp["L_tot"], 1e-11, "Legendre identity W - omega*Q = -L")
+    require_close((vp["omega"] * vp["Q_ax"]) / vp["W_tot"], 0.5, 1e-11, "virial equipartition eta_vir = 0.5")
+    g_recomp = 1.0 + (-vp["L_tot"]) / (vp["omega"] * vp["Q_ax"])
+    require_close(g_recomp, 2.0, 1e-11, "exact Dirac g = 1 + (-L)/(omega*Q) = 2")
+    require_close(vp["g_exact"], 2.0, 1e-11, "recorded g_exact = 2.0000000")
+    require_close(vp["K_tot_MR"], vp["W_tot"] * vp["R_eff"], 1e-13, "K_tot = W_tot * R_eff")
+    require_close(vp["K_kin_omQR"], vp["omega"] * vp["Q_ax"] * vp["R_eff"], 1e-13, "K_kin = omega * Q_ax * R_eff")
+
+    rf = er["radiative_1loop_floor"]
+    b_cw_std = (2.0 * (alpha_em ** 4)) / (64.0 * (math.pi ** 2))
+    b_cw_hbar = hbar_dimless * b_cw_std
+    ln_ratio = math.log(8.0 * 193.0 / 1.616e-20)
+    require_close(rf["ln_8RC_over_ellPl"], ln_ratio, 1e-13, "ln(8*R_C / ell_Pl)")
+
+    sb = rf["killed_static_bag_baseline"]
+    require_close(sb["K_dimless"], 16.0 * (math.pi ** 2), 1e-12, "static bag K = 16*pi^2")
+    require_close(sb["v_vol"], (4.0 * math.pi) / 3.0, 1e-14, "static bag sphere volume")
+    require_close(sb["B_CW"], b_cw_std, 1e-23, "static bag B_CW")
+    m_sb = (4.0 / 3.0) * (sb["K_dimless"] ** 0.75) * ((3.0 * sb["v_vol"] * sb["B_CW"]) ** 0.25)
+    mu_sb = rf["W_H1_2D_ref"] / m_sb
+    require_close(sb["mu_inf"], mu_sb, 1e-11, "killed static bag mu_inf = 104.68")
+    require(mu_sb < c["mu_exp"], "static bag baseline must lie below 1836.15")
+
+    mu_vals = []
+    me_vals = []
+    require(len(rf["ring_variants"]) == 4, "expected 4 1-loop ring floor variants")
+    for var in rf["ring_variants"]:
+        kv = var["K_dimless"]
+        vv = var["v_vol"]
+        bv = var["B_CW"]
+        require(abs(bv - b_cw_std) < 1e-23 or abs(bv - b_cw_hbar) < 1e-23, f"unexpected B_CW in {var['label']}")
+        r_star = (kv / (3.0 * vv * bv)) ** 0.25
+        m_fl = (4.0 / 3.0) * (kv ** 0.75) * ((3.0 * vv * bv) ** 0.25)
+        mu_inf = rf["W_H1_2D_ref"] / m_fl
+        me_fl = c["m_p_MeV"] / mu_inf
+        dk_em = (alpha_em * hbar_dimless / (2.0 * math.pi * kv)) * ln_ratio
+        mu_em = mu_inf / ((1.0 + dk_em) ** 0.75)
+        me_em = c["m_p_MeV"] / mu_em
+        require_close(var["R_star_dimless"], r_star, 1e-10, f"R_star {var['label']}")
+        require_close(var["M_floor_dimless"], m_fl, 1e-14, f"M_floor {var['label']}")
+        require_close(var["mu_inf"], mu_inf, 1e-9, f"mu_inf {var['label']}")
+        require_close(var["m_e_floor_MeV"], me_fl, 1e-13, f"m_e_floor {var['label']}")
+        require_close(var["mu_inf_with_EM"], mu_em, 1e-9, f"mu_inf_with_EM {var['label']}")
+        require_close(var["m_e_floor_with_EM_MeV"], me_em, 1e-13, f"m_e_floor_with_EM {var['label']}")
+        require(mu_inf > c["mu_exp"] and mu_em > c["mu_exp"], f"ring floor must exceed 1836.15 in {var['label']}")
+        require(me_fl < c["m_e_MeV"] and me_em < c["m_e_MeV"], f"ring floor mass must lie below m_e in {var['label']}")
+        mu_vals.extend((mu_inf, mu_em))
+        me_vals.extend((me_fl, me_em))
+
+    require_close(rf["mu_inf_ring_bracket"][0], min(mu_vals), 1e-9, "mu_inf ring lower bracket 5446.84")
+    require_close(rf["mu_inf_ring_bracket"][1], max(mu_vals), 1e-9, "mu_inf ring upper bracket 16811.66")
+    require_close(rf["m_e_floor_ring_bracket_MeV"][0], min(me_vals), 1e-13, "m_e_floor lower bracket 0.0558 MeV")
+    require_close(rf["m_e_floor_ring_bracket_MeV"][1], max(me_vals), 1e-13, "m_e_floor upper bracket 0.1723 MeV")
+
+    lb = er["lattice_bianchi_loop_and_clock_window"]
+    c_lo, c_hi = lb["clock_window_c_geom"]
+    require(
+        lb["c_geom_4x_1slice_lower"] < c_lo < lb["midpoint_c_geom"] < c_hi < lb["c_geom_closed_dipole_loop_upper"],
+        "4D lattice Bianchi loop [0.7427, 0.8694] must strictly bracket clock window [0.8027, 0.8136]",
+    )
+    tau_p_s = c["hbar_MeV_s"] / c["m_p_MeV"]
+    mu_cons = rf["ring_variants"][0]["mu_inf_with_EM"]
+    fac_1m = 1.0 - ((c["mu_exp"] / mu_cons) ** 4)
+    beta_t0 = ((mu_cons / c["mu_exp"]) ** 4) - 1.0
+    for cg, expected_rate in (
+        (c_lo, lb["clock_window_dmu_over_mu_yr"][1]),
+        (lb["midpoint_c_geom"], lb["midpoint_dmu_over_mu_yr"]),
+        (c_hi, lb["clock_window_dmu_over_mu_yr"][0]),
+    ):
+        tau_mem_yr = (tau_p_s / c["sec_per_yr"]) * math.exp(cg * alpha_em_inv)
+        rate_yr = (0.25 / tau_mem_yr) * fac_1m
+        require(rate_yr > 0.0, "present-epoch drift dot(mu)/mu must be strictly positive")
+        require_close(rate_yr, expected_rate, 1e-28, f"clock drift rate at c_geom={cg}")
+    tau_mid_yr = (tau_p_s / c["sec_per_yr"]) * math.exp(lb["midpoint_c_geom"] * alpha_em_inv)
+    dtau_z25 = c["t0_yr"] - (c["t0_yr"] / 3.5)
+    mu_z25 = mu_cons / ((1.0 + beta_t0 * math.exp(dtau_z25 / tau_mid_yr)) ** 0.25)
+    dmu_z25 = (mu_z25 - c["mu_exp"]) / c["mu_exp"]
+    require_close(lb["midpoint_Delta_mu_over_mu_z2p5"], dmu_z25, 1e-17, "quasar lookback shift at z=2.5")
+
+    # 3. Proton PRad form factor, 3-body Sargent-Fermi neutron lifetime, and 3D polarized deuteron
+    pnd = data["proton_neutron_and_3d_deuteron"]
+    pr = pnd["proton_H1_and_axial_inertia"]
+    require(20.15 < pr["E_H1_polished"] < pr["E_H1_48x34"] < 20.30, "H=1 energy bounds violated")
+    require_close(pr["r_p_hopf_slope_fm"], pr["r_p_PRad_exp_fm"], 1e-3, "PRad proton charge radius match")
+    require(pr["max_FF_diff_vs_PRad_0p001_0p06_GeV2"] < 0.01, "PRad form-factor max discrepancy >= 1%")
+    require(0.16 < pr["I3_axial_dipole_tail"] < 0.17, "finite axial inertia I_3 out of range")
+    require_close(
+        pr["Delta_E_isorot_15Rp_MeV"] + pr["dm_EM_MeV"],
+        pr["dm_np_2D_relaxed_15Rp_MeV"],
+        1e-12,
+        "2D isorotational + EM neutron-proton splitting balance",
+    )
+    py1 = pr["one_scale_coulomb_hopf_peierls_yoccoz"]
+    r_intr_calc = math.sqrt((py1["r_rms_coulomb_hopf"] ** 2) - (py1["R_CM_coherent"] ** 2))
+    xi_py_calc = py1["M_PY_relativistic"] * r_intr_calc / hbar_dimless
+    beta_z4_calc = -hbar_dimless / (6.0 * (math.pi ** 2))
+    z4_rat_calc = 1.0 + beta_z4_calc * math.log(c["m_p_MeV"] / c["m_e_MeV"])
+    xi_z4_calc = xi_py_calc * z4_rat_calc
+    rp_z4_calc = pr["r_p_PRad_exp_fm"] * (xi_z4_calc / py1["Xi_p_exp"])
+    require_close(py1["Z4_ratio_Mp_over_me"], z4_rat_calc, 1e-12, "1-loop Z4(M_p)/Z4(m_e) ratio")
+    require_close(py1["Xi_p_1sc_PY"], xi_py_calc, 1e-12, "1-scale Peierls-Yoccoz Xi_p = 4.4827")
+    require_close(py1["Xi_p_1sc_PY_Z4"], xi_z4_calc, 1e-12, "1-scale PY + Z4 Xi_p = 4.2740")
+    require_close(py1["R_p_1sc_PY_Z4_fm"], rp_z4_calc, 1e-12, "1-scale PY + Z4 R_p = 0.8989 fm")
+    require(py1["max_FF_diff_coulomb_hopf_vs_PRad_pct"] < 0.60, "Coulomb-gauge Hopf PRad form factor < 0.6%")
+
+    hyb = pr["hybrid_waveguide_neutron_and_4d_bounce"]
+    require(1.35 < hyb["dm_np_wg_hybrid_R1p6_MeV"] < 1.55, "waveguide hybrid Delta m_np near 1.47 MeV")
+    require(1.57 < hyb["S_pinch_4D_grid3"] < 2.371 < hyb["S_pinch_4D_Richardson"], "4D Euclidean pinch action brackets 2.371")
+    require(
+        hyb["tau_n_end2end_CC_bracket_s"][0] < c["tau_n_exp_s"] < hyb["tau_n_end2end_CC_bracket_s"][1],
+        "end-to-end 4D bounce neutron lifetime bracket must enclose 878.4 s",
+    )
+
+    nf = pnd["neutron_3body_sargent_fermi_lifetime"]
+    xi0 = c["dm_np_exp_MeV"] / c["m_e_MeV"]
+    require_close(nf["xi0_exp"], xi0, 1e-13, "beta-decay endpoint xi_0 = dm_np / m_e")
+    f_exact = exact_sargent_fermi(xi0)
+    u_max = math.acosh(xi0)
+    f_simpson = simpson_integrate(
+        lambda u: math.cosh(u) * (math.sinh(u) ** 2) * ((xi0 - math.cosh(u)) ** 2),
+        0.0,
+        u_max,
+        3000,
+    )
+    require_close(nf["f_Fermi_bare"], f_exact, 1e-13, "closed-form 3-body Fermi integral")
+    require_close(f_simpson, f_exact, 1e-11, "Simpson vs closed-form 3-body Fermi integral")
+
+    def coulomb_fermi_u_integrand(u):
+        if u <= 1e-14:
+            return 0.0
+        ch = math.cosh(u)
+        sh = math.sinh(u)
+        arg = 2.0 * math.pi * alpha_em * ch / sh
+        denom = -math.expm1(-arg) if arg < 50.0 else 1.0
+        return (arg / denom) * ch * (sh ** 2) * ((xi0 - ch) ** 2)
+
+    f_coul_simpson = simpson_integrate(coulomb_fermi_u_integrand, 0.0, u_max, 3000)
+    require_close(nf["f_Fermi_Coulomb"], f_coul_simpson, 1e-10, "Coulomb-corrected 3-body Fermi integral")
+    me_mp_5 = (c["m_e_MeV"] / c["m_p_MeV"]) ** 5
+    require_close(nf["me_over_Mp_5"], me_mp_5, 1e-29, "(m_e / M_p)^5 kinematic factor")
+    tau0_bare = c["hbar_MeV_s"] / ((c["m_p_MeV"] / (2.0 * (math.pi ** 3))) * me_mp_5 * f_exact)
+    tau0_coul = c["hbar_MeV_s"] / ((c["m_p_MeV"] / (2.0 * (math.pi ** 3))) * me_mp_5 * nf["f_Fermi_Coulomb"])
+    require_close(nf["tau0_bare_s"], tau0_bare, 1e-18, "bare 3-body phase-space timescale tau_0")
+    require_close(nf["tau0_Coulomb_s"], tau0_coul, 1e-18, "Coulomb 3-body phase-space timescale tau_0")
+    require_close(nf["S_pinch_pi_over_2"], 0.5 * math.pi, 1e-15, "Euclidean neck-pinch action pi/2")
+    s_tot = nf["S_WKB_l1_nonlinear"] + nf["S_WKB_l3_nonlinear"] + nf["S_pinch_pi_over_2"]
+    require_close(nf["S_total_nonlinear"], s_tot, 1e-13, "total fission WKB + pinch action S = 9.808")
+    s_req = 0.5 * math.log(c["tau_n_exp_s"] / tau0_coul)
+    require_close(nf["S_required_for_878p4s"], s_req, 1e-13, "required action S_req = 10.608 for 878.4 s")
+    tau_n_calc = tau0_coul * math.exp(2.0 * s_tot)
+    require_close(nf["tau_n_nonlinear_s"], tau_n_calc, 1e-10, "3-body fission neutron lifetime 177.2 s")
+
+    deut = pnd["deuteron_3D_two_center_and_coupled_SD"]
+    pw = deut["pkg156_constrained_pair_well_chi_pi_over_2"]
+    require(pw["d_over_R1_bracket"] == [2.8, 3.55], "Pkg156 pair minimum separation bracket mismatch")
+    require(0.0213 < pw["well_depth_fraction_of_2E1_bracket"][0] < pw["well_depth_fraction_of_2E1_bracket"][1] < 0.0219, "Pkg156 pair well depth mismatch")
+    pots = deut["relaxed_3D_orientational_potentials"]
+    require([r["d_over_Rp"] for r in pots] == [2.0, 2.5, 3.5, 5.0], "3D deuteron potential grid mismatch")
+    for row in pots:
+        vc_calc = (row["V_par_MeV"] + 2.0 * row["V_perp_MeV"]) / 3.0
+        vt_calc = (row["V_par_MeV"] - row["V_perp_MeV"]) / 3.0
+        require_close(row["V_C_MeV"], vc_calc, 1e-12, f"V_C decomposition at d/Rp={row['d_over_Rp']}")
+        require_close(row["V_T_MeV"], vt_calc, 1e-12, f"V_T decomposition at d/Rp={row['d_over_Rp']}")
+        require(row["V_T_MeV"] < 0.0, f"V_T must be negative (prolate tensor channel) for d/Rp={row['d_over_Rp']} >= 2")
+    dip_ratio = pots[-1]["V_par_MeV"] / pots[-1]["V_perp_MeV"]
+    require_close(deut["asymptotic_dipole_ratio_Vpar_over_Vperp_at_5Rp"], dip_ratio, 1e-13, "dipole ratio V_par/V_perp at 5 R_p")
+    require(-2.05 < dip_ratio < -1.85, f"3D asymptotic dipole ratio {dip_ratio} not near -2")
+
+    sd = deut["coupled_3S1_3D1_observables"]
+    require_close(sd["B_d_MeV"], 2.224575, 1e-6, "coupled (3S1, 3D1) deuteron binding energy")
+    require(sd["S_wave_only_same_VC_MeV"] < 0.0, "pure S-wave channel without tensor coupling must be unbound")
+    require_close(
+        sd["B_d_MeV"] - sd["S_wave_only_same_VC_MeV"],
+        sd["tensor_binding_boost_MeV"],
+        1e-12,
+        "tensor binding boost B_d - B_S",
+    )
+    require(2.0 < sd["r_d_charge_fm"] < 2.2, "deuteron charge radius out of physical corridor")
+    require(4.0 < sd["P_D_pct"] < 8.0, "deuteron D-state probability out of physical corridor")
+    require(sd["Q_d_fm2"] > 0.30, "deuteron quadrupole moment Q_d must be strictly positive (prolate)")
+    w2_over_20 = (math.sqrt(8.0) / 20.0) * sd["uw_integral_fm2"] - sd["Q_d_fm2"]
+    require(w2_over_20 > 0.02, "quadrupole D-wave norm subtraction (1/20)*int r^2 w^2 dr must be positive")
+
+
 def verify_repo_hygiene(repo_root):
     required_files = ("README.md", "CONTRIBUTING.md", "CREDITS.md", "CITATION.cff", "LICENSE")
     for name in required_files:
@@ -442,11 +788,20 @@ def verify_repo_hygiene(repo_root):
     credits_text = (repo_root / "CREDITS.md").read_text(encoding="utf-8")
     citation_text = (repo_root / "CITATION.cff").read_text(encoding="utf-8")
 
-    # Concept DOIs & Paper XL / Paper XLI DOI check
+    # Concept DOIs & Paper XL..XLIII / Frozen Prediction DOI check
     for doi in CONCEPT_DOIS:
         require(doi in readme_text, f"README.md missing Concept DOI {doi}")
-    require("10.5281/zenodo.24867801" in readme_text, "README.md missing Paper XL DOI 10.5281/zenodo.24867801")
-    require("10.5281/zenodo.24872398" in readme_text, "README.md missing Paper XLI DOI 10.5281/zenodo.24872398")
+    for live_doi, label in (
+        ("10.5281/zenodo.24867801", "Paper XL"),
+        ("10.5281/zenodo.24872398", "Paper XLI"),
+        ("10.5281/zenodo.24889253", "Paper XLII"),
+        ("10.5281/zenodo.24906868", "Paper XLIII"),
+        ("10.5281/zenodo.24918345", "Frozen Prediction"),
+        ("10.5281/zenodo.24933358", "Paper XLIV"),
+    ):
+        require(live_doi in readme_text, f"README.md missing {label} DOI {live_doi}")
+        require(live_doi in citation_text, f"CITATION.cff missing {label} DOI {live_doi}")
+    require("10.5281/zenodo.24933358" in credits_text, "CREDITS.md missing Paper XLIV DOI")
     require("10.5281/zenodo.24793340" in citation_text, "CITATION.cff missing primary Concept DOI")
     require("10.5281/zenodo.24793340" in credits_text, "CREDITS.md missing primary Concept DOI")
     require("0009-0006-5973-0085" in readme_text and "0009-0006-5973-0085" in citation_text, "ORCID missing")
@@ -494,6 +849,10 @@ def verify_repo_hygiene(repo_root):
     unescaped_delim_re = re.compile(r"\\(?:bigl|Bigl|biggl|Biggl|bigr|Bigr|biggr|Biggr|left|right)\s*[{}]")
     double_underscore_re = re.compile(r"[A-Za-z]__")
     scout_word_re = re.compile(r"\bscout\b", re.IGNORECASE)
+    forbidden_nicknames_re = re.compile(
+        r"(?:\u0420\u0430\u0437\u0432\u0435\u0434\u0447\u0438\u043a|\u0421\u0442\u0443\u0434\u0435\u043d\u0442|\u0410\u0441\u043f\u0438\u0440\u0430\u043d\u0442|\u0422\u0440\u0435\u0442\u0438\u0439|Experimenter\s*3|s2-aspirant)",
+        re.IGNORECASE,
+    )
     scout_hashes = ("fa32127d1", "991c94e3f", "022c697e0", "6c2417ea0", "a40e37be9", "2326af1de")
 
     audited_md = {"README.md": readme_text, **{f"docs/{name}": markdown[f"docs/{name}"] for name in EXPECTED_DOCS}}
@@ -502,6 +861,7 @@ def verify_repo_hygiene(repo_root):
         require(unescaped_delim_re.search(md_text) is None, f"{rel_path}: unescaped brace after delimiter sizing macro")
         require("$0" not in md_text, f"{rel_path}: unescaped $0 currency string")
         require(scout_word_re.search(md_text) is None, f"{rel_path}: forbidden Scout reference")
+        require(forbidden_nicknames_re.search(md_text) is None, f"{rel_path}: forbidden internal colleague nickname")
         for h in scout_hashes:
             require(h not in md_text, f"{rel_path}: forbidden Scout commit hash {h}")
         in_code = False
@@ -531,6 +891,11 @@ def verify_repo_hygiene(repo_root):
                 no_verbatim = verbatim_math_re.sub("", raw_line)
                 for m in bare_math_re.finditer(no_verbatim):
                     require("|" not in m.group(1), f"{rel_path} raw pipe in table math at line {lineno}: {m.group(0)}")
+
+    for data_name in DATA_FILES:
+        data_txt = (repo_root / "data" / data_name).read_text(encoding="utf-8")
+        require(scout_word_re.search(data_txt) is None, f"data/{data_name}: forbidden Scout reference")
+        require(forbidden_nicknames_re.search(data_txt) is None, f"data/{data_name}: forbidden internal colleague nickname")
 
     # Scan release text files, excluding Git metadata and local environment files.
     text_suffixes = {".md", ".json", ".cff", ".py", ".txt", ".yml", ""}
@@ -570,6 +935,7 @@ def run_all_checks(repo_root):
     verify_one_eighteenth_dataset(data_dir)
     verify_milne_dataset(data_dir)
     verify_trapped_cones_dataset(data_dir)
+    verify_unified_v3_dataset(data_dir)
     verify_manifest(repo_root)
     return docs_checked, files_scanned
 
@@ -587,7 +953,7 @@ def halve_crossing_delays(data):
 
 
 def run_tamper_self_tests(repo_root):
-    sheet, stored, milne, trapped = (f"data/{name}" for name in DATA_FILES)
+    sheet, stored, milne, trapped, unified_v3 = (f"data/{name}" for name in DATA_FILES)
     fake_email = "fake.user" + chr(64) + "example.org"
     probes = (
         ("crossed_wave_null", "crossed-wave null p0",
@@ -608,6 +974,14 @@ def run_tamper_self_tests(repo_root):
          lambda d: mutate_json(d / sheet, lambda x: x["sparc_blind_5fold_cv_fa32127d1"]["cohorts"]["123"]["total"].__setitem__("M_bar_sqrt", 0.01))),
         ("rescaled_delays", "crossing delay from profile",
          lambda d: mutate_json(d / milne, halve_crossing_delays)),
+        ("v3_pregeom_ppn_gamma", "eps_eta=0 D0s/D2 = -1/2",
+         lambda d: mutate_json(d / unified_v3, lambda x: x["pregeometric_emergent_metric"]["epsilon_eta_0_pregeometric_tdiff"]["samples"][0].__setitem__("transverse_residue_ratio_D0s_over_D2", -0.25))),
+        ("v3_electron_g2", "recorded g_exact = 2.0000000",
+         lambda d: mutate_json(d / unified_v3, lambda x: x["helical_electron_ring_and_drift"]["exact_g2_virial_point"].__setitem__("g_exact", 1.5))),
+        ("v3_sargent_fermi", "closed-form 3-body Fermi integral",
+         lambda d: mutate_json(d / unified_v3, lambda x: x["proton_neutron_and_3d_deuteron"]["neutron_3body_sargent_fermi_lifetime"].__setitem__("f_Fermi_bare", 2.5))),
+        ("v3_deuteron_quadrupole", "deuteron quadrupole moment Q_d must be strictly positive",
+         lambda d: mutate_json(d / unified_v3, lambda x: x["proton_neutron_and_3d_deuteron"]["deuteron_3D_two_center_and_coupled_SD"]["coupled_3S1_3D1_observables"].__setitem__("Q_d_fm2", -0.1))),
         ("changed_readme_number", "SHA-256 mismatch: README.md",
          lambda d: (d / "README.md").write_text((d / "README.md").read_text().replace("0.07556", "9.99999"))),
     )

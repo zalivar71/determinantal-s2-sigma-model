@@ -10,16 +10,18 @@ authors:
 license: "MIT"
 repository-code: "https://github.com/zalivar71/determinantal-s2-sigma-model"
 url: "https://github.com/zalivar71/determinantal-s2-sigma-model"
-version: "2.0.0"
-date-released: "2026-12-05"
+version: "3.0.0"
+date-released: "2026-12-07"
 keywords:
   - "determinantal sigma model"
   - "S^2 wave maps"
+  - "pre-geometric emergent gravity"
   - "quasilinear hyperbolic PDE"
   - "Hopf solitons"
+  - "helical vortex rings"
   - "trapped surfaces"
   - "Milne wave memory"
-  - "birefringence"
+  - "proton-electron mass ratio drift"
   - "reproducible verification"
 references:
   - type: generic
@@ -40,3 +42,27 @@ references:
       - family-names: "Zuikov"
         given-names: "Vladimir"
     doi: "10.5281/zenodo.24872398"
+  - type: generic
+    title: "π_4(S²) Odd Cycles, Optical Black-Hole Reopening, Blind 5-Fold Cross-Validated SPARC Scaling, and GL(3) Tensor Virial Bounds in the Determinantal S² Sigma Model"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.24889253"
+  - type: generic
+    title: "Open-Space Helical Obstructions, Prepared-Pair Separation, and Retarded Balance in the Determinantal S² Sigma Model"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.24906868"
+  - type: generic
+    title: "Preregistered & Frozen Falsifiable Prediction Record: Positive Present-Epoch Drift of the Proton-to-Electron Mass Ratio"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.24918345"
+  - type: generic
+    title: "Scale-Variable Concavity, Weighted Minimax Counterexamples, Tensor Schur Dichotomy, and Helical Plaquette Bounds in the Determinantal S² Sigma Model"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.24933358"
