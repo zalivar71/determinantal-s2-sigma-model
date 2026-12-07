@@ -4,13 +4,14 @@
 
 **Author:** Vladimir Zuikov (Independent Researcher · ORCID [`0009-0006-5973-0085`](https://orcid.org/0009-0006-5973-0085))  
 **Public GitHub Repository:** [`https://github.com/zalivar71/determinantal-s2-sigma-model`](https://github.com/zalivar71/determinantal-s2-sigma-model)  
-**Permanent CERN Zenodo Index:** [All 20 Live Records (`creators.orcid:0009-0006-5973-0085`)](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest)  
+**Permanent CERN Zenodo Index:** [All 21 Live Records (`creators.orcid:0009-0006-5973-0085`)](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest)  
 **Journal Submissions:** `RSPA-2026-1338` (*Proc. R. Soc. A*) · `JPhysA-126924` (*J. Phys. A*) · `NON-112071` (*Nonlinearity*)  
 **Public Research Log & Popular Essays:** [Substack (`zalivar.substack.com`)](https://zalivar.substack.com) · [Medium (`medium.com/@zalivar`)](https://medium.com/@zalivar)
 
 > **New here? Quick Navigation (No Equations Needed First):**
 > - **Talk With Your Own AI (2 min):** [Drop `docs/` into ChatGPT, Claude, Gemini, or DeepSeek + 3 ready prompts](#3-talk-with-your-own-ai-about-this-world-zero-trust--big-picture-guide) · [Full AI Guide (`docs/00_HOW_TO_DISCUSS_WITH_AI.md`)](docs/00_HOW_TO_DISCUSS_WITH_AI.md)
 > - **Program Disposition (What Is Covered vs. Open):** [12-Sector Audit Scoreboard](#6-12-sector-internal-audit-scoreboard) · [General Relativity Docking Table](#6b-general-relativity-docking-scoreboard-scoped-results-and-open-questions) · [Proved / Excluded / Open Breakdown](#detailed-status-breakdown-proved-vs-falsified--excluded-vs-open)
+> - **Frozen Falsifiable Prediction ($`\dot\mu/\mu > 0`$, Dec 6, 2026):** [Proton-to-Electron Mass-Ratio Drift Capsule (`predictions/`)](predictions/2026-12-06-proton-electron-mass-ratio-drift/FROZEN_PREDICTION_PROTON_ELECTRON_DRIFT_2026_12_06.md) · [Standalone Verifier](predictions/2026-12-06-proton-electron-mass-ratio-drift/verify_frozen_prediction.py) · [Certificate JSON](predictions/2026-12-06-proton-electron-mass-ratio-drift/prediction_certificate.json)
 > - **Plain-Language Essays & Lab Logs:** [Substack (`zalivar.substack.com`)](https://zalivar.substack.com) · [Medium (`medium.com/@zalivar`)](https://medium.com/@zalivar)
 >   - **Full Cosmic Cycle (Post #12):** [Medium](https://medium.com/@zalivar/no-big-bang-singularity-no-dark-matter-no-eternal-black-holes-the-entire-life-cycle-of-the-22df30852059) · [Substack](https://zalivar.substack.com/p/from-smooth-reopening-to-black-holes)
 >   - **Dark Matter / 153 SPARC Galaxies (Post #11):** [Medium](https://medium.com/@zalivar/where-did-dark-matter-go-09f2d9055abe) · [Substack](https://zalivar.substack.com/p/where-did-dark-matter-go-how-a-phase)
@@ -90,8 +91,15 @@ The `docs/` directory houses the self-contained AI-discussion guide and all nine
 | 07 | [`docs/BLIND_07_LATE_COSMOLOGY.md`](docs/BLIND_07_LATE_COSMOLOGY.md) | Late-Time Cosmology ($`\tau^3 j(a) = C`$, 6 BAO/SN Surveys) & Early Horizon | `10.5281/zenodo.24792812` |
 | 08 | [`docs/BLIND_08_ELECTRON.md`](docs/BLIND_08_ELECTRON.md) | Traveling $`H = 0`$ Vortex-Ring Sector & Non-Axisymmetric Stability | `10.5281/zenodo.24793087` |
 
-**Complete CERN Zenodo Record Series (20 Live Records through `Paper XL`, `Paper XLI` & `Paper XLII`):**  
-The 9 living monographs above plus 11 pure-PDE & audit records culminating in **`Paper XL` (`10.5281/zenodo.24867801`)**, **`Paper XLI` (`10.5281/zenodo.24872398`, Concept `10.5281/zenodo.24872397`)**, and **[`Paper XLII`](https://zenodo.org/records/24889253) (`10.5281/zenodo.24889253`, Concept `10.5281/zenodo.24889252`)** — all indexed at [zenodo.org/search?q=creators.orcid:0009-0006-5973-0085](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest).
+**Complete CERN Zenodo Record Series (21 Live Records through `Paper XL`, `Paper XLI`, `Paper XLII` & `Paper XLIII`):**  
+The 9 living monographs above plus 12 pure-PDE & audit records culminating in **`Paper XL` (`10.5281/zenodo.24867801`)**, **`Paper XLI` (`10.5281/zenodo.24872398`, Concept `10.5281/zenodo.24872397`)**, **[`Paper XLII`](https://zenodo.org/records/24889253) (`10.5281/zenodo.24889253`, Concept `10.5281/zenodo.24889252`)**, and **[`Paper XLIII`](https://zenodo.org/records/24906868) (`10.5281/zenodo.24906868`, Concept `10.5281/zenodo.24906867`, Packages `150–153`)** — all indexed at [zenodo.org/search?q=creators.orcid:0009-0006-5973-0085](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest).
+
+| Record | Scope / Sealed Packages | Zenodo Version DOI | Concept DOI |
+|---|---|---|---|
+| `Paper XL` | Hyperboloid Breakdown, Fold Bifurcations, Two-Polarization Budgets & Planar Layers | [`10.5281/zenodo.24867801`](https://zenodo.org/records/24867801) | — |
+| `Paper XLI` | Two-Regime $`\pi`$-Sheet Green Operator, Retarded Memory Tower, Rank $`\le 2`$ & `1/18` Limit | [`10.5281/zenodo.24872398`](https://zenodo.org/records/24872398) | `10.5281/zenodo.24872397` |
+| `Paper XLII` | $`\pi_4(S^2)`$ Odd Cycles, Optical Black-Hole Reopening, SPARC 5-Fold CV & $`GL(3)`$ Virial | [`10.5281/zenodo.24889253`](https://zenodo.org/records/24889253) | `10.5281/zenodo.24889252` |
+| `Paper XLIII` | Open-Space Helical Obstructions, Prepared-Pair Separation & Retarded Balance (`Packages 150–153`) | [`10.5281/zenodo.24906868`](https://zenodo.org/records/24906868) | `10.5281/zenodo.24906867` |
 
 ---
 
@@ -110,7 +118,7 @@ The JSON files contain benchmark summaries exported from the cited sources. The 
 
 ## 6. 12-Sector Internal Audit Scoreboard
 
-This table reflects our own strict internal audit as of **December 5, 2026** (through `Paper XL`, `Paper XLI`, `Paper XLII`, `NON-112071`, `Package 145–146`, and the independent verification benchmarks). The physical names label candidate comparisons. The results and open conditions apply to the model classes specified in the table and linked monographs.
+This table reflects our own strict internal audit as of **December 7, 2026** (through `Paper XL`, `Paper XLI`, `Paper XLII`, `Paper XLIII`, `NON-112071`, `Packages 145–153`, and the independent verification benchmarks). The physical names label candidate comparisons. The results and open conditions apply to the model classes specified in the table and linked monographs.
 
 | # | Physical Sector | Internal Audit Status | What Is Covered (Proved Theorems & Verified 3D Runs) | What Is NOT Covered Yet (`OPEN` Walls) |
 |---|---|---|---|---|

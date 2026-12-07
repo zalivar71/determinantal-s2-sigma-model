@@ -1,0 +1,54 @@
+{
+  "timestamp_utc": "2026-12-06T20:31Z",
+  "author": "Zuikov, Vladimir",
+  "orcid": "0009-0006-5973-0085",
+  "codata_inputs": {
+    "alpha_EM_inv": 137.035999177,
+    "m_p_GeV": 0.938272088,
+    "tau_p_s": 7.015150139476386e-25,
+    "mu_lab": 1836.1526731121462,
+    "mu_hydrogen_threshold": 725.4686552496065,
+    "W4_0": 0.15493339023105757
+  },
+  "scales": {
+    "M_p_over_Lambda_UV_3d_relaxed": 177.03617713949257,
+    "M_p_over_Lambda_UV_variational_range": [
+      191.6601733739504,
+      193.11021128993167
+    ],
+    "mu_radiative_corridor": [
+      857.5141337727941,
+      2999.22235992752
+    ],
+    "S_mon_1x1": 107.62782207295004,
+    "K_det_1_zero_mode": 4.138780001054054
+  },
+  "channel_A_space_memory_instanton": {
+    "sign_today": "+1 (electron loses residual mass, mu = m_p/m_e increases)",
+    "sign_past_z_gt_0": "-1 (Delta mu / mu < 0 at z > 0)",
+    "bare_rate_yr_inv_range": [
+      4.217863610332844e-18,
+      4.600825357529656e-18
+    ],
+    "zero_mode_rate_yr_inv_range": [
+      1.7456809557619228e-17,
+      1.904180397808611e-17
+    ],
+    "combined_falsifiable_band_yr_inv": [
+      4.217863610332844e-18,
+      1.904180397808611e-17
+    ],
+    "molecular_vib_over_el_drift_yr_inv": [
+      -9.520901989043055e-18,
+      -2.108931805166422e-18
+    ],
+    "quasar_z2p5_delta_mu_over_mu_range": [
+      -2.0945984375894722e-07,
+      -4.639649971366128e-08
+    ]
+  },
+  "channel_B_classical_milne_rotor_floor": {
+    "a_today_upper": 1e-05,
+    "max_drift_yr_inv": 1.2077294685990338e-21
+  }
+}
