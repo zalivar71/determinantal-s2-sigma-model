@@ -13,7 +13,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B -O verify_all.py --self-test-tamper
 ```
 
 Expected output:
-- `PASS: 39 SHA-256 entries, selected numerical and formula checks for 5 benchmark summaries, zero-assert AST audit, DOI text references, and local links`
+- `PASS: 44 SHA-256 entries, selected numerical and formula checks for 5 benchmark summaries, zero-assert AST audit, DOI text references, and local links`
 - `PASS: All 14/14 tamper-detection probes rejected as expected.`
 
 ---
@@ -66,6 +66,6 @@ The repository explicitly marks the following problems as **`OPEN`**:
 ## 5. Key Files to Read Next
 
 1. [`verify_all.py`](verify_all.py) — Executable ground truth for all algebraic identities, bounds, quadratures, and SHA-256 seals.
-2. [`README.md`](README.md) — 12-Sector Scoreboard, General Relativity Docking Table, and CERN Zenodo DOI index (`42` live deposits across `23` concept records).
+2. [`README.md`](README.md) — 12-Sector Scoreboard, General Relativity Docking Table, and CERN Zenodo DOI index (`44` live deposits across `24` concept records, including the symplectic Mercury `1PN/1.5PN` & `BepiColombo MORE` verifier capsule [`predictions/2026-12-07-mercury-bepicolombo-1pn/`](predictions/2026-12-07-mercury-bepicolombo-1pn/verify_mercury_1pn.py), `DOI: 10.5281/zenodo.24945848`).
 3. [`data/unified_branch_pregeometry_and_solitons_v3.json`](data/unified_branch_pregeometry_and_solitons_v3.json) — Machine-readable `v3.0` unified-branch benchmark certificate.
 4. [`docs/00_HOW_TO_DISCUSS_WITH_AI.md`](docs/00_HOW_TO_DISCUSS_WITH_AI.md) & [`docs/BLIND_00_DETERMINANTAL_S2_MODEL.md`](docs/BLIND_00_DETERMINANTAL_S2_MODEL.md) — Full self-contained monographs (byte-identical to CERN Zenodo `Version 3.0`, `DOI: 10.5281/zenodo.24938236`).

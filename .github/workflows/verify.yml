@@ -22,4 +22,6 @@ jobs:
         run: sha256sum -c SHA256SUMS
 
       - name: Run standalone verification and tamper self-tests
-        run: python3 -B -O verify_all.py --self-test-tamper
+        run: |
+          python3 -B -O verify_all.py --self-test-tamper
+          python3 -B -O predictions/2026-12-07-mercury-bepicolombo-1pn/verify_mercury_1pn.py --self-test-tamper

@@ -53,11 +53,17 @@ DATA_FILES = (
 FIGURES = tuple(f"docs/{name[:-3]}_FIG1.png" for name in EXPECTED_DOCS if name.startswith("BLIND_"))
 HERO = "assets/hero_preview_determinantal_s2.png"
 PREDICTION_DIR = "predictions/2026-12-06-proton-electron-mass-ratio-drift"
+MERCURY_PRED_DIR = "predictions/2026-12-07-mercury-bepicolombo-1pn"
 PREDICTION_FILES = (
     f"{PREDICTION_DIR}/FROZEN_PREDICTION_PROTON_ELECTRON_DRIFT_2026_12_06.md",
     f"{PREDICTION_DIR}/prediction_certificate.json",
     f"{PREDICTION_DIR}/verify_frozen_prediction.py",
     f"{PREDICTION_DIR}/SHA256SUMS_PREDICTION.txt",
+    f"{MERCURY_PRED_DIR}/FROZEN_PREDICTION_MERCURY_1PN_BEPICOLOMBO_2026_12_07.md",
+    f"{MERCURY_PRED_DIR}/MERCURY_1PN_BEPICOLOMBO_CASSINI_Q2_FIG1.png",
+    f"{MERCURY_PRED_DIR}/mercury_prediction_certificate.json",
+    f"{MERCURY_PRED_DIR}/verify_mercury_1pn.py",
+    f"{MERCURY_PRED_DIR}/SHA256SUMS_MERCURY.txt",
 )
 RELEASE_FILES = (
     ".github/workflows/verify.yml", ".gitignore", "AGENTS.md", "CITATION.cff", "CONTRIBUTING.md", "CREDITS.md",

@@ -1,0 +1,157 @@
+{
+  "timestamp_utc": "2026-12-07T17:35Z",
+  "version": "1.1",
+  "author": "Zuikov, Vladimir",
+  "orcid": "0009-0006-5973-0085",
+  "V_double_prime_stat_at_v1": 0.006077147373278224,
+  "V_double_prime_sample_checks": [
+    {
+      "alpha": 0.003095,
+      "v": 1.0,
+      "V_double_prime": 0.006077147373278224,
+      "fd_rel_err": 3.808266812418844e-09
+    },
+    {
+      "alpha": 0.003095,
+      "v": 0.6,
+      "V_double_prime": 0.006166538405680281,
+      "fd_rel_err": 2.376079114198535e-09
+    },
+    {
+      "alpha": 0.003095,
+      "v": 1.8,
+      "V_double_prime": 0.005905904725798691,
+      "fd_rel_err": 1.2121012609337859e-08
+    },
+    {
+      "alpha": 0.01,
+      "v": 1.0,
+      "V_double_prime": 0.018867924528301883,
+      "fd_rel_err": 1.47204581857352e-09
+    }
+  ],
+  "unimodular_determinant_sample_checks": {
+    "kerr_schild_sample_points": 9,
+    "max_abs_det_KS_plus_1": 3.552713678800501e-15,
+    "exterior_chart_sample_points": 48,
+    "max_abs_det_exterior_chart_plus_1": 6.661338147750939e-16
+  },
+  "mercury_yoshida4_branches": {
+    "Pair1_NASA_FactSheet_J2000_gamma1_beta1": {
+      "a_AU": 0.38709893,
+      "e": 0.20563069,
+      "gamma_PPN": 1.0,
+      "beta_PPN": 1.0,
+      "yoshida4_symplectic_arcsec_per_cy": 42.98044718146746,
+      "analytic_1PN_arcsec_per_cy": 42.980473073395224,
+      "max_dH_symplectic": 6.750155989720952e-13
+    },
+    "Pair2_JPL_Table1_1800_2050_gamma1_beta1": {
+      "a_AU": 0.38709927,
+      "e": 0.20563593,
+      "gamma_PPN": 1.0,
+      "beta_PPN": 1.0,
+      "yoshida4_symplectic_arcsec_per_cy": 42.98044952710335,
+      "analytic_1PN_arcsec_per_cy": 42.98047541008069,
+      "max_dH_symplectic": 6.790124018607457e-13
+    },
+    "Test_Metric_Pair1_gamma1_beta2": {
+      "a_AU": 0.38709893,
+      "e": 0.20563069,
+      "gamma_PPN": 1.0,
+      "beta_PPN": 2.0,
+      "yoshida4_symplectic_arcsec_per_cy": 28.65363696925055,
+      "analytic_1PN_arcsec_per_cy": 28.653648715596812,
+      "max_dH_symplectic": 6.777911565336581e-13
+    },
+    "Test_Metric_Pair1_gamma1_beta0": {
+      "a_AU": 0.38709893,
+      "e": 0.20563069,
+      "gamma_PPN": 1.0,
+      "beta_PPN": 0.0,
+      "yoshida4_symplectic_arcsec_per_cy": 57.30725091443774,
+      "analytic_1PN_arcsec_per_cy": 57.307297431193625,
+      "max_dH_symplectic": 6.693534615465069e-13
+    },
+    "Nordstrom_Pair1_gammam1_betahalf": {
+      "a_AU": 0.38709893,
+      "e": 0.20563069,
+      "gamma_PPN": -1.0,
+      "beta_PPN": 0.5,
+      "yoshida4_symplectic_arcsec_per_cy": -7.163414484772928,
+      "analytic_1PN_arcsec_per_cy": -7.163412178899203,
+      "max_dH_symplectic": 6.75626221635639e-13
+    }
+  },
+  "park2017_table3_separate_terms": {
+    "gravitoelectric_1PN_obs_arcsec_per_cy": [
+      42.9799,
+      0.0009
+    ],
+    "lense_thirring_1p5PN_analytic_arcsec_per_cy": -0.0020361099919128465,
+    "lense_thirring_1p5PN_park_table3_arcsec_per_cy": [
+      -0.002,
+      0.0002
+    ],
+    "solar_oblateness_J2_analytic_arcsec_per_cy": 0.028427783448910303,
+    "solar_oblateness_J2_park_table3_arcsec_per_cy": [
+      0.0286,
+      0.0011
+    ],
+    "schettino2018_MORE_unconstrained_J2_GS_correlation": 0.9928
+  },
+  "other_inner_bodies_analytic_1PN": {
+    "Venus": {
+      "analytic_1PN_arcsec_per_cy": 8.62459936934741,
+      "observed_arcsec_per_cy": 8.62,
+      "obs_sigma": 0.05
+    },
+    "Earth": {
+      "analytic_1PN_arcsec_per_cy": 3.838705086503149,
+      "observed_arcsec_per_cy": 3.84,
+      "obs_sigma": 0.05
+    },
+    "Icarus": {
+      "analytic_1PN_arcsec_per_cy": 10.056857783978971,
+      "observed_arcsec_per_cy": 10.05,
+      "obs_sigma": 0.08
+    }
+  },
+  "exported_2D_FEM_quadrupole_eta1p75": {
+    "normalization_formula": "Q_2 = (3/2) * (a_Milne / r_M) * q_2",
+    "a_Milne_m_s2": 1.0966475984338551e-10,
+    "r_M_AU": 7353.546772079499,
+    "Q2_scale_factor_1e_27_s_m2_per_q2": 149.53266718839154,
+    "q2_dimensionless": {
+      "mu_1_x_over_1px_256x96": 0.2431124,
+      "mu_2_x_over_sqrt1px2_256x96": 0.1306384,
+      "mu_3_x_over_1px3_13_256x96": 0.0772492,
+      "mu_exp_sqrt_1_m_emx2_256x96": 0.062084,
+      "mu_8_x_over_1px8_18_256x96": 0.015195,
+      "mu_inf_min_x_1_256x96": 0.0062675,
+      "mu_inf_min_x_1_384x128": 0.006273,
+      "mu_inf_Green_384x128": 0.0062812
+    },
+    "Q2_in_1e_27_s_m2": {
+      "mu_1_x_over_1px_256x96": 36.35324559857113,
+      "mu_2_x_over_sqrt1px2_256x96": 19.53470838922397,
+      "mu_3_x_over_1px3_13_256x96": 11.551278914169497,
+      "mu_exp_sqrt_1_m_emx2_256x96": 9.283586109724101,
+      "mu_8_x_over_1px8_18_256x96": 2.2721488779276093,
+      "mu_inf_min_x_1_256x96": 0.937195991603244,
+      "mu_inf_min_x_1_384x128": 0.9380184212727802,
+      "mu_inf_Green_384x128": 0.939244589143725
+    },
+    "suppression_ratio_mu2_over_mu_inf_256x96": 20.84378141204627,
+    "hees2014_cassini_Q2_1e_27_s_m2": {
+      "mean": 3.0,
+      "sigma_1": 3.0,
+      "upper_2sigma": 9.0
+    },
+    "park2026_cassini_DE440_Q2_1e_27_s_m2": {
+      "mean": 1.6,
+      "sigma_1": 1.8,
+      "upper_2sigma": 5.2
+    }
+  }
+}
