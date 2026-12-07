@@ -80,20 +80,20 @@ Try pasting any of these three starter prompts (full guide in [`docs/00_HOW_TO_D
 
 The `docs/` directory houses the self-contained AI-discussion guide and all nine living monographs (`BLIND_00`–`BLIND_08`, `v3.0`), each permanently archived on CERN Zenodo under its Concept DOI (which always resolves to the latest version):
 
-| # | File in `docs/` | Topic | CERN Zenodo Concept DOI |
-|---|---|---|---|
-| — | [`docs/00_HOW_TO_DISCUSS_WITH_AI.md`](docs/00_HOW_TO_DISCUSS_WITH_AI.md) | Blind-Protocol Guide & Adversarial AI Audit Prompts (`v3.0`) | — |
-| 00 | [`docs/BLIND_00_DETERMINANTAL_S2_MODEL.md`](docs/BLIND_00_DETERMINANTAL_S2_MODEL.md) | Manifesto & Complete Map of the Determinantal $`S^2`$ Model | `10.5281/zenodo.24793340` |
-| 01 | [`docs/BLIND_01_PROTON.md`](docs/BLIND_01_PROTON.md) | Topological $`H = \pm 1`$ Hopf Solitons & PRad Form Factor | `10.5281/zenodo.24791651` |
-| 02 | [`docs/BLIND_02_NEUTRINO.md`](docs/BLIND_02_NEUTRINO.md) | Neutral Chiral Waves & Achromatic $`-I_2`$ Holonomy | `10.5281/zenodo.24792304` |
-| 03 | [`docs/BLIND_03_NUCLEAR_BINDING.md`](docs/BLIND_03_NUCLEAR_BINDING.md) | Multi-Hopf Binding, 3-Body Neutron Lifetime & 3D Polarized Deuteron | `10.5281/zenodo.24792423` |
-| 04 | [`docs/BLIND_04_LIGHT_AND_CHARGE.md`](docs/BLIND_04_LIGHT_AND_CHARGE.md) | Causal Light Cones, Birefringence & Topological Charge | `10.5281/zenodo.24792542` |
-| 05 | [`docs/BLIND_05_SPIN_AND_QUANTUM_PHASE.md`](docs/BLIND_05_SPIN_AND_QUANTUM_PHASE.md) | $`\pi_4(S^2) = \mathbb{Z}_2`$ Spinor Holonomy, Helical $`g = 2`$ & Quantum Walls | `10.5281/zenodo.24792696` |
-| 06 | [`docs/BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md`](docs/BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md) | Pre-Geometric Emergent Metric ($`\gamma_{\mathrm{PPN}} = 1`$), Trapped Cones & SPARC | `10.5281/zenodo.24790699` |
-| 07 | [`docs/BLIND_07_LATE_COSMOLOGY.md`](docs/BLIND_07_LATE_COSMOLOGY.md) | Late-Time Cosmology, 4D Bianchi Memory Loop & $`\dot\mu/\mu > 0`$ Trajectory | `10.5281/zenodo.24792812` |
-| 08 | [`docs/BLIND_08_ELECTRON.md`](docs/BLIND_08_ELECTRON.md) | Helical $`H = 0`$ Electron Vortex Ring ($`g = 2`$) & Radiative Slimming Floor | `10.5281/zenodo.24793087` |
+| # | File in `docs/` | Topic | Zenodo `v3.0` Version DOI | CERN Zenodo Concept DOI |
+|---|---|---|---|---|
+| — | [`docs/00_HOW_TO_DISCUSS_WITH_AI.md`](docs/00_HOW_TO_DISCUSS_WITH_AI.md) | Blind-Protocol Guide & Adversarial AI Audit Prompts (`v3.0`) | [`10.5281/zenodo.24938236`](https://zenodo.org/records/24938236) | `10.5281/zenodo.24793340` |
+| 00 | [`docs/BLIND_00_DETERMINANTAL_S2_MODEL.md`](docs/BLIND_00_DETERMINANTAL_S2_MODEL.md) | Manifesto, Complete Map & Hard-Frozen `v3.0` Data/Verifier Archive | [`10.5281/zenodo.24938236`](https://zenodo.org/records/24938236) | `10.5281/zenodo.24793340` |
+| 01 | [`docs/BLIND_01_PROTON.md`](docs/BLIND_01_PROTON.md) | Topological $`H = \pm 1`$ Hopf Solitons & PRad Form Factor | [`10.5281/zenodo.24938340`](https://zenodo.org/records/24938340) | `10.5281/zenodo.24791651` |
+| 02 | [`docs/BLIND_02_NEUTRINO.md`](docs/BLIND_02_NEUTRINO.md) | Neutral Chiral Waves & Achromatic $`-I_2`$ Holonomy | [`10.5281/zenodo.24938385`](https://zenodo.org/records/24938385) | `10.5281/zenodo.24792304` |
+| 03 | [`docs/BLIND_03_NUCLEAR_BINDING.md`](docs/BLIND_03_NUCLEAR_BINDING.md) | Multi-Hopf Binding, 3-Body Neutron Lifetime & 3D Polarized Deuteron | [`10.5281/zenodo.24938420`](https://zenodo.org/records/24938420) | `10.5281/zenodo.24792423` |
+| 04 | [`docs/BLIND_04_LIGHT_AND_CHARGE.md`](docs/BLIND_04_LIGHT_AND_CHARGE.md) | Causal Light Cones, Birefringence & Topological Charge | [`10.5281/zenodo.24938487`](https://zenodo.org/records/24938487) | `10.5281/zenodo.24792542` |
+| 05 | [`docs/BLIND_05_SPIN_AND_QUANTUM_PHASE.md`](docs/BLIND_05_SPIN_AND_QUANTUM_PHASE.md) | $`\pi_4(S^2) = \mathbb{Z}_2`$ Spinor Holonomy, Helical $`g = 2`$ & Quantum Walls | [`10.5281/zenodo.24938542`](https://zenodo.org/records/24938542) | `10.5281/zenodo.24792696` |
+| 06 | [`docs/BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md`](docs/BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md) | Pre-Geometric Emergent Metric ($`\gamma_{\mathrm{PPN}} = 1`$), Trapped Cones & SPARC | [`10.5281/zenodo.24938603`](https://zenodo.org/records/24938603) | `10.5281/zenodo.24790699` |
+| 07 | [`docs/BLIND_07_LATE_COSMOLOGY.md`](docs/BLIND_07_LATE_COSMOLOGY.md) | Late-Time Cosmology, 4D Bianchi Memory Loop & $`\dot\mu/\mu > 0`$ Trajectory | [`10.5281/zenodo.24938757`](https://zenodo.org/records/24938757) | `10.5281/zenodo.24792812` |
+| 08 | [`docs/BLIND_08_ELECTRON.md`](docs/BLIND_08_ELECTRON.md) | Helical $`H = 0`$ Electron Vortex Ring ($`g = 2`$) & Radiative Slimming Floor | [`10.5281/zenodo.24938840`](https://zenodo.org/records/24938840) | `10.5281/zenodo.24793087` |
 
-**Complete CERN Zenodo Record Series (23 Unique Concept Records / 33 Live Deposits through `Paper XL`–`Paper XLIV` & Frozen Prediction `10.5281/zenodo.24918345`):**  
+**Complete CERN Zenodo Record Series (23 Unique Concept Records / 42 Live Deposits through `BLIND_00`–`BLIND_08` `v3.0`, `Paper XL`–`Paper XLIV` & Frozen Prediction `10.5281/zenodo.24918345`):**  
 The 9 living monographs above plus 14 pure-PDE, audit, and preregistered prediction records culminating in **`Paper XL` (`10.5281/zenodo.24867801`)**, **`Paper XLI` (`10.5281/zenodo.24872398`, Concept `10.5281/zenodo.24872397`)**, **[`Paper XLII`](https://zenodo.org/records/24889253) (`10.5281/zenodo.24889253`, Concept `10.5281/zenodo.24889252`)**, **[`Paper XLIII`](https://zenodo.org/records/24906868) (`10.5281/zenodo.24906868`, Concept `10.5281/zenodo.24906867`, Packages `150–153`)**, **[`Frozen Prediction: Proton-to-Electron Drift`](https://zenodo.org/records/24918345) (`10.5281/zenodo.24918345`, Concept `10.5281/zenodo.24918344`)**, and **[`Paper XLIV`](https://zenodo.org/records/24933358) (`10.5281/zenodo.24933358`, Concept `10.5281/zenodo.24933357`, Packages `154–157`)** — all indexed at [zenodo.org/search?q=creators.orcid:0009-0006-5973-0085](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest).
 
 | Record | Scope / Sealed Packages | Zenodo Version DOI | Concept DOI |
