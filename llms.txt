@@ -1,0 +1,17 @@
+# The Determinantal S^2 Sigma Model (v3.0) — Canonical Verification & Monograph Hub
+
+> Potential-free Born-Infeld-type determinantal field theory for a single unit-sphere field N : M^4 -> S^2 (L_alpha = -[F_alpha(D) - F_alpha(b)], F_alpha(D) = (sqrt(D) + alpha*D)/(1 + 2*alpha)), archived across 23 CERN Zenodo Concept DOIs (42 live deposits) with a 2-second zero-dependency Python verification suite.
+
+## Quick Verification
+- Run `PYTHONDONTWRITEBYTECODE=1 python3 -B -O verify_all.py --self-test-tamper` (Python 3 stdlib only, 0 external packages, 14 tamper probes).
+
+## Core Entry Points for AI Agents
+- [AGENTS.md](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/AGENTS.md): Cold-start adversarial audit protocol, 3-tier epistemic separation (Tier I exact theorems vs Tier II solver benchmarks vs Tier III OPEN walls), and 1-scale vs 2-scale dictionary guide.
+- [verify_all.py](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/verify_all.py): Zero-assert executable verification of the 20x20 pre-geometric Schur dichotomy (epsilon_eta=0 => m_g=m_BD=0, gamma_PPN=1), helical H=0 vortex ring Dirac g=2 identity, pi-sheet Gamma impedance, GL(3) virial bounds, Sargent-Fermi integral, and SHA-256 integrity.
+- [README.md](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/README.md): Master 12-Sector Audit Scoreboard and CERN Zenodo DOI registry.
+- [data/unified_branch_pregeometry_and_solitons_v3.json](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/data/unified_branch_pregeometry_and_solitons_v3.json): Unified v3.0 numerical benchmark summary.
+
+## CERN Zenodo Hard-Frozen Primary Anchors
+- Paper XLIV (Packages 154-157, 20x20 Schur Dichotomy & Weighted Minimax): https://zenodo.org/records/24933358 (DOI: 10.5281/zenodo.24933358)
+- Living Monograph Series v3.0 & Hard-Frozen Data Archive: https://zenodo.org/records/24938236 (DOI: 10.5281/zenodo.24938236)
+- Timestamped Falsifiable Atomic/Nuclear Clock Drift Prediction: https://zenodo.org/records/24918345 (DOI: 10.5281/zenodo.24918345)

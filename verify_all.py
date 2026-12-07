@@ -60,8 +60,8 @@ PREDICTION_FILES = (
     f"{PREDICTION_DIR}/SHA256SUMS_PREDICTION.txt",
 )
 RELEASE_FILES = (
-    ".github/workflows/verify.yml", ".gitignore", "CITATION.cff", "CONTRIBUTING.md", "CREDITS.md", "LICENSE",
-    "README.md", "verify_all.py", HERO, *FIGURES, *PREDICTION_FILES,
+    ".github/workflows/verify.yml", ".gitignore", "AGENTS.md", "CITATION.cff", "CONTRIBUTING.md", "CREDITS.md",
+    "LICENSE", "README.md", "llms.txt", "verify_all.py", HERO, *FIGURES, *PREDICTION_FILES,
     *(f"docs/{name}" for name in EXPECTED_DOCS),
     *(f"data/{name}" for name in DATA_FILES),
 )
