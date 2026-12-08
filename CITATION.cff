@@ -67,3 +67,15 @@ references:
       - family-names: "Zuikov"
         given-names: "Vladimir"
     doi: "10.5281/zenodo.24933358"
+  - type: generic
+    title: "Mercury 1PN Perihelion Advance, BepiColombo MORE Covariance, and Tested-Family Cassini Q₂ Capsule (v1.1)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.24945848"
+  - type: generic
+    title: "Sharp Ring Virials, Critical 4D Area Gaps, Reflection Obstructions, and Bessel Cylinder Thresholds in the Determinantal S² Sigma Model (Paper XLV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.24968799"
