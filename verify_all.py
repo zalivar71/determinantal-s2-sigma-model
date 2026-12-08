@@ -806,6 +806,7 @@ def verify_repo_hygiene(repo_root):
         ("10.5281/zenodo.24933358", "Paper XLIV"),
         ("10.5281/zenodo.24945848", "Mercury 1PN Capsule v1.1"),
         ("10.5281/zenodo.24968799", "Paper XLV"),
+        ("10.5281/zenodo.24976562", "Paper XLVI"),
     ):
         require(live_doi in readme_text, f"README.md missing {label} DOI {live_doi}")
         require(live_doi in citation_text, f"CITATION.cff missing {label} DOI {live_doi}")

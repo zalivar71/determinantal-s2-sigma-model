@@ -79,3 +79,9 @@ references:
       - family-names: "Zuikov"
         given-names: "Vladimir"
     doi: "10.5281/zenodo.24968799"
+  - type: generic
+    title: "Volume Stationarity, Pocket Asymptotics, Canonical Constraint Reduction, and Low-Frequency Virial Caps in the Determinantal S² Sigma Model (Paper XLVI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.24976562"
