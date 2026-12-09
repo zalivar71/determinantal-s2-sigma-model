@@ -1,18 +1,25 @@
-# The Determinantal S^2 Sigma Model (v3.0) — Canonical Verification & Monograph Hub
+# The Determinantal S^2 Sigma Model (v4.0.0) — Canonical Verification & Monograph Hub
 
-> Potential-free Born-Infeld-type determinantal field theory for a single unit-sphere field N : M^4 -> S^2 (L_alpha = -[F_alpha(D) - F_alpha(b)], F_alpha(D) = (sqrt(D) + alpha*D)/(1 + 2*alpha)), archived across 24 CERN Zenodo Concept DOIs (44 live deposits) with a 2-second zero-dependency Python verification suite.
+> Potential-free Born-Infeld-type determinantal field theory for a single unit-sphere field N : M^4 -> S^2 (L_alpha = -[F_alpha(D) - F_alpha(b)], F_alpha(D) = (sqrt(D) + alpha*D)/(1 + 2*alpha)), indexing a curated core series of 29 CERN Zenodo Concept DOIs (58 live deposits through BLIND_00-BLIND_08 v4.0, BLIND_09 v1.0, Paper XLVII, and Paper XLVIII; out of the full public ORCID 0009-0006-5973-0085 catalog including companion and historical releases) with a 2-second zero-dependency Python verification suite.
 
 ## Quick Verification
-- Run `PYTHONDONTWRITEBYTECODE=1 python3 -B -O verify_all.py --self-test-tamper` (Python 3 stdlib only, 0 external packages, 14 tamper probes).
+- Run `PYTHONDONTWRITEBYTECODE=1 python3 -B -O verify_all.py --self-test-tamper` (Python 3 stdlib only, 0 external packages, 31 tamper probes + 1 positive release-DOI transition probe; also supports standalone `--standalone-data-zip` archive verification with 12 tamper probes).
 
 ## Core Entry Points for AI Agents
 - [AGENTS.md](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/AGENTS.md): Cold-start adversarial audit protocol, 3-tier epistemic separation (Tier I exact theorems vs Tier II solver benchmarks vs Tier III OPEN walls), and 1-scale vs 2-scale dictionary guide.
-- [verify_all.py](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/verify_all.py): Zero-assert executable verification of the 20x20 pre-geometric Schur dichotomy (epsilon_eta=0 => m_g=m_BD=0, gamma_PPN=1), helical H=0 vortex ring Dirac g=2 identity, pi-sheet Gamma impedance, GL(3) virial bounds, Sargent-Fermi integral, and SHA-256 integrity.
+- [verify_all.py](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/verify_all.py): Zero-assert executable verification of exported 6-projector/Schur-complement identities for the conditional one-loop effective action (epsilon_eta=0 => m_g=m_BD=0, gamma_PPN=1), helical H=0 vortex ring conditional virial g=2 identity (stationary attainment OPEN), pi-sheet Gamma impedance, GL(3) virial bounds, Sargent-Fermi integral, Packages 170-173 / BLIND_09 structural laws & row/column table bindings, sterile protocols, Markdown anchors, and SHA-256 integrity.
 - [README.md](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/README.md): Master 12-Sector Audit Scoreboard and CERN Zenodo DOI registry.
 - [data/unified_branch_pregeometry_and_solitons_v3.json](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/data/unified_branch_pregeometry_and_solitons_v3.json): Unified v3.0 numerical benchmark summary.
+- [data/blind_09_unique_laws.json](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/data/blind_09_unique_laws.json): Sixteen blindly sealed unique L_alpha structural laws (Packages 170-173 / Paper XLVIII / BLIND_09).
 
 ## CERN Zenodo Hard-Frozen Primary Anchors
+- Living Monograph Series v4.0 Master Record (BLIND_00 & Hard-Frozen Archive DETERMINANTAL_S2_DATA_AND_VERIFIER_v4.zip): https://zenodo.org/records/25010325 (DOI: 10.5281/zenodo.25010325, Concept: 10.5281/zenodo.24793340)
+- Living Monograph BLIND_09 v1.0 (Sixteen Blindly Sealed Unique L_alpha Structural Laws, Packages 170-173): https://zenodo.org/records/25009137 (DOI: 10.5281/zenodo.25009137, Concept: 10.5281/zenodo.25009136)
+- Living Monographs BLIND_01-BLIND_08 v4.0 Version DOIs: BLIND_01 10.5281/zenodo.25009507 (Concept 24791651), BLIND_02 10.5281/zenodo.25009555 (Concept 24792304), BLIND_03 10.5281/zenodo.25009619 (Concept 24792423), BLIND_04 10.5281/zenodo.25009768 (Concept 24792542), BLIND_05 10.5281/zenodo.25009897 (Concept 24792696), BLIND_06 10.5281/zenodo.25009958 (Concept 24790699), BLIND_07 10.5281/zenodo.25010017 (Concept 24792812), BLIND_08 10.5281/zenodo.25010065 (Concept 24793087)
+- Paper XLVIII (Packages 170-173, Legendre Asymmetry, Beltrami Saturation, Constrained Lattice Cumulants, Topological Infima & Characteristic Null Scattering): https://zenodo.org/records/25003685 (DOI: 10.5281/zenodo.25003685, Concept: 10.5281/zenodo.25003684)
+- Paper XLVII (Packages 166-169, Nonlinear Hessian Schur Complements, Canonical Trace Boundaries, Scattering & Extremal Spectra): https://zenodo.org/records/25003312 (DOI: 10.5281/zenodo.25003312, Concept: 10.5281/zenodo.25003311)
+- Paper XLVI (Packages 162-165, Volume Stationarity, Pocket Asymptotics, Canonical Constraint Reduction & Low-Frequency Virial Caps): https://zenodo.org/records/24976562 (DOI: 10.5281/zenodo.24976562, Concept: 10.5281/zenodo.24976561)
+- Paper XLV (Packages 158-161, Sharp Ring Virials, Critical 4D Area Gaps, Reflection Obstructions & Bessel Cylinder Thresholds): https://zenodo.org/records/24968799 (DOI: 10.5281/zenodo.24968799, Concept: 10.5281/zenodo.24968798)
 - Paper XLIV (Packages 154-157, 20x20 Schur Dichotomy & Weighted Minimax): https://zenodo.org/records/24933358 (DOI: 10.5281/zenodo.24933358)
-- Living Monograph Series v3.0 & Hard-Frozen Data Archive: https://zenodo.org/records/24938236 (DOI: 10.5281/zenodo.24938236)
 - Timestamped Falsifiable Atomic/Nuclear Clock Drift Prediction: https://zenodo.org/records/24918345 (DOI: 10.5281/zenodo.24918345)
-- Effective Unimodular Metric Mercury 1PN (MESSENGER / BepiColombo MORE) & Cassini Q2 Benchmark Capsule: https://doi.org/10.5281/zenodo.24945607 (Concept DOI: 10.5281/zenodo.24945607)
+- Effective Unimodular Metric Mercury 1PN (MESSENGER / BepiColombo MORE) & Cassini Q2 Benchmark Capsule: https://zenodo.org/records/24945848 (DOI: 10.5281/zenodo.24945848, Concept DOI: 10.5281/zenodo.24945607)

@@ -10,9 +10,9 @@ authors:
 license: "MIT"
 repository-code: "https://github.com/zalivar71/determinantal-s2-sigma-model"
 url: "https://github.com/zalivar71/determinantal-s2-sigma-model"
-version: "3.0.0"
-doi: "10.5281/zenodo.24938236"
-date-released: "2026-12-07"
+version: "4.0.1"
+doi: "10.5281/zenodo.25010325"
+date-released: "2026-12-09"
 keywords:
   - "determinantal sigma model"
   - "S^2 wave maps"
@@ -26,11 +26,75 @@ keywords:
   - "reproducible verification"
 references:
   - type: generic
-    title: "The Determinantal S² Sigma Model: Definition, First Principles, and Living Roadmap"
+    title: "The Determinantal S² Sigma Model: Definition, First Principles, and Living Roadmap (BLIND_00 v4.0.1)"
     authors:
       - family-names: "Zuikov"
         given-names: "Vladimir"
-    doi: "10.5281/zenodo.24793340"
+    doi: "10.5281/zenodo.25010325"
+    notes: "Version 4.0.1; Concept DOI: 10.5281/zenodo.24793340"
+  - type: generic
+    title: "The Proton: Topological H = ±1 Hopf Solitons and PRad Form Factor (BLIND_01 v4.0)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25009507"
+    notes: "Version 4.0; Concept DOI: 10.5281/zenodo.24791651"
+  - type: generic
+    title: "The Neutrino: Neutral Chiral Waves and Achromatic -I_2 Holonomy (BLIND_02 v4.0)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25009555"
+    notes: "Version 4.0; Concept DOI: 10.5281/zenodo.24792304"
+  - type: generic
+    title: "Nuclear Binding: Multi-Hopf Binding, 3-Body Neutron Lifetime, and 3D Polarized Deuteron (BLIND_03 v4.0)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25009619"
+    notes: "Version 4.0; Concept DOI: 10.5281/zenodo.24792423"
+  - type: generic
+    title: "Light and Charge: Causal Light Cones, Birefringence, and Topological Charge (BLIND_04 v4.0)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25009768"
+    notes: "Version 4.0; Concept DOI: 10.5281/zenodo.24792542"
+  - type: generic
+    title: "Spin and Quantum Phase: π_4(S²) = Z_2 Spinor Holonomy, Helical g = 2, and Quantum Walls (BLIND_05 v4.0)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25009897"
+    notes: "Version 4.0; Concept DOI: 10.5281/zenodo.24792696"
+  - type: generic
+    title: "Gravity and Optical Geometry: Pre-Geometric Emergent Metric, Trapped Cones, and SPARC (BLIND_06 v4.0)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25009958"
+    notes: "Version 4.0; Concept DOI: 10.5281/zenodo.24790699"
+  - type: generic
+    title: "Late-Time Cosmology: Homogeneous Rotor, 4D Bianchi Memory Loop, and Proton-Electron Mass Ratio Trajectory (BLIND_07 v4.0)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25010017"
+    notes: "Version 4.0; Concept DOI: 10.5281/zenodo.24792812"
+  - type: generic
+    title: "The Electron: Helical H = 0 Vortex Ring and Radiative Slimming Floor (BLIND_08 v4.0)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25010065"
+    notes: "Version 4.0; Concept DOI: 10.5281/zenodo.24793087"
+  - type: generic
+    title: "Unique Structural Laws of the Determinantal S² Action L_α: Sixteen Blindly Sealed Pure-PDE and Variational Benchmarks (BLIND_09 v1.0)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25009137"
+    notes: "Version 1.0; Concept DOI: 10.5281/zenodo.25009136"
   - type: generic
     title: "Hyperboloid Barrier Breakdown, Constrained Fold Bifurcations, Two-Polarization Wave Budgets, Planar Layers, and Resonant Phase Currents in the Determinantal S² Sigma Model"
     authors:
@@ -68,7 +132,7 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.24933358"
   - type: generic
-    title: "Mercury 1PN Perihelion Advance, BepiColombo MORE Covariance, and Tested-Family Cassini Q₂ Capsule (v1.1)"
+    title: "Effective Unimodular Metric Test on Mercury's Perihelion (MESSENGER / BepiColombo MORE) and External-Field Quadrupole Q_2 Benchmarks (Cassini)"
     authors:
       - family-names: "Zuikov"
         given-names: "Vladimir"
@@ -85,3 +149,15 @@ references:
       - family-names: "Zuikov"
         given-names: "Vladimir"
     doi: "10.5281/zenodo.24976562"
+  - type: generic
+    title: "Nonlinear Hessian Schur Complements, Canonical Trace Boundaries, Regular and Sign-Changing Scattering, and Isolated Extremal Spectra in the Determinantal S² Sigma Model (Paper XLVII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25003312"
+  - type: generic
+    title: "Legendre Asymmetry, Beltrami Saturation, Constrained Lattice Cumulants, Topological Infima, and Characteristic Null Scattering in the Determinantal S² Sigma Model (Paper XLVIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25003685"

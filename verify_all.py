@@ -16,6 +16,7 @@ import re
 import shutil
 import sys
 import tempfile
+import unicodedata
 
 
 CONCEPT_DOIS = (
@@ -41,6 +42,16 @@ EXPECTED_DOCS = (
     "BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md",
     "BLIND_07_LATE_COSMOLOGY.md",
     "BLIND_08_ELECTRON.md",
+    "BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md",
+)
+
+PROTOCOL_FILES = (
+    "docs/protocols/README.md",
+    "docs/protocols/LAB_01_NBN_THZ_HIGGS.md",
+    "docs/protocols/LAB_02_NBTIN_BI_JTWPA.md",
+    "docs/protocols/LAB_03_QET_PURCELL_STASIS.md",
+    "docs/protocols/LAB_04_FEGE_3D_HOPFIONS.md",
+    "docs/protocols/LAB_05_COMOVING_AFM_AND_CUMULANT_JUMP.md",
 )
 
 DATA_FILES = (
@@ -49,12 +60,18 @@ DATA_FILES = (
     "milne_memory_and_crossing_shift.json",
     "trapped_cones_and_sech_layers.json",
     "unified_branch_pregeometry_and_solitons_v3.json",
+    "blind_09_unique_laws.json",
 )
-FIGURES = tuple(f"docs/{name[:-3]}_FIG1.png" for name in EXPECTED_DOCS if name.startswith("BLIND_"))
+FIGURES = tuple(
+    f"docs/{name[:-3]}_FIG1.png"
+    for name in EXPECTED_DOCS
+    if name.startswith("BLIND_") and not name.startswith("BLIND_09_")
+)
 HERO = "assets/hero_preview_determinantal_s2.png"
 PREDICTION_DIR = "predictions/2026-12-06-proton-electron-mass-ratio-drift"
 MERCURY_PRED_DIR = "predictions/2026-12-07-mercury-bepicolombo-1pn"
 PREDICTION_FILES = (
+    "predictions/README.md",
     f"{PREDICTION_DIR}/FROZEN_PREDICTION_PROTON_ELECTRON_DRIFT_2026_12_06.md",
     f"{PREDICTION_DIR}/prediction_certificate.json",
     f"{PREDICTION_DIR}/verify_frozen_prediction.py",
@@ -65,9 +82,22 @@ PREDICTION_FILES = (
     f"{MERCURY_PRED_DIR}/verify_mercury_1pn.py",
     f"{MERCURY_PRED_DIR}/SHA256SUMS_MERCURY.txt",
 )
+DATA_ZIP_FILES = tuple(
+    sorted(
+        (
+            "CREDITS.md",
+            "LICENSE",
+            "verify_all.py",
+            *PREDICTION_FILES,
+            *(f"data/{name}" for name in DATA_FILES),
+        )
+    )
+)
 RELEASE_FILES = (
-    ".github/workflows/verify.yml", ".gitignore", "AGENTS.md", "CITATION.cff", "CONTRIBUTING.md", "CREDITS.md",
-    "LICENSE", "README.md", "llms.txt", "verify_all.py", HERO, *FIGURES, *PREDICTION_FILES,
+    ".github/workflows/verify.yml", ".gitignore", "AGENTS.md", "BLIND_AUTONOMY_AUDIT_v4_0.md",
+    "CITATION.cff", "CONTRIBUTING.md", "CREDITS.md",
+    "LICENSE", "README.md", "V4_0_RELEASE_READINESS_FOR_AUDIT.md", "llms.txt", "verify_all.py",
+    HERO, *FIGURES, *PREDICTION_FILES, *PROTOCOL_FILES,
     *(f"docs/{name}" for name in EXPECTED_DOCS),
     *(f"data/{name}" for name in DATA_FILES),
 )
@@ -784,8 +814,886 @@ def verify_unified_v3_dataset(data_dir):
     require(w2_over_20 > 0.02, "quadrupole D-wave norm subtraction (1/20)*int r^2 w^2 dr must be positive")
 
 
+def audit_all_finite(obj, label="root"):
+    if isinstance(obj, float):
+        require(math.isfinite(obj), f"Non-finite float at {label}: {obj!r}")
+    elif isinstance(obj, dict):
+        for key, val in obj.items():
+            audit_all_finite(val, f"{label}.{key}")
+    elif isinstance(obj, list):
+        for idx, val in enumerate(obj):
+            audit_all_finite(val, f"{label}[{idx}]")
+
+
+def github_slug(heading_text):
+    """GitHub-compatible Markdown heading anchor slugger."""
+    s = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", heading_text)
+    s = s.replace("`", "")
+    s = re.sub(r"[*_~]", "", s)
+    s = s.strip().lower()
+    out = []
+    for ch in s:
+        if ch == " ":
+            out.append("-")
+        elif ch in ("-", "_") or unicodedata.category(ch)[0] in ("L", "N"):
+            out.append(ch)
+    return "".join(out)
+
+
+def collect_markdown_anchors(md_text):
+    """Collect all GitHub heading anchors in a Markdown document outside fenced code blocks."""
+    anchors = set()
+    counts = {}
+    in_code = False
+    for line in md_text.splitlines():
+        st = line.strip()
+        if st.startswith("```"):
+            in_code = not in_code
+            continue
+        if in_code:
+            continue
+        m = re.match(r"^#{1,6}\s+(.+?)\s*#*\s*$", line)
+        if m:
+            base = github_slug(m.group(1))
+            idx = counts.get(base, 0)
+            counts[base] = idx + 1
+            anchors.add(base if idx == 0 else f"{base}-{idx}")
+    return anchors
+
+
+def verify_markdown_anchors(repo_root, markdown_map):
+    """Validate all intra-file and cross-file local Markdown links and #fragment anchors."""
+    anchor_cache = {
+        (repo_root / rel).resolve(): collect_markdown_anchors(txt)
+        for rel, txt in markdown_map.items()
+    }
+    for relative_path, doc_text in markdown_map.items():
+        doc_path = (repo_root / relative_path).resolve()
+        doc_dir = doc_path.parent
+        in_code = False
+        for lineno, line in enumerate(doc_text.splitlines(), 1):
+            st = line.strip()
+            if st.startswith("```"):
+                in_code = not in_code
+                continue
+            if in_code:
+                continue
+            for match in re.finditer(r"\]\(([^\s)]+)\)", line):
+                raw_link = match.group(1)
+                if ":" in raw_link.partition("#")[0]:
+                    continue
+                target, sep, frag = raw_link.partition("#")
+                if target:
+                    dest = doc_dir / target
+                    require(dest.exists(), f"{relative_path}: missing local link {target}")
+                    dest_resolved = dest.resolve()
+                else:
+                    dest_resolved = doc_path
+                if sep and frag:
+                    require(
+                        dest_resolved.is_file(),
+                        f"{relative_path}:{lineno}: anchor #{frag} targets non-file {raw_link}",
+                    )
+                    if dest_resolved not in anchor_cache:
+                        anchor_cache[dest_resolved] = collect_markdown_anchors(
+                            dest_resolved.read_text(encoding="utf-8")
+                        )
+                    require(
+                        frag in anchor_cache[dest_resolved],
+                        f"{relative_path}:{lineno}: broken Markdown anchor #{frag} in {raw_link}",
+                    )
+
+
+def parse_markdown_tables(md_text):
+    """Parse all Markdown tables outside fenced code blocks into (section, headers, rows)."""
+    tables = []
+    sec = ""
+    lines = md_text.splitlines()
+    in_code = False
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        st = line.strip()
+        if st.startswith("```"):
+            in_code = not in_code
+            i += 1
+            continue
+        if in_code:
+            i += 1
+            continue
+        hm = re.match(r"^###\s+(.+)$", line)
+        if hm:
+            sec = hm.group(1).strip()
+        if (
+            st.startswith("|")
+            and i + 1 < len(lines)
+            and re.match(r"^\|\s*[-:]+\s*\|", lines[i + 1].strip())
+        ):
+            headers = [c.strip() for c in st.strip("|").split("|")]
+            i += 2
+            rows = []
+            while i < len(lines) and lines[i].strip().startswith("|"):
+                rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
+                i += 1
+            tables.append((sec, headers, rows))
+            continue
+        i += 1
+    return tables
+
+
+def verify_blind_09_dataset(data_dir):
+    """Verify all pure-JSON mathematical formulas and provenance for data/blind_09_unique_laws.json."""
+    data_path = data_dir / "blind_09_unique_laws.json"
+    data = json.loads(data_path.read_text(encoding="utf-8"))
+    audit_all_finite(data, "blind_09_unique_laws")
+
+    prov = data["provenance"]
+    require(prov["package_170"]["seal_commit"] == "1c8efe69c", "Pkg 170 seal commit mismatch")
+    require(prov["package_171"]["seal_commit"] == "856fbc0b36", "Pkg 171 seal commit mismatch")
+    require(prov["package_172"]["seal_commit"] == "d0a633b160", "Pkg 172 seal commit mismatch")
+    require(prov["package_173"]["seal_commit"] == "8181eed071", "Pkg 173 seal commit mismatch")
+    require(prov["paper_xlviii_version_doi"] == "10.5281/zenodo.25003685", "Paper XLVIII Version DOI mismatch in blind_09 JSON")
+    require(prov["paper_xlviii_concept_doi"] == "10.5281/zenodo.25003684", "Paper XLVIII Concept DOI mismatch in blind_09 JSON")
+    require(
+        prov["paper_xlviii_manifest_sha256"] == "f1646feec422768446ecf6ebc55cc5d85ac6cbf2e7f826dab1cfb941cf625f03",
+        "Paper XLVIII manifest SHA-256 mismatch in blind_09 JSON",
+    )
+
+    # --- Package 170 ---
+    p170 = data["package_170"]
+    leg170 = p170["legendre_asymmetry_and_3d_integrals"]
+    u1_exact = (2.0 / 3.0) * math.sqrt(math.pi) * (math.gamma(0.25) ** 2)
+    require_close(leg170["U1_alpha0_exact_gamma_formula"], u1_exact, 1e-13, "170.1 U1(0) Gamma formula")
+    for row in leg170["U1_quadrature"]:
+        require(row["abs_error"] < 6e-15, f"170.1 U1 error too large at alpha={row['alpha']}")
+        require_close(row["U1"], row["reference_exact"], 1e-13, f"170.1 U1 vs ref alpha={row['alpha']}")
+    for row in leg170["axis_difference_samples"]:
+        if row["alpha"] == 0.0:
+            require(row["H_0X_minus_HX0"] == 0.0, "170.1 alpha=0 axis diff must be zero")
+        else:
+            require(row["H_0X_minus_HX0"] > 0.0, f"170.1 alpha>0 axis diff must be > 0 at alpha={row['alpha']}")
+            d = 1.0 + 2.0 * row["alpha"]
+            lead = row["alpha"] * (row["X"] ** 6) / (4.0 * d * d)
+            require_close(row["H_0X_minus_HX0"] / lead, row["ratio_to_leading_sixth"], 1e-9, f"170.1 X^6 ratio alpha={row['alpha']}")
+
+    tr170 = p170["rank2_pullback_trace_and_inversion"]
+    require(tr170["jet_counts_verified"] == {"d3": 1200, "d4": 1200}, "170.2 jet counts mismatch")
+    require(tr170["max_sigma3_d3"] < 1e-14 and tr170["max_sigma3_d4"] < 1e-14, "170.2 rank-2 sigma3 too large")
+    for row in tr170["inversion_roots"]:
+        a = row["alpha"]
+        ec_exact = 1.0 + 4.0 * a - 2.0 * math.sqrt(2.0 * a * (1.0 + 2.0 * a))
+        require_close(row["epsilon_crit"], ec_exact, 1e-13, f"170.2 eps_crit alpha={a}")
+        require_close(row["u_inv"], row["u_inv_independent"], 1e-11, f"170.2 u_inv alpha={a} eps={row['epsilon']}")
+
+    fl170 = p170["twospeed_dispersion_and_prescribed_floquet"]
+    for row in fl170["dispersion_extrema_and_kres"]:
+        a = row["alpha"]
+        bmax = row["bmax"]
+        smax = math.sqrt(bmax)
+        require_close(1.0 - 3.0 * smax * smax - 4.0 * a * (smax ** 3), 0.0, 1e-11, f"170.3 bmax root alpha={a}")
+        k_lim_ex = math.sqrt(4.0 + 2.0 / a)
+        k_res2_ex = 4.0 + 2.0 / (a * ((1.0 / 3.0) ** 1.5))
+        k_res_ex = math.sqrt(k_res2_ex)
+        require_close(row["klimit"], k_lim_ex, 1e-12, f"170.3 klimit alpha={a}")
+        require_close(row["kres"], k_res_ex, 1e-11, f"170.3 kres alpha={a}")
+        require_close(row["kres_squared"], k_res2_ex, 1e-9, f"170.3 kres_squared alpha={a}")
+    a_ref = 0.003095
+    b_ref = 1.0 / 3.0
+    c2_ref = b_ref * (1.0 + 2.0 * a_ref * math.sqrt(b_ref)) / (1.0 + 2.0 * a_ref * (b_ref ** 1.5))
+    kres2_ref = 4.0 + 2.0 / (a_ref * (b_ref ** 1.5))
+    slope_exact = (2.0 * math.pi * (1.0 - b_ref) / (c2_ref * kres2_ref)) * (
+        1.0 + (1.0 - b_ref) / (b_ref * (1.0 + 2.0 * a_ref * math.sqrt(b_ref)))
+    )
+    require_close(fl170["exact_floquet_limit_slope_b1third_a0p003095"], slope_exact, 1e-14, "170.3 exact Floquet slope")
+    for row in fl170["harmonic_comparison"]:
+        if row["alpha"] == 0.0:
+            require(abs(row["slope_3harm"]) < 1e-9, f"170.3 alpha=0 must be neutral at eps={row['eps']}")
+        elif abs(row["eps"] - 0.00125) < 1e-12:
+            require_close(row["slope_3harm"], slope_exact, 1e-6, "170.3 finest Floquet slope vs exact limit")
+
+    sc170 = p170["scaling_equipartition_and_b_sensitivity"]
+    require(sc170["fixed_profile_limit_f_alphaD"] == 0.5 and sc170["fixed_profile_limit_kappa_b"] == 0.75, "170.4 limits mismatch")
+    for row in sc170["witnesses_alpha_1e_5"]:
+        a = row["alpha"]
+        require_close(row["kappa_b"], row["kappa_fd_fine"], 6e-11, f"170.4 kappa FD match {row['profile']}")
+        if row["profile"] in ("hopf", "gauss"):
+            require_close(row["f_alphaD"], 0.5 + a / (1.0 + 2.0 * a), 1e-14, f"170.4 exact f_alphaD {row['profile']}")
+            require_close(row["kappa_b"], 0.75 + a / (2.0 * (1.0 + 2.0 * a)), 1e-14, f"170.4 exact kappa {row['profile']}")
+
+    # --- Package 171 ---
+    p171 = data["package_171"]
+    w171 = p171["transition_wall_and_cartesian_drift"]
+    require(w171["beltrami_wall_count"] == 20 and w171["max_beltrami_error"] < 1e-50, "171.1 wall precision mismatch")
+    for row in w171["cartesian_drift_n1921_t32"]:
+        require(row["min_D"] > 0.5, f"171.1 wall min_D <= 0.5 at delta={row['tilt_delta']}")
+        if row["tilt_delta"] == 0.0:
+            require(abs(row["x_end_t32"]) < 1e-13, "171.1 unperturbed wall must stay stationary")
+
+    wi171 = p171["periodic_winding_and_reversible_unwinding"]
+    rates = wi171["exact_linear_growth_rates_k1p5_q0p5"]
+    require_close(rates["determinantal_sqrt_8_over_13"], math.sqrt(8.0 / 13.0), 1e-15, "171.2 sqrt(8/13)")
+    require_close(rates["quadratic_s2_sqrt_2"], math.sqrt(2.0), 1e-15, "171.2 sqrt(2)")
+
+    c171 = p171["quartic_jacobian_and_cumulant_jump"]
+    require(c171["exact_limit_alpha0"] == 3.0 and c171["exact_limit_alpha_pos"] == 2.5, "171.3 cumulant jump 3 vs 5/2 mismatch")
+    for peak, encl in zip(c171["interior_peaks"], c171["rigorous_lower_enclosures"]):
+        require(peak["alpha"] == encl["alpha"], "171.3 peak/enclosure alpha alignment mismatch")
+        require(encl["C_lower_bound"] > 2.5, f"171.3 lower enclosure must exceed 5/2 at alpha={peak['alpha']}")
+        if abs(peak["alpha"] - 0.003095) < 1e-12:
+            require(encl["C_lower_bound"] > 2.90, "171.3 alpha=0.003095 lower enclosure must exceed 2.90")
+        require(peak["C_peak"] > encl["C_lower_bound"] and peak["curvature_d2C_dlogtau2"] < 0.0, "171.3 peak consistency failed")
+
+    n171 = p171["null_cone_nilpotent_and_standing_shift"]
+    require(n171["null_480_checks_max_det_minus_1"] < 1e-14 and n171["null_480_checks_max_div_J"] < 1e-11, "171.4 null-cone residuals too large")
+    for row in n171["standing_richardson_n128"]:
+        c2_ex = -1.0 / (4.0 * (1.0 + 2.0 * row["alpha"]))
+        require_close(row["c2_exact"], c2_ex, 1e-15, f"171.4 c2 exact alpha={row['alpha']}")
+        require_close(row["c2_measured"], c2_ex, 2e-6, f"171.4 c2 measured alpha={row['alpha']}")
+
+    # --- Package 172 ---
+    p172 = data["package_172"]
+    b172 = p172["beltrami_core_finite_alpha_saturation"]
+    for row in b172["ceilings"]:
+        a = row["alpha"]
+        y = math.sqrt(row["X_ceiling_exact"])
+        require_close(y ** 3 - 2.0 * y, 1.0 / a, 1e-10, f"172.1 Beltrami ceiling cubic alpha={a}")
+
+    l172 = p172["global_legendre_clamp_diffeomorphism"]
+    for row in l172["samples"]:
+        a = row["alpha"]
+        p = row["p"]
+        u = 1.0 - row["delta_defect"]
+        require(0.0 < u < 1.0, f"172.2 velocity clamp violated at alpha={a} p={p}")
+        p_calc = u * ((1.0 - u * u) ** -0.5 + 2.0 * a) / (1.0 + 2.0 * a)
+        require_close(p_calc, p, 1e-9, f"172.2 inverse Legendre g(u)=p at alpha={a} p={p}")
+
+    g172 = p172["subcritical_gauge_reciprocity_and_comoving_rectification"]
+    r_exact_calc = math.exp(g172["int_2gammaAvs_over_C_quad"])
+    require_close(g172["R_exact_comoving"], r_exact_calc, 1e-10, "172.3 R_exact = exp(2*int gamma*A*v_s/C)")
+    require(g172["R_exact_lab_damping"] == 1.0 and g172["layer_C_min"] > 0.37, "172.3 layer subcriticality mismatch")
+    for row in g172["harmonic_layer_rows"]:
+        target_ratio = 1.0 if row["sigma"] == 0 else g172["R_exact_comoving"]
+        require_close(row["ratio_shoot"], target_ratio, 1e-8, f"172.3 harmonic ratio w={row['omega']} sigma={row['sigma']}")
+    for row in g172["time_domain_pulse_n4800"]:
+        if row["gamma"] > 0.0:
+            target = 1.0 if row["sigma"] == 0 else g172["R_exact_comoving"]
+            require_close(row["ratio_Tplus_over_Tminus"], target, 2e-3, f"172.3 pulse ratio sigma={row['sigma']}")
+
+    z172 = p172["zero_threshold_trace_and_radial_winding_metric"]
+    for row in z172["static_1d_trace_samples"]:
+        a = row["alpha"]
+        u = row["u"]
+        s = math.sqrt(1.0 + u)
+        sig_ex = -(u * u) / ((1.0 + 2.0 * a) * s * ((s + 1.0) ** 2))
+        require(row["sigma_stable"] < 0.0, f"172.4 1D trace must be strictly negative at alpha={a} u={u}")
+        require_close(row["sigma_stable"], sig_ex, 1e-12 * max(1.0, abs(sig_ex)), f"172.4 1D trace identity alpha={a} u={u}")
+    for row in z172["radial_bvp_stages800"]:
+        b = 1.0 - row["a"] ** 2
+        f_prime_b = (0.5 / math.sqrt(b) + row["alpha"]) / (1.0 + 2.0 * row["alpha"])
+        require_close(row["area_integral"], 2.0 * math.pi, 1e-12, f"172.4 radial area 2*pi a={row['a']}")
+        require_close(row["D0"], (1.0 + row["core_slope_c"] ** 2) ** 2, 1e-12, f"172.4 D0=(1+c^2)^2 a={row['a']}")
+        require_close(row["exact_log_slope_2pi_Fprime_b"], 2.0 * math.pi * f_prime_b, 1e-12, f"172.4 log slope a={row['a']}")
+        slope_tol = 0.005 if row["R"] >= 35.0 else 0.010
+        require(abs(row["outer_log_slope"] - row["exact_log_slope_2pi_Fprime_b"]) < slope_tol, f"172.4 outer slope mismatch a={row['a']} R={row['R']}")
+    for row in z172["principal_symbol_cones"]:
+        b = 1.0 - row["a"] ** 2
+        require_close(row["center_axial_speed"], 1.0, 1e-14, f"172.4 c_z(0)=1 a={row['a']}")
+        require(all(0.0 < cr < 1.0 for cr in row["center_radial_speeds"]), f"172.4 radial core speed >= 1 a={row['a']}")
+        require(row["max_characteristic_speed"] <= 1.0 + 1e-12, f"172.4 superluminal speed a={row['a']}")
+        require_close(row["axial_to_slow_ratio"], 1.0 / math.sqrt(b), 1e-12, f"172.4 ratio 1/sqrt(b) a={row['a']}")
+
+    # --- Package 173 ---
+    p173 = data["package_173"]
+    f173 = p173["floquet_steepening_competition"]
+    require_close(f173["small_alpha_threshold_bc"], 5.0 / 6.0, 1e-15, "173.1 threshold b_c = 5/6")
+    require_close(f173["common_strict_slice_t_over_tb"], 0.7421875, 1e-15, "173.1 common strict slice 0.7421875")
+    for row in f173["competition_table"]:
+        b = row["b"]
+        a = row["alpha"]
+        lam_ex = 3.0 * a * ((1.0 - b) ** 1.5) / (((1.0 + 2.0 * a * (b ** 1.5)) ** 1.5) * math.sqrt(1.0 + 2.0 * a * math.sqrt(b)))
+        ncomp_ex = ((1.0 + 2.0 * a * (b ** 1.5)) ** 2) / (6.0 * (1.0 - b) * (1.0 + 2.0 * a * math.sqrt(b)))
+        require_close(row["Lambda"], lam_ex, 1e-12, f"173.1 exact Lambda(a={a}, b={b})")
+        require_close(row["N_comp"], ncomp_ex, 1e-12, f"173.1 exact N_comp(a={a}, b={b})")
+    peak_rows = f173["peak_detuning_45digit_b0p95_a0p05_eps0p001"]
+    require(len(peak_rows) == 4, "173.1 peak 45-digit check must have 4 rows")
+    require(peak_rows[1]["gamma_float"] > peak_rows[0]["gamma_float"], "173.1 detuned peak must strictly exceed unmodulated resonance")
+    require_close(peak_rows[1]["gamma_float"] - peak_rows[0]["gamma_float"], 4.7235e-11, 1e-13, "173.1 detuning gain 4.7235e-11")
+    for row in f173["free_two_component_long_n256_4096"]:
+        require(row["H_error_to_slice"] < 1e-8, f"173.1 strict energy budget failed at b={row['b']} a={row['alpha']}")
+        if abs(row["b"] - 0.9) < 1e-9:
+            require(row["amplification"] > math.e, "173.1 b=0.90 amplification must exceed e")
+        if abs(row["b"] - 0.95) < 1e-9:
+            require(row["amplification"] > math.e ** 2, "173.1 b=0.95 amplification must exceed e^2")
+
+    c173 = p173["constrained_lattice_cumulants"]
+    require_close(c173["compact_sphere_universal_limit"], 2.0, 1e-15, "173.2 compact sphere limit 2.0")
+    for row in c173["marginal_N2_log_beta_1e_8"]:
+        if row["alpha"] == 0.0:
+            require_close(row["beta4_Z_over_8pi3"], row["exact_alpha0"], 1e-10, "173.2 N=2 alpha=0 exact log check")
+    c3_tau3 = None
+    c3_tau5 = None
+    for row in c173["planar_N3_quadrature_order80"]:
+        if abs(row["alpha"] - 0.003095) < 1e-12 and row["tau"] == 3.0:
+            c3_tau3 = row["c3"]
+        if abs(row["alpha"] - 0.003095) < 1e-12 and row["tau"] == 5.0:
+            c3_tau5 = row["c3"]
+    require(c3_tau3 is not None and c3_tau5 is not None and c3_tau3 > 2.35 > c3_tau5, "173.2 flat triangle c3(3)>2.35>c3(5) failed")
+    for row in c173["metropolis_chains_tau5000"]:
+        if row["geometry"] == "sphere":
+            require(abs(row["c_mean"] - 2.0) < 1e-3, f"173.2 compact S^2 chain must approach 2.0 within 1e-3 at N={row['N']} a={row['alpha']}")
+            require(abs(row["z_score_vs_limit"]) > 3.0, f"173.2 compact S^2 chain finite-tau bias > 3 SE check at N={row['N']} a={row['alpha']}")
+        else:
+            lim = (3.0 - 2.0 / row["N"]) if row["alpha"] == 0.0 else (2.5 - 1.0 / row["N"])
+            require(abs(row["c_mean"] - lim) < 0.05, f"173.2 flat chain N={row['N']} a={row['alpha']} far from limit {lim}")
+
+    t173 = p173["global_topological_lower_bound"]
+    require(t173["asymptotic_f_alphaD_limit"] == 0.5 and t173["asymptotic_kappa_pm_limit"] == 0.75, "173.3 limits mismatch")
+    for row in t173["three_param_witness_n80"]:
+        require(abs(abs(row["H"]) - row["m"]) < 1e-11, f"173.3 Hopf invariant mismatch m={row['m']}")
+        require(row["E_over_AMGM"] >= 1.0, f"173.3 E/AM-GM lower bound violated at m={row['m']} a={row['alpha']}")
+        require(0.5 < row["f_alphaD"] < 0.52 and 0.75 < row["kappa"] < 0.76, f"173.3 (f, kappa) out of range at m={row['m']} a={row['alpha']}")
+    for m_val in (1, 2):
+        sub = [r for r in t173["alpha0_linear_collapse_n80"] if r["m"] == m_val]
+        require(len(sub) == 4, f"173.3 alpha=0 collapse count mismatch m={m_val}")
+        ratios = [r["E"] / r["lambda"] for r in sub]
+        if m_val == 1:
+            for ratio in ratios[1:]:
+                require_close(ratio, ratios[0], 1e-11, "173.3 m=1 exact Hopf E/lambda")
+        else:
+            for j in range(len(ratios) - 1):
+                require(ratios[j] > ratios[j + 1] > 0.0, f"173.3 m=2 E/lambda must decrease toward lambda->0 limit J_1 at step {j}")
+            require_close(ratios[-1], ratios[0], 1e-3 * ratios[0], "173.3 m=2 small-lambda asymptotic E/lambda")
+
+    s173 = p173["characteristic_null_scattering"]
+    for row in s173["scattering_n2048_equal_width"]:
+        require(abs(row["dER_over_ER"]) < 1e-13 and abs(row["dEL_over_EL"]) < 1e-13, f"173.4 zero energy exchange violated at a={row['alpha']} eta={row['eta']}")
+        if row["alpha"] == 0.0:
+            require_close(row["delta_xR_over_HL"], -1.0, 1e-10, "173.4 alpha=0 exact rigid shift -1.0")
+            require(row["delta_shape"] < 1e-11, f"173.4 alpha=0 shape distortion must vanish: {row['delta_shape']}")
+    pw = s173["parity_exponents_n2048"]
+    require_close(pw["p_alpha"], 1.0, 0.01, "173.4 linear alpha exponent p_alpha ~ 1")
+    require_close(pw["q_even"], 6.0, 0.005, "173.4 even parity exponent q_even ~ 6")
+    require_close(pw["q_asym"], 4.0, 0.03, "173.4 asymmetric parity exponent q_asym ~ 4")
+    require(pw["coeff_rel_err_A0p10"] < 0.01, "173.4 fifth-order coefficient rel error at A=0.10 >= 1%")
+    return data
+
+
+def verify_blind_09_doc_binding(repo_root, data):
+    """Enforce row-and-column binding, ordered multi-value cells, key header parameters, and cross-file DOI consistency for BLIND_09."""
+    doc_path = repo_root / "docs" / "BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md"
+    doc_text = doc_path.read_text(encoding="utf-8")
+    b00_text = (repo_root / "docs" / "BLIND_00_DETERMINANTAL_S2_MODEL.md").read_text(encoding="utf-8")
+    readme_text = (repo_root / "README.md").read_text(encoding="utf-8")
+    citation_text = (repo_root / "CITATION.cff").read_text(encoding="utf-8")
+
+    require("10.5281/zenodo.25003685" in doc_text, "BLIND_09 missing live Paper XLVIII Version DOI 10.5281/zenodo.25003685")
+    require("10.5281/zenodo.25003684" in doc_text, "BLIND_09 missing live Paper XLVIII Concept DOI 10.5281/zenodo.25003684")
+    require("cef9167c" not in doc_text, "BLIND_09 still contains stale pre-GO Paper XLVIII bundle hash cef9167c")
+    require("[PENDING PACKAGE 173" not in doc_text, "BLIND_09 still contains stale PENDING PACKAGE 173 placeholder")
+
+    # Full cross-file staging-vs-release DOI consistency check across BLIND_09, BLIND_00, README.md, and CITATION.cff.
+    concept_match = re.search(r"^\*\*Concept DOI:\*\*\s*(.+)$", doc_text, re.MULTILINE)
+    require(concept_match is not None, "BLIND_09 missing **Concept DOI:** metadata header line")
+    concept_val = concept_match.group(1).strip()
+    ver_match = re.search(r'^version:\s*"([^"]+)"', citation_text, re.MULTILINE)
+    require(ver_match is not None, "CITATION.cff missing quoted version field")
+    citation_version = ver_match.group(1)
+
+    live_doi_re = re.compile(r"10\.5281/zenodo\.(\d{7,})")
+    pending_doi_re = re.compile(r"(?:\[PENDING[^\]]*\]|PENDING\s+(?:CERN\s+)?ZENODO)")
+    is_staging_concept = concept_val == "`[PENDING ZENODO CONCEPT DOI — BLIND_09]`"
+    live_match = live_doi_re.search(concept_val)
+    if is_staging_concept:
+        require(
+            "[PENDING CERN ZENODO DOI MINTING" in doc_text,
+            "BLIND_09 staging Concept DOI requires explicit PENDING CERN ZENODO DOI MINTING notice",
+        )
+        require(
+            "[PENDING ZENODO CONCEPT DOI — BLIND_09]" in b00_text,
+            "Cross-file DOI mismatch: BLIND_09 is in staging mode but BLIND_00 lacks BLIND_09 PENDING marker",
+        )
+        require(
+            "[PENDING ZENODO DOI" in readme_text,
+            "Cross-file DOI mismatch: BLIND_09 is in staging mode but README.md lacks PENDING ZENODO DOI marker",
+        )
+        require(
+            citation_version.endswith("-staging"),
+            f"Cross-file DOI mismatch: BLIND_09 is in staging mode but CITATION.cff version is not -staging: {citation_version!r}",
+        )
+        require(
+            pending_doi_re.search(citation_text) is not None,
+            "Cross-file DOI mismatch: BLIND_09 is in staging mode but CITATION.cff lacks PENDING placeholder",
+        )
+    else:
+        require(
+            live_match is not None and "[PENDING" not in concept_val,
+            f"BLIND_09 Concept DOI invalid (expected staging placeholder or live 10.5281/zenodo.<7+ digits>): {concept_val!r}",
+        )
+        minted_doi = live_match.group(0)
+        reserved_other = set(CONCEPT_DOIS) | {
+            "10.5281/zenodo.24867801",
+            "10.5281/zenodo.24872398",
+            "10.5281/zenodo.24889253",
+            "10.5281/zenodo.24906868",
+            "10.5281/zenodo.24918345",
+            "10.5281/zenodo.24933358",
+            "10.5281/zenodo.24945848",
+            "10.5281/zenodo.24968799",
+            "10.5281/zenodo.24976562",
+            "10.5281/zenodo.25003311",
+            "10.5281/zenodo.25003312",
+            "10.5281/zenodo.25003684",
+            "10.5281/zenodo.25003685",
+        }
+        require(
+            minted_doi not in reserved_other,
+            f"BLIND_09 live Concept DOI collides with an existing record DOI: {minted_doi}",
+        )
+        for rel_name, companion_text in (
+            ("docs/BLIND_00_DETERMINANTAL_S2_MODEL.md", b00_text),
+            ("README.md", readme_text),
+            ("CITATION.cff", citation_text),
+        ):
+            require(
+                minted_doi in companion_text,
+                f"Cross-file DOI mismatch: minted BLIND_09 DOI {minted_doi} missing from {rel_name}",
+            )
+        for rel_name, check_text in (
+            ("docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md", doc_text),
+            ("docs/BLIND_00_DETERMINANTAL_S2_MODEL.md", b00_text),
+            ("README.md", readme_text),
+            ("CITATION.cff", citation_text),
+        ):
+            m_pend = pending_doi_re.search(check_text)
+            require(
+                m_pend is None,
+                f"Cross-file DOI mismatch: release mode still contains PENDING placeholder in {rel_name}: {m_pend.group(0) if m_pend else ''}",
+            )
+        require(
+            "-staging" not in citation_version,
+            f"Cross-file DOI mismatch: release mode still contains -staging in CITATION.cff version: {citation_version!r}",
+        )
+
+    tables = parse_markdown_tables(doc_text)
+    require(len(tables) == 19, f"BLIND_09 expected 19 Markdown tables (17 numeric + 2 ledgers), found {len(tables)}")
+    for t_idx, (_, hdr, rows) in enumerate(tables):
+        for r_idx, row in enumerate(rows):
+            require(
+                len(row) == len(hdr),
+                f"BLIND_09 table T{t_idx:02d} row {r_idx} column count {len(row)} != header count {len(hdr)}",
+            )
+
+    def require_header_param(table_idx, col_idx, pattern, label, is_regex=False):
+        _, hdr, _ = tables[table_idx]
+        require(0 <= col_idx < len(hdr), f"BLIND_09 header index {col_idx} out of range ({label})")
+        cell = hdr[col_idx]
+        matched = (re.search(pattern, cell) is not None) if is_regex else (pattern in cell)
+        require(
+            matched,
+            f"BLIND_09 table header mismatch ({label}): expected {pattern!r} in T{table_idx:02d} col {col_idx}, got {cell!r}",
+        )
+
+    def require_cell_token(row_cells, col_idx, token, label):
+        require(0 <= col_idx < len(row_cells), f"BLIND_09 column index {col_idx} out of range ({label})")
+        cell = row_cells[col_idx]
+        require(
+            f"`{token}`" in cell,
+            f"BLIND_09 table cell mismatch ({label}): expected token `{token}` in col {col_idx}, got {cell!r}",
+        )
+
+    math_tick_re = re.compile(r"\$`[^`]+`\$")
+    plain_tick_re = re.compile(r"`([^`]+)`")
+
+    def require_cell_tokens_in_order(row_cells, col_idx, tokens, label, exact_plain_list=True):
+        require(0 <= col_idx < len(row_cells), f"BLIND_09 column index {col_idx} out of range ({label})")
+        cell = row_cells[col_idx]
+        expected_list = list(tokens)
+        if exact_plain_list:
+            actual_list = plain_tick_re.findall(math_tick_re.sub("", cell))
+            require(
+                actual_list == expected_list,
+                f"BLIND_09 ordered cell token mismatch ({label}): expected exact ordered tokens {expected_list!r} in col {col_idx}, got {actual_list!r} from {cell!r}",
+            )
+            return
+        pos = 0
+        for tok in expected_list:
+            needle = f"`{tok}`"
+            found = cell.find(needle, pos)
+            require(
+                found != -1,
+                f"BLIND_09 ordered cell token mismatch ({label}): expected ordered sequence {expected_list!r} in col {col_idx}, failed on {needle!r} from offset {pos} in {cell!r}",
+            )
+            pos = found + len(needle)
+
+    def find_row(table_idx, pred, label):
+        _, _, rows = tables[table_idx]
+        matches = [r for r in rows if pred(r)]
+        require(len(matches) == 1, f"BLIND_09 table T{table_idx:02d} row lookup failed ({label}): {len(matches)} matches")
+        return matches[0]
+
+    def fmt_alpha(a):
+        return f"{a}"
+
+    # Verify key numerical header parameters across all 17 numeric tables (T00-T16).
+    f173_hdr = data["package_173"]["floquet_steepening_competition"]
+    slice_str = f"{f173_hdr['common_strict_slice_t_over_tb']}"
+    require_header_param(0, 1, "32-panel", "T00 32-panel quadrature")
+    require_header_param(0, 3, "(0, 0.1)", "T00 X=0.1 axis diff")
+    require_header_param(0, 4, "X = 0.1", "T00 X=0.1 ratio")
+    require_header_param(1, 2, r"\\varepsilon = 0\.01(?![0-9])", "T01 eps=0.01", is_regex=True)
+    require_header_param(1, 3, r"\\varepsilon = 0\.1(?![0-9])", "T01 eps=0.1", is_regex=True)
+    require_header_param(1, 4, r"\\varepsilon = 0\.25(?![0-9])", "T01 eps=0.25", is_regex=True)
+    require_header_param(1, 5, r"\\varepsilon = 0\.5(?![0-9])", "T01 eps=0.5", is_regex=True)
+    require_header_param(2, 3, "(1/3, \\alpha)", "T02 b=1/3")
+    require_header_param(3, 3, "3-harmonic", "T03 3-harmonic")
+    require_header_param(4, 0, r"\\alpha = 10\^\{-5\}", "T04 alpha=1e-5", is_regex=True)
+    require_header_param(4, 0, r"n = 128(?![0-9])", "T04 n=128", is_regex=True)
+    require_header_param(5, 0, r"n = 1921(?![0-9])", "T05 n=1921", is_regex=True)
+    require_header_param(5, 1, "[16,24]", "T05 window [16,24]")
+    require_header_param(5, 2, "[24,32]", "T05 window [24,32]")
+    require_header_param(5, 3, "x(32)", "T05 x(32)")
+    require_header_param(6, 0, "k = 1.5, q = 0.5", "T06 k=1.5 q=0.5")
+    require_header_param(6, 4, "[14, 20]", "T06 window [14, 20]")
+    require_header_param(7, 1, "2 quadratures", "T07 2 quadratures")
+    require_header_param(8, 1, "-1/[4(1+2\\alpha)]", "T08 exact c2")
+    require_header_param(8, 2, r"n = 128(?![0-9])", "T08 n=128", is_regex=True)
+    require_header_param(8, 2, "4 full periods", "T08 4 full periods")
+    require_header_param(9, 2, r"b = 0\.01(?![0-9])", "T09 b=0.01", is_regex=True)
+    require_header_param(9, 3, r"b = 10\^\{-8\}", "T09 b=1e-8", is_regex=True)
+    require_header_param(10, 4, "1-term", "T10 1-term")
+    require_header_param(10, 5, "2-term", "T10 2-term")
+    require_header_param(10, 6, "3-term", "T10 3-term")
+    require_header_param(12, 0, r"R = 35(?![0-9])", "T12 R=35", is_regex=True)
+    require_header_param(12, 0, "`800`", "T12 800 stages")
+    require_header_param(
+        13,
+        4,
+        rf"t/t_b\s*=\s*(?<![0-9.]){re.escape(slice_str)}(?![0-9])",
+        f"T13 amplification slice t/t_b={slice_str}",
+        is_regex=True,
+    )
+    require_header_param(15, 0, r"N = 80(?![0-9])", "T15 N=80", is_regex=True)
+    require_header_param(16, 5, "5th-order", "T16 5th-order")
+
+    # T00: §1.1 Legendre U1 & axis difference
+    p170 = data["package_170"]
+    leg170 = p170["legendre_asymmetry_and_3d_integrals"]
+    axis_by_a = {r["alpha"]: r for r in leg170["axis_difference_samples"]}
+    for row in leg170["U1_quadrature"]:
+        a = row["alpha"]
+        trow = find_row(0, lambda r, k=f"`{fmt_alpha(a)}`": r[0] == k, f"T00 alpha={a}")
+        require_cell_token(trow, 1, f"{row['U1']:.10f}", f"T00 170.1 U1 alpha={a}")
+        require_cell_token(trow, 2, f"{row['abs_error']:.2e}", f"T00 170.1 err alpha={a}")
+        arow = axis_by_a[a]
+        if a == 0.0:
+            require_cell_token(trow, 3, "0.0", "T00 170.1 axis diff alpha=0")
+        else:
+            require_cell_token(trow, 3, f"{arow['H_0X_minus_HX0']:.8e}", f"T00 170.1 axis diff alpha={a}")
+            require_cell_token(trow, 4, f"{arow['ratio_to_leading_sixth']:.6f}", f"T00 170.1 axis ratio alpha={a}")
+
+    # T01: §1.2 Rank-2 trace inversion
+    eps_col_map = {0.01: 2, 0.1: 3, 0.25: 4, 0.5: 5}
+    for row in p170["rank2_pullback_trace_and_inversion"]["inversion_roots"]:
+        a = row["alpha"]
+        trow = find_row(1, lambda r, k=f"`{fmt_alpha(a)}`": r[0] == k, f"T01 alpha={a}")
+        require_cell_token(trow, 1, f"{row['epsilon_crit']:.8f}", f"T01 170.2 eps_crit alpha={a}")
+        require_cell_token(trow, eps_col_map[row["epsilon"]], f"{row['u_inv']:.6f}", f"T01 170.2 u_inv alpha={a} eps={row['epsilon']}")
+
+    # T02 & T03: §1.3 Two-speed dispersion & Floquet harmonic convergence
+    fl170 = p170["twospeed_dispersion_and_prescribed_floquet"]
+    for row in fl170["dispersion_extrema_and_kres"]:
+        a = row["alpha"]
+        trow = find_row(2, lambda r, k=f"`{fmt_alpha(a)}`": r[0] == k, f"T02 alpha={a}")
+        require_cell_token(trow, 1, f"{row['bmax']:.8f}", f"T02 170.3 bmax alpha={a}")
+        require_cell_token(trow, 2, f"{row['klimit']:.6f}", f"T02 170.3 klimit alpha={a}")
+        require_cell_token(trow, 3, f"{row['kres']:.8f}", f"T02 170.3 kres alpha={a}")
+    for row in fl170["harmonic_comparison"]:
+        if row["alpha"] > 0.0:
+            eps_s = f"`{row['eps']}`"
+            trow = find_row(3, lambda r, k=eps_s: r[0] == k, f"T03 eps={row['eps']}")
+            require_cell_token(trow, 1, f"{row['k_peak_1harm_over_kres']:.7f}", f"T03 170.3 x1 eps={row['eps']}")
+            require_cell_token(trow, 2, f"{row['k_peak_3harm_over_kres']:.7f}", f"T03 170.3 x3 eps={row['eps']}")
+            require_cell_token(trow, 3, f"{row['slope_3harm']:.8f}", f"T03 170.3 slope3 eps={row['eps']}")
+
+    # T04: §1.4 Scale equipartition
+    for row in p170["scaling_equipartition_and_b_sensitivity"]["witnesses_alpha_1e_5"]:
+        prof = row["profile"]
+        trow = find_row(4, lambda r, k=f"`{prof}`": k in r[0], f"T04 profile={prof}")
+        require_cell_token(trow, 1, f"{row['lambda_star']:.8f}", f"T04 170.4 lam {prof}")
+        require_cell_token(trow, 2, f"{row['f_alphaD']:.8f}", f"T04 170.4 f {prof}")
+        require_cell_token(trow, 3, f"{row['kappa_b']:.8f}", f"T04 170.4 kappa {prof}")
+        require_cell_token(trow, 4, f"{row['kappa_fd_fine']:.8f}", f"T04 170.4 kappa_fd {prof}")
+
+    # T05: §2.1 Beltrami wall Cartesian drift
+    p171 = data["package_171"]
+    for row in p171["transition_wall_and_cartesian_drift"]["cartesian_drift_n1921_t32"]:
+        d_s = f"`{row['tilt_delta']}`"
+        trow = find_row(5, lambda r, k=d_s: r[0] == k, f"T05 delta={row['tilt_delta']}")
+        require_cell_token(trow, 1, f"{row['v_window_16_24']:.6f}", f"T05 171.1 v16 delta={row['tilt_delta']}")
+        require_cell_token(trow, 2, f"{row['v_window_24_32']:.6f}", f"T05 171.1 v24 delta={row['tilt_delta']}")
+        require_cell_token(trow, 3, f"{row['x_end_t32']:.6f}", f"T05 171.1 xend delta={row['tilt_delta']}")
+        require_cell_token(trow, 4, f"{row['min_D']:.6f}", f"T05 171.1 minD delta={row['tilt_delta']}")
+
+    # T06: §2.2 Periodic winding & unwinding
+    wi171 = p171["periodic_winding_and_reversible_unwinding"]
+    for row in wi171["rotating_frame_n800_det"]:
+        key_word = "Determinantal rotating frame" if row["kind"] == 1 else "Quadratic"
+        trow = find_row(6, lambda r, kw=key_word: kw in r[0], f"T06 kind={row['kind']}")
+        require_cell_token(trow, 2, f"{row['gamma_linear']:.8f}", f"T06 171.2 gamma kind={row['kind']}")
+        require_cell_tokens_in_order(
+            trow,
+            3,
+            [f"[{w[0]:.1f}, {w[1]:.1f}]" for w in row["flip_windows"]],
+            f"T06 171.2 flip_windows kind={row['kind']}",
+        )
+        require_cell_token(trow, 4, f"{row['post_trace_14_20']:.6f}", f"T06 171.2 post_trace kind={row['kind']}")
+        require_cell_token(trow, 5, f"{row['min_D']:.6f}", f"T06 171.2 min_D kind={row['kind']}")
+    for row in wi171["lab_fourier_n320_det"]:
+        eps_tok = f"`{row['eps']}`"
+        trow = find_row(6, lambda r, et=eps_tok: ("lab Fourier" in r[0] and r[1] == et), f"T06 fourier eps={row['eps']}")
+        require_cell_tokens_in_order(
+            trow,
+            3,
+            [f"[{w[0]:.1f}, {w[1]:.1f}]" for w in row["flip_windows"]],
+            f"T06 171.2 fourier flip_windows eps={row['eps']}",
+        )
+        require_cell_token(trow, 4, f"{row['post_trace_14_20']:.6f}", f"T06 171.2 fourier post_trace eps={row['eps']}")
+        require_cell_token(trow, 5, f"{row['min_D']:.6f}", f"T06 171.2 fourier min_D eps={row['eps']}")
+
+    # T07: §2.3 Quartic-Jacobian cumulant peaks & lower enclosures
+    c171 = p171["quartic_jacobian_and_cumulant_jump"]
+    for peak, encl in zip(c171["interior_peaks"], c171["rigorous_lower_enclosures"]):
+        a = peak["alpha"]
+        trow = find_row(7, lambda r, k=f"`{fmt_alpha(a)}`": r[0] == k, f"T07 alpha={a}")
+        require_cell_token(trow, 1, f"{peak['tau_peak']:.6f}", f"T07 171.3 tau_peak alpha={a}")
+        require_cell_token(trow, 2, f"{peak['C_peak']:.6f}", f"T07 171.3 C_peak alpha={a}")
+        require_cell_token(trow, 3, f"{encl['tau_cert']:.3f}", f"T07 171.3 tau_cert alpha={a}")
+        require_cell_token(trow, 4, f"{encl['C_lower_bound']:.6f}", f"T07 171.3 C_lower alpha={a}")
+
+    # T08: §2.4 Standing-wave c2 shift
+    for row in p171["null_cone_nilpotent_and_standing_shift"]["standing_richardson_n128"]:
+        a = row["alpha"]
+        trow = find_row(8, lambda r, k=f"`{fmt_alpha(a)}`": r[0] == k, f"T08 alpha={a}")
+        require_cell_token(trow, 1, f"{row['c2_exact']:.8f}", f"T08 171.4 c2_exact alpha={a}")
+        require_cell_token(trow, 2, f"{row['c2_measured']:.8f}", f"T08 171.4 c2_meas alpha={a}")
+
+    # T09: §3.1 Beltrami core ceiling
+    p172 = data["package_172"]
+    b172 = p172["beltrami_core_finite_alpha_saturation"]
+    for row in b172["ceilings"]:
+        a = row["alpha"]
+        trow = find_row(9, lambda r, k=f"`{fmt_alpha(a)}`": r[0] == k, f"T09 alpha={a}")
+        require_cell_token(trow, 1, f"{row['X_ceiling_exact']:.8f}", f"T09 172.1 ceiling alpha={a}")
+    for row in b172["small_b_samples"]:
+        if row["alpha"] > 0.0:
+            a = row["alpha"]
+            col_i = 2 if abs(row["b"] - 0.01) < 1e-12 else 3
+            trow = find_row(9, lambda r, k=f"`{fmt_alpha(a)}`": r[0] == k, f"T09 x_star alpha={a}")
+            require_cell_token(trow, col_i, f"{row['x_star']:.8f}", f"T09 172.1 x_star alpha={a} b={row['b']}")
+
+    # T10: §3.2 Global Legendre clamp
+    for row in p172["global_legendre_clamp_diffeomorphism"]["samples"]:
+        a = row["alpha"]
+        p = row["p"]
+        trow = find_row(10, lambda r, ka=f"`{fmt_alpha(a)}`", kp=f"`{p}`": r[0] == ka and r[1] == kp, f"T10 a={a} p={p}")
+        require_cell_token(trow, 2, f"{row['delta_defect']:.10f}", f"T10 172.2 delta a={a} p={p}")
+        require_cell_token(trow, 3, f"{row['H_p']:.8f}", f"T10 172.2 H a={a} p={p}")
+        require_cell_token(trow, 4, f"{row['rel_err_1term']:.6f}", f"T10 172.2 err1 a={a} p={p}")
+        require_cell_token(trow, 5, f"{row['rel_err_2term']:.6f}", f"T10 172.2 err2 a={a} p={p}")
+        require_cell_token(trow, 6, f"{row['rel_err_3term']:.6f}", f"T10 172.2 err3 a={a} p={p}")
+
+    # T11: §3.3 Subcritical Wronskian gauge law
+    g172 = p172["subcritical_gauge_reciprocity_and_comoving_rectification"]
+    for row in g172["harmonic_layer_rows"]:
+        w_tok = f"\\omega = {row['omega']}"
+        s_tok = f"`{row['sigma']}`"
+        trow = find_row(11, lambda r, wt=w_tok, st=s_tok: (wt in r[0] and r[1] == st), f"T11 w={row['omega']} s={row['sigma']}")
+        require_cell_token(trow, 2, f"{row['T_plus_shoot']:.8f}", f"T11 172.3 T+ w={row['omega']} s={row['sigma']}")
+        require_cell_token(trow, 3, f"{row['T_minus_shoot']:.8f}", f"T11 172.3 T- w={row['omega']} s={row['sigma']}")
+        require_cell_token(trow, 4, f"{row['ratio_shoot']:.8f}", f"T11 172.3 ratio w={row['omega']} s={row['sigma']}")
+    for row in g172["time_domain_pulse_n4800"]:
+        if row["gamma"] > 0.0:
+            s_tok = f"`{row['sigma']}`"
+            trow = find_row(11, lambda r, st=s_tok: ("Time-domain" in r[0] and r[1] == st), f"T11 pulse s={row['sigma']}")
+            col_i = 2 if row["direction"] in (1, "plus", "+1") else 3
+            require_cell_token(trow, col_i, f"{row['transmitted']:.8f}", f"T11 172.3 pulse T s={row['sigma']} dir={row['direction']}")
+            require_cell_token(trow, 4, f"{row['ratio_Tplus_over_Tminus']:.6f}", f"T11 172.3 pulse ratio s={row['sigma']}")
+
+    # T12: §3.4 Radial winding BVP & cones (strict left-to-right order on multi-token cells)
+    z172 = p172["zero_threshold_trace_and_radial_winding_metric"]
+    for row in z172["radial_bvp_stages800"]:
+        if abs(row["R"] - 35.0) < 1e-12:
+            key = f"`({row['a']}, {row['alpha']})`"
+            trow = find_row(12, lambda r, k=key: r[0] == k, f"T12 a={row['a']} alpha={row['alpha']}")
+            require_cell_token(trow, 1, f"{row['core_slope_c']:.8f}", f"T12 172.4 c {key}")
+            require_cell_token(trow, 2, f"{row['D0']:.8f}", f"T12 172.4 D0 {key}")
+            require_cell_tokens_in_order(
+                trow,
+                3,
+                [f"{row['outer_log_slope']:.6f}", f"{row['exact_log_slope_2pi_Fprime_b']:.6f}"],
+                f"T12 172.4 outer log slope (num / exact) {key}",
+            )
+    for row in z172["principal_symbol_cones"]:
+        key = f"`({row['a']}, {row['alpha']})`"
+        trow = find_row(12, lambda r, k=key: r[0] == k, f"T12 cones {key}")
+        require_cell_tokens_in_order(
+            trow,
+            4,
+            [f"{cr:.6f}" for cr in row["center_radial_speeds"]],
+            f"T12 172.4 c_r(0) pair {key}",
+        )
+        require_cell_token(trow, 5, "1.0", f"T12 172.4 c_z(0) {key}")
+        require_cell_token(trow, 6, f"{row['axial_to_slow_ratio']:.6f}", f"T12 172.4 ratio {key}")
+        require_cell_token(trow, 7, f"{row['wrong_sqrt_D0_proxy_ratio']:.6f}", f"T12 172.4 proxy {key}")
+
+    # T13: §4.1 Floquet-steepening competition & free two-component evolution
+    p173 = data["package_173"]
+    f173 = p173["floquet_steepening_competition"]
+
+    def b_to_t13_token(b_val):
+        rb = round(b_val, 6)
+        if rb == 0.333333:
+            return "`1/3`"
+        if rb == 0.833333:
+            return "`5/6`"
+        if rb == 0.9:
+            return "`0.90`"
+        if rb == 0.95:
+            return "`0.95`"
+        return None
+
+    for row in f173["competition_table"]:
+        btok = b_to_t13_token(row["b"])
+        if btok is not None:
+            atok = f"`{fmt_alpha(row['alpha'])}`"
+            trow = find_row(13, lambda r, b_=btok, a_=atok: r[0] == b_ and r[1] == a_, f"T13 comp b={btok} a={atok}")
+            require_cell_token(trow, 2, f"{row['Lambda']:.8f}", f"T13 173.1 Lambda b={btok} a={atok}")
+            require_cell_token(trow, 3, f"{row['N_comp']:.6f}", f"T13 173.1 N_comp b={btok} a={atok}")
+    for row in f173["free_two_component_long_n256_4096"]:
+        btok = b_to_t13_token(row["b"])
+        atok = f"`{fmt_alpha(row['alpha'])}`"
+        trow = find_row(13, lambda r, b_=btok, a_=atok: r[0] == b_ and r[1] == a_, f"T13 free b={btok} a={atok}")
+        require_cell_token(trow, 4, f"{row['amplification']:.6f}", f"T13 173.1 amp b={btok} a={atok}")
+        require_cell_token(trow, 5, f"{row['w4_over_w2']:.6f}", f"T13 173.1 w4/w2 b={btok} a={atok}")
+        require_cell_token(trow, 6, f"{row['w6_over_w2']:.6f}", f"T13 173.1 w6/w2 b={btok} a={atok}")
+        require_cell_token(trow, 7, f"{row['H_error_to_slice']:.6e}", f"T13 173.1 H_err b={btok} a={atok}")
+
+    # T14: §4.2 Constrained periodic-chain cumulants (strict left-to-right alpha & value order!)
+    c173 = p173["constrained_lattice_cumulants"]
+    alpha_order = (0.0, 0.003095, 0.1)
+    alpha_order_tokens = [fmt_alpha(a) for a in alpha_order]
+
+    t14_n2 = find_row(14, lambda r: "Planar" in r[0] and "N = 2" in r[0], "T14 Planar N=2")
+    n2_by_a = {r["alpha"]: r for r in c173["marginal_N2_log_beta_1e_8"]}
+    require_cell_tokens_in_order(t14_n2, 1, alpha_order_tokens, "T14 173.2 N=2 alpha order")
+    require_cell_tokens_in_order(
+        t14_n2,
+        3,
+        [f"{n2_by_a[a]['beta4_Z_over_8pi3']:.6f}" for a in alpha_order],
+        "T14 173.2 N=2 measured values in alpha order",
+    )
+
+    t14_n3q = find_row(14, lambda r: "Planar" in r[0] and "N = 3" in r[0] and "quadrature" in r[0], "T14 Planar N=3 quad")
+    t14_n3t = find_row(14, lambda r: "Planar" in r[0] and "N = 3" in r[0] and "turnover" in r[0], "T14 Planar N=3 turn")
+    n3_tau5000 = {r["alpha"]: r for r in c173["planar_N3_quadrature_order80"] if r["tau"] == 5000.0}
+    require_cell_tokens_in_order(t14_n3q, 1, alpha_order_tokens, "T14 173.2 N=3 quad alpha order")
+    require_cell_tokens_in_order(
+        t14_n3q,
+        3,
+        [f"{n3_tau5000[a]['c3']:.6f}" for a in alpha_order],
+        "T14 173.2 N=3 tau=5000 values in alpha order",
+    )
+    require_cell_tokens_in_order(t14_n3q, 4, ["2.333333", "2.166667"], "T14 173.2 N=3 exact limits")
+
+    n3_turn = {
+        r["tau"]: r
+        for r in c173["planar_N3_quadrature_order80"]
+        if abs(r["alpha"] - 0.003095) < 1e-12 and r["tau"] in (3.0, 5.0)
+    }
+    require_cell_tokens_in_order(t14_n3t, 1, ["0.003095"], "T14 173.2 N=3 turnover alpha")
+    require_cell_tokens_in_order(
+        t14_n3t,
+        3,
+        [f"{n3_turn[3.0]['c3']:.6f}", f"{n3_turn[5.0]['c3']:.6f}"],
+        "T14 173.2 N=3 turnover tau=3 vs tau=5 order",
+    )
+
+    metro_grouped = {}
+    for row in c173["metropolis_chains_tau5000"]:
+        metro_grouped.setdefault((row["geometry"], row["N"]), {})[row["alpha"]] = row
+    expected_planar_limits = {6: ["2.666667", "2.333333"], 12: ["2.833333", "2.416667"]}
+    for (geom, n_val), by_a in sorted(metro_grouped.items()):
+        geom_kw = "Compact" if geom == "sphere" else "Planar"
+        n_kw = f"N = {n_val}"
+        trow = find_row(14, lambda r, g_=geom_kw, n_=n_kw: g_ in r[0] and n_ in r[0], f"T14 {geom_kw} {n_kw}")
+        require_cell_tokens_in_order(trow, 1, alpha_order_tokens, f"T14 173.2 {geom_kw} {n_kw} alpha order")
+        require_cell_tokens_in_order(
+            trow,
+            3,
+            [f"{by_a[a]['c_mean']:.6f}" for a in alpha_order],
+            f"T14 173.2 {geom_kw} {n_kw} c_mean values in alpha order",
+        )
+        if geom == "flat":
+            require_cell_tokens_in_order(
+                trow,
+                4,
+                expected_planar_limits[n_val],
+                f"T14 173.2 {geom_kw} {n_kw} exact limits",
+            )
+        else:
+            require_cell_tokens_in_order(trow, 4, ["2"], f"T14 173.2 {geom_kw} {n_kw} universal limit 2")
+
+    # T15: §4.3 Global topological 3-parameter witness family
+    for row in p173["global_topological_lower_bound"]["three_param_witness_n80"]:
+        mtok = f"`{row['m']}`"
+        atok = f"`{fmt_alpha(row['alpha'])}`"
+        trow = find_row(15, lambda r, m_=mtok, a_=atok: r[0].startswith(m_) and r[1] == a_, f"T15 m={row['m']} a={row['alpha']}")
+        require_cell_token(trow, 2, f"{row['lambda']:.6f}", f"T15 173.3 lam m={row['m']} a={row['alpha']}")
+        require_cell_token(trow, 3, f"{row['E']:.6f}", f"T15 173.3 E m={row['m']} a={row['alpha']}")
+        require_cell_token(trow, 4, f"{row['f_alphaD']:.6f}", f"T15 173.3 f m={row['m']} a={row['alpha']}")
+        require_cell_token(trow, 5, f"{row['kappa']:.6f}", f"T15 173.3 kappa m={row['m']} a={row['alpha']}")
+        require_cell_token(trow, 6, f"{row['E_over_AMGM']:.6f}", f"T15 173.3 ratio m={row['m']} a={row['alpha']}")
+
+    # T16: §4.4 Characteristic null-coordinate scattering
+    s173 = p173["characteristic_null_scattering"]
+    for row in s173["scattering_n2048_equal_width"]:
+        atok = f"`{fmt_alpha(row['alpha'])}`"
+        amptok = f"`({row['A_R']}, {row['A_L']})`"
+        etok = f"`{row['eta']}`"
+        trow = find_row(16, lambda r, a_=atok, ap_=amptok, e_=etok: r[0] == a_ and r[1] == ap_ and r[2] == e_, f"T16 a={row['alpha']} A={amptok} eta={row['eta']}")
+        require_cell_token(trow, 3, f"{row['delta_xR_over_HL']:.6f}", f"T16 173.4 dx/HL a={row['alpha']} eta={row['eta']}")
+        require_cell_token(trow, 4, f"{row['delta_shape']:.6e}", f"T16 173.4 dshape a={row['alpha']} eta={row['eta']}")
+        require_cell_token(trow, 5, f"{row['fifth_order_prediction']:.6e}", f"T16 173.4 pred a={row['alpha']} eta={row['eta']}")
+        require_cell_token(trow, 6, f"{row['dER_over_ER']:.3e}", f"T16 173.4 dER a={row['alpha']} eta={row['eta']}")
+
+    pw = s173["parity_exponents_n2048"]
+    for tok, lbl in (
+        (f"p_alpha = {pw['p_alpha']:.6f}", "173.4 p_alpha"),
+        (f"q_even = {pw['q_even']:.6f}", "173.4 q_even"),
+        (f"q_asym = {pw['q_asym']:.6f}", "173.4 q_asym"),
+        (f"{pw['coeff_rel_err_A0p10']:.6f}", "173.4 coeff_err_A0p10"),
+        (f"{pw['coeff_rel_err_A0p15']:.6f}", "173.4 coeff_err_A0p15"),
+    ):
+        require(f"`{tok}`" in doc_text, f"BLIND_09 missing prose token `{tok}` ({lbl})")
+
+
+def verify_sterile_protocols(repo_root):
+    forbidden_cosmo_toe_re = re.compile(
+        r"(?:dark\s+matter|dark\s+energy|big\s+bang|cosmolog|black\s+hole|graviton|pre-?geometric|"
+        r"theory\s+of\s+everything|\bToE\b|\bSPARC\b|\bMOND\b|\bDESI\b|Pantheon|BepiColombo|Cassini|"
+        r"\bMercury\b|\bproton\b|\bneutron\b|\bdeuteron\b|\bneutrino\b|\bCMB\b|\bBBN\b|Planck\s+scale)",
+        re.IGNORECASE,
+    )
+    for rel_path in PROTOCOL_FILES:
+        path = repo_root / rel_path
+        require(path.is_file() and path.stat().st_size > 0, f"Missing or empty sterile protocol: {rel_path}")
+        text = path.read_text(encoding="utf-8")
+        match = forbidden_cosmo_toe_re.search(text)
+        require(match is None, f"Out-of-scope cosmology/ToE term in sterile protocol {rel_path}: {match.group(0) if match else ''}")
+
+
 def verify_repo_hygiene(repo_root):
-    required_files = ("README.md", "CONTRIBUTING.md", "CREDITS.md", "CITATION.cff", "LICENSE")
+    required_files = ("README.md", "CONTRIBUTING.md", "CREDITS.md", "CITATION.cff", "LICENSE", "predictions/README.md")
     for name in required_files:
         path = repo_root / name
         require(path.is_file() and path.stat().st_size > 0, f"Missing or empty required file: {name}")
@@ -793,8 +1701,9 @@ def verify_repo_hygiene(repo_root):
     readme_text = (repo_root / "README.md").read_text(encoding="utf-8")
     credits_text = (repo_root / "CREDITS.md").read_text(encoding="utf-8")
     citation_text = (repo_root / "CITATION.cff").read_text(encoding="utf-8")
+    pred_readme_text = (repo_root / "predictions/README.md").read_text(encoding="utf-8")
 
-    # Concept DOIs & Paper XL..XLIII / Frozen Prediction DOI check
+    # Concept DOIs & Paper XL..XLVIII / Frozen Prediction DOI check
     for doi in CONCEPT_DOIS:
         require(doi in readme_text, f"README.md missing Concept DOI {doi}")
     for live_doi, label in (
@@ -807,9 +1716,18 @@ def verify_repo_hygiene(repo_root):
         ("10.5281/zenodo.24945848", "Mercury 1PN Capsule v1.1"),
         ("10.5281/zenodo.24968799", "Paper XLV"),
         ("10.5281/zenodo.24976562", "Paper XLVI"),
+        ("10.5281/zenodo.25003312", "Paper XLVII"),
+        ("10.5281/zenodo.25003685", "Paper XLVIII"),
     ):
         require(live_doi in readme_text, f"README.md missing {label} DOI {live_doi}")
         require(live_doi in citation_text, f"CITATION.cff missing {label} DOI {live_doi}")
+    for concept_doi, label in (
+        ("10.5281/zenodo.25003311", "Paper XLVII Concept"),
+        ("10.5281/zenodo.25003684", "Paper XLVIII Concept"),
+    ):
+        require(concept_doi in readme_text, f"README.md missing {label} DOI {concept_doi}")
+    require("cef9167c" not in readme_text, "README.md still contains stale pre-GO Paper XLVIII hash cef9167c")
+    require("cef9167c" not in citation_text, "CITATION.cff still contains stale pre-GO Paper XLVIII hash cef9167c")
     require("10.5281/zenodo.24933358" in credits_text, "CREDITS.md missing Paper XLIV DOI")
     require("10.5281/zenodo.24793340" in citation_text, "CITATION.cff missing primary Concept DOI")
     require("10.5281/zenodo.24793340" in credits_text, "CREDITS.md missing primary Concept DOI")
@@ -820,8 +1738,15 @@ def verify_repo_hygiene(repo_root):
     require(GITHUB_URL in credits_text and ZENODO_ORCID_URL in credits_text, "CREDITS.md missing bidirectional URLs")
     require("General Relativity Docking Scoreboard" in readme_text, "README.md missing General Relativity Docking Scoreboard")
 
-    markdown = {"README.md": readme_text, "CONTRIBUTING.md": (repo_root / "CONTRIBUTING.md").read_text(),
-                "CREDITS.md": credits_text}
+    markdown = {
+        "README.md": readme_text,
+        "AGENTS.md": (repo_root / "AGENTS.md").read_text(encoding="utf-8"),
+        "CONTRIBUTING.md": (repo_root / "CONTRIBUTING.md").read_text(encoding="utf-8"),
+        "CREDITS.md": credits_text,
+        "V4_0_RELEASE_READINESS_FOR_AUDIT.md": (repo_root / "V4_0_RELEASE_READINESS_FOR_AUDIT.md").read_text(encoding="utf-8"),
+        "BLIND_AUTONOMY_AUDIT_v4_0.md": (repo_root / "BLIND_AUTONOMY_AUDIT_v4_0.md").read_text(encoding="utf-8"),
+        "predictions/README.md": pred_readme_text,
+    }
     for doc_name in EXPECTED_DOCS:
         relative_path = f"docs/{doc_name}"
         doc_path = repo_root / relative_path
@@ -830,13 +1755,13 @@ def verify_repo_hygiene(repo_root):
         require(GITHUB_URL in doc_text, f"{relative_path} missing GitHub URL {GITHUB_URL}")
         require(ZENODO_ORCID_URL in doc_text, f"{relative_path} missing Zenodo ORCID URL {ZENODO_ORCID_URL}")
         markdown[relative_path] = doc_text
+    for proto_path in PROTOCOL_FILES:
+        p = repo_root / proto_path
+        require(p.is_file() and p.stat().st_size > 0, f"Missing protocol: {proto_path}")
+        markdown[proto_path] = p.read_text(encoding="utf-8")
 
-    for relative_path, doc_text in markdown.items():
-        doc_dir = (repo_root / relative_path).parent
-        for match in re.finditer(r"\]\(([^\s)]+)\)", doc_text):
-            target = match.group(1).partition("#")[0]
-            if target and ":" not in target:
-                require((doc_dir / target).exists(), f"{relative_path}: missing local link {target}")
+    # Complete local file link AND intra-file / cross-file GitHub-slug #anchor validator
+    verify_markdown_anchors(repo_root, markdown)
 
     # Verify Hero Preview PNG (2560x1280)
     hero_png = repo_root / HERO
@@ -864,7 +1789,23 @@ def verify_repo_hygiene(repo_root):
     )
     scout_hashes = ("fa32127d1", "991c94e3f", "022c697e0", "6c2417ea0", "a40e37be9", "2326af1de")
 
-    audited_md = {"README.md": readme_text, **{f"docs/{name}": markdown[f"docs/{name}"] for name in EXPECTED_DOCS}}
+    require(
+        "BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md" in markdown["docs/BLIND_00_DETERMINANTAL_S2_MODEL.md"],
+        "BLIND_00 missing navigation index entry for BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md",
+    )
+    require(
+        "BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md" in markdown["docs/00_HOW_TO_DISCUSS_WITH_AI.md"],
+        "00_HOW_TO_DISCUSS_WITH_AI.md missing navigation entry for BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md",
+    )
+
+    audited_md = {
+        "README.md": readme_text,
+        "V4_0_RELEASE_READINESS_FOR_AUDIT.md": markdown["V4_0_RELEASE_READINESS_FOR_AUDIT.md"],
+        "BLIND_AUTONOMY_AUDIT_v4_0.md": markdown["BLIND_AUTONOMY_AUDIT_v4_0.md"],
+        "predictions/README.md": pred_readme_text,
+        **{f"docs/{name}": markdown[f"docs/{name}"] for name in EXPECTED_DOCS},
+        **{proto_path: markdown[proto_path] for proto_path in PROTOCOL_FILES},
+    }
     for rel_path, md_text in audited_md.items():
         require(r"\operatorname" not in md_text, f"{rel_path}: forbidden \\operatorname macro")
         require(unescaped_delim_re.search(md_text) is None, f"{rel_path}: unescaped brace after delimiter sizing macro")
@@ -906,6 +1847,10 @@ def verify_repo_hygiene(repo_root):
         require(scout_word_re.search(data_txt) is None, f"data/{data_name}: forbidden Scout reference")
         require(forbidden_nicknames_re.search(data_txt) is None, f"data/{data_name}: forbidden internal colleague nickname")
 
+    # Check for zero AppleDouble ._* files anywhere in repo_root
+    apple_double = [str(p.relative_to(repo_root)) for p in repo_root.rglob("._*")]
+    require(len(apple_double) == 0, f"AppleDouble ._* files found: {apple_double}")
+
     # Scan release text files, excluding Git metadata and local environment files.
     text_suffixes = {".md", ".json", ".cff", ".py", ".txt", ".yml", ""}
     scanned = 0
@@ -918,34 +1863,107 @@ def verify_repo_hygiene(repo_root):
         require(match is None, f"Email address found in {path.relative_to(repo_root)}: {match.group(0) if match else ''}")
         scanned += 1
 
-    return len(EXPECTED_DOCS), scanned
+    return len(EXPECTED_DOCS) + len(PROTOCOL_FILES), scanned
 
 
-def verify_manifest(repo_root):
-    manifest = repo_root / "SHA256SUMS"
+def verify_manifest(repo_root, manifest_name="SHA256SUMS", expected_files=RELEASE_FILES):
+    manifest = repo_root / manifest_name
+    require(manifest.is_file(), f"Missing checksum manifest: {manifest_name}")
+    expected_set = set(expected_files)
     seen = set()
     for line in manifest.read_text(encoding="utf-8").splitlines():
         match = re.fullmatch(r"([0-9a-f]{64})  (\S+)", line)
         require(match is not None, f"Malformed checksum entry: {line!r}")
         digest, name = match.groups()
-        require(name in RELEASE_FILES and name not in seen, f"Unexpected or duplicate checksum entry: {name}")
+        require(name in expected_set and name not in seen, f"Unexpected or duplicate checksum entry: {name}")
         path = repo_root / name
         require(path.is_file() and not path.is_symlink(), f"Missing or nonregular release file: {name}")
         require(hashlib.sha256(path.read_bytes()).hexdigest() == digest, f"SHA-256 mismatch: {name}")
         seen.add(name)
-    require(seen == set(RELEASE_FILES), "Checksum manifest does not cover the full release")
+    require(seen == expected_set, f"Checksum manifest {manifest_name} does not cover the full file set")
+
+    # Strict untracked-file rejection (ignoring only .git/, __pycache__/, and the manifest file itself)
+    actual_files = set()
+    for p in repo_root.rglob("*"):
+        if p.is_dir() and not p.is_symlink():
+            continue
+        rel_parts = p.relative_to(repo_root).parts
+        if ".git" in rel_parts or "__pycache__" in rel_parts:
+            continue
+        rel_posix = "/".join(rel_parts)
+        if rel_posix == manifest_name:
+            continue
+        actual_files.add(rel_posix)
+    extra = sorted(actual_files - expected_set)
+    require(len(extra) == 0, f"Unexpected untracked file(s) outside {manifest_name}: {extra}")
 
 
-def run_all_checks(repo_root):
+def verify_standalone_data_zip(repo_root):
+    """Verify unpacked standalone DETERMINANTAL_S2_DATA_AND_VERIFIER_v4.zip archive."""
     audit_zero_asserts(repo_root / "verify_all.py")
-    docs_checked, files_scanned = verify_repo_hygiene(repo_root)
+    apple_double = [str(p.relative_to(repo_root)) for p in repo_root.rglob("._*")]
+    require(len(apple_double) == 0, f"AppleDouble ._* files found: {apple_double}")
+
+    require("LICENSE" in DATA_ZIP_FILES, "LICENSE must be included in DATA_ZIP_FILES")
+    require(
+        not (repo_root / "CITATION.cff").exists(),
+        "Mutable staging CITATION.cff must not be bundled inside immutable DETERMINANTAL_S2_DATA_AND_VERIFIER_v4.zip",
+    )
+    for req_file in ("LICENSE", "CREDITS.md", "predictions/README.md"):
+        p = repo_root / req_file
+        require(p.is_file() and p.stat().st_size > 0, f"Missing required standalone archive file: {req_file}")
+    require("MIT License" in (repo_root / "LICENSE").read_text(encoding="utf-8"), "LICENSE missing MIT License text")
+
+    pred_md = {"predictions/README.md": (repo_root / "predictions/README.md").read_text(encoding="utf-8")}
+    verify_markdown_anchors(repo_root, pred_md)
+
+    scout_word_re = re.compile(r"\bscout\b", re.IGNORECASE)
+    forbidden_nicknames_re = re.compile(
+        r"(?:\u0420\u0430\u0437\u0432\u0435\u0434\u0447\u0438\u043a|\u0421\u0442\u0443\u0434\u0435\u043d\u0442|\u0410\u0441\u043f\u0438\u0440\u0430\u043d\u0442|\u0422\u0440\u0435\u0442\u0438\u0439|Experimenter\s*3|s2-aspirant)",
+        re.IGNORECASE,
+    )
+    pending_re = re.compile(r"\[PENDING")
+    for rel_name in ("LICENSE", "CREDITS.md", "predictions/README.md", *(f"data/{n}" for n in DATA_FILES)):
+        txt = (repo_root / rel_name).read_text(encoding="utf-8")
+        require(scout_word_re.search(txt) is None, f"{rel_name}: forbidden Scout reference")
+        require(forbidden_nicknames_re.search(txt) is None, f"{rel_name}: forbidden internal colleague nickname")
+        require(pending_re.search(txt) is None, f"{rel_name}: staging PENDING placeholder inside immutable data archive")
+
+    text_suffixes = {".md", ".json", ".cff", ".py", ".txt", ".yml", ""}
+    scanned = 0
+    for name in DATA_ZIP_FILES:
+        path = repo_root / name
+        require(path.is_file(), f"Missing standalone archive file: {name}")
+        if path.suffix.lower() in text_suffixes:
+            content = path.read_text(encoding="utf-8")
+            match = EMAIL_RE.search(content)
+            require(match is None, f"Email address found in {name}: {match.group(0) if match else ''}")
+            scanned += 1
+
     data_dir = repo_root / "data"
     verify_sheet_dataset(data_dir)
     verify_one_eighteenth_dataset(data_dir)
     verify_milne_dataset(data_dir)
     verify_trapped_cones_dataset(data_dir)
     verify_unified_v3_dataset(data_dir)
-    verify_manifest(repo_root)
+    verify_blind_09_dataset(data_dir)
+    verify_manifest(repo_root, manifest_name="MANIFEST_DATA_ZIP.sha256", expected_files=DATA_ZIP_FILES)
+    return len(DATA_ZIP_FILES), scanned
+
+
+def run_all_checks(repo_root):
+    audit_zero_asserts(repo_root / "verify_all.py")
+    docs_checked, files_scanned = verify_repo_hygiene(repo_root)
+    verify_sterile_protocols(repo_root)
+    data_dir = repo_root / "data"
+    verify_sheet_dataset(data_dir)
+    verify_one_eighteenth_dataset(data_dir)
+    verify_milne_dataset(data_dir)
+    verify_trapped_cones_dataset(data_dir)
+    verify_unified_v3_dataset(data_dir)
+    b09_data = verify_blind_09_dataset(data_dir)
+    verify_blind_09_doc_binding(repo_root, b09_data)
+    verify_manifest(repo_root, manifest_name="SHA256SUMS", expected_files=RELEASE_FILES)
     return docs_checked, files_scanned
 
 
@@ -961,8 +1979,128 @@ def halve_crossing_delays(data):
         run["measured_delay"] *= 0.5
 
 
+def recompute_manifest_file(root, manifest_name, file_list):
+    lines = []
+    for rel in sorted(file_list):
+        digest = hashlib.sha256((root / rel).read_bytes()).hexdigest()
+        lines.append(f"{digest}  {rel}")
+    (root / manifest_name).write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def swap_blind09_rows_and_reseal(replica):
+    p = replica / "docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md"
+    txt = p.read_text(encoding="utf-8")
+    require("`3.368963`" in txt and "`11.366605`" in txt, "Expected §4.1 tokens missing before row-swap probe")
+    # Swap 3.368963 and 11.366605 ONLY inside the §4.1 Markdown table rows for b=0.90 and b=0.95
+    lines = txt.splitlines()
+    swapped = 0
+    for idx, ln in enumerate(lines):
+        if ln.startswith("| `0.90` | `0.003095` |"):
+            lines[idx] = ln.replace("`3.368963`", "`11.366605`", 1)
+            swapped += 1
+        elif ln.startswith("| `0.95` | `0.003095` |"):
+            lines[idx] = ln.replace("`11.366605`", "`3.368963`", 1)
+            swapped += 1
+    require(swapped == 2, f"Row-swap probe expected 2 table rows, mutated {swapped}")
+    p.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    recompute_manifest_file(replica, "SHA256SUMS", RELEASE_FILES)
+
+
+def corrupt_blind09_doi_and_reseal(replica):
+    p = replica / "docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md"
+    txt = p.read_text(encoding="utf-8")
+    txt = re.sub(
+        r"^(\*\*Concept DOI:\*\*\s*).+$",
+        r"\1`TBD-BROKEN-DOI`",
+        txt,
+        count=1,
+        flags=re.MULTILINE,
+    )
+    p.write_text(txt, encoding="utf-8")
+    recompute_manifest_file(replica, "SHA256SUMS", RELEASE_FILES)
+
+
+def swap_blind09_c6_cell_order_and_reseal(replica):
+    p = replica / "docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md"
+    txt = p.read_text(encoding="utf-8")
+    old = "`2.654535`, `2.350631`, `2.328024`"
+    new = "`2.654535`, `2.328024`, `2.350631`"
+    require(old in txt, "Expected T14 c_6 ordered cell tokens missing before cell-order swap probe")
+    p.write_text(txt.replace(old, new, 1), encoding="utf-8")
+    recompute_manifest_file(replica, "SHA256SUMS", RELEASE_FILES)
+
+
+def tamper_blind09_header_slice_and_reseal(replica):
+    p = replica / "docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md"
+    txt = p.read_text(encoding="utf-8")
+    old = "Free gain ($`t/t_b = 0.7421875`$)"
+    new = "Free gain ($`t/t_b = 0.17421875`$)"
+    require(old in txt, "Expected T13 amplification header missing before header-tamper probe")
+    p.write_text(txt.replace(old, new, 1), encoding="utf-8")
+    recompute_manifest_file(replica, "SHA256SUMS", RELEASE_FILES)
+
+
+def partial_blind09_doi_mismatch_and_reseal(replica):
+    minted = "10.5281/zenodo.25009999"
+    p = replica / "docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md"
+    txt = p.read_text(encoding="utf-8")
+    if "[PENDING ZENODO CONCEPT DOI — BLIND_09]" in txt:
+        txt = txt.replace("[PENDING ZENODO CONCEPT DOI — BLIND_09]", minted)
+        txt = txt.replace("[PENDING CERN ZENODO DOI MINTING — `BLIND_09`]", f"MINTED LIVE — `{minted}`")
+    else:
+        txt, n_sub = re.subn(
+            r"^(\*\*Concept DOI:\*\*\s*).+$",
+            rf"\1`{minted}`",
+            txt,
+            count=1,
+            flags=re.MULTILINE,
+        )
+        require(n_sub == 1, "Expected Concept DOI line in BLIND_09 before partial mismatch probe")
+    p.write_text(txt, encoding="utf-8")
+    recompute_manifest_file(replica, "SHA256SUMS", RELEASE_FILES)
+
+
+def break_readme_anchor_and_reseal(replica):
+    p = replica / "README.md"
+    txt = p.read_text(encoding="utf-8").replace("#1-scientific-overview", "#1-nonexistent-anchor", 1)
+    p.write_text(txt, encoding="utf-8")
+    recompute_manifest_file(replica, "SHA256SUMS", RELEASE_FILES)
+
+
+def run_release_transition_positive_probe(repo_root):
+    """Positive self-test: minting a live BLIND_09 Zenodo DOI cleanly across all 4 files and bumping CITATION.cff version must PASS."""
+    minted_b09 = "10.5281/zenodo.25009999"
+    minted_v4 = "10.5281/zenodo.25009998"
+    with tempfile.TemporaryDirectory(prefix="det_s2_release_transition_") as tmp:
+        replica = pathlib.Path(tmp)
+        for relative_path in (*RELEASE_FILES, "SHA256SUMS"):
+            destination = replica / relative_path
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(repo_root / relative_path, destination)
+        for rel in (
+            "docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md",
+            "docs/BLIND_00_DETERMINANTAL_S2_MODEL.md",
+            "docs/00_HOW_TO_DISCUSS_WITH_AI.md",
+            "README.md",
+            "CITATION.cff",
+        ):
+            fp = replica / rel
+            txt = fp.read_text(encoding="utf-8")
+            txt = txt.replace("[PENDING ZENODO CONCEPT DOI — BLIND_09]", minted_b09)
+            txt = txt.replace("[PENDING CERN ZENODO DOI MINTING — `BLIND_09`]", f"MINTED LIVE — `{minted_b09}`")
+            txt = txt.replace("[PENDING ZENODO DOI — BLIND_09 Concept & v4.0 Version DOIs]", minted_b09)
+            txt = txt.replace("[PENDING ZENODO DOI — BLIND_09]", minted_b09)
+            txt = txt.replace("[PENDING ZENODO DOI]", minted_v4)
+            if rel == "CITATION.cff":
+                txt = txt.replace('version: "4.0.0-staging"', 'version: "4.0.0"', 1)
+            fp.write_text(txt, encoding="utf-8")
+        recompute_manifest_file(replica, "SHA256SUMS", RELEASE_FILES)
+        run_all_checks(replica)
+        print(f"POSITIVE TRANSITION PROBE [release_doi_transition_positive]: PASSED cleanly with live DOI {minted_b09}")
+
+
 def run_tamper_self_tests(repo_root):
-    sheet, stored, milne, trapped, unified_v3 = (f"data/{name}" for name in DATA_FILES)
+    sheet, stored, milne, trapped, unified_v3, blind_09 = (f"data/{name}" for name in DATA_FILES)
     fake_email = "fake.user" + chr(64) + "example.org"
     probes = (
         ("crossed_wave_null", "crossed-wave null p0",
@@ -991,6 +2129,34 @@ def run_tamper_self_tests(repo_root):
          lambda d: mutate_json(d / unified_v3, lambda x: x["proton_neutron_and_3d_deuteron"]["neutron_3body_sargent_fermi_lifetime"].__setitem__("f_Fermi_bare", 2.5))),
         ("v3_deuteron_quadrupole", "deuteron quadrupole moment Q_d must be strictly positive",
          lambda d: mutate_json(d / unified_v3, lambda x: x["proton_neutron_and_3d_deuteron"]["deuteron_3D_two_center_and_coupled_SD"]["coupled_3S1_3D1_observables"].__setitem__("Q_d_fm2", -0.1))),
+        ("v4_blind09_beltrami_ceiling", "172.1 Beltrami ceiling cubic",
+         lambda d: mutate_json(d / blind_09, lambda x: x["package_172"]["beltrami_core_finite_alpha_saturation"]["ceilings"][1].__setitem__("X_ceiling_exact", 49.0))),
+        ("v4_blind09_cumulant_enclosure", "171.3 alpha=0.003095 lower enclosure must exceed 2.90",
+         lambda d: mutate_json(d / blind_09, lambda x: x["package_171"]["quartic_jacobian_and_cumulant_jump"]["rigorous_lower_enclosures"][0].__setitem__("C_lower_bound", 2.85))),
+        ("v4_blind09_wronskian_ratio", "172.3 R_exact = exp(2*int gamma*A*v_s/C)",
+         lambda d: mutate_json(d / blind_09, lambda x: x["package_172"]["subcritical_gauge_reciprocity_and_comoving_rectification"].__setitem__("R_exact_comoving", 100.0))),
+        ("v4_blind09_floquet_slope", "170.3 exact Floquet slope",
+         lambda d: mutate_json(d / blind_09, lambda x: x["package_170"]["twospeed_dispersion_and_prescribed_floquet"].__setitem__("exact_floquet_limit_slope_b1third_a0p003095", 0.02))),
+        ("v4_blind09_table_cell", "BLIND_09 table cell mismatch",
+         lambda d: (d / "docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md").write_text((d / "docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md").read_text(encoding="utf-8").replace("48.42880243", "48.99999999"), encoding="utf-8")),
+        ("v4_blind09_row_swap", "BLIND_09 table cell mismatch", swap_blind09_rows_and_reseal),
+        ("v4_blind09_cell_order_swap", "BLIND_09 ordered cell token mismatch", swap_blind09_c6_cell_order_and_reseal),
+        ("v4_blind09_header_tamper", "BLIND_09 table header mismatch", tamper_blind09_header_slice_and_reseal),
+        ("v4_blind09_bad_doi", "BLIND_09 Concept DOI invalid", corrupt_blind09_doi_and_reseal),
+        ("v4_doi_partial_mismatch", "Cross-file DOI mismatch", partial_blind09_doi_mismatch_and_reseal),
+        ("v4_pkg173_lambda_formula", "173.1 exact Lambda",
+         lambda d: mutate_json(d / blind_09, lambda x: x["package_173"]["floquet_steepening_competition"]["competition_table"][0].__setitem__("Lambda", 0.01))),
+        ("v4_pkg173_chain_compact_limit", "173.2 compact S^2 chain must approach 2.0",
+         lambda d: mutate_json(d / blind_09, lambda x: x["package_173"]["constrained_lattice_cumulants"]["metropolis_chains_tau5000"][3].__setitem__("c_mean", 2.5))),
+        ("v4_pkg173_topo_amgm_bound", "173.3 E/AM-GM lower bound violated",
+         lambda d: mutate_json(d / blind_09, lambda x: x["package_173"]["global_topological_lower_bound"]["three_param_witness_n80"][0].__setitem__("E_over_AMGM", 0.95))),
+        ("v4_pkg173_null_scatter_parity", "173.4 even parity exponent q_even ~ 6",
+         lambda d: mutate_json(d / blind_09, lambda x: x["package_173"]["characteristic_null_scattering"]["parity_exponents_n2048"].__setitem__("q_even", 4.0))),
+        ("v4_protocol_cosmology_leak", "Out-of-scope cosmology/ToE term in sterile protocol",
+         lambda d: (d / "docs/protocols/LAB_01_NBN_THZ_HIGGS.md").write_text((d / "docs/protocols/LAB_01_NBN_THZ_HIGGS.md").read_text(encoding="utf-8") + "\nTest dark matter leak.\n", encoding="utf-8")),
+        ("broken_markdown_anchor", "broken Markdown anchor #1-nonexistent-anchor", break_readme_anchor_and_reseal),
+        ("extra_untracked_file", "Unexpected untracked file(s) outside SHA256SUMS",
+         lambda d: (d / "stray_untracked_probe.txt").write_text("untracked\n", encoding="utf-8")),
         ("changed_readme_number", "SHA-256 mismatch: README.md",
          lambda d: (d / "README.md").write_text((d / "README.md").read_text().replace("0.07556", "9.99999"))),
     )
@@ -1009,20 +2175,84 @@ def run_tamper_self_tests(repo_root):
                 print(f"TAMPER PROBE [{name}]: REJECTED -> {exc}")
             else:
                 raise RuntimeError(f"TAMPER SELF-TEST FAILED: {name} was not rejected")
+    run_release_transition_positive_probe(repo_root)
+    return len(probes)
+
+
+def run_data_zip_tamper_self_tests(repo_root):
+    sheet, stored, milne, trapped, unified_v3, blind_09 = (f"data/{name}" for name in DATA_FILES)
+    fake_email = "fake.user" + chr(64) + "example.org"
+    probes = (
+        ("zip_crossed_wave_null", "crossed-wave null p0",
+         lambda d: mutate_json(d / trapped, lambda x: x["crossed_wave_quadratic_null"].__setitem__("p0", 1.56))),
+        ("zip_email_injection", "Email address found",
+         lambda d: (d / "CREDITS.md").write_text((d / "CREDITS.md").read_text() + "\n" + fake_email)),
+        ("zip_virial_ceiling", "GL(3) upper bound",
+         lambda d: mutate_json(d / stored, lambda x: x["corotating_gl3_tensor_virial_fa32127d1"].__setitem__("exact_upper_bound", 0.35))),
+        ("zip_empty_impedance", "impedance grid is incomplete",
+         lambda d: mutate_json(d / sheet, lambda x: x["exact_impedance_alpha0"].clear())),
+        ("zip_rescaled_delays", "crossing delay from profile",
+         lambda d: mutate_json(d / milne, halve_crossing_delays)),
+        ("zip_v3_pregeom_ppn_gamma", "eps_eta=0 D0s/D2 = -1/2",
+         lambda d: mutate_json(d / unified_v3, lambda x: x["pregeometric_emergent_metric"]["epsilon_eta_0_pregeometric_tdiff"]["samples"][0].__setitem__("transverse_residue_ratio_D0s_over_D2", -0.25))),
+        ("zip_v4_blind09_beltrami", "172.1 Beltrami ceiling cubic",
+         lambda d: mutate_json(d / blind_09, lambda x: x["package_172"]["beltrami_core_finite_alpha_saturation"]["ceilings"][1].__setitem__("X_ceiling_exact", 49.0))),
+        ("zip_v4_pkg173_lambda", "173.1 exact Lambda",
+         lambda d: mutate_json(d / blind_09, lambda x: x["package_173"]["floquet_steepening_competition"]["competition_table"][0].__setitem__("Lambda", 0.01))),
+        ("zip_v4_pkg173_parity", "173.4 even parity exponent q_even ~ 6",
+         lambda d: mutate_json(d / blind_09, lambda x: x["package_173"]["characteristic_null_scattering"]["parity_exponents_n2048"].__setitem__("q_even", 4.0))),
+        ("zip_missing_license", "Missing required standalone archive file: LICENSE",
+         lambda d: (d / "LICENSE").unlink()),
+        ("zip_extra_untracked_file", "Unexpected untracked file(s) outside MANIFEST_DATA_ZIP.sha256",
+         lambda d: (d / "stray_zip_probe.txt").write_text("untracked\n", encoding="utf-8")),
+        ("zip_changed_credits", "SHA-256 mismatch: CREDITS.md",
+         lambda d: (d / "CREDITS.md").write_text((d / "CREDITS.md").read_text() + "\nTamper line\n")),
+    )
+    for name, reason, mutate in probes:
+        with tempfile.TemporaryDirectory(prefix="det_s2_zip_tamper_") as tmp:
+            replica = pathlib.Path(tmp)
+            for relative_path in (*DATA_ZIP_FILES, "MANIFEST_DATA_ZIP.sha256"):
+                destination = replica / relative_path
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(repo_root / relative_path, destination)
+            mutate(replica)
+            try:
+                verify_standalone_data_zip(replica)
+            except RuntimeError as exc:
+                require(reason in str(exc), f"Unexpected error for {name}: {exc}")
+                print(f"TAMPER PROBE [{name}]: REJECTED -> {exc}")
+            else:
+                raise RuntimeError(f"ZIP TAMPER SELF-TEST FAILED: {name} was not rejected")
     return len(probes)
 
 
 def main(argv):
     repo_root = pathlib.Path(__file__).resolve().parent
+    standalone_zip = (
+        "--standalone-data-zip" in argv
+        or ((repo_root / "MANIFEST_DATA_ZIP.sha256").is_file() and not (repo_root / "docs").is_dir())
+    )
+    if standalone_zip:
+        entries, files_scanned = verify_standalone_data_zip(repo_root)
+        print(
+            f"PASS (STANDALONE DATA ZIP): {entries} MANIFEST_DATA_ZIP.sha256 entries, all {len(DATA_FILES)} benchmark JSON suites, "
+            f"zero-assert AST audit, strict untracked-file check, and zero-email audit ({files_scanned} text files scanned)."
+        )
+        if "--self-test-tamper" in argv:
+            probes = run_data_zip_tamper_self_tests(repo_root)
+            print(f"PASS (STANDALONE DATA ZIP): All {probes}/{probes} tamper-detection probes rejected as expected.")
+        return 0
+
     docs_checked, files_scanned = run_all_checks(repo_root)
     print(
         f"PASS: {len(RELEASE_FILES)} SHA-256 entries, selected numerical and formula checks "
-        f"for {len(DATA_FILES)} benchmark summaries, zero-assert AST audit, DOI text references, "
-        f"and local links ({files_scanned} text files scanned, {docs_checked} docs checked)."
+        f"for {len(DATA_FILES)} benchmark summaries, row-and-column / ordered multi-value cell / key header-parameter BLIND_09 table binding, "
+        f"cross-file DOI consistency, zero-assert AST audit, strict untracked-file check, DOI text references, "
+        f"and local links/anchors ({files_scanned} text files scanned, {docs_checked} docs checked)."
     )
     if "--self-test-tamper" in argv:
         probes = run_tamper_self_tests(repo_root)
-        print(f"PASS: All {probes}/{probes} tamper-detection probes rejected as expected.")
+        print(f"PASS: All {probes}/{probes} tamper-detection probes rejected + 1/1 positive release-DOI transition probe passed.")
     return 0
 
 

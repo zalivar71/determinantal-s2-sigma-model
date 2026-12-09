@@ -1,6 +1,6 @@
 # AI Agent & Adversarial Referee Guide (`AGENTS.md`)
 
-Welcome, external AI agent (`Claude Code`, `Codex`, `Cursor`, `Gemini`, `Grok`, `ChatGPT`, `DeepSeek`) or human referee. This file provides the exact cold-start map for auditing **The Determinantal $`S^2`$ Sigma Model (`v3.0`)** with zero trust.
+Welcome, external AI agent (`Claude Code`, `Codex`, `Cursor`, `Gemini`, `Grok`, `ChatGPT`, `DeepSeek`) or human referee. This file provides the exact cold-start map for auditing **The Determinantal $`S^2`$ Sigma Model (`v4.0.0`)** with zero trust.
 
 ---
 
@@ -13,8 +13,8 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B -O verify_all.py --self-test-tamper
 ```
 
 Expected output:
-- `PASS: 44 SHA-256 entries, selected numerical and formula checks for 5 benchmark summaries, zero-assert AST audit, DOI text references, and local links`
-- `PASS: All 14/14 tamper-detection probes rejected as expected.`
+- `PASS: 55 SHA-256 entries, selected numerical and formula checks for 6 benchmark summaries, row-and-column / ordered multi-value cell / key header-parameter BLIND_09 table binding, cross-file DOI consistency, zero-assert AST audit, strict untracked-file check, DOI text references, and local links/anchors (44 text files scanned, 17 docs checked).`
+- `PASS: All 31/31 tamper-detection probes rejected + 1/1 positive release-DOI transition probe passed.`
 
 ---
 
@@ -28,22 +28,22 @@ Every calculation in this repository studies a **single** unit-vector field $`N 
 
 in two sharply distinguished regimes:
 1. **Explicit flat Minkowski background ($`\varepsilon_\eta = 1`$):** exact quasilinear hyperbolic PDE on $`\mathbb{R}^{1,3}`$ (proven in `Paper XLIV` `10.5281/zenodo.24933358` to carry an off-pole rank-20 Hessian obstruction / Yukawa spin-2 mass gap if misidentified as fundamental spin-2 gravity).
-2. **Pre-geometric background-free limit ($`\varepsilon_\eta = 0`$):** no pre-existing metric $`\eta_{\mu\nu}`$; the $`4\times 4`$ auxiliary metric condensate $`(H_0, S_0) = (x_*\eta, \sigma_*^2\eta)`$ emerges at rank 4 with unimodular `TDiff` invariance, identically forcing spin-2 mass $`m_g \equiv 0`$, Boulware–Deser scalar pole $`m_{\mathrm{BD}} \equiv 0`$, and transverse Schur residue ratio $`D_{0s}/D_2 = -1/2 \implies \gamma_{\mathrm{PPN}} \equiv 1.000000`$.
+2. **Pre-geometric background-free limit ($`\varepsilon_\eta = 0`$):** at the bare classical level, the pullback $`h = dN^\top dN`$ of any smooth real map $`N : \mathcal{M}^4 \to S^2`$ is positive semidefinite with $`\mathrm{rank}(h) \le 2`$ and $`D = -\det h \equiv 0`$ identically (and non-negative convex averages remain inside the Euclidean positive-semidefinite cone without analytic continuation or complex contour selection of $`\Sigma^{\mu\nu}`$). The non-degenerate Lorentzian saddle (with unique isotropic saddle scale $`x_*(\alpha, \rho) = \sqrt{(1+2\alpha-\rho)/(2\alpha\rho)}`$ for $`\alpha > 0`$, $`0 < \rho < 1+2\alpha`$ along the unimodular $`\mathrm{SL}(4,\mathbb{R})/\mathrm{SO}(1,3)`$ orbit), massless spin-2 propagation ($`m_g \equiv 0`$), absence of an extra Boulware–Deser scalar ghost/pole ($`m_{\mathrm{BD}} \equiv 0`$), and transverse Schur residue ratio $`D_{0s}/D_2 = -1/2 \implies \gamma_{\mathrm{PPN}} \equiv 1.000000`$ belong **specifically to the conditionally postulated one-loop effective action $`\mathcal{L}_{\mathrm{eff}}[h, \Sigma]`$ and its linearization**.
 
 ---
 
 ## 3. Strict 3-Tier Epistemic Separation (Avoid False-Positive "Gotchas")
 
-When auditing claims, distinguish the three explicit tiers enforced across `README.md`, `docs/BLIND_00`–`BLIND_08.md`, and `data/*.json`:
+When auditing claims, distinguish the three explicit tiers enforced across `README.md`, `docs/BLIND_00`–`BLIND_09.md`, `docs/protocols/`, and `data/*.json`:
 
 ### Tier I — Exact Algebraic & Continuum Identities (Recomputed From Scratch in `verify_all.py`)
 These hold identically and can be checked symbolically or in `verify_all.py` line-by-line:
-- **`ε_η = 0` vs `ε_η = 1` `20×20` Tensor Schur Dichotomy:** `verify_all.py` constructs the explicit `6`-projector algebra ($`P_2, P_1, P_s, P_w, P_{sw}, P_{ws}`$) and verifies $`m_g = m_{\mathrm{BD}} = 0`$, $`D_{0s}/D_2 = -1/2 \implies \gamma_{\mathrm{PPN}} = 1`$ at $`\varepsilon_\eta = 0`$ versus the massive fold $`1 + 6\alpha x^2 - 4\alpha x^3 = 0`$ at $`\varepsilon_\eta = 1`$ (`Paper XLIV`, `DOI: 10.5281/zenodo.24933358`).
-- **Profile-Independent Dirac $`g = 2`$ on Helical $`H = 0`$ Vortex Rings:** minimal $`U(1)`$ phase-gauging gives pointwise current-to-charge ratio $`-m / (\omega\rho)`$, which cancels the cylindrical magnetic-moment lever arm $`\rho \cdot \rho^{-1} \equiv 1`$ identically for **every** 2D ring profile and **every** $`\alpha \ge 0`$, yielding $`g \equiv 2.0000000`$ at virial equipartition ($`-\int \mathcal{L}_\alpha\,d^3x = \omega Q_{\mathrm{ax}}`$).
+- **Conditional One-Loop `ε_η = 0` vs `ε_η = 1` `20×20` Tensor Schur Dichotomy:** `verify_all.py` checks the exported `6`-projector `Paper XLIV` (`Pkg 156`) coefficients, the closed-form $`2\times 2`$ scalar Schur-complement inverse (`-2/X` independent of `u`), the saddle polynomials ($`\alpha > 0`$, unique isotropic saddle scale $`x_*`$), and the linearized transverse propagator residue ratio ($`m_g = m_{\mathrm{BD}} = 0`$, $`D_{0s}/D_2 = -1/2 \implies \gamma_{\mathrm{PPN}} = 1`$ at $`\varepsilon_\eta = 0`$ vs. the massive fold $`1 + 6\alpha x^2 - 4\alpha x^3 = 0`$ at $`\varepsilon_\eta = 1`$ in the conditionally postulated one-loop effective action) rather than re-assembling a full $`20\times 20`$ numerical matrix from scratch (`Paper XLIV`, `DOI: 10.5281/zenodo.24933358`).
+- **Profile-Independent Dirac $`g = 2`$ Virial Identity on Helical $`H = 0`$ Vortex Rings:** minimal $`U(1)`$ phase-gauging gives pointwise current-to-charge ratio $`-m / (\omega\rho)`$, cancelling the cylindrical magnetic-moment lever arm $`\rho \cdot \rho^{-1} \equiv 1`$ identically for **every** 2D ring profile and **every** $`\alpha \ge 0`$, yielding $`g \equiv 2.0000000`$ **conditionally upon satisfaction of the virial equipartition identity** ($`-\int \mathcal{L}_\alpha\,d^3x = \omega Q_{\mathrm{ax}}`$), whereas **existence of a stationary spinning $`H = 0`$ vortex ring attaining that virial identity on unbounded $`\mathbb{R}^3`$ remains `OPEN`**.
 - **Exact `π`-Sheet Green Impedance, Crossing Memory & Virial Bounds:** closed-form complex Gamma-function sheet impedance $`Z_{\mathrm{imp}}`$ (`< 10⁻¹³` vs Riccati ODE), Barbashov–Chernikov colliding-pulse delay $`\Delta t = \mathcal{F}/(1-a^2)`$, `GL(3)` tensor virial ceiling $`(1+2\alpha)/(6s)`$, slow-cone Derrick limit $`C_s \to 1/18`$, and closed-form relativistic 3-body Sargent–Fermi factor $`f_{\mathrm{Fermi}}(2.53099) = 1.63609794`$.
 
 ### Tier II — Exported Multi-Grid Soliton & Observational Benchmark Summaries (`data/*.json`)
-`data/*.json` stores compact benchmark summaries exported from the primary 2D/3D PDE and observational solvers (whose full primary archives — 280+ files per quartet — are permanently sealed on CERN Zenodo under `Paper XL`–`Paper XLIV` and `BLIND_00` `v3.0` `10.5281/zenodo.24938236`).
+`data/*.json` stores compact benchmark summaries exported from the primary 2D/3D PDE and observational solvers (whose full primary archives — 280+ files per quartet — are permanently sealed on CERN Zenodo through `Paper XL`–`Paper XLVIII`, including `Paper XLVII` `10.5281/zenodo.25003312`, `Paper XLVIII` `10.5281/zenodo.25003685`, `BLIND_00` `v4.0` `10.5281/zenodo.25010325` [Concept `10.5281/zenodo.24793340`], and `BLIND_09` `v1.0` `10.5281/zenodo.25009137` [Concept `10.5281/zenodo.25009136`]).
 - **Note on Two Explicitly Tracked Soliton Scale Dictionaries in `v3.0`:**
   - *2-scale / 3D WKB baseline* (quoted in historical `v3.0` overview bullets): $`H = +1`$ topological-density proton radius $`0.8402\,\mathrm{fm}`$ (`< 0.85%` PRad fit) and 3D WKB + $`\pi/2`$ neck-pinch neutron lifetime $`\tau_n = 177.2\,\mathrm{s}`$ ($`S = 9.808`$).
   - *1-scale parameter-free closure* (recorded in `data/unified_branch_pregeometry_and_solitons_v3.json`): Coulomb-gauge Whitehead/Hopf charge density $`\rho_H = (4\pi^2)^{-1}\mathbf{A}_{\mathrm{Coul}}\cdot\mathbf{B}`$ + Peierls–Yoccoz + 1-loop $`Z_4`$ running ($`\Xi_p: 7.985 \to 4.274`$, $`R_p^{\mathrm{1sc}} = 0.899\,\mathrm{fm}`$, `0.53%` PRad shape fit), hybrid equatorial-waveguide neutron ($`\Delta m_{np} = +1.472\,\mathrm{MeV}`$), 4D Euclidean neck-pinch bounce ($`\tau_n = 562.2\,\mathrm{s}`$, parameter-free `[248 s, 2880 s]` bracketing `878.4 s`), and neutral 4D monopole loop–antiloop condensate ($`n_{\mathrm{zm}} = 16 \implies \alpha_G = 5.9061\times 10^{-39}`$ at $`c_{\mathrm{geom}} = 0.8060`$, locking present-epoch clock drift inside `+[4.2e-18, 1.9e-17] yr⁻¹`, `DOI: 10.5281/zenodo.24918345`).
@@ -59,13 +59,13 @@ The repository explicitly marks the following problems as **`OPEN`**:
 
 ## 4. Rules for a Valid Falsification / Bug Report
 
-- **Valid break of a Tier-I theorem:** an explicit algebraic error, wrong sign/factor in `verify_all.py` or `Paper XL`–`XLIV`, or a smooth field/jet satisfying all stated hypotheses that violates the theorem's inequality or identity.
+- **Valid break of a Tier-I theorem:** an explicit algebraic error, wrong sign/factor in `verify_all.py` or `Paper XL`–`XLVIII`, or a smooth field/jet satisfying all stated hypotheses that violates the theorem's inequality or identity.
 - **Valid break of the physical program:** an experimental measurement (e.g., `²²⁹Th` nuclear clock drift $`\dot\mu/\mu \le 0`$, `ELT/ANDES` quasar drift, or an internal parameter-free `1PN` contradiction) incompatible with the unmodified action $`\mathcal{L}_\alpha`$.
 - **Not a valid break:** restating an item already listed under `OPEN` as if it were an undisclosed flaw, or testing $`\varepsilon_\eta = 1`$ flat-background massive spin-2 formulas against `LIGO` when gravity in `v3.0` lives strictly on the $`\varepsilon_\eta = 0`$ pre-geometric branch.
 
 ## 5. Key Files to Read Next
 
 1. [`verify_all.py`](verify_all.py) — Executable ground truth for all algebraic identities, bounds, quadratures, and SHA-256 seals.
-2. [`README.md`](README.md) — 12-Sector Scoreboard, General Relativity Docking Table, and CERN Zenodo DOI index (`44` live deposits across `24` concept records, including the symplectic Mercury `1PN/1.5PN` & `BepiColombo MORE` verifier capsule [`predictions/2026-12-07-mercury-bepicolombo-1pn/`](predictions/2026-12-07-mercury-bepicolombo-1pn/verify_mercury_1pn.py), `DOI: 10.5281/zenodo.24945848`).
-3. [`data/unified_branch_pregeometry_and_solitons_v3.json`](data/unified_branch_pregeometry_and_solitons_v3.json) — Machine-readable `v3.0` unified-branch benchmark certificate.
-4. [`docs/00_HOW_TO_DISCUSS_WITH_AI.md`](docs/00_HOW_TO_DISCUSS_WITH_AI.md) & [`docs/BLIND_00_DETERMINANTAL_S2_MODEL.md`](docs/BLIND_00_DETERMINANTAL_S2_MODEL.md) — Full self-contained monographs (byte-identical to CERN Zenodo `Version 3.0`, `DOI: 10.5281/zenodo.24938236`).
+2. [`README.md`](README.md) — 12-Sector Scoreboard, General Relativity Docking Table, and CERN Zenodo DOI index (`58` live deposits across `29` curated core concept records indexed in this Hub through live `BLIND_00`–`BLIND_08` `v4.0` [`10.5281/zenodo.25010325` / `25009507`–`25010065`], `BLIND_09` `v1.0` [`10.5281/zenodo.25009137`, Concept `10.5281/zenodo.25009136`], `Paper XLVII` `10.5281/zenodo.25003312`, and `Paper XLVIII` `10.5281/zenodo.25003685` — out of the full public ORCID `0009-0006-5973-0085` catalog including companion and historical releases — plus the symplectic Mercury `1PN/1.5PN` & `BepiColombo MORE` verifier capsule [`predictions/2026-12-07-mercury-bepicolombo-1pn/`](predictions/2026-12-07-mercury-bepicolombo-1pn/verify_mercury_1pn.py), `DOI: 10.5281/zenodo.24945848`).
+3. [`data/unified_branch_pregeometry_and_solitons_v3.json`](data/unified_branch_pregeometry_and_solitons_v3.json) & [`data/blind_09_unique_laws.json`](data/blind_09_unique_laws.json) — Machine-readable unified-branch and `Packages 170–173` benchmark certificates.
+4. [`docs/00_HOW_TO_DISCUSS_WITH_AI.md`](docs/00_HOW_TO_DISCUSS_WITH_AI.md), [`docs/BLIND_00_DETERMINANTAL_S2_MODEL.md`](docs/BLIND_00_DETERMINANTAL_S2_MODEL.md) & [`docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md`](docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md) — Full self-contained living monographs (live `v4.0` on CERN Zenodo: `BLIND_00` `DOI: 10.5281/zenodo.25010325` / Concept `10.5281/zenodo.24793340`, `BLIND_09` `DOI: 10.5281/zenodo.25009137` / Concept `10.5281/zenodo.25009136`).

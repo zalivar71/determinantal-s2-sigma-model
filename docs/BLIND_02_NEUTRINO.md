@@ -3,7 +3,7 @@
 **Author:** Vladimir Zuikov ([ORCID: 0009-0006-5973-0085](https://orcid.org/0009-0006-5973-0085))  
 **Affiliation:** Independent Researcher  
 **Series:** Determinantal $`S^2`$ Sigma Model — Blind Self-Contained Monograph Series (Monograph 02)  
-**Edition:** Version 2.0 — Stage 2 (December 5, 2026)  
+**Edition:** Version `4.0` (December 9, 2026 — extends `v2.0`)  
 **Concept DOI:** `10.5281/zenodo.24792304`  
 **Public GitHub Hub & Zero-Dependency Verifier (`verify_all.py`):** https://github.com/zalivar71/determinantal-s2-sigma-model  
 **License:** CC-BY-4.0  
@@ -303,3 +303,10 @@ We now confront the derived properties of the neutral chiral $`C_3`$ packet agai
 10. **Aker, M., et al. [KATRIN Collaboration]** (2022). *Direct neutrino-mass measurement with sub-electronvolt sensitivity*, *Nature Physics* **18**, 160–166. DOI: [10.1038/s41567-021-01463-1](https://doi.org/10.1038/s41567-021-01463-1).
 11. **Navas, S., et al. [Particle Data Group]** (2024). *Review of Particle Physics*, *Physical Review D* **110**, 030001. DOI: [10.1103/PhysRevD.110.030001](https://doi.org/10.1103/PhysRevD.110.030001).
 12. **Aker, M., et al. [KATRIN Collaboration]** (2025). *Direct neutrino-mass measurement based on 259 days of KATRIN data*, *Science* **388**, 180–185. DOI: [10.1126/science.adq9592](https://doi.org/10.1126/science.adq9592).
+
+---
+
+## `v4.0` Update (Dec 9, 2026)
+
+1. **Kinematic Recoil Role in 3-Body Neutron Fission (`v3.0` Unified Branch):** In [`../data/unified_branch_pregeometry_and_solitons_v3.json`](../data/unified_branch_pregeometry_and_solitons_v3.json) (and [`BLIND_01`](BLIND_01_PROTON.md) / [`BLIND_03`](BLIND_03_NUCLEAR_BINDING.md)), the neutral $`H = 0, \mathbf{Q} = \mathbf{0}`$ massless channel enters kinematically as the neutral recoil partner in the 3-body relativistic Sargent–Fermi phase-space integral ($`f_{\mathrm{Fermi}}(2.53099) = 1.63610`$, Coulomb `1.69166`, $`\tau_0 = 5.367\times 10^{-7}\,\mathrm{s}`$, yielding `562.2 s` via 4D neck-pinch bounce).
+2. **Exact 3+1D Nilpotent Null-Cone Plane Waves (`Package 171.4`, [`BLIND_09`](BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md)):** For every $`C^2`$ curve $`n : \mathbb{R} \to S^2`$ and every null covector $`k_\mu k^\mu = 0`$, the exact local plane wave $`N(x) = n(k_\mu x^\mu)`$ satisfies $`D \equiv 1`$ and $`\partial_\mu J^\mu \equiv 0`$ identically across all latitudes and all $`\alpha \ge 0`$ (`480` full 3+1D checks, max $`\lvert D - 1\rvert = 8.88\times 10^{-16}`$, max $`\lvert\partial_\mu J^\mu\rvert = 6.77\times 10^{-12}`$), reinforcing the exact null propagation baseline of the neutral sector while leaving sub-eV mass, three-flavor oscillations, and direct 3D $`C_3`$ emission during neck pinch-off strictly `OPEN` (`OPEN-1` through `OPEN-5` above).

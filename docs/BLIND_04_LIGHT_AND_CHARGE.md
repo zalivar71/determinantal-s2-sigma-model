@@ -1,7 +1,7 @@
 # Light, Electromagnetism, and Charge: A Blind Derivation in the Determinantal $`S^2`$ Sigma Model
 
 **Author:** Vladimir Zuikov (Independent Researcher, ORCID: `0009-0006-5973-0085`)  
-**Edition:** Version 2.0 — Stage 2 (December 5, 2026)  
+**Edition:** Version `4.0` (December 9, 2026 — extends `v2.0`)  
 **Series:** Determinantal $`S^2`$ Sigma Model — Blind Self-Contained Monograph Series (Monograph 04)  
 **Concept DOI:** `10.5281/zenodo.24792542`  
 **Public GitHub Hub & Zero-Dependency Verifier (`verify_all.py`):** https://github.com/zalivar71/determinantal-s2-sigma-model  
@@ -370,3 +370,13 @@ As an independent researcher, I publish and continuously maintain the results of
 8. Brenier, Y. (2004). Hydrodynamic structure of the augmented Born–Infeld equations. *Archive for Rational Mechanics and Analysis*, 172(1), 65–91. https://doi.org/10.1007/s00205-003-0291-4
 9. Tiesinga, E., Mohr, P. J., Newell, D. B., & Taylor, B. N. (2021). CODATA Recommended Values of the Fundamental Physical Constants: 2018. *Reviews of Modern Physics*, 93(2), 025010. https://doi.org/10.1103/RevModPhys.93.025010
 10. Mohr, P. J., Newell, D. B., Taylor, B. N., & Tiesinga, E. (2025). CODATA Recommended Values of the Fundamental Physical Constants: 2022. *Reviews of Modern Physics*, 97(2), 025002. https://doi.org/10.1103/RevModPhys.97.025002
+
+---
+
+## `v4.0` Update (Dec 9, 2026)
+
+Four blindly sealed pure-PDE theorems in [`BLIND_09`](BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md) (`Packages 170–173` / `Paper XLVIII` `10.5281/zenodo.25003685`, verified in [`../data/blind_09_unique_laws.json`](../data/blind_09_unique_laws.json)) sharpen the electromagnetic/Born–Infeld contrast of $`\mathcal{L}_\alpha`$:
+
+1. **Strict Legendre Time–Space Asymmetry & Global Velocity Clamp (`170.1`, `172.2`):** Whereas pure Born–Infeld ($`\alpha = 0`$) is identically symmetric ($`H_0(0, X) \equiv H_0(X, 0)`$), every $`\alpha > 0`$ obeys $`H_\alpha(0, X) - H_\alpha(X, 0) = \alpha X^6/[4(1+2\alpha)^2] + O(X^8) > 0`$, separating finite $`U_1(\alpha)`$ ($`U_1(0) = \frac{2}{3}\sqrt{\pi}\,\Gamma(1/4)^2 = 15.5326596944`$) from the simple UV pole $`4\pi\alpha/[(1+2\alpha)\varepsilon]`$ in $`U_2`$. Simultaneously, the 1D velocity-to-momentum map is a global smooth diffeomorphism onto $`(-1, 1)`$ with unique $`\alpha > 0`$ saturation-defect term $`+2\alpha/[(1+2\alpha)^3 p^3]`$.
+2. **3+1D Nilpotent Null-Cone Waves & Equatorial Standing-Mode Shift (`171.4`):** Every null-covector plane wave $`N(x) = n(k_\mu x^\mu)`$ solves $`D \equiv 1, \partial_\mu J^\mu \equiv 0`$ identically across all latitudes and all $`\alpha \ge 0`$, while equatorial standing modes soften as $`\omega/k_0 = 1 - (k_0 A)^2/[4(1+2\alpha)] + O(A^4)`$ (constant non-equatorial latitudes excluded).
+3. **Characteristic Null-Coordinate Counter-Propagating Scattering (`173.4`):** Conditionally on complete separation into unidirectional outputs, conservation of $`(E, P)`$ enforces exact zero net energy exchange ($`\Delta E_R = \Delta E_L = 0`$) at arbitrary amplitude. At $`\alpha = 0`$, an exact minimal-surface parametrization gives a rigid shift $`\Delta x_R = -H_L`$ with zero distortion; for $`\alpha > 0`$, fifth-order shape distortion scales as $`O(\alpha A^4)`$ (`q = 4.018401`) for asymmetric vs $`O(\alpha A^6)`$ (`q = 5.999989`) for even counter-propagating packets. Global large-collision smoothness and all four electromagnetic `OPEN` walls (`OPEN-1` through `OPEN-4` above: two degenerate polarizations at $`a \neq 0`$, dynamical $`U(1)`$ $`1/r^2`$ Coulomb force, and quantized $`Q = \pm 1`$ retention) remain strictly `OPEN`.
