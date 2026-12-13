@@ -93,11 +93,20 @@ DATA_ZIP_FILES = tuple(
         )
     )
 )
+STANDARD_DIR = "standards/s2-pattern-language-edition-1"
+STANDARD_FILES = (
+    f"{STANDARD_DIR}/README_S2_PATTERN_LANGUAGE.md",
+    f"{STANDARD_DIR}/S2_PATTERN_AND_COLOUR_FIBRE_LANGUAGE_EDITION_1.md",
+    f"{STANDARD_DIR}/SHA256SUMS_S2_PATTERN_LANGUAGE.txt",
+    f"{STANDARD_DIR}/ZENODO_CARD_S2_PATTERN_LANGUAGE.md",
+    f"{STANDARD_DIR}/s2_pattern_language_data.json",
+    f"{STANDARD_DIR}/verify_s2_pattern_language.py",
+)
 RELEASE_FILES = (
     ".github/workflows/verify.yml", ".gitignore", "AGENTS.md", "BLIND_AUTONOMY_AUDIT_v4_0.md",
     "CITATION.cff", "CONTRIBUTING.md", "CREDITS.md",
     "LICENSE", "README.md", "V4_0_RELEASE_READINESS_FOR_AUDIT.md", "llms.txt", "verify_all.py",
-    HERO, *FIGURES, *PREDICTION_FILES, *PROTOCOL_FILES,
+    HERO, *FIGURES, *PREDICTION_FILES, *PROTOCOL_FILES, *STANDARD_FILES,
     *(f"docs/{name}" for name in EXPECTED_DOCS),
     *(f"data/{name}" for name in DATA_FILES),
 )
@@ -1772,6 +1781,8 @@ def verify_repo_hygiene(repo_root):
     h_px = int.from_bytes(hdr[20:24], "big")
     require((w_px, h_px) == (2560, 1280), f"Hero preview dimensions {(w_px, h_px)} != (2560, 1280)")
     require("assets/hero_preview_determinantal_s2.png" in readme_text, "README.md missing hero preview embed")
+    require("10.5281/zenodo.25161580" in readme_text, "README.md missing S2 Pattern Language Version DOI")
+    require("10.5281/zenodo.25161579" in readme_text, "README.md missing S2 Pattern Language Concept DOI")
     require("Talk With Your Own AI" in readme_text, "README.md missing AI exploration guide section")
     require("12-Sector Internal Audit Scoreboard" in readme_text, "README.md missing 12-Sector Internal Audit Scoreboard")
     for sector_idx in range(1, 13):
