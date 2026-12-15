@@ -441,3 +441,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25234705"
     notes: "Packages 326–329; Concept DOI: 10.5281/zenodo.25234704"
+  - type: generic
+    title: "Three-Dimensional Finite-Work Transmission Readout, Zero-Momentum Internal Transport Bounds, Colour-Fibre Fold Currents, and Two-Region Relative Transfer in the Determinantal S² Sigma Model (Paper LXXXVIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25239398"
+    notes: "Packages 330–333; Concept DOI: 10.5281/zenodo.25239397"
