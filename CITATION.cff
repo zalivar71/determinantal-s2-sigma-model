@@ -455,3 +455,24 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25248402"
     notes: "Packages 334–337; Concept DOI: 10.5281/zenodo.25248401"
+  - type: generic
+    title: "Transverse Collision-Wake Residence, Phase-Controlled Pair Localization, Transverse Stripe Transfer, and Radial Concentration Versus Escape in the Determinantal S² Sigma Model (Paper XC)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25250939"
+    notes: "Packages 338–341; Concept DOI: 10.5281/zenodo.25250938"
+  - type: generic
+    title: "Open-Volume Residence and Finite-Work Assembly, State Recurrence Versus Energy-Label Transport, Static Stress-Anisotropy Response Dichotomy, and Co-Moving Dual-Current Locking in the Determinantal S² Sigma Model (Paper XCI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25251458"
+    notes: "Packages 342–345; Concept DOI: 10.5281/zenodo.25251457"
+  - type: generic
+    title: "Transverse Moving-Layer Instability, Colour-Tag Slip and Curved-Tube Circulation, Rotor Geometric Sign Persistence, and Local Signed-Momentum Windows vs. Dispersive Escape in the Determinantal S² Sigma Model (Paper XCII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25252060"
+    notes: "Packages 346–349; Concept DOI: 10.5281/zenodo.25252059"
