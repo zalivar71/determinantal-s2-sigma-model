@@ -434,3 +434,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25230482"
     notes: "Packages 322–325; Concept DOI: 10.5281/zenodo.25230481"
+  - type: generic
+    title: "Finite-Window Wave-Residence Obstructions, Rotational Transverse Inertia, Two-Quadrature Scattering Band Laws, and Charge-Isolating Angular Delay in the Determinantal S² Sigma Model (Paper LXXXVII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25234705"
+    notes: "Packages 326–329; Concept DOI: 10.5281/zenodo.25234704"
