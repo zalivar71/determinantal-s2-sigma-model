@@ -448,3 +448,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25239398"
     notes: "Packages 330–333; Concept DOI: 10.5281/zenodo.25239397"
+  - type: generic
+    title: "Work-Current Splitting, Breather Cycle Action and Signed Throughput, Elliptic Sheet Exchange, and Commutator Remnant Memory in the Determinantal S² Sigma Model (Paper LXXXIX)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25248402"
+    notes: "Packages 334–337; Concept DOI: 10.5281/zenodo.25248401"
