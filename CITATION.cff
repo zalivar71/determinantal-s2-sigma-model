@@ -161,3 +161,276 @@ references:
       - family-names: "Zuikov"
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25003685"
+  - type: generic
+    title: "Unified S² Pattern & Colour-Fibre Language (Edition 1.0)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25161580"
+    notes: "Edition 1.0; Concept DOI: 10.5281/zenodo.25161579"
+  - type: generic
+    title: "Nonlocal Heat-Trace Zeros, Higher-Hopf Multipoles, Conformal π₄ Gaps, and Global Branches in the Determinantal S² Sigma Model (Paper XLIX)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25043581"
+    notes: "Packages 174–177; Concept DOI: 10.5281/zenodo.25043580"
+  - type: generic
+    title: "Conformal π₄ Gap Brackets, Connected-Rotor Bounds, Rotating Characteristic Obstructions, and Inhomogeneous Heat-Trace Coefficients in the Determinantal S² Sigma Model (Paper L)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25053101"
+    notes: "Packages 178–181; Concept DOI: 10.5281/zenodo.25053100"
+  - type: generic
+    title: "Relative Stress-Energy, Lorentzian π₄ Blow-Out, Indefinite Critical Heat-Trace, Scattering Breakdown, and Canonical Edge Bounds in the Determinantal S² Sigma Model (Paper LI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25069412"
+    notes: "Packages 182–185; Concept DOI: 10.5281/zenodo.25069411"
+  - type: generic
+    title: "Conformal π₄ Bounds, Fold Index, Isotropic Obstructions, Projective Perimeter Law, Single-Map Radius Reversal, and Circular-Ray Counterwaves in the Determinantal S² Sigma Model (Paper LII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25093929"
+    notes: "Packages 186–189; Concept DOI: 10.5281/zenodo.25093928"
+  - type: generic
+    title: "Periodic Cell Correctors, Bloch Band Splitting, Hopf Visibility, Pure-Root Instability, and Degenerate Lattice Infima in the Determinantal S² Sigma Model (Paper LIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25127786"
+    notes: "Packages 190–193; Concept DOI: 10.5281/zenodo.25127785"
+  - type: generic
+    title: "Degenerating-Lattice Hopf Infima, Period-Exchange Barriers, Counter-Motion Stress Balance, and Reversible-Shooting Obstructions in the Determinantal S² Sigma Model (Paper LIV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25132245"
+    notes: "Packages 194–197; Concept DOI: 10.5281/zenodo.25132244"
+  - type: generic
+    title: "Area-Rate Stress Bands, Loop-Area and Joint Fourier Gram Return Obstructions, Half-Cell Exchange, and Free-Lattice Shooting in the Determinantal S² Sigma Model (Paper LV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25132818"
+    notes: "Packages 198–201; Concept DOI: 10.5281/zenodo.25132817"
+  - type: generic
+    title: "Neutral-Cycle Currents, Finite-Time Planar Splitting, Linearly Invisible Vacuum Memory, Mixed Angular Radiation Tails, and Collective Transverse-Loop Stability vs. Double-Turn Erasure in the Determinantal S² Sigma Model (Paper LVI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25135894"
+    notes: "Packages 202–205; Concept DOI: 10.5281/zenodo.25135893"
+  - type: generic
+    title: "Local Noether-Charge Retention & Minimax Compensation, Rotating-Texture Deficits & Free-Lattice Shear Competition, Neutral Optical-Compensation Breakdown, and Static Flat-Torus Stability Classification in the Determinantal S² Sigma Model (Paper LVII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25146371"
+    notes: "Packages 206–209; Concept DOI: 10.5281/zenodo.25146370"
+  - type: generic
+    title: "Moving Null-Rotating Square Cells, Hidden Transverse Growth, Exact Longitudinal Solitary Pulses, Three-Dimensional Return Obstructions, Nodal Action Gap, and Directional Inertia Criteria in the Determinantal S² Sigma Model (Paper LVIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25146915"
+    notes: "Packages 210–213; Concept DOI: 10.5281/zenodo.25146914"
+  - type: generic
+    title: "Uniform Continuous-Phase Bloch Stability, Symmetry-Protected Angular Crossings, Resonant Cubic Wave Transfer, Relative Twist Cost, and Sharp Profile-Decomposition Thresholds in the Determinantal S² Sigma Model (Paper LIX)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25149574"
+    notes: "Packages 214–217; Concept DOI: 10.5281/zenodo.25149573"
+  - type: generic
+    title: "Global Degree-Four Minimum, Separated Odd Transitions, Stationary Circle Spectra, Exact Zero Morse Index, and Relaxed Tail Interaction in the Determinantal S² Sigma Model (Paper LX)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25149852"
+    notes: "Packages 218–221; Concept DOI: 10.5281/zenodo.25149851"
+  - type: generic
+    title: "Static Continuation and Protected Threshold Exclusion, Open-Axis Charge Leakage and Rotation Memory, Rotating Triangular Cell Selection and Precession Crossover, and Unmarked Lattice Circuits in the Determinantal S² Sigma Model (Paper LXI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25150102"
+    notes: "Packages 222–225; Concept DOI: 10.5281/zenodo.25150101"
+  - type: generic
+    title: "Displacement-Collision Memory, Returning Phases and Unilateral Pulses, Free-Boundary Return Cost and Neutrality Penalty, and Smooth Throughflow Exchange Modes in the Determinantal S² Sigma Model (Paper LXII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25151200"
+    notes: "Packages 226–229; Concept DOI: 10.5281/zenodo.25151199"
+  - type: generic
+    title: "Arbitrary-Axis Lightlike Instability and Charge Separation, Antipodally Protected Collision Memory, Triangular-Column Charge Transfer, and Finite-Aperture Bloch Selection and Null-Ray Obstructions in the Determinantal S² Sigma Model (Paper LXIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25151700"
+    notes: "Packages 230–233; Concept DOI: 10.5281/zenodo.25151699"
+  - type: generic
+    title: "Oblique Moving-Charge Projections, Infinite Internal Line Excitation and Integrable Transfer, Shared-Mode Side-Channel Thresholds, and Hidden-Parity Quartic Escape in the Determinantal S² Sigma Model (Paper LXIV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25152911"
+    notes: "Packages 234–237; Concept DOI: 10.5281/zenodo.25152910"
+  - type: generic
+    title: "Neutral Meridian Loading and Dispersive Bridges, Triangular Resonant Sign-Locking and Imbalance Instability, Transverse Area-Form Transport Obstructions, and Higher-Order Neutral-Order Readout in the Determinantal S² Sigma Model (Paper LXV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25154234"
+    notes: "Packages 238–241; Concept DOI: 10.5281/zenodo.25154233"
+  - type: generic
+    title: "Relative Internal Memory, Finite-Band Delay Rigidity, Neutral-Input Charge Exchange, and Lower-Triplet Defocusing Obstructions in the Determinantal S² Sigma Model (Paper LXVI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25154986"
+    notes: "Packages 242–245; Concept DOI: 10.5281/zenodo.25154985"
+  - type: generic
+    title: "Internal Exchange Cycles, Free-Polarization Instability, Isotropic Single-Field Stress, and Neutral Lightlike Orbital Protection in the Determinantal S² Sigma Model (Paper LXVII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25157359"
+    notes: "Packages 246–249; Concept DOI: 10.5281/zenodo.25157358"
+  - type: generic
+    title: "Neutral-Collision Current Separation, Circular-Delay Inversion Obstructions, Acoustic Charge-Release Windows, and Finite-Wave-Number Rotational Recurrence in the Determinantal S² Sigma Model (Paper LXVIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25157633"
+    notes: "Packages 250–253; Concept DOI: 10.5281/zenodo.25157632"
+  - type: generic
+    title: "Charged Outgoing Traces, Closed-Surface Signs, Rotating-Support Balance Obstructions, and Rotor-Average Hidden States in the Determinantal S² Sigma Model (Paper LXIX)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25158969"
+    notes: "Packages 254–257; Concept DOI: 10.5281/zenodo.25158968"
+  - type: generic
+    title: "Bidirectional Transport Thresholds, Closed-Fibre Transverse Response, Paired-Covering Non-Commuting Encounters, and Characteristic Energy-Slope Cusps in the Determinantal S² Sigma Model (Paper LXX)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25163040"
+    notes: "Packages 258–261; Concept DOI: 10.5281/zenodo.25162773"
+  - type: generic
+    title: "Transverse Concentration, Cylinder Binding, Open-Space Hopf Linking, and Saturated Far-Cross-Section Transport in the Determinantal S² Sigma Model (Paper LXXI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25183861"
+    notes: "Packages 262–265; Concept DOI: 10.5281/zenodo.25183860"
+  - type: generic
+    title: "Free-Return Collision Imprints, Lifted-Support Wake Dispersion, Visible-Shear Spectral Coupling, and Open-Plane Sectional Charge Separation in the Determinantal S² Sigma Model (Paper LXXII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25184824"
+    notes: "Packages 266–269; Concept DOI: 10.5281/zenodo.25184823"
+  - type: generic
+    title: "Finite-Return Obstructions, Curvature-Classified Fibre Transport, Velocity-Resolved Neutral-Driver Charge Sorting, and Subluminal Helicity Tracking in the Determinantal S² Sigma Model (Paper LXXIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25188953"
+    notes: "Packages 270–273; Concept DOI: 10.5281/zenodo.25188952"
+  - type: generic
+    title: "Relative-Frequency Ambiguity and Static Multipole Binding, Transverse Degree-2 Width Selection, Helical Bend-Response Descent, and Small-α Sharp Turn Cost with Pitch Selection in the Determinantal S² Sigma Model (Paper LXXIV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25190521"
+    notes: "Packages 274–277; Concept DOI: 10.5281/zenodo.25190519"
+  - type: generic
+    title: "Chiral Section-Neutral Colour Waves, Open-Space Meridional Charge Transport, Background Arrest Dynamics, and Dual-Flux Transverse Readout in the Determinantal S² Sigma Model (Paper LXXV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25196108"
+    notes: "Packages 278–281; Concept DOI: 10.5281/zenodo.25196107"
+  - type: generic
+    title: "Volume-Scaled Hopf Release, Longitudinal Static-Sign Obstructions, Momentum-Selected Vortex Rings, and Travelling-Ray Spectral Instabilities in the Determinantal S² Sigma Model (Paper LXXVI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25202279"
+    notes: "Packages 282–285; Concept DOI: 10.5281/zenodo.25202278"
+  - type: generic
+    title: "Continuum-Spectrum Area Emission, Breather-Versus-Front Spectral Persistence, Transverse Floquet Instability, and Nonlinear Bent-Layer Work Concentration in the Determinantal S² Sigma Model (Paper LXXVII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25204041"
+    notes: "Packages 286–289; Concept DOI: 10.5281/zenodo.25204040"
+  - type: generic
+    title: "Full-Cycle Curvature Transport, Isolated-Bend Reversal and Stress Obstructions, Causal Moving-Surplus Bounds, and Exact Neutral-Start Charge Splitting in the Determinantal S² Sigma Model (Paper LXXVIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25204862"
+    notes: "Packages 290–293; Concept DOI: 10.5281/zenodo.25204861"
+  - type: generic
+    title: "Relative Characteristic Winding and Local Probe Readout, Transverse-Edge Winding Release, Exact Two-Centre Neutral Histories and Remote Front Readout, and Transverse Bending Instability Through Escaping Fronts in the Determinantal S² Sigma Model (Paper LXXIX)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25206175"
+    notes: "Packages 294–297; Concept DOI: 10.5281/zenodo.25206174"
+  - type: generic
+    title: "Closed-Surface Stress Barriers, Barrierless Core Descent vs. Dynamical Activity, Local Phase-Current Transport, and Linked-Tube Counterflow Obstructions in the Determinantal S² Sigma Model (Paper LXXX)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25206812"
+    notes: "Packages 298–301; Concept DOI: 10.5281/zenodo.25206811"
+  - type: generic
+    title: "Bend-Collision Radiation, Degree-Two Conformal Counterflow Obstructions, Infinite Width-Node Hierarchies, and Curved Directed-Thread Rigidity in the Determinantal S² Sigma Model (Paper LXXXI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25208279"
+    notes: "Packages 302–305; Concept DOI: 10.5281/zenodo.25208278"
+  - type: generic
+    title: "Static-Boundary Periodic Obstructions, Linked-Thread Area Concavity and Exchange Reversal, Travelling-Width Cores, and Moving Colour-Surface Traction in the Determinantal S² Sigma Model (Paper LXXXII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25208786"
+    notes: "Packages 306–309; Concept DOI: 10.5281/zenodo.25208785"
+  - type: generic
+    title: "Fibre Birth and Signed Separation, Late Escaping-Sign Windows, Rotor-Cycle Obstructions with Polar Cut Fluxes, and Polar-Passage Weighted Memory in the Determinantal S² Sigma Model (Paper LXXXIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25227908"
+    notes: "Packages 310–313; Concept DOI: 10.5281/zenodo.25227907"
+  - type: generic
+    title: "Moving Polar-Ring Current Dipoles and Signed Closure Splitting, Local Work-Stream Centres and Quartic Splitting, Nonaxisymmetric Loop Work Return and Normal Rotation, and Intrinsic Running-Pattern Charge in the Determinantal S² Sigma Model (Paper LXXXIV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25229195"
+    notes: "Packages 314–317; Concept DOI: 10.5281/zenodo.25229194"
+  - type: generic
+    title: "Weak-Jet Cycle Exclusion, Oblique Acoustic-Section Observables, Operational Inertia and Exact Moving Breathers, and Covariant Sign Invariance with Conjugate-Cycle Rigidity in the Determinantal S² Sigma Model (Paper LXXXV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25230031"
+    notes: "Packages 318–321; Concept DOI: 10.5281/zenodo.25230030"
+  - type: generic
+    title: "Momentum-Frame Hopf Circulation, Rigid-Transport Acoustic Obstructions, Neutral-Background Transverse Instabilities, and Helical-Carrier Energetic Saddles in the Determinantal S² Sigma Model (Paper LXXXVI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25230482"
+    notes: "Packages 322–325; Concept DOI: 10.5281/zenodo.25230481"
