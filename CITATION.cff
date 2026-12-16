@@ -525,3 +525,17 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25295813"
     notes: "Packages 382–389; Concept DOI: 10.5281/zenodo.25295812"
+  - type: generic
+    title: "Radiative Gain and Width Oscillations on Cylinder Cycles, Neutral Diffraction Thresholds, Free-Ring Acceleration, Strong-Field and Carleman Return Obstructions, Static-Exterior Boundaries, and Exterior Optical Holonomy in the Determinantal S² Sigma Model (Paper C)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25305332"
+    notes: "Packages 390–397 (Centennial 100th Monograph); Concept DOI: 10.5281/zenodo.25305331"
+  - type: generic
+    title: "Rotating-Meridian Period Bounds, Equal-Charge Spectral Instability, Longitudinal Bending Pressure, Chiral Helical Arrests, Gyroscopic Cell Confinement Versus Neighbouring-Cell Splitting, Symmetry-Restricted Quartic Wells, and Meridional-Versus-Azimuthal Rate Ordering in the Determinantal S² Sigma Model (Paper CI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25305518"
+    notes: "Packages 398–405; Concept DOI: 10.5281/zenodo.25305517"
