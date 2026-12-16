@@ -504,3 +504,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25274479"
     notes: "Packages 362–365; Concept DOI: 10.5281/zenodo.25274478"
+  - type: generic
+    title: "Internal-Sign Transport, Intrinsic Strain Lifetimes, Returning-Wave Desynchronization, Nonlinear Recoil and Secondary Winding, Moving-Window Spiral Transitions, and Cubic Resolution of Second-Order Hidden Pairs in the Determinantal S² Sigma Model (Paper XCVII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25281109"
+    notes: "Packages 366–373; Concept DOI: 10.5281/zenodo.25281108"
