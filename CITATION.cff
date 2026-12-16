@@ -476,3 +476,17 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25252060"
     notes: "Packages 346–349; Concept DOI: 10.5281/zenodo.25252059"
+  - type: generic
+    title: "Colour-Fibre History Consensus, Moving-Aperture Acoustic Charge Subtraction, Expanding-Observer Asymptotic Null Waves and Circulation, and Independent Isotropic Scale vs. Pressure Curvature in the Determinantal S² Sigma Model (Paper XCIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25253927"
+    notes: "Packages 350–353; Concept DOI: 10.5281/zenodo.25253926"
+  - type: generic
+    title: "Moving-Tube Return Obstructions and Linear Residence Limits, Fixed-Rotor Transport Families and Speed Cutoffs, Hidden-Orientation Spherical Tails and Refocusing, and Exterior Free-Return Obstructions in the Determinantal S² Sigma Model (Paper XCIV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25254347"
+    notes: "Packages 354–357; Concept DOI: 10.5281/zenodo.25254346"
