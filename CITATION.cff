@@ -511,3 +511,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25281109"
     notes: "Packages 366–373; Concept DOI: 10.5281/zenodo.25281108"
+  - type: generic
+    title: "Fourth-Order Axial Wakes, Work-Transfer Reversal, Outgoing-Shell Energy Reentry, Free-Column Optical-Orbit Return, Axial Spreading, Null-Cut Shape Work, and Delayed Centre Backreaction in the Determinantal S² Sigma Model (Paper XCVIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25293110"
+    notes: "Packages 374–381; Concept DOI: 10.5281/zenodo.25293109"
