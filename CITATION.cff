@@ -490,3 +490,17 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25254347"
     notes: "Packages 354–357; Concept DOI: 10.5281/zenodo.25254346"
+  - type: generic
+    title: "Colour-Measure Exchange Bounds and Hopf Load Floors, Opposite Linked-Fibre Accelerations, Transverse Core-Density Thresholds, and Causal Moving-Colour Energy Transfer in the Determinantal S² Sigma Model (Paper XCV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25274220"
+    notes: "Packages 358–361; Concept DOI: 10.5281/zenodo.25274219"
+  - type: generic
+    title: "Causal Return to Source and Tail Interaction, Neutral-Start Axial-Versus-Orbital Separation, Vortex-Ring Size-Return Imitation and Fibre-Tilt Obstructions, and Outgoing Transverse Area-Form Readout in the Determinantal S² Sigma Model (Paper XCVI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25274479"
+    notes: "Packages 362–365; Concept DOI: 10.5281/zenodo.25274478"
