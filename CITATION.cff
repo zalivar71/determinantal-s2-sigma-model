@@ -518,3 +518,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25293110"
     notes: "Packages 374–381; Concept DOI: 10.5281/zenodo.25293109"
+  - type: generic
+    title: "Resonant and Open-Plane Work Repayment, Broadband Translation Rank Creation, Single-Overtake and Single-Front Optical Capture, Second-Contact Axial Impulse, Oriented-Loop Compression, and Fixed-Work Relative Cycles in the Determinantal S² Sigma Model (Paper XCIX)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25295813"
+    notes: "Packages 382–389; Concept DOI: 10.5281/zenodo.25295812"
