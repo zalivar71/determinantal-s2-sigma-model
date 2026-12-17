@@ -539,3 +539,17 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25305518"
     notes: "Packages 398–405; Concept DOI: 10.5281/zenodo.25305517"
+  - type: generic
+    title: "Internal-Motion Force Reversal, Full-Cycle Floquet Index and Hidden Escape, Stress-Tensor Reconstruction Limits, Sign-Changing Collision Delay, Shape-Induced Speed Deficit and Gap Tension, Moving-Frame Organization Floors, Open-Support Two-Current Persistence and Work Replacement, and Three-Dimensional Transverse Colour Slip in the Determinantal S² Sigma Model (Paper CII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25319005"
+    notes: "Packages 406–413; Concept DOI: 10.5281/zenodo.25319004"
+  - type: generic
+    title: "Transverse Compression Rate Bounds, Flux-Free Relative Hopf Birth, Causal Separation Cost, Critical-Norm Cauchy-Loop Parity, Inverse Optics From Far Pulses, Colour-Equipartition Concentration, Linked Reflection Symmetry, and Upper-Activity Internal Turning in the Determinantal S² Sigma Model (Paper CIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25320328"
+    notes: "Packages 414–421; Concept DOI: 10.5281/zenodo.25320327"
