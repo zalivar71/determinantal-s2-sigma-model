@@ -574,3 +574,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25371798"
     notes: "Packages 438–445; Concept DOI: 10.5281/zenodo.25371797"
+  - type: generic
+    title: "Spin-Stress Bounds and Rotor Area Corrections, Area-Form Visibility and Secular Drift, Colour-Resolved Hopf Equipartition, Meromorphic Unidirectionality, Fibre-Sheet Clock Coupling, Forced Phase Traversal, Swept-Surface Degree and Framed Linking, and Moving Canonical Tubes in the Determinantal S² Sigma Model (Paper CVII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25395942"
+    notes: "Packages 446–453; Concept DOI: 10.5281/zenodo.25395941"
