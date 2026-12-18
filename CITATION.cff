@@ -553,3 +553,24 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25320328"
     notes: "Packages 414–421; Concept DOI: 10.5281/zenodo.25320327"
+  - type: generic
+    title: "Rim-First Radial Fold, Internal-Turning Order Separation, Uniform Radial Mean Decay, Angular-Sector Rigidity, Strip Compression, Closed Colour-Transport Lifetime, Late Axis Probe, and Delayed Phase-Wake Reversal in the Determinantal S² Sigma Model (Paper CIV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25371178"
+    notes: "Packages 422–429; Concept DOI: 10.5281/zenodo.25371177"
+  - type: generic
+    title: "Sixth-Order Fibre Birth and Traction Bounds, Moving-Rotor Spectral Quantization, Three-Front Cubic Return, Phase-Sensitive Receiver Exchange, Mechanical Confinement and Clock Arrest, Sharp Causal Replacement Ledgers, Rim-Compensated Cycle Inertia, and Speed-One Transverse Flux Locking in the Determinantal S² Sigma Model (Paper CV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25371446"
+    notes: "Packages 430–437; Concept DOI: 10.5281/zenodo.25371445"
+  - type: generic
+    title: "Forced Relative Counterflow, Macroscopic Three-Crossing Work Fractions, Relative Scattering Sensitivity, Causal Area-Drift Bounds, Quartet Directional Memory, Four-Wave Rotor Exchange, Five Smooth Collision Invariants, and Open-Space Moving-Ball Decay in the Determinantal S² Sigma Model (Paper CVI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25371798"
+    notes: "Packages 438–445; Concept DOI: 10.5281/zenodo.25371797"
