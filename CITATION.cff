@@ -588,3 +588,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25420131"
     notes: "Packages 454–461; Concept DOI: 10.5281/zenodo.25420130"
+  - type: generic
+    title: "Bounded Null-Ray Return on Cylindrical Columns, Transverse Impulse Memory in Planar-to-3D Encounters, Colour-vs.-Work Flow Slip and Hopf Reversal, Collective Reversal Deadlines, Degree-Four Anti-Concentration on Symmetrized Tori, Cubic Rotor-Impulse Savings and Slope Caps, All-Impulse Localization and Two-Cap Gradient Obstructions, and Comoving Drift Rigidity in the Determinantal S² Sigma Model (Paper CIX)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25424670"
+    notes: "Packages 462–469; Concept DOI: 10.5281/zenodo.25424669"
