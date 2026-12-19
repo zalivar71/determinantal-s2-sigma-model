@@ -581,3 +581,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25395942"
     notes: "Packages 446–453; Concept DOI: 10.5281/zenodo.25395941"
+  - type: generic
+    title: "Null-Weight Transport and Degree-Two Branch Splitting, Slow Rotating-Cell Pendulum Orbits, Inward-Cone Opening vs. Radial Trapping, Planar Great-Circle Probe Recovery, Repeated Linked-Shell Ray Crossings, Periodic Linked Collars and Hidden Interiors, Sharp First-Arrival Delay Budgets, and Hidden Cauchy Velocity Recurrence in the Determinantal S² Sigma Model (Paper CVIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25420131"
+    notes: "Packages 454–461; Concept DOI: 10.5281/zenodo.25420130"
