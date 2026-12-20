@@ -602,3 +602,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25440064"
     notes: "Packages 470–477; Concept DOI: 10.5281/zenodo.25440063"
+  - type: generic
+    title: "Quintic Phase Feedback, Finite-Width Polarization Shear, Mirror-Symmetry Mismatch Growth, Zero-Imbalance Transverse Pendulum, Swing-Amplitude Drift, Shape-Memory Regulation, Impulse-Clock Turn Transitions, and Higher-Mode Partial Return in the Determinantal S² Sigma Model (Paper CXI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25445447"
+    notes: "Packages 478–485; Concept DOI: 10.5281/zenodo.25445446"
