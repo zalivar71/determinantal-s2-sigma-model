@@ -609,3 +609,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25445447"
     notes: "Packages 478–485; Concept DOI: 10.5281/zenodo.25445446"
+  - type: generic
+    title: "Multi-Band Phase Alignment, Linearized Phase-Error Obstructions, Inverse-Graph Colour-Fibre Return Orders, Logarithmic Column Transmission, Two-Characteristic Rank Obstruction, Transverse Angular Splitting, Integer Energy Multiplicity, and Outgoing-Dipole Spin Return in the Determinantal S² Sigma Model (Paper CXII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25453367"
+    notes: "Packages 486–493; Concept DOI: 10.5281/zenodo.25453366"
