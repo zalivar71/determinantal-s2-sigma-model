@@ -595,3 +595,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25424670"
     notes: "Packages 462–469; Concept DOI: 10.5281/zenodo.25424669"
+  - type: generic
+    title: "Slow Helical Columns, Planar Phase Memory and Work Moments, Transverse Shear Transfer, Colour-Dependent Work Return, Two-Bend Shape Strain, Forced Partial Repayment, Cross-Colour Orbital Return, and Cubic Detuning Response in the Determinantal S² Sigma Model (Paper CX)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25440064"
+    notes: "Packages 470–477; Concept DOI: 10.5281/zenodo.25440063"
