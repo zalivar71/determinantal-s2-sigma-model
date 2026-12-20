@@ -616,3 +616,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25453367"
     notes: "Packages 486–493; Concept DOI: 10.5281/zenodo.25453366"
+  - type: generic
+    title: "Amplitude-Independent Escape Floors, Exterior-Layer Replenishment, Echo-Compression Feedback, Consecutive-Crossing Lateral Flux, Self-Generated Orthogonal Axis Switching, Strong Two-Tangent Reversal, Causal Radial Layer Return, and Reversible Transverse Exchange in the Determinantal S² Sigma Model (Paper CXIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25457463"
+    notes: "Packages 494–501; Concept DOI: 10.5281/zenodo.25457462"
