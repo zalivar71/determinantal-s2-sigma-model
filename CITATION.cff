@@ -623,3 +623,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25457463"
     notes: "Packages 494–501; Concept DOI: 10.5281/zenodo.25457462"
+  - type: generic
+    title: "Nonlinear Long-Wave Escape, False Three-Width Returns, Sine-Gordon Angle Refocusing, Free-Column Counterpropagating Encounters, One-Sided Scale Drift, Contact Phase Delay, Reverse Radial-Mode Current, and Three-Lobe Transverse Impulse in the Determinantal S² Sigma Model (Paper CXIV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25460986"
+    notes: "Packages 502–509; Concept DOI: 10.5281/zenodo.25460985"
