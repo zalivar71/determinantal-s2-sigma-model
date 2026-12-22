@@ -658,3 +658,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25537740"
     notes: "Packages 534–541; Concept DOI: 10.5281/zenodo.25537739"
+  - type: generic
+    title: "Stress-Measure Obstructions, Hyperboloidal Radiation Limits, Two-Stream Concentration, Spectral Direction Return, Exterior Degree Costs, Causal Transverse Exchange, Regional Closure, and Synchronized Return Instability in the Determinantal S² Sigma Model (Paper CXIX)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25542208"
+    notes: "Packages 542–549; Concept DOI: 10.5281/zenodo.25542207"
