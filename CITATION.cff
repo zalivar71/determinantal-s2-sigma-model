@@ -651,3 +651,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25525393"
     notes: "Packages 526–533; Concept DOI: 10.5281/zenodo.25525392"
+  - type: generic
+    title: "Mutual Exchange Costs, Planar Contact Reconstruction, Multi-Direction Slow Selection, Confluent Coalescence, Canonical Pairing Rigidity, Spin-Transport Cusp Thresholds, and Stationary and Time-Averaged Null Exteriors in the Determinantal S² Sigma Model (Paper CXVIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25537740"
+    notes: "Packages 534–541; Concept DOI: 10.5281/zenodo.25537739"
