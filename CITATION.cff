@@ -644,3 +644,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25518389"
     notes: "Packages 518–525; Concept DOI: 10.5281/zenodo.25518388"
+  - type: generic
+    title: "Separated Axial-Moment Recovery, Joint-Mean Signature Obstructions, Two-Slice Rotor Phase Laws, Spectral Rotation Classification, Unstable Exchange Return, Moving-Shell Exclusion, Hyperboloid Scale Gaps, and Timelike Continuation in the Determinantal S² Sigma Model (Paper CXVII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25525393"
+    notes: "Packages 526–533; Concept DOI: 10.5281/zenodo.25525392"
