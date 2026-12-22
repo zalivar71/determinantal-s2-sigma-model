@@ -630,3 +630,17 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25460986"
     notes: "Packages 502–509; Concept DOI: 10.5281/zenodo.25460985"
+  - type: generic
+    title: "Split-Train Neighbor Recovery, Polarization-Axis Coherence Obstructions, Planar Contact Holonomy, Degree-Two Scale Rigidity, Equivariant Loop Thickness Bounds, Loaded-Core Recoil, and Paired Energy-and-Degree Width Turns in the Determinantal S² Sigma Model (Paper CXV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25518093"
+    notes: "Packages 510–517; Concept DOI: 10.5281/zenodo.25518092"
+  - type: generic
+    title: "Balanced-Stress Tube Reversals, Free-Encounter Two-Stream Exit, Joint Rotor Currents, Counteroriented Repeated Turnarounds, Moving Work-Quantile Cuts, Axis-Free Compression Tomography, Hidden Moving-Window Work Bounds, and Exterior Plane-Transport Storage in the Determinantal S² Sigma Model (Paper CXVI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25518389"
+    notes: "Packages 518–525; Concept DOI: 10.5281/zenodo.25518388"
