@@ -665,3 +665,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25542208"
     notes: "Packages 542–549; Concept DOI: 10.5281/zenodo.25542207"
+  - type: generic
+    title: "Three-Axis Volume Exchange, Two-Region Transfer Bounds, Scattering Path Recovery, Trapped-Rotor Thresholds, Single-Cover Moment Regions, Tetrahedral Mirror Waves, Relative-Cycle Action Bounds, and Weak-Motion Local Exclusion in the Determinantal S² Sigma Model (Paper CXX)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25579066"
+    notes: "Packages 550–557; Concept DOI: 10.5281/zenodo.25579065"
