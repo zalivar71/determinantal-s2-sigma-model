@@ -672,3 +672,17 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25609847"
     notes: "Packages 550–557; Concept DOI: 10.5281/zenodo.25579065"
+  - type: dataset
+    title: "3+1D FP64 GPU Nonlinear Wave-Vacuum Simulations, Verified JSON Audits, High-Resolution Figures, and Movies for the Determinantal S² Sigma Model (Runs 5–9, Dataset V1)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25610428"
+    notes: "Runs 5–9; Concept DOI: 10.5281/zenodo.25610427"
+  - type: generic
+    title: "Causal Return Bounds, Four-History Scattering Measures, Split-Release Concentration Thresholds, Radial Timing and Core Area Bounds, Moving-Cut Mutual Forces, and Compactified Late-Time Renewal in the Determinantal S² Sigma Model (Paper CXXI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25623353"
+    notes: "Packages 558–563; Concept DOI: 10.5281/zenodo.25623352"
