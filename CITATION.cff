@@ -693,3 +693,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25654798"
     notes: "3+1D GPU Campaigns 20–26 (v2.1); Concept DOI: 10.5281/zenodo.25654797"
+  - type: generic
+    title: "Nested Radial Orientation Relay, Conditional Rotor-Minimum Attainment, Angular Cycle Instability, Polar-Loop Emergence, Connected-Preimage Traversal and Reconnection, Travelling Rational Monodromy, Branch Crossing, Fixed-Resolution Renewal, and Moving Height Memory in the Determinantal S² Sigma Model (Paper CXXII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25659486"
+    notes: "Packages 564–572; Concept DOI: 10.5281/zenodo.25659485"
