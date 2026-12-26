@@ -700,3 +700,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25659486"
     notes: "Packages 564–572; Concept DOI: 10.5281/zenodo.25659485"
+  - type: generic
+    title: "Multi-Passage Memory, Travelling-Height Barriers, Post-Wave Loop Tails, Controlled Equatorial Returns, Strong Radial Exchange, Ordered Transfer, Dual Directional Relays, Joint Volume-Momentum-Moment Bounds, Causal Layer Recovery, and Equal-Work Phase Readouts in the Determinantal S² Sigma Model (Paper CXXIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25665599"
+    notes: "Packages 573–582; Concept DOI: 10.5281/zenodo.25665598"
