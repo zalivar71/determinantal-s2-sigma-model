@@ -686,3 +686,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25623353"
     notes: "Packages 558–563; Concept DOI: 10.5281/zenodo.25623352"
+  - type: article
+    title: "Ring Motion, Vortex Detection in Smooth Wave Packets and Directional Residuals in the Pure Determinantal S² Model (α = 0) (v2.1)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25654798"
+    notes: "3+1D GPU Campaigns 20–26 (v2.1); Concept DOI: 10.5281/zenodo.25654797"
