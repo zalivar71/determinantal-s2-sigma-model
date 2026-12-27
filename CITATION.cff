@@ -707,3 +707,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25665599"
     notes: "Packages 573–582; Concept DOI: 10.5281/zenodo.25665598"
+  - type: generic
+    title: "Signed Return Freedom, Turning-Angle Bounds, Conditional Cycle Selection, Later-Turn Clocks, All-Time Core Protection, Nested Oscillations, Transverse Jacobi Phase Transfer, and Exterior Anisotropy Costs in the Determinantal S² Sigma Model (Paper CXXIV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25687915"
+    notes: "Packages 583–591; Concept DOI: 10.5281/zenodo.25687914"
