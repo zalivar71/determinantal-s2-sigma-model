@@ -714,3 +714,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25687915"
     notes: "Packages 583–591; Concept DOI: 10.5281/zenodo.25687914"
+  - type: generic
+    title: "Rest-Frame Trace Reserves, Moving-Center Bridges, Directional Survival Screens, Complete Exterior Reconstruction, Moving-Rotor Moments, Canonical Response, Speed-Family Bounds, Joint Work-Area Routes, and Rotating Exchange in the Determinantal S² Sigma Model (Paper CXXV)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25689519"
+    notes: "Packages 592–600 (Milestone 600th Package); Concept DOI: 10.5281/zenodo.25689518"
