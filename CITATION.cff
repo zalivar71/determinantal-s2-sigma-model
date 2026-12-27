@@ -721,3 +721,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25689519"
     notes: "Packages 592–600 (Milestone 600th Package); Concept DOI: 10.5281/zenodo.25689518"
+  - type: generic
+    title: "Active Exterior Obstructions, Inverse-Shell Return Bounds, Compensated Turning Centres, Ring-Current Circulation, Retarded Recoil, Center-Impulse Ordering, Overlap Envelopes, Area-Rank Limits, Two-Clock Stretch Scales, Exterior Echoes, and Ordered Wave Transfer in the Determinantal S² Sigma Model (Paper CXXVI)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25693353"
+    notes: "Packages 601–611 (11-Package Consolidation); Concept DOI: 10.5281/zenodo.25693352"
