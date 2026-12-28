@@ -735,3 +735,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25709967"
     notes: "Packages 612–619 (8-Package Consolidation); Concept DOI: 10.5281/zenodo.25709966"
+  - type: generic
+    title: "Local Return Obstructions, Moving-Volume Observability, Outgoing-Shell Feedback, Layer Recovery, Tube-Turn Obstructions, Relative Counting, and Centre Responses in the Determinantal S² Sigma Model (Paper CXXVIII)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25725588"
+    notes: "Packages 620–633 (14-Package Consolidation); Concept DOI: 10.5281/zenodo.25725587"
