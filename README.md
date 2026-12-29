@@ -6,7 +6,7 @@ Imagine a tiny arrow at every point in space. It can turn in any direction, but 
 
 This project asks how far that single rule can take us toward a common account of matter, interactions and cosmology. We specify the field, its rule and flat spacetime at the start. **Whether the resulting structures describe anything in nature remains open.**
 
-[Start with the arrows](guide/README.md) · [Interactive lab](lab/README.md) · [Explore the physics questions](guide/map.md) · [Check a result](guide/verify.md) · [Explore with AI](guide/ai.md)
+[Start with the arrows](guide/README.md) · [Open the interactive lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) · [Explore the physics questions](guide/map.md) · [Check a result](guide/verify.md) · [Explore with AI](guide/ai.md)
 
 ## What travels with a ring?
 
@@ -18,7 +18,9 @@ In this 128³ simulation the window held almost the same amount of work at the e
 
 The drawing shows circles at the measured centres and mean radii, with all 21 samples through model time 39.99. Each plot uses its own vertical scale. The simulation starts with the ring already present. How it forms, whether it recovers after a disturbance and how long it lasts are separate questions.
 
-**Try it yourself.** [Download the field laboratory](https://github.com/zalivar71/determinantal-s2-sigma-model/raw/refs/heads/main/lab/index.html) and open the HTML file offline. In **Pair**, go to time 80. Change the window radius from 8 to 14. How much work do you see now?
+**Try it yourself.** [Open the lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) and select **Pair**. Move the time slider to 80. Change the window radius from 8 to 14. How much work do you see now? Did the ring move when you changed the radius?
+
+[Guide to the four experiments](lab/README.md) · [Download the lab for offline use](https://github.com/zalivar71/determinantal-s2-sigma-model/raw/refs/heads/main/lab/index.html)
 
 [Read the experiment](guide/experiments.md) · [Inspect the measurements](v5/BLIND/survival/ring.md) · [See the limits](v5/PASSPORT.md)
 

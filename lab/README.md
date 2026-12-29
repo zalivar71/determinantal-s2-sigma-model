@@ -1,8 +1,8 @@
 # S² field laboratory
 
-[Download the standalone HTML](https://github.com/zalivar71/determinantal-s2-sigma-model/raw/refs/heads/main/lab/index.html) · [Introduction](../guide/README.md) · [Research edition](../v5/README.md)
+[Open the lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) · [Download the standalone HTML](https://github.com/zalivar71/determinantal-s2-sigma-model/raw/refs/heads/main/lab/index.html) · [Introduction](../guide/README.md) · [Research edition](../v5/README.md)
 
-Save `index.html` and open it in a browser with JavaScript enabled. If GitHub shows the source, use **Download raw file** on [the file page](index.html). Everything runs locally. No installation, account or network is needed for playback. The reference links open the public source files online.
+Open the lab in a browser with JavaScript enabled. To work offline, save `index.html` and open the saved file. If GitHub shows the source, use **Download raw file** on [the file page](index.html). Playback runs locally without an account or installation. The reference links open the public source files online.
 
 ## Try changing just one thing
 
@@ -22,6 +22,14 @@ python3 -IBS -O lab/build.py
 ```
 
 This checks admission rules and data reductions, rebuilds the page in memory and compares the bytes. To regenerate it after a change, run the same command with `--write`. [The builder](build.py) inserts measurements into [the template](template.html). To run a new field evolution see [the solver](../v5/BLIND/survival/flight/README.md).
+
+GitHub Pages serves a copy of the verified `lab/index.html` from the root of the `gh-pages` branch. Changes to `main` do not update this copy automatically. After publishing a new copy, compare the live page with your verified checkout from the repository root.
+
+```sh
+curl -fsSL https://zalivar71.github.io/determinantal-s2-sigma-model/ | cmp lab/index.html -
+```
+
+An exit status of zero means the files match byte for byte.
 
 ## CSV columns
 
