@@ -5,6 +5,7 @@
 
 - [Illustrated introduction for readers](guide/README.md)
 - [Physical questions and missing evidence](guide/map.md)
+- [Field laboratory and data limits](lab/README.md)
 - [First reproducible calculation](guide/verify.md)
 - [AI reading modes](guide/ai.md)
 - [Research edition](v5/README.md)

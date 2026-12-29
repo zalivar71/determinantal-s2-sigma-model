@@ -49,9 +49,20 @@ python3 -IBS -O v5/BLIND/survival/flight/geometry.py
 
 The [drawing code](figures.py) uses the accepted samples of [profiles.json](../v5/BLIND/survival/profiles.json) and the [analytical pulse](equation.md). Add `--write` to the first command only to regenerate the two SVGs. Open `v5/reader.html` in your local browser to explore other cases.
 
+**Scope of the record.** The stored flags include the decision on the minimum local work density. The per-interval value `seg_w_min` itself is absent from the reduced control record. To check that decision independently one must measure it during a new evolution. [Inspect the guard](../v5/BLIND/survival/flight/evolve.py). The [interactive lab](../lab/README.md) replays recorded values with those limitations.
+
 ## Run the field equation
 
-With NumPy installed, try a short evolution from the supplied initial map.
+For a short evolution from the supplied initial map you need NumPy in the interpreter used for the run. Isolated mode ignores user packages. To set up an environment outside the repository on macOS or Linux, run
+
+```sh
+python3 -m venv ~/s2-venv
+. ~/s2-venv/bin/activate
+python3 -m pip install numpy
+python3 -IB -c "import numpy; print(numpy.__version__)"
+```
+
+With the environment active, run
 
 ```sh
 python3 -IB -O v5/BLIND/survival/flight/run.py smoke

@@ -22,6 +22,8 @@ Imagine tracking a storm. You can measure the path of its centre, the size of th
 - **Window** means a moving ball with a soft edge. Everything within 7.2 units counts fully. The weight falls to zero by 8.8. Work can cross this edge.
 - **Mean radius** gives more weight to points where the arrow points strongly north. The exact north-pole line is a separate measurement.
 
+In this periodic box a conservative estimate of protection against a returning axial copy ends near time 13.91. Beyond that point independence from copies is unproved. [Check the assumptions](../v5/BLIND/survival/ring.md#full-space-and-axial-restriction).
+
 The moving window finishes within one percent of its starting reading, yet the radius falls by 3.73%. Could a passing wave give a similar result? In [another experiment](../v5/BLIND/survival/windows.md) the window holding 88.35% of its initial work had lost the detected line. A window holding 52.07% still contained a line. One number cannot settle survival.
 
 [Recalculate the percentages](verify.md) · [Inspect the control, deformation and noise runs](../v5/PASSPORT.md)
@@ -32,11 +34,12 @@ The moving window finishes within one percent of its starting reading, yet the r
 
 | Model time | What the three runs agree on |
 |---|---|
-| Through 13.44 | Two lines |
+| Through 12.80 | Two lines |
+| 13.44 | Only 120³ resolves two lines. Both other counts are uncertain. |
 | 14.08–17.28 | One bent loop at six shared samples |
 | 17.92 | All three reach a numerical safety limit |
 
-The last row means the calculation can no longer resolve the outcome reliably. We cannot infer a breakup at 17.92 or claim a permanently bound state. [Read the measurements and the stopping rule](../v5/BLIND/survival/flight/README.md#varying-the-exterior-and-releasing-two-tilted-inputs).
+The [stage codes](../v5/BLIND/survival/flight/geometry.json) qualify the original text at 13.44. The [interactive lab](../lab/README.md) shows all three rows side by side. The last row means the calculation can no longer resolve the outcome reliably. We cannot infer a breakup at 17.92 or claim a permanently bound state. [Read the measurements and the stopping rule](../v5/BLIND/survival/flight/README.md#varying-the-exterior-and-releasing-two-tilted-inputs).
 
 ## Could a field pattern behave like a body?
 

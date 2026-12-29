@@ -6,7 +6,7 @@ Imagine a tiny arrow at every point in space. It can turn in any direction, but 
 
 This project asks how far that single rule can take us toward a common account of matter, interactions and cosmology. We specify the field, its rule and flat spacetime at the start. **Whether the resulting structures describe anything in nature remains open.**
 
-[Start with the arrows](guide/README.md) · [Explore the physics questions](guide/map.md) · [Check a result](guide/verify.md) · [Explore with AI](guide/ai.md)
+[Start with the arrows](guide/README.md) · [Interactive lab](lab/README.md) · [Explore the physics questions](guide/map.md) · [Check a result](guide/verify.md) · [Explore with AI](guide/ai.md)
 
 ## What travels with a ring?
 
@@ -17,6 +17,8 @@ We prepared a ring in a rotating field and let it move freely. Think of followin
 In this 128³ simulation the window held almost the same amount of work at the end as at the start. **The ring got narrower.** A pattern can carry work while its shape changes.
 
 The drawing shows circles at the measured centres and mean radii, with all 21 samples through model time 39.99. Each plot uses its own vertical scale. The simulation starts with the ring already present. How it forms, whether it recovers after a disturbance and how long it lasts are separate questions.
+
+**Try it yourself.** [Download the field laboratory](https://github.com/zalivar71/determinantal-s2-sigma-model/raw/refs/heads/main/lab/index.html) and open the HTML file offline. In **Pair**, go to time 80. Change the window radius from 8 to 14. How much work do you see now?
 
 [Read the experiment](guide/experiments.md) · [Inspect the measurements](v5/BLIND/survival/ring.md) · [See the limits](v5/PASSPORT.md)
 
@@ -34,7 +36,7 @@ For a **blind reconstruction**, take only [the mathematical collection](v5/BLIND
 
 ## Where the research stands
 
-[**Fifth research edition**](v5/README.md) · v5.0.0 · Studies through 724 · [Release notes](v5/RELEASE_NOTES.md)
+[**Fifth research edition**](v5/README.md) · v5.0.0 · Studies through 724 · [GitHub release](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.0.0) · [Release notes](v5/RELEASE_NOTES.md)
 
 - **Exact result.** A wave with a suitable planar profile can travel unchanged. Its total energy over the infinite plane diverges. [Derivation](v5/BLIND/02-waves.md#s2.1)
 - **Numerical observation.** Two tilted rings produce one bent loop for six shared samples in three runs. [Encounter and cutoff](v5/BLIND/survival/flight/README.md#varying-the-exterior-and-releasing-two-tilted-inputs)

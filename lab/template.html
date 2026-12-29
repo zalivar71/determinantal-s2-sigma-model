@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S² · Field laboratory</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#080f1e;color:#eef6ff;font:16px/1.5 system-ui,sans-serif;--a:#77f2d2;--b:#c8abff;--g:#a4b7cf;--line:#263954;color-scheme:dark}
+main{width:min(1120px,94%);margin:auto}header,nav,.bar,.control,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{padding:21px 0;border-bottom:1px solid var(--line);letter-spacing:.02em}header b{font:700 29px Georgia;color:var(--a)}header strong{font-weight:550;font-size:19px}
+header a,footer a:last-child{margin-left:auto}a{color:var(--a);text-underline-offset:4px}small,.hint,footer{color:var(--g);font-size:14px}
+button,select{font:inherit;background:#16253c;border:1px solid #334661;border-radius:9px;color:inherit;padding:9px 14px;cursor:pointer}button:hover,select:hover{border-color:var(--a)}
+button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ffc789;outline-offset:3px}
+nav{margin:24px 0 30px;gap:7px}nav button{flex:1;background:none;color:#b9c9de;white-space:nowrap}nav button[aria-pressed=true],#play{background:var(--a);color:#082223;border-color:transparent;font-weight:650}
+h1{font-size:clamp(26px,3vw,39px);line-height:1.16;letter-spacing:-.03em;margin:8px 0 13px}p{margin:0 0 14px}#intro{max-width:84ch;color:#c4d2e7}
+.eyebrow{font:600 12px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.13em;color:var(--a)}
+.grid{display:grid;grid-template-columns: minmax(0,2.1fr) minmax(290px,1fr);gap:18px;margin:21px 0}
+.panel,aside{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#101d31;min-width:0}
+.bar{padding:14px 18px;justify-content:space-between}#time,.value,output{font-variant-numeric:tabular-nums}#time{font:600 17px ui-monospace,monospace;color:var(--a)}
+#plot{display:block;width:100%;background:radial-gradient(ellipse at center,#10233b,#091322)}
+.control{padding:16px 18px}#play{min-width:88px}#seek{flex:1;min-width:60px;accent-color:var(--a);cursor:pointer}#caption{padding:0 18px 16px;min-height:54px;margin:0}
+aside{padding:19px}#stats{margin:14px 0}.row{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding:9px 0;gap:9px}.row span{color:#bacde4;font-size:14px}.value{font-weight:590;font-size:19px}.value:first-letter{font-variant-numeric:tabular-nums}
+#note{color:#dde7f7;margin-top:8px}#challenge{color:var(--b);margin:8px 0 0}#chart{display:block;width:100%;height:auto}details{border-block:1px solid var(--line);padding:16px 0}summary{cursor:pointer;color:var(--a)}details p{margin:14px 0 0;max-width:88ch}footer{padding:22px 0 36px}svg text{font-family:system-ui,sans-serif}select{max-width:100%}#option{display:flex;align-items:center;gap:9px;min-width:0;flex-wrap:wrap}#option[hidden]{display:none}
+@media(max-width:850px){.grid{grid-template-columns:1fr}#chart{max-width:470px}nav{display:grid;grid-template-columns:1fr 1fr;margin:18px 0}nav button{font-size:15px;padding:10px 6px}header strong{font-size:17px}header a{font-size:13px}.bar,.control{padding:12px;gap:7px}.control button{min-width:40px;padding:9px}#play{min-width:64px}footer a:last-child{margin-left:0}#caption{min-height:0;padding:0 12px 12px}.bar select{font-size:15px;padding:7px}#stats{margin:8px 0}}
+</style>
+<main>
+<header><b>S²</b><strong>Field laboratory</strong><a href="https://github.com/zalivar71/determinantal-s2-sigma-model">Research guide ↗</a></header>
+<nav aria-label="Experiment"><button>01 · Wave</button><button>02 · Ring</button><button>03 · Pair</button><button>04 · Encounter</button></nav>
+<section>
+<div class="eyebrow" id="type"></div><h1 id="title"></h1><p id="intro"></p>
+<div class="grid">
+<div class="panel">
+<div class="bar"><label id="option"><small id="label"></small><select id="choice"></select></label><span id="time"></span></div>
+<svg id="plot" viewBox="0 0 720 376" role="img" aria-label="Experiment view"></svg>
+<div class="control"><button id="play">Play</button><button id="prev" aria-label="Previous sample">‹</button><input id="seek" type="range" min="0" step="1" aria-label="Time sample"><button id="next" aria-label="Next sample">›</button></div>
+<p class="hint" id="caption"></p>
+</div>
+<aside>
+<div id="what" class="eyebrow"></div><div id="stats"></div>
+<svg id="chart" viewBox="0 0 308 86" role="img" aria-label="Recorded series"></svg>
+<p id="note"></p><p id="challenge"></p>
+</aside>
+</div>
+<details id="methods"><summary>How to read this experiment</summary><p id="method"></p><p><a id="link">Read the derivation or protocol ↗</a></p></details>
+</section>
+<footer><button id="export">Export CSV</button><span>Model units · v5.0.0 · Offline playback</span><a id="data">Source ↗</a></footer>
+<noscript>Open this file with JavaScript enabled, or use the static experiment guide on GitHub.</noscript>
+</main>
+<script>
+"use strict";
+const records=/*DATA*/;
+const base="https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.0.0/v5/BLIND/";
+const $=id=>document.getElementById(id),put=(id,val)=>$(id).textContent=val;
+const teal="#77f2d2",purple="#c8abff",warm="#ffbd80",grey="#a4b7cf",ink="#eaf3ff",grid="#2a415e";
+const topics=[
+["Exact solution · plane wave","How can a wave move if each arrow stays put?","Follow the white arrow. Now follow the tilted patch. Every site stays fixed as the pattern moves to the right.","Peak angle",["0.8 rad","1.6 rad","2.4 rad"],"02-waves.md#s2.1","02-waves.md#s2.1",
+"Each arrow is a unit vector in the internal equatorial plane. Set u = (t − z)/3. For |u| < 1 its angle is the selected amplitude times exp(1 − 1/(1 − u²)), and zero elsewhere. The determinant stays one. Energy per transverse area is finite, but the infinite transverse plane gives infinite total energy. The plot evaluates the formula directly. No grid evolution is involved."],
+["3D numerical record · 128³","Can a moving ring keep its work and change shape?","Follow the highlighted ring. Compare the work in its moving window with the radius and width. Switch between three prepared starts.","Start",["Control","Deformation · 0.05","Noise · 0.015"],"survival/flight/README.md#full-flight","survival/profiles.json",
+"The surrounding field rotates at 0.60. Each circle uses the measured centre and mean radius. The plot omits the detailed shape and field texture. W8 is work relative to the rotating background in a moving window with a smooth edge. The box is periodic. In the control the conservative protection against the nearest axial copy ends near 13.91 for W8. Passing numerical checks through 39.99 does not extend that protection."],
+["Axially symmetric record · one mesh","Did the line disappear or leave our window?","Two prepared wave packets begin without a polar line. Watch for two rings. From time 44 the dashed circle follows the positive side at fixed speed. Change its radius at the same time.","Window radius",["8","12","14"],"survival/flight/README.md#a-pair-beyond-the-earlier-reversal-interval","survival/flight/later.json",
+"A meridional section shows two points for each circle around the horizontal axis. A dot marks where the field points north. The two rings have opposite local windings. The window centre is z = 20 + 0.56(t − 44). Work is the excess over the matching empty run. The single-input control stops at 43.6. The packets were extracted from a previous evolution. Axial symmetry is imposed."],
+["3D numerical records · three runs","When do three grids agree on one loop?","The coloured strips report the number of resolved lines at each sample. Compare the three rows before calling the outcome. A question mark means the count is uncertain.","",[],"survival/flight/README.md#varying-the-exterior-and-releasing-two-tilted-inputs","survival/flight/geometry.json",
+"The inputs are two tilted rings at speed 0.56. Meshes 96³, 120³ and 128³ use box sides 48, 48 and 64 and spacings 0.50, 0.40 and 0.50. At 13.44 only 120³ resolves two lines. Use the recorded stage codes here to qualify the wording in the original protocol. All runs stop at 17.92 when D drops below 0.05. No curve has been invented between samples."]]
+let mode=0,index=0,choice=0,rows=[],timer=0,columns="";
+const buttons=[...document.querySelectorAll("nav button")];
+const fmt=(x,n=2)=>x==null?"—":x.toFixed(n);
+const delta=(x,y)=>(x>=y?"+":"")+fmt(100*(x/y-1),3)+"%";
+const line=(x,y,u,v,c=grid,w=1)=>`<path d="M${x} ${y}L${u} ${v}" stroke="${c}" stroke-width="${w}"/>`;
+const text=(x,y,s,c=grey,z=21,a="middle")=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${c}" font-size="${z}">${s}</text>`;
+const dot=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
+const oval=(x,y,rx,ry,c,w=2,o=1)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="none" stroke="${c}" stroke-width="${w}" opacity="${o}"/>`;
+const field=(t,z)=>{let u=(t-z)/3;return Math.abs(u)>=1?0:[.8,1.6,2.4][choice]*Math.exp(1-1/(1-u*u))};
+const meshes=["96","120","128"],names={NN:"Two",N:"One","?":"Uncertain",stop:"Stop"};
+function prepare(){
+ if(mode===0){columns="t,angle_at_zero_rad";rows=Array.from({length:161},(_,i)=>[i/10-8,field(i/10-8,0)])}
+ if(mode===1){columns="t,z,r_mean,W8,W10,sigma_z";rows=Object.values(records.single)[choice]}
+ if(mode===2){columns="t,r_left,z_left,r_right,z_right,excess8,excess12,excess14";rows=records.pair}
+ if(mode===3){columns="t,"+meshes.map(n=>"code_"+n+",length_"+n+",D_"+n).join(",");rows=records.hit["96"].map((r,i)=>[r[0],...meshes.flatMap(n=>records.hit[n][i].slice(1))])}
+ $("seek").max=rows.length-1
+}
+function chart(key,label,color){
+ const vals=rows.map(r=>r[key]),v=vals.filter(x=>x!=null),min=Math.min(...v),max=Math.max(...v);
+ const x=i=>6+296*(rows[i][0]-rows[0][0])/(rows.at(-1)[0]-rows[0][0]),y=n=>75-43*(n-min)/(max-min||1);
+ let s=text(5,16,label,grey,13,"start")+line(5,76,303,76);
+ const pts=vals.map((n,i)=>n==null?"":x(i)+","+y(n)).join(" ");
+ s+=`<polyline fill="none" points="${pts}" stroke="${color}" stroke-width="2"/>`+line(x(index),24,x(index),80,grey);
+ if(vals[index]!=null)s+=dot(x(index),y(vals[index]),4,color);
+ $("chart").innerHTML=s;$("chart").setAttribute("aria-label",label)
+}
+function render(){
+ const row=rows[index],t=row[0];
+ $("seek").value=index;put("time","t = "+fmt(t));$("seek").setAttribute("aria-valuetext","Time "+fmt(t));
+ let s="",stats,caption,note,challenge,what;
+ for(let x=0;x<720;x+=36)s+=line(x,0,x,376,"#182c43");
+ for(let y=8;y<376;y+=36)s+=line(0,y,720,y,"#182c43");
+ if(mode===0){
+  s+=`<rect x="342" y="46" width="36" height="280" rx="14" fill="#263d5a"/>`;
+  for(let i=-9;i<=9;i++){
+   let phi=field(t,i),x=360+i*36,c=i===0?ink:phi?purple:teal;
+   for(let j=-2;j<=2;j++)s+=`<g transform="translate(${x} ${186+54*j}) rotate(${-phi*180/Math.PI})"><path d="M0 14V-14 M-6 -7L0 -14L6 -7" stroke="${c}" fill="none" stroke-width="3" stroke-linecap="round"/></g>`;
+  }
+  for(let z of [-8,-4,0,4,8])s+=text(360+z*36,356,z===0?"z = 0":z);
+  what="Fixed site · z = 0";stats=[["Angle here",fmt(row[1],3)+" rad"],["Wave centre z",fmt(t)],["Propagation speed","1"]];
+  chart(1,"Angle at the white column over time",purple);
+  note="Every row repeats the same planar wave. When the pulse passes, the white arrows point up again.";
+  challenge="Change the angle. Does the arrival time change?";caption="The arrows show internal directions at fixed sites. Colour highlights tilted arrows.";
+ }
+ if(mode===1){
+  const first=rows[0],x=v=>74+24*v[1],r=v=>25*v[2];
+  s+=line(28,186,690,186,grey);
+  for(const f of rows)s+=oval(x(f),186,.28*r(f),r(f),teal,1.8,.26);
+  for(let w of [18,9,3])s+=oval(x(row),186,.28*r(row),r(row),w===3?ink:teal,w,w===3?1:.19);
+  s+=dot(x(row),186,5,teal)+text(360,44,"Mean radius   "+fmt(row[2],4),ink,24);
+  for(let z of [0,5,10,15,20])s+=text(74+24*z,342,z===0?"z = 0":z);
+  what="Change since release";stats=[["Centre z",fmt(row[1],3)],["Window work",delta(row[3],first[3])],["Mean radius",delta(row[2],first[2])],["Axial width",delta(row[5],first[5])]];
+  chart(3,"Window work W8   ·   "+fmt(row[3],4),teal);
+  note="These circles summarize the recorded geometry. The work can stay nearly constant while the size changes.";
+  challenge="Compare all three at 39.99. Which shrinks most?";caption="21 recorded samples. Periodic copies may influence late measurements. No full field is reconstructed.";
+ }
+ if(mode===2){
+  let R=[8,12,14][choice],c=20+.56*(t-44),inside=t>=44 && Math.hypot(row[3],row[4]-c)<=R;
+  const X=z=>360+5.6*z;
+  s+=line(9,188,711,188,grey)+line(360,58,360,318);
+  for(let z of [-50,-25,0,25,50])s+=text(X(z),345,z===0?"z = 0":z);
+  if(t>=44)s+=`<circle cx="${X(c)}" cy="188" r="${R*5.6}" stroke="${inside?teal:warm}" stroke-width="2.5" stroke-dasharray="7 5" fill="#6ef3e00b"/>`;
+  for(let i of [1,3])if(row[i]!=null){
+   let x=X(row[i+1]),y=5.6*row[i],color=i===1?purple:teal;
+   s+=line(x,188-y,x,188+y,color,1);
+   for(let sign of [-1,1])s+=dot(x,188+sign*y,10,color+"35")+dot(x,188+sign*y,4,color);
+  }
+  s+=text(360,44,t<14?"No polar line detected":t<44?"Two rings moving apart":inside?"Right ring inside window":"Right ring outside window",t>=44&&!inside?warm:ink,23);
+  what="Meridional section";stats=[["Rings",row[1]==null?0:2],["Right centre z",fmt(row[4])],["Right radius",fmt(row[3])],["Excess work",fmt(row[5+choice])]];
+  chart(5+choice,"Excess from t = 44   ·   radius "+R,teal);
+  note="Each pair of vertically aligned dots is one ring in cross section. The measuring window follows a prescribed path.";
+  challenge="Go to 80 and change 8 to 14. Did the ring vanish?";caption="Opposite local windings at the same pole. The work series starts at 44 and subtracts an empty control.";
+ }
+ if(mode===3){
+  let x=i=>111+i*20.8,colors={N:teal,NN:purple,"?":warm,stop:grey};
+  for(let j=0;j<3;j++){
+   let y=93+j*82;
+   s+=text(84,y+7,meshes[j]+"³",ink,24,"end");
+   records.hit[meshes[j]].forEach(([time,k],i)=>{
+    s+=`<rect x="${x(i)-9}" y="${y-22}" width="18" height="44" rx="3" fill="${colors[k]}" opacity="${index===i?1:.75}"/>`;
+    if(k==="?"||k==="stop")s+=text(x(i),y+7,k==="?"?"?":"×","#081223",18);
+   });
+  }
+  s+=`<rect x="${x(index)-11}" y="53" width="22" height="242" rx="6" stroke="white" fill="none" stroke-width="2"/>`;
+  for(let i of [0,7,14,21,28])s+=text(x(i),325,fmt(rows[i][0]));
+  s+=text(360,360,"Model time");
+  for(let [i,k] of ["NN","N","?","stop"].entries())s+=dot(110+146*i,24,7,colors[k])+text(123+146*i,31,names[k],ink,19,"start");
+  what="Line count · recorded";stats=meshes.map((n,j)=>[n+"³",names[row[1+3*j]]]);
+  chart(5,"Loop length on 120³   ·   "+fmt(row[5]),teal);
+  note=t<13.44?"All three runs resolve two lines.":t===13.44?"The two coarser runs leave the count unresolved at this sample.":t<17.92?"All three runs resolve a single bent loop. The length decreases.":"All three crossed the numerical limit. The later outcome is unknown.";
+  challenge="Compare 12.80, 13.44 and 14.08. Can we time the transition exactly?";caption="Each cell is one observation. The final cross marks the numerical cutoff, not a disappearance.";
+ }
+ $("plot").innerHTML=s;$("plot").setAttribute("aria-label",caption+" "+note);
+ $("stats").innerHTML=stats.map(([a,b])=>`<div class="row"><span>${a}</span><b class="value">${b}</b></div>`).join("");
+ put("what",what);put("caption",caption);put("note",note);put("challenge",challenge);
+ $("prev").disabled=index===0;$("next").disabled=index===rows.length-1
+}
+function pause(){clearInterval(timer);timer=0;put("play","Play")}
+function go(i){pause();index=Math.max(0,Math.min(rows.length-1,i));render()}
+function selectMode(m){
+ pause();mode=m;
+ const [kind,title,desc,label,choices,link,data,method]=topics[m];
+ put("type",kind);put("title",title);put("intro",desc);put("method",method);put("label",label);
+ $("methods").open=false;$("link").href=base+link;$("data").href=base+data;
+ $("option").hidden=!choices.length;$("choice").replaceChildren(...choices.map((name,i)=>new Option(name,String(i))));
+ choice=m===0?2:0;$("choice").selectedIndex=choice;
+ buttons.forEach((b,j)=>b.setAttribute("aria-pressed",j===mode));
+ prepare();go([53,0,110,21][m])
+}
+buttons.forEach((b,i)=>b.onclick=()=>{location.hash=["wave","ring","pair","encounter"][i]});
+$("choice").onchange=()=>{pause();choice=$("choice").selectedIndex;prepare();render()};
+$("seek").oninput=()=>go(+$("seek").value);
+$("prev").onclick=()=>go(index-1);$("next").onclick=()=>go(index+1);
+$("play").onclick=()=>{
+ if(timer)return pause();
+ if(index===rows.length-1)go(0);
+ put("play","Pause");timer=setInterval(()=>{index++;render();if(index>=rows.length-1)pause()},[65,390,75,340][mode])
+};
+$("export").onclick=()=>{
+ const link=document.createElement("a");
+ const csv=[columns,...rows.map(row=>row.join(","))].join("\r\n")+"\r\n";
+ link.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));
+ link.download=["wave-"+[8,16,24][choice]+"-tenths",Object.keys(records.single)[choice],"axial-pair","oblique-encounter"][mode]+".csv";
+ link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+};
+function route(){selectMode(Math.max(0,["wave","ring","pair","encounter"].indexOf(location.hash.slice(1))))}
+window.addEventListener("hashchange",route);
+document.addEventListener("visibilitychange",()=>{if(document.hidden)pause()});
+route()
+</script>
+</html>

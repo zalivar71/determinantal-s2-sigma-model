@@ -103,6 +103,7 @@ STANDARD_FILES = (
     f"{STANDARD_DIR}/verify_s2_pattern_language.py",
 )
 GUIDE_DOCS = (
+    "lab/README.md",
     "V4_INDEX.md",
     "guide/README.md",
     "guide/ai.md",
@@ -112,6 +113,7 @@ GUIDE_DOCS = (
     "guide/verify.md",
 )
 RELEASE_FILES = (
+    "lab/build.py", "lab/index.html", "lab/template.html",
     *GUIDE_DOCS, "guide/figures.py", "guide/flight.svg", "guide/wave.svg",
     'v5/ASSUMPTIONS.md',
     'v5/BENCHMARKS.md',
@@ -2308,7 +2310,7 @@ def verify_repo_hygiene(repo_root):
 
     guide = {name: (repo_root / name).read_text(encoding="utf-8") for name in GUIDE_DOCS}
     index_text = guide["V4_INDEX.md"]
-    for entry in ("guide/README.md", "guide/experiments.md", "guide/equation.md", "v5/BLIND/README.md",
+    for entry in ("lab/README.md", "guide/README.md", "guide/experiments.md", "guide/equation.md", "v5/BLIND/README.md",
                   "guide/verify.md", "guide/map.md", "guide/ai.md", "guide/flight.svg", "V4_INDEX.md"):
         require("](" + entry + ")" in readme_text or "](" + entry + "#" in readme_text,
                 f"README.md missing route {entry}")
@@ -2862,6 +2864,9 @@ def main(argv):
         return 0
 
     docs_checked, files_scanned = run_all_checks(repo_root)
+    import runpy
+    lab = runpy.run_path(str(repo_root / "lab/build.py"))
+    lab["check"]()
     print(
         f"PASS: {len(RELEASE_FILES)} SHA-256 entries, selected numerical and formula checks "
         f"for {len(DATA_FILES)} benchmark summaries, row-and-column / ordered multi-value cell / key header-parameter BLIND_09 table binding, "
