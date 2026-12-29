@@ -1,10 +1,14 @@
 # AI Agent & Adversarial Referee Guide (`AGENTS.md`)
 
-Welcome, external AI agent (`Claude Code`, `Codex`, `Cursor`, `Gemini`, `Grok`, `ChatGPT`, `DeepSeek`) or human referee. This file provides the exact cold-start map for auditing **The Determinantal $`S^2`$ Sigma Model (`v4.0.0`)** with zero trust.
+This public guide covers the Fifth Edition and the earlier benchmark suite.
 
 ---
 
-## 1. Run the 2-Second Zero-Dependency Tamper Suite First
+## Fifth Edition · v5.0.0
+
+For a blind reconstruction use only `v5/BLIND/`. Start with `base/CORE.md` in that directory. State the branch, reconstruct the result, then report the first unsupported implication. Read a proposed physical interpretation only after that step. Run `python3 -IBS -O v5/verify_all.py` from the repository root for the reader. A passed check has the limited scope documented in [CHECKING.md](v5/CHECKING.md). Use one compatible solution for a joint claim.
+
+## 1. Repository and historical verification
 
 Before reading prose, verify cryptographic and algebraic integrity (requires **only** Python 3 standard library — zero `pip` packages, zero `assert` statements so `python3 -O` cannot strip checks):
 
@@ -12,11 +16,7 @@ Before reading prose, verify cryptographic and algebraic integrity (requires **o
 PYTHONDONTWRITEBYTECODE=1 python3 -B -O verify_all.py --self-test-tamper
 ```
 
-Expected output:
-- `PASS: 55 SHA-256 entries, selected numerical and formula checks for 6 benchmark summaries, row-and-column / ordered multi-value cell / key header-parameter BLIND_09 table binding, cross-file DOI consistency, zero-assert AST audit, strict untracked-file check, DOI text references, and local links/anchors (44 text files scanned, 17 docs checked).`
-- `PASS: All 31/31 tamper-detection probes rejected + 1/1 positive release-DOI transition probe passed.`
-
----
+Require exit code zero and inspect the manifest, numerical checks and negative controls. Historical tests for DOI consistency do not establish a new release. The following sections describe the fourth-edition material.
 
 ## 2. What Model Is Being Tested? (Zero Ad-Hoc Potentials or Extra Fields)
 
@@ -66,6 +66,6 @@ The repository explicitly marks the following problems as **`OPEN`**:
 ## 5. Key Files to Read Next
 
 1. [`verify_all.py`](verify_all.py) — Executable ground truth for all algebraic identities, bounds, quadratures, and SHA-256 seals.
-2. [`README.md`](README.md) — 12-Sector Scoreboard, General Relativity Docking Table, and CERN Zenodo DOI index (`58` live deposits across `29` curated core concept records indexed in this Hub through live `BLIND_00`–`BLIND_08` `v4.0` [`10.5281/zenodo.25010325` / `25009507`–`25010065`], `BLIND_09` `v1.0` [`10.5281/zenodo.25009137`, Concept `10.5281/zenodo.25009136`], `Paper XLVII` `10.5281/zenodo.25003312`, and `Paper XLVIII` `10.5281/zenodo.25003685` — out of the full public ORCID `0009-0006-5973-0085` catalog including companion and historical releases — plus the symplectic Mercury `1PN/1.5PN` & `BepiColombo MORE` verifier capsule [`predictions/2026-12-07-mercury-bepicolombo-1pn/`](predictions/2026-12-07-mercury-bepicolombo-1pn/verify_mercury_1pn.py), `DOI: 10.5281/zenodo.24945848`).
+2. [Reader and published index](README.md) · [Verification levels](v5/CHECKING.md) · [Mercury prediction](predictions/2026-12-07-mercury-bepicolombo-1pn/verify_mercury_1pn.py)
 3. [`data/unified_branch_pregeometry_and_solitons_v3.json`](data/unified_branch_pregeometry_and_solitons_v3.json) & [`data/blind_09_unique_laws.json`](data/blind_09_unique_laws.json) — Machine-readable unified-branch and `Packages 170–173` benchmark certificates.
 4. [`docs/00_HOW_TO_DISCUSS_WITH_AI.md`](docs/00_HOW_TO_DISCUSS_WITH_AI.md), [`docs/BLIND_00_DETERMINANTAL_S2_MODEL.md`](docs/BLIND_00_DETERMINANTAL_S2_MODEL.md) & [`docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md`](docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md) — Full self-contained living monographs (live `v4.0` on CERN Zenodo: `BLIND_00` `DOI: 10.5281/zenodo.25010325` / Concept `10.5281/zenodo.24793340`, `BLIND_09` `DOI: 10.5281/zenodo.25009137` / Concept `10.5281/zenodo.25009136`).

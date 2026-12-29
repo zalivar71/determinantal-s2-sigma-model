@@ -1,0 +1,463 @@
+{
+  "domains": [
+    {
+      "id": "P01",
+      "name": "Vacuum and medium",
+      "questions": [
+        "Q26",
+        "Q12",
+        "Q108"
+      ],
+      "cost": [
+        "D",
+        "E",
+        "P"
+      ],
+      "result": "The two homogeneous exteriors give different spectra.",
+      "gap": "Which background persists?",
+      "limit": "A solution for any allowed rotation does not select one rate.",
+      "test": "Evolve generic bounded preparations or classify their conserved sectors.",
+      "close": "Recover the same limiting correlations under changes of box, preparation and observation time.",
+      "positive": "Use that background in the propagation tests.",
+      "negative": "Keep distinct exterior sectors and quote conditional results.",
+      "status": "OPEN"
+    },
+    {
+      "id": "P02",
+      "name": "Waves and light",
+      "questions": [
+        "Q12",
+        "Q34",
+        "Q29",
+        "Q163",
+        "Q164",
+        "Q165",
+        "Q166",
+        "Q174",
+        "Q175",
+        "Q176",
+        "Q177",
+        "Q181",
+        "Q183",
+        "Q185",
+        "Q186",
+        "Q190",
+        "Q191"
+      ],
+      "cost": [
+        "D",
+        "E",
+        "M"
+      ],
+      "result": "The constant map has two gapless tangent modes.",
+      "gap": "Two long-range polarizations on the selected background",
+      "limit": "Uniform rotation gaps one branch. Induced curvature has no independent initial data.",
+      "test": "Compare long waves on inhomogeneous backgrounds with a detector made of the same field.",
+      "close": "Derive both dispersions and detector response in one state, then test differential propagation without retuning.",
+      "positive": "Predict a polarization comparison at a new frequency.",
+      "negative": "Reject this optical identification for the tested background.",
+      "status": "OPEN"
+    },
+    {
+      "id": "P03",
+      "name": "Tubes, rings and pair formation",
+      "questions": [
+        "Q109",
+        "Q70",
+        "Q61",
+        "Q111",
+        "Q112",
+        "Q126",
+        "Q152",
+        "Q153"
+      ],
+      "cost": [
+        "D",
+        "E",
+        "P",
+        "N"
+      ],
+      "result": "A smooth velocity angle can produce prescribed opposite local links. A separate grid replay retains opposite units for 168 steps.",
+      "gap": "Two separately linked, persistent products",
+      "limit": "A section winding at one pole cannot measure a three-dimensional Hopf index.",
+      "test": "Track two separated closed surfaces with controlled caps and flux through them.",
+      "close": "Certify zero initial local links, then opposite local links, nonvanishing retained work and persistence under refinement before boundary return.",
+      "positive": "Test the two survivors separately for mass and sign.",
+      "negative": "Record the allowed transient and its lifetime. A cutoff leaves the later state open.",
+      "status": "OPEN"
+    },
+    {
+      "id": "P04",
+      "name": "Matter and inertia",
+      "questions": [
+        "Q114",
+        "Q115",
+        "Q116",
+        "Q117",
+        "Q100",
+        "Q107",
+        "Q108",
+        "Q119",
+        "Q120",
+        "Q139",
+        "Q140",
+        "Q141",
+        "Q154",
+        "Q158",
+        "Q162",
+        "Q167",
+        "Q168",
+        "Q173",
+        "Q178",
+        "Q179",
+        "Q180",
+        "Q182",
+        "Q184",
+        "Q187",
+        "Q188",
+        "Q189"
+      ],
+      "cost": [
+        "D",
+        "E",
+        "P",
+        "N"
+      ],
+      "result": "A prepared ring retains local work through 39.99 on a 128³ grid. The perturbed shape has yet to recover.",
+      "gap": "An autonomous compact carrier",
+      "limit": "Prepared neighbours affect the cell before one turn. At rest its regular face cannot join an indefinitely stationary exterior with the specified rotation. A vanishing integral leaves this coupling possible.",
+      "test": "Remove the neighbouring continuation outside a fixed collar. Test recovery of the cell and its response after the perturbation arrives.",
+      "close": "On fixed initial support show persistent local work, repeated turns, recovery of the stress balance and convergent impulse responses after causal contact.",
+      "positive": "Carry the same solution into collision tests.",
+      "negative": "Identify the required neighbouring support and keep the result conditional on its preparation.",
+      "status": "OPEN"
+    },
+    {
+      "id": "P05",
+      "name": "Proton and neutron",
+      "questions": [
+        "Q06",
+        "Q07",
+        "Q08",
+        "Q36"
+      ],
+      "cost": [
+        "D",
+        "R",
+        "M",
+        "U"
+      ],
+      "result": "Linking distinguishes sectors of smooth maps.",
+      "gap": "Mass splitting and independent form factors",
+      "limit": "Reflection alone preserves the energy. A positive regulator changes the size problem.",
+      "test": "Search for inequivalent persistent states and derive their measured current.",
+      "close": "Fix at most one mass scale. Predict the splitting ratio, signed moments and momentum dependence with a common current and uncertainties.",
+      "positive": "Compare held-out scattering data.",
+      "negative": "Drop the identification that fails. Retain the classification of maps.",
+      "status": "OPEN"
+    },
+    {
+      "id": "P06",
+      "name": "Electron and positron",
+      "questions": [
+        "Q24",
+        "Q15",
+        "Q85"
+      ],
+      "cost": [
+        "D",
+        "P",
+        "M",
+        "U"
+      ],
+      "result": "A contour can carry either sign of an internal excess.",
+      "gap": "Stable opposite responses at one rest scale",
+      "limit": "Local excess can reverse while a contour survives.",
+      "test": "Compare two separated products under the same weak probe and in reversed order.",
+      "close": "Obtain equal rest energies, persistent opposite responses independent of orientation and an independent mass ratio.",
+      "positive": "Test repeat production and scattering.",
+      "negative": "Report a sign-changing transient or an orientation response within the tested interval.",
+      "status": "OPEN"
+    },
+    {
+      "id": "P07",
+      "name": "Neutrinos and weak processes",
+      "questions": [
+        "Q09",
+        "Q31",
+        "Q32"
+      ],
+      "cost": [
+        "D",
+        "P",
+        "M"
+      ],
+      "result": "A probe can couple weakly through overlap.",
+      "gap": "Production, propagation and detection probabilities",
+      "limit": "Small overlap alone supplies neither mixing nor a universal rate.",
+      "test": "Prepare different sources, propagate through the same medium and resolve detector channels.",
+      "close": "Predict a dimensionless baseline and energy dependence for multiple channels including null controls.",
+      "positive": "Carry the same amplitudes into decay calculations.",
+      "negative": "Reject the proposed channel assignment.",
+      "status": "OPEN"
+    },
+    {
+      "id": "P08",
+      "name": "Charge and long-range fields",
+      "questions": [
+        "Q110",
+        "Q13",
+        "Q34",
+        "Q62",
+        "Q99",
+        "Q113"
+      ],
+      "cost": [
+        "D",
+        "E",
+        "P",
+        "M"
+      ],
+      "result": "A weak impulse contrast can scale as inverse distance squared after passage.",
+      "gap": "An orientation-independent signed inverse-square law",
+      "limit": "A similar sign pattern occurs without winding in smooth waves. The periodic seam can even reverse the global impulse sign.",
+      "test": "Separate steady stress, radiative passage and changing preparation at several distances.",
+      "close": "For fixed sources recover a nonzero signed limit of separation squared times force, with a far remainder, reversal and rotation controls.",
+      "positive": "Test whether its coefficient is common to other sources.",
+      "negative": "Classify the residual as transient or multipolar only where the data warrant it.",
+      "status": "OPEN"
+    },
+    {
+      "id": "P09",
+      "name": "Hydrogen and atomic scales",
+      "questions": [
+        "Q14",
+        "Q16",
+        "Q30"
+      ],
+      "cost": [
+        "D",
+        "M",
+        "U",
+        "Q"
+      ],
+      "result": "The action gives clocks and a continuous cycle integral.",
+      "gap": "An absolute coupling and a discrete spectrum",
+      "limit": "Choosing a radius or a unit of action cannot predict the dimensionless coupling.",
+      "test": "Derive bound modes of two established carriers with the long-range response fixed independently.",
+      "close": "Predict a line ratio and an independent radius ratio with no radius identification fitted to those data.",
+      "positive": "Test another transition on the same scale.",
+      "negative": "Separate the missing binding law from any missing rule for level selection.",
+      "status": "OPEN"
+    },
+    {
+      "id": "P10",
+      "name": "Nuclei and reactions",
+      "questions": [
+        "Q10",
+        "Q52",
+        "Q53"
+      ],
+      "cost": [
+        "D",
+        "P",
+        "R",
+        "N"
+      ],
+      "result": "Three-input tests isolate an irreducible response.",
+      "gap": "Stable binding and reaction thresholds",
+      "limit": "A merger in a regulated branch cannot establish binding at zero regulator.",
+      "test": "Release all centres and account for work through nested surfaces.",
+      "close": "Resolve a positive mass defect relative to separated survivors in the same exterior and predict a second reaction threshold.",
+      "positive": "Use the measured rates in abundance calculations.",
+      "negative": "Bound the lifetime or the unresolved energy budget.",
+      "status": "OPEN"
+    },
+    {
+      "id": "P11",
+      "name": "Spin, phase and action",
+      "questions": [
+        "Q94",
+        "Q18",
+        "Q16",
+        "Q113",
+        "Q114"
+      ],
+      "cost": [
+        "D",
+        "P",
+        "Q"
+      ],
+      "result": "Work, ordinary energy and target phase give distinct turn counts.",
+      "gap": "A common action quantum and a spin rule",
+      "limit": "Loop parity does not determine the action integral or the amplitude phase.",
+      "test": "Classify dynamically selected cycles and compare transport around two loops.",
+      "close": "Derive a spacing in the original normalization and the transformation of measured amplitudes under one and two turns.",
+      "positive": "Test a different sector with the same spacing.",
+      "negative": "Preserve parity only. Price any quantization rule separately.",
+      "status": "OPEN"
+    },
+    {
+      "id": "P12",
+      "name": "Measurement and Bell correlations",
+      "questions": [
+        "Q17",
+        "Q19",
+        "Q32"
+      ],
+      "cost": [
+        "D",
+        "M",
+        "Q"
+      ],
+      "result": "A common setting-independent distribution with bounded local outcomes implies CHSH at most two.",
+      "gap": "Operational probabilities for all settings",
+      "limit": "Finite propagation alone gives no sampling law. With the stated assumptions no larger CHSH value is possible.",
+      "test": "Derive a preparation and outcome measure, stating any change of assumptions.",
+      "close": "Compute unconditional normalized joint probabilities, marginals and correlations for the same protocol as experiment.",
+      "positive": "Test independent settings and detector efficiencies.",
+      "negative": "Record the incompatible assumptions. No postselection rescue.",
+      "status": "OPEN"
+    },
+    {
+      "id": "P13",
+      "name": "Gravity and local clocks",
+      "questions": [
+        "Q20",
+        "Q28",
+        "Q29"
+      ],
+      "cost": [
+        "D",
+        "E",
+        "M",
+        "U"
+      ],
+      "result": "The induced metric determines a ray response.",
+      "gap": "Universal attraction and free fall",
+      "limit": "Eliminating a free coefficient leaves source generation and body response undecided.",
+      "test": "Derive the far solution and move two different compact probes through it.",
+      "close": "Obtain the same acceleration per inertial response and the corresponding ray delay in a single normalization.",
+      "positive": "Test light bending and differential acceleration independently.",
+      "negative": "Restrict the result to optical propagation or a conditional force.",
+      "status": "OPEN"
+    },
+    {
+      "id": "P14",
+      "name": "Galaxies and large scales",
+      "questions": [
+        "Q21",
+        "Q20",
+        "Q59"
+      ],
+      "cost": [
+        "D",
+        "E",
+        "M",
+        "U"
+      ],
+      "result": "Conditional response functions can be compared with rotation data.",
+      "gap": "A universal acceleration relation",
+      "limit": "A constant inverse-square coefficient alone supplies no change of slope.",
+      "test": "Derive the environment and memory of an extended source under a common preparation rule.",
+      "close": "Predict radial profiles for held-out galaxies with a shared scale and declared baryonic uncertainties.",
+      "positive": "Compare residuals across surface density.",
+      "negative": "Keep the failed profile as a negative control.",
+      "status": "OPEN"
+    },
+    {
+      "id": "P15",
+      "name": "Cosmology and primordial abundances",
+      "questions": [
+        "Q22",
+        "Q35",
+        "Q11",
+        "Q30"
+      ],
+      "cost": [
+        "D",
+        "E",
+        "X",
+        "U"
+      ],
+      "result": "An optical cone fixes part of a distance integral.",
+      "gap": "One early and late history",
+      "limit": "A late distance fit cannot specify the sound horizon, thermal budget or reaction rates.",
+      "test": "Derive expansion, transport, recombination clocks and freeze-out from a compatible ensemble.",
+      "close": "Evaluate absolute acoustic scales, abundances and independent distance data with one frozen parameter set and covariance conventions.",
+      "positive": "Predict a withheld redshift interval.",
+      "negative": "Locate the failed assumption without inserting a switch.",
+      "status": "OPEN"
+    },
+    {
+      "id": "P16",
+      "name": "Thermal radiation and ultraviolet behaviour",
+      "questions": [
+        "Q23",
+        "Q05",
+        "Q43"
+      ],
+      "cost": [
+        "D",
+        "P",
+        "N",
+        "Q"
+      ],
+      "result": "Small amplitude permits high wave numbers at positive determinant.",
+      "gap": "A regulator-independent equilibrium spectrum",
+      "limit": "Admissibility alone places no universal upper bound on wave number.",
+      "test": "Derive an invariant ensemble or demonstrate failure of equilibration.",
+      "close": "Hold density fixed and vary resolution, volume and duration independently. Predict the dimensionless peak and both tails without a grid scale.",
+      "positive": "Test the same distribution in a second volume.",
+      "negative": "Report grid dependence, focusing or failure to equilibrate separately.",
+      "status": "OPEN"
+    }
+  ],
+  "ledger": {
+    "D": {
+      "title": "Declared action",
+      "cost": "Flat 3+1 spacetime, a unit sphere, smooth data, positive determinant and zero regulator.",
+      "limit": "Defines this conditional problem. No derivation of the dimension or action from a weaker premise is claimed."
+    },
+    "E": {
+      "title": "Exterior state",
+      "cost": "Specify the limiting map, rotation or ensemble.",
+      "limit": "Changes the spectrum and the subtraction defining work. Transfer between exteriors needs a proof."
+    },
+    "P": {
+      "title": "Preparation",
+      "cost": "Choose phases, widths, windings, supports and symmetries.",
+      "limit": "Establishes an example. Population frequency and spontaneous selection require another argument."
+    },
+    "N": {
+      "title": "Numerical domain",
+      "cost": "Declare boundaries, grid, interpolation, tolerances and observation window.",
+      "limit": "A certificate expires at the first failed bound. A grid limit and a long-time limit need separate controls."
+    },
+    "R": {
+      "title": "Regulator",
+      "cost": "Introduce a positive squared-area contribution in an older branch.",
+      "limit": "Changes the action. Passing back to zero requires convergence of solutions and observables."
+    },
+    "M": {
+      "title": "Measurement",
+      "cost": "Specify detector, current, preparation distribution or readout functional.",
+      "limit": "A name cannot turn a field component into a measured current. Calibrate the readout independently."
+    },
+    "U": {
+      "title": "Units and calibration",
+      "cost": "Map action, length or energy to laboratory units.",
+      "limit": "Every quantity used to set a scale is spent as a prediction. Test unused dimensionless combinations."
+    },
+    "X": {
+      "title": "Expansion and matter history",
+      "cost": "Supply an expansion law, populations and transport dictionary if they have not been derived.",
+      "limit": "Distances and abundances remain conditional on this extra history."
+    },
+    "Q": {
+      "title": "Statistical or quantum rule",
+      "cost": "Choose a measure, amplitude rule or normalization beyond the classical field if needed.",
+      "limit": "This changes the premises. A cycle count alone supplies neither probabilities nor an action quantum."
+    }
+  }
+}

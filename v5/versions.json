@@ -1,0 +1,146 @@
+[
+  {
+    "id": "00",
+    "path": "docs/BLIND_00_DETERMINANTAL_S2_MODEL.md",
+    "title": "The Determinantal S² Sigma Model: Definition, First Principles, and Living Roadmap",
+    "edition": "4.0.1",
+    "doi": "10.5281/zenodo.25010325",
+    "concept": "10.5281/zenodo.24793340",
+    "read_with": [
+      "00",
+      "01",
+      "10"
+    ],
+    "original_sha256": "ac939f4d19bc83bd8485ca53ed5aafcc6031067f2061d9dfd9926b382299ba67"
+  },
+  {
+    "id": "01",
+    "path": "docs/BLIND_01_PROTON.md",
+    "title": "The Proton: A Blind Derivation in the Determinantal S² Sigma Model",
+    "edition": "4.0",
+    "doi": "10.5281/zenodo.25009507",
+    "concept": "10.5281/zenodo.24791651",
+    "read_with": [
+      "07",
+      "08",
+      "10"
+    ],
+    "original_sha256": "ed45cea09cb8dbc49a8468c91e17172b2208d13d83ae0f1e669f0ef539f7d632"
+  },
+  {
+    "id": "02",
+    "path": "docs/BLIND_02_NEUTRINO.md",
+    "title": "The Neutrino: A Blind Derivation in the Determinantal S² Sigma Model",
+    "edition": "4.0",
+    "doi": "10.5281/zenodo.25009555",
+    "concept": "10.5281/zenodo.24792304",
+    "read_with": [
+      "02",
+      "05",
+      "09"
+    ],
+    "original_sha256": "f722e3efe48e252fa48eb4794f79181c781f442d26af9797d7b6c57ed0dbda0c"
+  },
+  {
+    "id": "03",
+    "path": "docs/BLIND_03_NUCLEAR_BINDING.md",
+    "title": "Nuclear Binding (H = 1+1 → H = 2, 3): A Blind Derivation in the Determinantal S² Sigma Model",
+    "edition": "4.0",
+    "doi": "10.5281/zenodo.25009619",
+    "concept": "10.5281/zenodo.24792423",
+    "read_with": [
+      "07",
+      "08",
+      "09"
+    ],
+    "original_sha256": "5dec389ee99305e5d32b2ac5ada51a47508823a8d4cf78cedf5ee00517997785"
+  },
+  {
+    "id": "04",
+    "path": "docs/BLIND_04_LIGHT_AND_CHARGE.md",
+    "title": "Light, Electromagnetism, and Charge: A Blind Derivation in the Determinantal S² Sigma Model",
+    "edition": "4.0",
+    "doi": "10.5281/zenodo.25009768",
+    "concept": "10.5281/zenodo.24792542",
+    "read_with": [
+      "01",
+      "02",
+      "06",
+      "10"
+    ],
+    "original_sha256": "3d961ed903022917d9665eab02dae13e05b64e68bbcaa63eea6800b282b9383f"
+  },
+  {
+    "id": "05",
+    "path": "docs/BLIND_05_SPIN_AND_QUANTUM_PHASE.md",
+    "title": "Spin, Fermionic Parity, and Cycle Discretization: A Blind Derivation in the Determinantal S² Sigma Model",
+    "edition": "4.0",
+    "doi": "10.5281/zenodo.25009897",
+    "concept": "10.5281/zenodo.24792696",
+    "read_with": [
+      "05",
+      "07",
+      "09"
+    ],
+    "original_sha256": "22604c92da12151589d9de35947680e68f68fdbd7f9adb124326d7d1747ecc55"
+  },
+  {
+    "id": "06",
+    "path": "docs/BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md",
+    "title": "Gravity and Optical Geometry: A Blind Derivation in the Determinantal S² Sigma Model",
+    "edition": "4.0",
+    "doi": "10.5281/zenodo.25009958",
+    "concept": "10.5281/zenodo.24790699",
+    "read_with": [
+      "00",
+      "01",
+      "03",
+      "10"
+    ],
+    "original_sha256": "9b481f0c7f33ab6a4c159fd78549d0a5daaca9e59631210c05862fcd4acec025"
+  },
+  {
+    "id": "07",
+    "path": "docs/BLIND_07_LATE_COSMOLOGY.md",
+    "title": "Late-Time Cosmology and Local Optical Clocks: A Blind Derivation in the Determinantal S² Sigma Model",
+    "edition": "4.0",
+    "doi": "10.5281/zenodo.25010017",
+    "concept": "10.5281/zenodo.24792812",
+    "read_with": [
+      "01",
+      "03",
+      "09"
+    ],
+    "original_sha256": "799aa552bbe1781937489a0a212cc6fb1d38de18c66c74b2a5a7994b99a0d83e"
+  },
+  {
+    "id": "08",
+    "path": "docs/BLIND_08_ELECTRON.md",
+    "title": "The Electron and Light H=0 Sector: A Blind Derivation in the Determinantal S² Sigma Model",
+    "edition": "4.0",
+    "doi": "10.5281/zenodo.25010065",
+    "concept": "10.5281/zenodo.24793087",
+    "read_with": [
+      "02",
+      "04",
+      "06",
+      "10"
+    ],
+    "original_sha256": "6082f9d74c3786d2d65c3c797384f78ba0fe46085f006ca884933e232a3d3f68"
+  },
+  {
+    "id": "09",
+    "path": "docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md",
+    "title": "Unique Structural Laws of the Determinantal S² Sigma Model: Sixteen Blindly Sealed Pure-PDE and Variational Benchmarks",
+    "edition": "1.0",
+    "doi": "10.5281/zenodo.25009137",
+    "concept": "10.5281/zenodo.25009136",
+    "read_with": [
+      "00",
+      "03",
+      "05",
+      "10"
+    ],
+    "original_sha256": "e3f8196d46249c9490c83a2688245632cc3d4b7a29e58ac5c819ac66fb10ce52"
+  }
+]

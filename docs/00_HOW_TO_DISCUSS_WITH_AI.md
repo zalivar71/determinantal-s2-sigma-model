@@ -1,4 +1,11 @@
-# The Determinantal $`S^2`$ Sigma Model — 10 Self-Contained Markdown Monographs (`00`–`09`, Version `4.0`)
+# Asking a verifiable question about S²
+
+Use the [fifth edition](../v5/README.md) for current claims. Give a fresh reader only the mathematical folder for a blind exercise. Ask for the hypotheses, an independent route and the first missing step. Then compare with the [question index](../v5/QUESTIONS.md).
+
+For example, can work stay localized while the contour count changes? Recompute the work changes on both grids, find the least resolved slice and state which inference about long-term stability is still missing. Follow the [checking guide](../v5/CHECKING.md).
+
+## Fourth edition · Original guide
+
 
 **Author:** Vladimir Zuikov (Independent Researcher · ORCID `0009-0006-5973-0085`)  
 **Release:** Version `4.0` (`December 9, 2026`, synchronized through live `Paper XL`–`Paper XLVIII` [`10.5281/zenodo.25003685`], including live `Paper XLVII` `10.5281/zenodo.25003312` & `Paper XLVIII` `10.5281/zenodo.25003685` (`Packages 166–173`), Frozen Prediction `10.5281/zenodo.24918345`, Mercury `1PN` / Cassini `Q_2` Capsule `v1.1` `10.5281/zenodo.24945848`, `BLIND_09`, and five sterile benchtop protocols in `docs/protocols/`)  

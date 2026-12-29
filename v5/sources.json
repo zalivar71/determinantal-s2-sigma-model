@@ -1,0 +1,2017 @@
+{
+  "XL": {
+    "doi": "10.5281/zenodo.24867801",
+    "files": {
+      "verify_paper_xl.py": "59bbfa10078b4630ff7c5521c4adca2cd8a9864f19f055a106dc18054f36cb2c",
+      "ZENODO_CARD_PAPER_XL.md": "ab6550ad39793cb8a0c4f8c89c9348e4a8911f3c5d26b8111fbf4b0f8989546b",
+      "PAPER_XL_HYPERBOLOID_BARRIERS_FOLD_BIFURCATIONS_AND_PHASE_CURRENTS.md": "e184c398ea882617c86b408e4f88f86247483f44b2f3b516a93b745420d0a7c3",
+      "README_PAPER_XL.md": "0e53c01a7fc15ed5e93036860d04c87f450952093cc44f5fe9e925963d87cda7",
+      "SHA256SUMS_PAPER_XL.txt": "46dda4ccb6e72023b90c7d2a15541d4430079979da14b74fb12ec625e25f5891",
+      "PAPER_XL_PRIMARY_INPUTS.zip": "5fd44145aac9636c6d7347070f7f5c5339e605eb679772b7f9c37c210e94ccab"
+    },
+    "members": 73,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xl.py",
+    "included": [
+      143,
+      144
+    ],
+    "omitted_lines_inside_selected_sections": [
+      54,
+      111,
+      132,
+      171,
+      196,
+      217
+    ],
+    "extract_sha256": "90d80046351e34257bb1c8c2f84527527f1fb2a9c553a65e2413e127997d1a87"
+  },
+  "XLI": {
+    "doi": "10.5281/zenodo.24872398",
+    "files": {
+      "README_PAPER_XLI.md": "0cd43e2b892905eb6ca03b34b853760ffd047b7e120b99b86bc1a7731cf16989",
+      "ZENODO_CARD_PAPER_XLI.md": "c15d8edcd61bca7122f92c5a4a1b75f60b8a9cbffd7116711eec5da382c887bc",
+      "verify_paper_xli.py": "aaa04a6dc4830fe0a422e3f5f491b3123d07ad64f3c09e7c69ac928722b6e501",
+      "PAPER_XLI_TWO_REGIME_SHEET_GREEN_OPERATOR_MEMORY_TOWER_AND_STORED_MOMENTUM.md": "0a772434e4dd79f4cc522ea9b8900c07a90981292f7b9659600f090bf1099d38",
+      "PAPER_XLI_PRIMARY_INPUTS.zip": "b72f9b47886d72059e276639a2f3afe686670c0ae8d73730ccb4be3bf2be8170",
+      "SHA256SUMS_PAPER_XLI.txt": "900bf7b46776c6bf546bd6848b6619d108d2383365149bebe13b69cbc5102f8f"
+    },
+    "members": 16,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xli.py",
+    "included": [
+      145,
+      146
+    ],
+    "omitted_lines_inside_selected_sections": [
+      59
+    ],
+    "extract_sha256": "77c52c40037e0bc8a8b9640830019fb00b57570699a2396ae869525e28d2cff1"
+  },
+  "XLII": {
+    "doi": "10.5281/zenodo.24889253",
+    "files": {
+      "PAPER_XLII_INDEFINITE_MEMORY_DIPOLE_CAUSALITY_QUADRUPOLE_BATH_AND_GUIDED_RING.md": "6def5a19b17e804ea6778dec00634b011163d7d5cd0594f2337b3fca5e7718c0",
+      "PAPER_XLII_PRIMARY_INPUTS.zip": "e7a95ea744c2acb68c37118b77be54fd26b66718a197681f4b6f9a4b34a14400",
+      "ZENODO_CARD_PAPER_XLII.md": "615a7eeab89d5aba775e574f4f20e8ea07591f84b0598d8ed17628f38da11c67",
+      "verify_paper_xlii.py": "df13f4c4879d30c30808162082916b016a4ee2ae4d3239550b4b9a042aebf993",
+      "README_PAPER_XLII.md": "8672c2433fabe2af2fe57b8311818e781f2261ebc7190f660d9ee11fd55b8719",
+      "SHA256SUMS_PAPER_XLII.txt": "459ed2059dcb77921fb901f7405baa89adfa448fb14d8b63ce21bf63aa675691"
+    },
+    "members": 34,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xlii.py",
+    "included": [
+      147,
+      148,
+      149
+    ],
+    "omitted_lines_inside_selected_sections": [],
+    "extract_sha256": "7c4c0a4efd2c0b1f42fb55bf36769d7946982e45b129d550a4c6ccdc2b2704c1"
+  },
+  "XLIII": {
+    "doi": "10.5281/zenodo.24906868",
+    "files": {
+      "README_PAPER_XLIII.md": "a0934457ffbf2e6b28b6e58b72ac1962d11e27c07c586b2060425113e3f1705b",
+      "ZENODO_CARD_PAPER_XLIII.md": "9103590dd4ece35bf240bd2dd4898f6b67a4aa430cbfeac43a62ce0a78700be0",
+      "PAPER_XLIII_PRIMARY_INPUTS.zip": "238ebc3543071a6a6085bf5298c69de446864be65d5ac7779061364364b73fb2",
+      "verify_paper_xliii.py": "5298d7bd2cd0bd0bda1a6b28af2c79a21982733c2967dd6d52abcb5dc06f0c9a",
+      "SHA256SUMS_PAPER_XLIII.txt": "0c8a383d9b78141807814e60660232b9ac3075f13824f1111ae40708873c3186",
+      "PAPER_XLIII_HELICAL_OBSTRUCTIONS_ODD_CYCLE_SEPARATION_RESPONSE_CROSSINGS_AND_RETARDED_BALANCE.md": "95b4dd25242690251ce110009988adf6e6b6642947bd861eafdfa850f9312ba5"
+    },
+    "members": 76,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xliii.py",
+    "included": [
+      150,
+      151,
+      152,
+      153
+    ],
+    "omitted_lines_inside_selected_sections": [
+      30
+    ],
+    "extract_sha256": "1ace9471db9548b426b75e860d00ae26e942cc8766251e3eae555a400444ccd2"
+  },
+  "XLIV": {
+    "doi": "10.5281/zenodo.24933358",
+    "files": {
+      "PAPER_XLIV_PRIMARY_INPUTS.zip": "ab5b646ce7e7be63392c64cc0d021a68a10a7a8835b247f5ccc78cd64c70cf0c",
+      "PAPER_XLIV_SCALE_CONCAVITY_WEIGHTED_MINIMAX_TENSOR_SCHUR_DICHOTOMY_AND_HELICAL_PLAQUETTE_BOUNDS.md": "230387504e1e4d0f974cc334b9431201991ebd9484bd7ac5079351447a8c1e84",
+      "verify_paper_xliv.py": "cc31dd3f7a1dc8c288d6b215288b27ef614cadb995368ea4d022a94259b03233",
+      "README_PAPER_XLIV.md": "4f84fe7790426e0a849dc32afee2860d34cfb1d93c339d001c0d680485df618a",
+      "SHA256SUMS_PAPER_XLIV.txt": "dc8fdeaf9053a627706b23320a3a8017d0b0386157ecfd6a3adda2844d489c86",
+      "ZENODO_CARD_PAPER_XLIV.md": "a6178ea95039b00a8dee00d6ffebf7d218c13cba0337d0922f49069113dd7968"
+    },
+    "members": 281,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xliv.py",
+    "included": [
+      154,
+      155,
+      156,
+      157
+    ],
+    "omitted_lines_inside_selected_sections": [],
+    "extract_sha256": "b71b23a190e522f63fdf5461e57b831e79e9bd0872476a2bec0db0457ed17af0"
+  },
+  "XLV": {
+    "doi": "10.5281/zenodo.24968799",
+    "files": {
+      "SHA256SUMS_PAPER_XLV.txt": "3ab39eb695b710786ef2823591f24b47c8f5b31fbcb9e9711bcd93d0bcc04d91",
+      "ZENODO_CARD_PAPER_XLV.md": "8eaf5c272b08774576f5e4a346ffbd110705eeb16712f011184edb2ad8d2744b",
+      "PAPER_XLV_PRIMARY_INPUTS.zip": "3b00b9da52dc43176d6bedd585c8fd0a3cfbb7af80ca97db6f3cf1adfdba971a",
+      "README_PAPER_XLV.md": "a8b7832293ebcec08ebe44e61f014efdc176abd06eb77363d8fbdc87c15964ba",
+      "PAPER_XLV_SHARP_RING_VIRIALS_CRITICAL_4D_AREA_GAPS_REFLECTION_OBSTRUCTIONS_AND_BESSEL_CYLINDER_THRESHOLDS.md": "15a99a27e1ad1ea70f349e2acf72c35209e1ec7092a8ce7c6c8b9ad71ccfdab8",
+      "verify_paper_xlv.py": "59d60e636e0aca33a0fb77a124efbe0365152e04e43a47487807de659c7082e3"
+    },
+    "members": 892,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xlv.py",
+    "included": [
+      158,
+      159,
+      160,
+      161
+    ],
+    "omitted_lines_inside_selected_sections": [],
+    "extract_sha256": "566906f9f98d784529c3bbeeefa038b8e5fdcd43698ca4b536a1233740a42441"
+  },
+  "XLVI": {
+    "doi": "10.5281/zenodo.24976562",
+    "files": {
+      "PAPER_XLVI_PRIMARY_INPUTS.zip": "db52dbbc4a8165eb9d3b9f462f562d3e99221e63f5ab70df0cf94a12738a4b08",
+      "PAPER_XLVI_VOLUME_STATIONARITY_POCKET_ASYMPTOTICS_CANONICAL_CONSTRAINTS_AND_VIRIAL_CAPS.md": "0dee9e378e1b80a253cb690c504e85dd1f8d5cea57f145771feb9b8ef9470ad5",
+      "verify_paper_xlvi.py": "abcbd320914e84b8f0e6d17e122b0a5c03aab54c039ce897d295b0ea797ba4a7",
+      "ZENODO_CARD_PAPER_XLVI.md": "9a7e9ae54723c19e31a12385c056d5289ab83e9884f826a047b2616825fa4a07",
+      "README_PAPER_XLVI.md": "705e1d99134484c2d12ee9d3670bbaf154a5abc5bd120cf924fd778190b1c035",
+      "SHA256SUMS_PAPER_XLVI.txt": "871fe329cfc2fb5916d1ed7b5dfe945da9c77e68dec64d7e183fd44cb7590a64"
+    },
+    "members": 66,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xlvi.py",
+    "included": [
+      162,
+      163,
+      164,
+      165
+    ],
+    "omitted_lines_inside_selected_sections": [
+      75
+    ],
+    "extract_sha256": "4b48101e5a0c550c863dba8097ad2736480ddf98741fb79e01d72576b3ee2ff6"
+  },
+  "XLVII": {
+    "doi": "10.5281/zenodo.25003312",
+    "files": {
+      "PAPER_XLVII_HESSIAN_SCHUR_CANONICAL_TRACE_SCATTERING_AND_EXTREMAL_SPECTRA.md": "8a991678ee4e2048b584dadd7418f403f4c86dacb8e6e71b4522d53fee9fae96",
+      "verify_paper_xlvii.py": "40b1fc98388de970461733321331b159e5743418af38de84488f65cb1c1f7d32",
+      "README_PAPER_XLVII.md": "894e265e4289bc88c46706cd0d0ebd505f67ee26cdad6898b4012fdf075dbdf9",
+      "ZENODO_CARD_PAPER_XLVII.md": "02eee2326e5bf983e8677005c0c9fa2f4a935610ef38bfb3f556383adfafb076",
+      "SHA256SUMS_PAPER_XLVII.txt": "dd85eaaf23dfa0bec9077bc989beb4ca6fa3cb6ae3e612185d4321bd4d5255d6",
+      "PAPER_XLVII_PRIMARY_INPUTS.zip": "b94612c5108748e68dabbd837da702ded1adebac8622c4df1c7581f1c6ecc4b9"
+    },
+    "members": 72,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xlvii.py",
+    "included": [
+      166,
+      167,
+      168,
+      169
+    ],
+    "omitted_lines_inside_selected_sections": [],
+    "extract_sha256": "a9dd525b5a2e024e1ecf0f81dc2c0a4841eeea92ea7e23f52c0ecd3f2e19daab"
+  },
+  "XLVIII": {
+    "doi": "10.5281/zenodo.25003685",
+    "files": {
+      "README_PAPER_XLVIII.md": "811bbdd882b36236a2967edc641192eb5041b94888a566a0939688da410a5932",
+      "ZENODO_CARD_PAPER_XLVIII.md": "f8bccfb3de830935d1f59f2f112ead76c60ffc72071406b45efba8bb4a3bb0fb",
+      "SHA256SUMS_PAPER_XLVIII.txt": "f1646feec422768446ecf6ebc55cc5d85ac6cbf2e7f826dab1cfb941cf625f03",
+      "PAPER_XLVIII_PRIMARY_INPUTS.zip": "91c081ff2cb5b8ff6145e03166e7bbc5973f9411a218ec57dcba553006c6a90a",
+      "verify_paper_xlviii.py": "69f9f8b65b44d6586c17ab0250aa5b8b71eb81fb3641509265e54a7782c8601b",
+      "PAPER_XLVIII_LEGENDRE_BELTRAMI_LATTICE_TOPOLOGY_AND_NULL_SCATTERING.md": "b121c9759d34d78e3bed3130ef49de983ddd190f5321fba945440c8666cad3fa"
+    },
+    "members": 86,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xlviii.py",
+    "included": [
+      170,
+      171,
+      172,
+      173
+    ],
+    "omitted_lines_inside_selected_sections": [],
+    "extract_sha256": "ee13830ac70f33f00f09104f38b1753c7591dd79bbe7fae2f1249bcbe66047ff"
+  },
+  "XLIX": {
+    "doi": "10.5281/zenodo.25043581",
+    "files": {
+      "verify_paper_xlix.py": "4ebb71dcf2bc36902813120cb3b7289d42e896cb309181d6c9907865030d2c49",
+      "PAPER_XLIX_PRIMARY_INPUTS.zip": "fc771aa4e812b19ecc5facad48b6aeebf807c3917fb82ef899af981d5fca196e",
+      "ZENODO_CARD_PAPER_XLIX.md": "856673dab27b75bf40b283bbf6132256fcceb66ebe8e6f93afbc7ef354fb29c8",
+      "README_PAPER_XLIX.md": "19290979ca19089d33df9e5274b1c78b42ff813253f7cb9c24aedfb4abb5c405",
+      "SHA256SUMS_PAPER_XLIX.txt": "c14c25d1657d62fc4bdaf7734ffd3e9e6aad41ff428f236cfa11e9a7d2e87568",
+      "PAPER_XLIX_NONLOCAL_HEAT_ZEROS_HIGHER_HOPF_MULTIPOLES_CONFORMAL_GAP_AND_GLOBAL_BRANCHES.md": "4e16b131558a33788090af6841a6b59f7f8e27eb24f711cac0378a10a988263a"
+    },
+    "members": 460,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xlix.py",
+    "included": [
+      174,
+      175,
+      176,
+      177
+    ],
+    "omitted_lines_inside_selected_sections": [],
+    "extract_sha256": "557fc8d41204129510d0d48d697ff0410439de688894b9e5b15de6525ef7d2fa"
+  },
+  "L": {
+    "doi": "10.5281/zenodo.25053101",
+    "files": {
+      "README_PAPER_L.md": "f443f1fb3ae5bdc5122a554e0d29ffd152078ad887fc0501606fc27b73d0716e",
+      "ZENODO_CARD_PAPER_L.md": "793061a156e511587a704ffe4b51a48f1ec07a84fb4909b00b5794c38229ee47",
+      "verify_paper_l.py": "9d5b142e1865fd28774e9d6db2e67230f51734d5b44b34e8ddd4be31588fdd67",
+      "SHA256SUMS_PAPER_L.txt": "10187ac634c33ef226403bcdb355082bd25c73e4a5f152f6dde2e1c8511eca69",
+      "PAPER_L_PRIMARY_INPUTS.zip": "f1975e65ae7ccfbc0b5535d0aa18badbec8bb5cebc324178bcba74fae69e8903",
+      "PAPER_L_CONFORMAL_PI4_GAP_CONNECTED_ROTORS_ROTATING_OBSTRUCTIONS_AND_INHOMOGENEOUS_HEAT_TRACE.md": "da276768fa953c5029b0d70959bca54a8cfa08d46f6108a8044d1394dd7cfe47"
+    },
+    "members": 659,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_l.py",
+    "included": [
+      178,
+      179,
+      180,
+      181
+    ],
+    "omitted_lines_inside_selected_sections": [],
+    "extract_sha256": "25f21aaac5d89a55669bd98c8a249057b7a1c9edea4f882ea9a1d73fe3875387"
+  },
+  "LI": {
+    "doi": "10.5281/zenodo.25069412",
+    "files": {
+      "PAPER_LI_PRIMARY_INPUTS.zip": "fe7963872c1507d5ec498fb060f9d43c55272ce1d43eff113c7103bcaedbe611",
+      "PAPER_LI_RELATIVE_STRESS_PI4_BLOWOUT_HEAT_TRACE_SCATTERING_AND_CANONICAL_EDGE.md": "531ec8462d199438e89c8ab2703228af45437986b022681eb91c290b908adf11",
+      "README_PAPER_LI.md": "fa1a721a1983050ccb2ac6bb78261c21eb5a5801e6e528a57ca669d7e05c1b42",
+      "SHA256SUMS_PAPER_LI.txt": "7c60c241909e8fbbc4ad6624a4a9d1fcef309c415e3a4eac6599dd8dadd1e40a",
+      "ZENODO_CARD_PAPER_LI.md": "d765a1f8aae4c42bd5e6f4de4a85944b3042fcdbb5758cb8ea4b8f74c7200019",
+      "verify_paper_li.py": "656ce9d8c75f59045739dea120490101304f9aa876de7c3ad6096c9a0c706e87"
+    },
+    "members": 54,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_li.py",
+    "included": [
+      182,
+      183,
+      184,
+      185
+    ],
+    "omitted_lines_inside_selected_sections": [],
+    "extract_sha256": "f1ed9ec19227a360d28b105360a01456ad9ec76aa548bf98672ace5e79db76bd"
+  },
+  "LII": {
+    "doi": "10.5281/zenodo.25093929",
+    "files": {
+      "PAPER_LII_PRIMARY_INPUTS.zip": "53a051c564810c8eaad8693a06b987a5b3be4da1b18f840d0bf8d4f2effb8598",
+      "ZENODO_CARD_PAPER_LII.md": "7cce50259134b7b17340b5f2b01be027ad0110e9ec9978edb6adcdfe782d5ba3",
+      "SHA256SUMS_PAPER_LII.txt": "afdb4fa2fd9a18128f7e18c6196d1a32abf07988eccbd4d4b549adc6f7ee27ce",
+      "verify_paper_lii.py": "2ecb352e0ea253d54776c6b4b9eb5b02f53e051ee44a102e8366a280c991a2c4",
+      "PAPER_LII_CONFORMAL_FOLD_ISOTROPY_PROJECTORS_RADIUS_REVERSAL_AND_CIRCULAR_RAYS.md": "c10369566983f0a21637957b0c44329dff90b3d3c472f117edf41e7f523df315",
+      "README_PAPER_LII.md": "46161cf727041219930c3e7d563299acfbd46936e9b6c4b5d16d406eab80c480"
+    },
+    "members": 121,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lii.py",
+    "included": [
+      186,
+      187,
+      188,
+      189
+    ],
+    "omitted_lines_inside_selected_sections": [],
+    "extract_sha256": "b7bdeca047385174d47da5ef7ee0e80e3c371668738a821743541a85ce191254"
+  },
+  "LIII": {
+    "doi": "10.5281/zenodo.25127786",
+    "files": {
+      "verify_paper_liii.py": "5100c6fc36b0b58ebbf9e9e8f53f41fd2600b35b544a02bac02b92d9b7e3b64f",
+      "PAPER_LIII_PERIODIC_CELL_CORRECTORS_BLOCH_SPLITTING_HOPF_VISIBILITY_AND_DEGENERATE_INFIMA.md": "5256eb5b8fd790f2745c2f52d37037c3fe8d99c4bc483cfc3104e9024c9ef789",
+      "SHA256SUMS_PAPER_LIII.txt": "a905825b22ba5d8f93ee4b06254062cdb16aa97e83d929dc29c0d113fb6e9a3b",
+      "PAPER_LIII_PRIMARY_INPUTS.zip": "912e92d9f426b4f6f750f20bb0acb9cb5b34f32afab05886b3f5c84ff134a67f",
+      "README_PAPER_LIII.md": "5cba597d9e0b25ddc594e5a42cd5c73864863daf3bc5d57f48468dae0653a6a4",
+      "ZENODO_CARD_PAPER_LIII.md": "dba66b4cf1d81837b9f0a35148a9ee8fa4b578bdf0323ca377cee9ab4f001d73"
+    },
+    "members": 160,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_liii.py",
+    "included": [
+      190,
+      191,
+      192,
+      193
+    ],
+    "omitted_lines_inside_selected_sections": [
+      440
+    ],
+    "extract_sha256": "35d6dd9ea21940b063339611b323024346658f5411723cdf4be8849341987494"
+  },
+  "LIV": {
+    "doi": "10.5281/zenodo.25132245",
+    "files": {
+      "SHA256SUMS_PAPER_LIV.txt": "1bbee77fe34cdfc03faf27c27aa1d102ff6045d38c38e2d43d0e38677fcbf81d",
+      "PAPER_LIV_PRIMARY_INPUTS.zip": "2c7ad29f8a7b01b873183e976da161ba8200e7edc00e26f2a922a50ced892703",
+      "verify_paper_liv.py": "26cee81453fb6dc0de734f01165640acb9c16f6be9d8f3f93fc7518e545ad672",
+      "README_PAPER_LIV.md": "69b1c0a4944c84f573e8c10a6cb1079f7a6d9e449b6ca6a9990120cb79d4a3c1",
+      "PAPER_LIV_DEGENERATING_LATTICE_INFIMA_EXCHANGE_BARRIERS_COUNTERMOTION_BALANCE_AND_REVERSIBLE_SHOOTING.md": "5e2f12907d18be6112d04b45b35967f55d76e7960e8e3569d7dc6a1ddba1f6df",
+      "ZENODO_CARD_PAPER_LIV.md": "3f927841dc97dabd2aeafac6c8946ee9858b526ef12c423c7c71163c525831ee"
+    },
+    "members": 145,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_liv.py",
+    "included": [
+      194,
+      195,
+      196,
+      197
+    ],
+    "omitted_lines_inside_selected_sections": [
+      441
+    ],
+    "extract_sha256": "337626bc6eba1b1b526c5ea314cae1c89b1c6743202d1dc8e39a32616d81164e"
+  },
+  "LV": {
+    "doi": "10.5281/zenodo.25132818",
+    "files": {
+      "SHA256SUMS_PAPER_LV.txt": "8a5410ee5d63e61f96f3ab5276fa73072268039efbabd1591f2d1c65e5c889f3",
+      "README_PAPER_LV.md": "439a442db99959b2c90f74881aff498fea86750ae5586e95141f1258715ff34a",
+      "PAPER_LV_PRIMARY_INPUTS.zip": "a966f7fb0ee2984058cbd860ba7bf01aae16a21a7f37fda5589f3a3950f3a2ac",
+      "verify_paper_lv.py": "3a7bd37bfe8fd12ecdf21cbd4fe7d4efc1ac86bc942451279a91cf2523120409",
+      "PAPER_LV_AREA_RATE_STRESS_BANDS_LOOP_AND_GRAM_RETURN_OBSTRUCTIONS_AND_FREE_LATTICE_SHOOTING.md": "10b847219d4774894105eb815f92cd9dcb99dc0c5d9bec1c4ce8dd7b360d53b8",
+      "ZENODO_CARD_PAPER_LV.md": "2b7b6ad3978252f8bcaf5d6da2c943a329ddabc89751ca963f66874a46df4b07"
+    },
+    "members": 141,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lv.py",
+    "included": [
+      198,
+      199,
+      200,
+      201
+    ],
+    "omitted_lines_inside_selected_sections": [
+      370
+    ],
+    "extract_sha256": "2c551b594f9ebf13635ec9b547837d8e93815ea835658cb23e2f980adb682f3e"
+  },
+  "LVI": {
+    "doi": "10.5281/zenodo.25135894",
+    "files": {
+      "SHA256SUMS_PAPER_LVI.txt": "5fe9755c52990270a3eb8134784cfeb5f82a1a77153e31caa9658dd3108a648e",
+      "verify_paper_lvi.py": "b9285832ea66c675c9d88b59c84d8d62f6568b3d57f8ca1379acd46b97ec323e",
+      "README_PAPER_LVI.md": "623875fc6a77532022e18f6db245e9e01e42a649add1084d898de229dd1f232b",
+      "ZENODO_CARD_PAPER_LVI.md": "f63eeb3c4302d8632c74f3598c7655cce72665f3c99312ecc43c98d55efa3138",
+      "PAPER_LVI_NEUTRAL_CYCLE_CURRENTS_PLANAR_SPLITTING_VACUUM_MEMORY_RADIATION_TAILS_AND_TRANSVERSE_LOOP_STABILITY.md": "f6920ea381e77a475645a71bd336dc122312c089bb8962adaace6d024cf1ec0c",
+      "PAPER_LVI_PRIMARY_INPUTS.zip": "8fa78487a8ebfe54498489413a5471eb90d3a8c4ed3846d4fc349e22bbb32cf0"
+    },
+    "members": 358,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lvi.py",
+    "included": [
+      202,
+      203,
+      204,
+      205
+    ],
+    "omitted_lines_inside_selected_sections": [
+      441
+    ],
+    "extract_sha256": "05224150ac3fd896fa9f1267b1d5cd7265c9e4186559fb24df2cc578597b9b33"
+  },
+  "LVII": {
+    "doi": "10.5281/zenodo.25146371",
+    "files": {
+      "PAPER_LVII_LOCAL_CHARGE_RETENTION_ROTATING_TEXTURES_OPTICAL_COMPENSATION_AND_STATIC_TORUS_CLASSIFICATION.md": "1aad6ccc9f83b39e37e22d094dd98a8629e63bd7faff4bba1f5d48225a00e6ba",
+      "PAPER_LVII_PRIMARY_INPUTS.zip": "5b6c26bc6aa2b6047bb0453bedbde7bee626b4a0aa74a8cc024c85a0ba4a49e1",
+      "verify_paper_lvii.py": "548b03a77ef39aebf5fe9ce2cfa2596752bfcccf5a62828d754211b5a8e69afa",
+      "SHA256SUMS_PAPER_LVII.txt": "6be83136b92bcc90e77eeda52793c10f54dd85ccc9571dfc219d8e61c7dcd439",
+      "ZENODO_CARD_PAPER_LVII.md": "7f46b456e8f084b846337e6bedd0d5abd23ad03c6614b747b2c0baa3e2046dff",
+      "README_PAPER_LVII.md": "f7481d819f66a014efb15a29f4994914ae379017b849a75270880732ca6d6cd9"
+    },
+    "members": 93,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lvii.py",
+    "included": [
+      206,
+      207,
+      208,
+      209
+    ],
+    "omitted_lines_inside_selected_sections": [
+      396
+    ],
+    "extract_sha256": "13b96003065110cbf0752c3805f30691197f9e05c0c3508ca0668b7ada2d962a"
+  },
+  "LVIII": {
+    "doi": "10.5281/zenodo.25146915",
+    "files": {
+      "PAPER_LVIII_PRIMARY_INPUTS.zip": "1c759fb64683d204df852acb2de46746dd36ce67e7823c95ffd754027505fe40",
+      "verify_paper_lviii.py": "6aac5c92a0b15aac6a428ef97adb7afaee3d383f3fcb90d12168c533813cb877",
+      "ZENODO_CARD_PAPER_LVIII.md": "58bf693434f53d13dc1394cc1932aedf79637462df4075cf1dcc4e88e83e5db4",
+      "SHA256SUMS_PAPER_LVIII.txt": "59d8ff8f3c5790059a9b8075d4f0425db2ba8bd23d183b5bc4b38da02b578c1b",
+      "README_PAPER_LVIII.md": "78d7d1ebed945f88a8e5934a6385125cbeca5edfa0f8c73e2567da447f5b14e2",
+      "PAPER_LVIII_NULL_ROTATING_CELLS_LONGITUDINAL_SOLITARY_PULSES_RETURN_OBSTRUCTIONS_NODAL_GAP_AND_DIRECTIONAL_INERTIA.md": "42adc06b6e91c325447794ef01bf5d485d329fc8c483f4524c23953fce43fd40"
+    },
+    "members": 63,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lviii.py",
+    "included": [
+      210,
+      211,
+      212,
+      213
+    ],
+    "omitted_lines_inside_selected_sections": [],
+    "extract_sha256": "7bb715bd5e12dd4e3a923f2762110968050c224ba432a9d6406e603990172d2b"
+  },
+  "LIX": {
+    "doi": "10.5281/zenodo.25149574",
+    "files": {
+      "PAPER_LIX_UNIFORM_BLOCH_STABILITY_RESONANT_WAVE_TRANSFER_RELATIVE_TWIST_AND_SHARP_PROFILE_COST.md": "b39457124055b22b0c8c8e66d49c94550f47f33102a2c1b38dcc6900fb93f705",
+      "README_PAPER_LIX.md": "2727f7a5870645948404c808e3bd0795786c179d6862bc79754abd3126d15bed",
+      "SHA256SUMS_PAPER_LIX.txt": "f2e4faf473898c33e4820dbc97530f451d72ce1f9db7b730fb7fdf3ba780351d",
+      "PAPER_LIX_PRIMARY_INPUTS.zip": "4459f0e4200af5bac95ffd61832dc21430fbfa4c19367997f515f197e874e9ab",
+      "verify_paper_lix.py": "749b8329ed5b06909229e74157ffabef354c44ec6e90b382f3448d4a70d488d4",
+      "ZENODO_CARD_PAPER_LIX.md": "76c600fb1b87b4371a94f28e7c6f5e372459dad058eacab65bb2d2ba3de9e312"
+    },
+    "members": 72,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lix.py",
+    "included": [
+      214,
+      215,
+      216,
+      217
+    ],
+    "omitted_lines_inside_selected_sections": [],
+    "extract_sha256": "9506842739df1989e06d9b0c05b2bb389460518a4fdf061b9a24a47de043c381"
+  },
+  "LX": {
+    "doi": "10.5281/zenodo.25149852",
+    "files": {
+      "PAPER_LX_PRIMARY_INPUTS.zip": "076e80e25a65c85bbe9ca3c6d12b86239f554b2b0cd9f79fed468944f43b16a2",
+      "ZENODO_CARD_PAPER_LX.md": "69cc9ed506138f9b405daa8d116e4b87e864aa95977493c053694a957207173b",
+      "PAPER_LX_GLOBAL_DEGREE_FOUR_MINIMUM_SEPARATED_ODD_TRANSITIONS_ZERO_MORSE_INDEX_AND_RELAXED_TAIL_INTERACTION.md": "e0ddb8e867eec9eb54749c91556f830fb0c2cdd892a742d7002b6d4537722bb1",
+      "verify_paper_lx.py": "1ba4953d41dd7151d9bcaa75be4efdb44a3104c6ec222f5aa6e5c6dd84ac93cb",
+      "README_PAPER_LX.md": "6e73a3fbd00170504e7c0ab1b85b04232455da5dfd65ff82d747d9302da086ee",
+      "SHA256SUMS_PAPER_LX.txt": "67db60a71aa9f257d069aada52c953c85b266fb7cf60670cb3b560bc60146a71"
+    },
+    "members": 82,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lx.py",
+    "included": [
+      218,
+      219,
+      220,
+      221
+    ],
+    "omitted_lines_inside_selected_sections": [],
+    "extract_sha256": "5a09751d47ee6a01e092d77e90d75c1f0835db1841bc95def446528f52321f21"
+  },
+  "LXI": {
+    "doi": "10.5281/zenodo.25150102",
+    "files": {
+      "SHA256SUMS_PAPER_LXI.txt": "c861febeb20e0f5923d87a59800028fda16b60b5146121bfbd8d4ecf511c3bba",
+      "verify_paper_lxi.py": "e4875ea734a5f3371547c9428b161f0cc44af6909c75e271f94c21c9186de119",
+      "PAPER_LXI_PRIMARY_INPUTS.zip": "2f63dc2e6a08341be9c9be8d72747148096427d07b5bc89b73408c9a2e79b500",
+      "PAPER_LXI_STATIC_CONTINUATION_PROTECTED_THRESHOLD_CHARGE_LEAKAGE_ROTATING_TRIANGLE_AND_UNMARKED_CIRCUITS.md": "e6236ea0b633cb1a7eb232a3850bb40fb6a163c286a9f798b18a5d4f993b4405",
+      "README_PAPER_LXI.md": "933f1ae719d7410bd7fd477378e14794a7d56c0d7c3e500c5d9812e4447ad8a7",
+      "ZENODO_CARD_PAPER_LXI.md": "3230d8eadaa1fd614149a68ad700c03357250a529c32bf6c7a6b51068efceff6"
+    },
+    "members": 75,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxi.py",
+    "included": [
+      222,
+      223,
+      224,
+      225
+    ],
+    "omitted_lines_inside_selected_sections": [],
+    "extract_sha256": "a47829e632bf38c1ed73adf1afa3e7395ef284158134568acfa9b9d3b449400e"
+  },
+  "LXII": {
+    "doi": "10.5281/zenodo.25151200",
+    "files": {
+      "SHA256SUMS_PAPER_LXII.txt": "7c5a5d32fb75b0b742bd870955db1d3da527a33f5c5241341a9ca66c912f4fc3",
+      "PAPER_LXII_PRIMARY_INPUTS.zip": "7d3fa6f44c97bb498e7ea59cbcd4891b8d677b68d66f54fa032d6857e1ca3c0b",
+      "README_PAPER_LXII.md": "45210e92ce2abffe258cfc4fa4113eff988b3f3c288caedc8c295c8eb771c10b",
+      "ZENODO_CARD_PAPER_LXII.md": "16bf98ae393d9f6e665fd6f2d4beca5ef3a1cfce89483963f151fc7f41a5e593",
+      "verify_paper_lxii.py": "6b5cc78159a08698268286eb463f44f112c236b8368e679089dff9c05d2cb44c",
+      "PAPER_LXII_DISPLACEMENT_COLLISION_MEMORY_RETURNING_PHASES_FREE_BOUNDARY_COST_AND_SMOOTH_THROUGHFLOW_EXCHANGE.md": "7c01a137fa3b7a5f70a4d230762a5bfd197c3c7728623f31a82753d37ffb330a"
+    },
+    "members": 73,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxii.py",
+    "included": [
+      226,
+      227,
+      228,
+      229
+    ],
+    "omitted_lines_inside_selected_sections": [
+      522,
+      530,
+      531,
+      532
+    ],
+    "extract_sha256": "2120d09e65fb87b11dd7d32b19274355e3804226e5eeaf7b05788402b791d451"
+  },
+  "LXIII": {
+    "doi": "10.5281/zenodo.25151700",
+    "files": {
+      "verify_paper_lxiii.py": "cb4ed74923678863a81c2630e60c54d4dcd5cfb0022bb5d9bf6f96b7cb5e8bd7",
+      "PAPER_LXIII_PRIMARY_INPUTS.zip": "10cdef962b7e2c74bc5eb8732cdca2aeebf4e2a370644fa8dea2ed261d8ae48a",
+      "ZENODO_CARD_PAPER_LXIII.md": "74212452514903b87c01ad7813ae8e9a574c312bd7a13b82a3a8c2748da7593f",
+      "SHA256SUMS_PAPER_LXIII.txt": "99a7a285d25ddd85d9106c47b7d97852b16aadb4f1c12159d5279536b36a57f1",
+      "PAPER_LXIII_LIGHTLIKE_AXIS_INSTABILITY_PROTECTED_COLLISION_MEMORY_TRIANGULAR_TRANSFER_AND_APERTURE_NULL_RAY_OBSTRUCTIONS.md": "0de7a31f6a9fa93ad8707b57a83a0b8c17f04f09d0819d027cd3fabab0741855",
+      "README_PAPER_LXIII.md": "c5dee0d3f51fbbe72aee60032eec248a4657754589b5fe2d167196df9c3c18ef"
+    },
+    "members": 50,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxiii.py",
+    "included": [
+      230,
+      231,
+      232,
+      233
+    ],
+    "omitted_lines_inside_selected_sections": [
+      531,
+      539,
+      540,
+      541
+    ],
+    "extract_sha256": "25e1a042b7011c95487b10a283d2f050896a18f283da4413e299b763857fddba"
+  },
+  "LXIV": {
+    "doi": "10.5281/zenodo.25152911",
+    "files": {
+      "SHA256SUMS_PAPER_LXIV.txt": "3cc68df52f954c30802d5d28bedae727f7a5c495c604d8145d2979bb879d0745",
+      "ZENODO_CARD_PAPER_LXIV.md": "35e1650bd06272ddf2bf7bd23be3d713ced96502b0fd32ca306bde9f7d069c50",
+      "PAPER_LXIV_PRIMARY_INPUTS.zip": "02254417153c8031a2672478c7be2278c67d2d9bb2e824995b94f42be32f92ea",
+      "PAPER_LXIV_OBLIQUE_CHARGE_PROJECTIONS_INTERNAL_LINES_SIDE_CHANNEL_THRESHOLDS_AND_HIDDEN_PARITY_QUARTIC_ESCAPE.md": "00688dc4a27a02675b43de9a96a596efad2e1e446d9a490da947674190cf665b",
+      "README_PAPER_LXIV.md": "e05438f05a67b08a400853d6b250cddc400e662fba3595ccd156807d83483782",
+      "verify_paper_lxiv.py": "a9267331c737bd370e7141d8138de91a72f36d027515e1332fa8fef04dfc6d36"
+    },
+    "members": 48,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxiv.py",
+    "included": [
+      234,
+      235,
+      236,
+      237
+    ],
+    "omitted_lines_inside_selected_sections": [
+      543,
+      551,
+      552,
+      553
+    ],
+    "extract_sha256": "5cfca95b42a263c07c0dab26c036d2657b39ac5a7bf6ebceab64af75b0e8c70d"
+  },
+  "LXV": {
+    "doi": "10.5281/zenodo.25154234",
+    "files": {
+      "README_PAPER_LXV.md": "ef9a67ec3086b84d8a70cf253db5c05b64221e684747ee6b6f0d2d9c49e1f5f7",
+      "PAPER_LXV_NEUTRAL_MERIDIAN_LOADING_RESONANT_SIGN_LOCKING_TRANSVERSE_TRANSPORT_AND_NEUTRAL_ORDER_READOUT.md": "244199d2dc32d12fc91a67d6aa276b0920e7e1a36efc3f9ea582d287942fccfb",
+      "SHA256SUMS_PAPER_LXV.txt": "0595b0fa469cbbc31d4a7ec408eda513cb1a24a30c9486ef2de2a905bb21d77f",
+      "PAPER_LXV_PRIMARY_INPUTS.zip": "b0c5ce6453972cac979be093d65d45cda6711a90b0282aea2c9886129717d91a",
+      "verify_paper_lxv.py": "2d2963e5f55e51b2339ed4f756a1f522df1385c61f991dad8606aa0e6abb1263",
+      "ZENODO_CARD_PAPER_LXV.md": "283597700d38cdfd02048a878fa3258d4c264280e0fd61c812b331c5277c59ea"
+    },
+    "members": 57,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxv.py",
+    "included": [
+      238,
+      239,
+      240,
+      241
+    ],
+    "omitted_lines_inside_selected_sections": [
+      572
+    ],
+    "extract_sha256": "dec10d39786d21ef6e02643016331b781c2443f9b686ff769b9bd08cececf626"
+  },
+  "LXVI": {
+    "doi": "10.5281/zenodo.25154986",
+    "files": {
+      "README_PAPER_LXVI.md": "41d693e1d3d524250086191ee29e9e612a5a64db285c503b6d64f1aecb4ef84f",
+      "verify_paper_lxvi.py": "bf72a139967a9e5f682ce26094fcfe37a3959d1942726078fcd129ce1ba9418a",
+      "PAPER_LXVI_PRIMARY_INPUTS.zip": "24f8add2135665a7d3f42dff1431e4b08dad5de7d1cc16408347b53422a8eb8c",
+      "ZENODO_CARD_PAPER_LXVI.md": "cd240c213036263c4037846dc54e1160dfe31387c7f4ae915e61bd0a0f4c5176",
+      "PAPER_LXVI_RELATIVE_MEMORY_BAND_RIGIDITY_NEUTRAL_CHARGE_EXCHANGE_AND_TRIPLET_DEFOCUSING_OBSTRUCTIONS.md": "9292d151d33de5376f75e68c69a85ef74ace5266362177aa1fcc3cc1f752c6ab",
+      "SHA256SUMS_PAPER_LXVI.txt": "6754d7dcbcfd0bf5e8883cbe47ad95c80a56d1c1264d4ce01ea6271094755e71"
+    },
+    "members": 60,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxvi.py",
+    "included": [
+      242,
+      243,
+      244,
+      245
+    ],
+    "omitted_lines_inside_selected_sections": [
+      552,
+      553,
+      554
+    ],
+    "extract_sha256": "cff9bb5b0986c3f9c6fc3665050edcb2d002c527d7638fd2bbccf32862e5392c"
+  },
+  "LXVII": {
+    "doi": "10.5281/zenodo.25157359",
+    "files": {
+      "verify_paper_lxvii.py": "8e31879639b914eb628189c0695f97f9a146f49e1ac83397118eab34716e3628",
+      "SHA256SUMS_PAPER_LXVII.txt": "836b533cebf885c8c05566db1ca153ad3bae846bf55584b1086a42f5a8eda36b",
+      "PAPER_LXVII_INTERNAL_EXCHANGE_POLARIZATION_INSTABILITY_ISOTROPIC_STRESS_AND_NEUTRAL_LIGHTLIKE_PROTECTION.md": "3ec6a316333ad9972aa70d924603447ba1cfdd0aa98d3a9f040259094190537d",
+      "README_PAPER_LXVII.md": "efda7fcdb7cbd86ac40ad5cda34ebf013f09755558ed24e15f4f4491b6b5b5f6",
+      "ZENODO_CARD_PAPER_LXVII.md": "165bf6f11d4c31601903f8e1fe1368d67d38cb0eca57e33f392f985b18e3e2fc",
+      "PAPER_LXVII_PRIMARY_INPUTS.zip": "08c5115abd64a0e009951fe113f547569f8a45fdafed55df4bf75d96aac41ab5"
+    },
+    "members": 63,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxvii.py",
+    "included": [
+      246,
+      247,
+      248,
+      249
+    ],
+    "omitted_lines_inside_selected_sections": [
+      49
+    ],
+    "extract_sha256": "86441f2ca1f136ddc8e1b37a477d8adb74b10a9fe50f27d4ca53e715b6fdd2d4"
+  },
+  "LXVIII": {
+    "doi": "10.5281/zenodo.25157633",
+    "files": {
+      "README_PAPER_LXVIII.md": "67fc5ce8367abbfa2cbe7847962de338e08f4ee98d8af60a132ec0a60f9a76ba",
+      "ZENODO_CARD_PAPER_LXVIII.md": "c282c62bd925dd12052d38c555f2d59d919d38d9fd30a56d8696cd9c49a63e2a",
+      "PAPER_LXVIII_NEUTRAL_COLLISION_DELAY_OBSTRUCTIONS_ACOUSTIC_RELEASE_AND_FINITE_WAVENUMBER_RECURRENCE.md": "0ca33e1dd0372cafb799ac0eb901a1d97656f6bc115beea32ae5b069bb6a5750",
+      "SHA256SUMS_PAPER_LXVIII.txt": "a882987f40b9424e259bebcadc4974c82938e4c31dba1caaef3e616c7e613b53",
+      "PAPER_LXVIII_PRIMARY_INPUTS.zip": "74a30feb22708953a159e18cc4a2676465756a60f4d0687b97aa2433a2e55e6d",
+      "verify_paper_lxviii.py": "dc9dbee6dc6c364e16683e65eacc45d991bffa2dd6ae91503df27ba7c411f69d"
+    },
+    "members": 64,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxviii.py",
+    "included": [
+      250,
+      251,
+      252,
+      253
+    ],
+    "omitted_lines_inside_selected_sections": [],
+    "extract_sha256": "91fcded75f263dfbfdeae9d56a974a1eca8216fee2e59e5b562496f81f0d4936"
+  },
+  "LXIX": {
+    "doi": "10.5281/zenodo.25158969",
+    "files": {
+      "PAPER_LXIX_PRIMARY_INPUTS.zip": "3fa0a4f8b3d8ce1a79193aa99eaa3c4076c8af17fbb6dbeca14fcec82ac5ec2c",
+      "README_PAPER_LXIX.md": "df4864f7060ecda13a184455ad7e1ee2effb8207c37f841ecc320d36e84567aa",
+      "ZENODO_CARD_PAPER_LXIX.md": "79439c698bec192994976b6f509abcb1a09a62ae0d471a7808bb730e25efef49",
+      "SHA256SUMS_PAPER_LXIX.txt": "53240c119bffc93d574326ed9b5ccf2f84dd495918be0cfd998933c31493a733",
+      "verify_paper_lxix.py": "297a1d4f20f3079f5854fc08ae075a31c2543fb17e14c0d3d5ea48fabc1c3303",
+      "PAPER_LXIX_CHARGED_OUTGOING_TRACES_CLOSED_SURFACE_SIGNS_ROTATING_SUPPORT_OBSTRUCTIONS_AND_ROTOR_HIDDEN_STATES.md": "0f5fbf7a364a700669d188ea65809e1ca3ba25b3e3cf3e167163b69ce19b8ecc"
+    },
+    "members": 59,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxix.py",
+    "included": [
+      254,
+      255,
+      256,
+      257
+    ],
+    "omitted_lines_inside_selected_sections": [
+      46,
+      717,
+      718,
+      719
+    ],
+    "extract_sha256": "9202abc8a1d708ba1f7b28664794b94cc80b34bc6faabec1a28ccccf6b22ed21"
+  },
+  "LXX": {
+    "doi": "10.5281/zenodo.25163040",
+    "files": {
+      "ZENODO_CARD_PAPER_LXX.md": "eadd35880ba8865f27c0d2f30aacf8722289f2bda11c63fd9eeb699903a72c8e",
+      "verify_paper_lxx.py": "d523f11649854f76aeb61396c851b3dd8806817d2751b933e132f84740ca3a31",
+      "PAPER_LXX_BIDIRECTIONAL_TRANSPORT_CLOSED_FIBRES_PAIRED_ENCOUNTERS_AND_CHARACTERISTIC_CUSPS.md": "e41e48a19d7bf4bef659ffb9e3bb61d5246ca15fc69ad87caffb75d3c5b8d7b0",
+      "PAPER_LXX_PRIMARY_INPUTS.zip": "ebbdaceda506fd3761a2a39e9c024446bb97885ba9fac69aa8c6be4bd83b02c4",
+      "SHA256SUMS_PAPER_LXX.txt": "db97844c900c2abaf3f9c6d1e1566e9d17a08768535e1ce41735d0a062888401",
+      "README_PAPER_LXX.md": "86774290b536a2c8bfac76fc79528459967077773d9c1d89c3ffc9588eb10a49"
+    },
+    "members": 60,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxx.py",
+    "included": [
+      258,
+      259,
+      260,
+      261
+    ],
+    "omitted_lines_inside_selected_sections": [],
+    "extract_sha256": "ba9eefb8625441b924d5f26a6d4b28aeeb8baa5dad8f4ea5404cb59a8307ff6f"
+  },
+  "LXXI": {
+    "doi": "10.5281/zenodo.25183861",
+    "files": {
+      "README_PAPER_LXXI.md": "5c585969450c4e45e6f80d4e2b5435a7726295579e8fad0e4a4f0b2e9a267ed3",
+      "PAPER_LXXI_TRANSVERSE_CONCENTRATION_CYLINDER_BINDING_OPEN_SPACE_HOPF_LINKING_AND_FAR_TRANSPORT.md": "04f9c8cc58f3436d9979b7b8b62983d1ff58001566dc10244448a6a6bb377636",
+      "SHA256SUMS_PAPER_LXXI.txt": "1b5dc239ab205ee86f862aa43af461b051cf3b16b0b8fa540f3cdad8bf9ecf07",
+      "ZENODO_CARD_PAPER_LXXI.md": "7a3dc8599d73756065cf7604e14b397e90f30b814f5e47949b688a5abbc54875",
+      "verify_paper_lxxi.py": "db6130897ad04a4ca76097efc4dd9fa2e2af347a3357250890739ce268b981dc",
+      "PAPER_LXXI_PRIMARY_INPUTS.zip": "eebbd083979c4e10fa676ab638affecab73fb9e82b40d553fbc469b2a38c94c2"
+    },
+    "members": 64,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxi.py",
+    "included": [
+      262,
+      263,
+      264,
+      265
+    ],
+    "omitted_lines_inside_selected_sections": [
+      47,
+      604,
+      605,
+      606
+    ],
+    "extract_sha256": "b6bcb9ece3dddc9b9bc5ba839b652853914dae00df02829603bc73c3a2cc9c21"
+  },
+  "LXXII": {
+    "doi": "10.5281/zenodo.25184824",
+    "files": {
+      "ZENODO_CARD_PAPER_LXXII.md": "8aa9ea9c65c0d6939ff5a92624abebe29ceead75ecc7d86926d3204f24442bea",
+      "PAPER_LXXII_PRIMARY_INPUTS.zip": "f4a103dc7aaf6f05a5db80d54e5912088befe31ea264f47cf148480db288dc4d",
+      "verify_paper_lxxii.py": "feb822a707a123d945060f4738d9b76b367f4f7cd4fc9a196a7b4e1745017f65",
+      "PAPER_LXXII_FREE_RETURN_COLLISIONS_LIFTED_WAKE_VISIBLE_SHEAR_AND_SECTIONAL_CHARGE.md": "b62d36c2107c02a629bc87b8135372d132f6e7a986f334650112ab3c95a1bd66",
+      "README_PAPER_LXXII.md": "2602637506e928017360d6f4367e179562244dbba8717b2e2ad82e3d7bdfa567",
+      "SHA256SUMS_PAPER_LXXII.txt": "bdbf6d2ebcef4942f46f7bba9aee02d4a8507f93e48e663fe7e2b466548e9e55"
+    },
+    "members": 49,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxii.py",
+    "included": [
+      266,
+      267,
+      268,
+      269
+    ],
+    "omitted_lines_inside_selected_sections": [
+      49
+    ],
+    "extract_sha256": "bea2f59bafeb6228351711eeaf59a0c8ea2d651131aecc68d2f429cfd77cdac3"
+  },
+  "LXXIII": {
+    "doi": "10.5281/zenodo.25188953",
+    "files": {
+      "PAPER_LXXIII_FINITE_RETURN_OBSTRUCTIONS_FIBRE_TRANSPORT_NEUTRAL_CHARGE_SORTING_AND_HELICITY_TRACKING.md": "9d85fd63d5dc28061876da9a908070b127a4872a14760e437bfd90bc102583b6",
+      "README_PAPER_LXXIII.md": "860dac5f0d4c4d331a53bea948ed3be9a2cea2132bbf193e08a7815404478ba5",
+      "verify_paper_lxxiii.py": "c3108f06448b418cfd5797c3f4e089d4cd6c18d7a634383041fc62d41299ba82",
+      "SHA256SUMS_PAPER_LXXIII.txt": "47aa9b9ccbdb90b2c3ea255697b369836009aaa3d722300a88eb637ef933f216",
+      "PAPER_LXXIII_PRIMARY_INPUTS.zip": "ad2fddd5e7bb6b1a4956b0e0929c3d0b26023069496887182d76b006cfdfafe3",
+      "ZENODO_CARD_PAPER_LXXIII.md": "18720b03177a3c61bd9ce197094d572b3cac370562da81db94a839ad5b1b7344"
+    },
+    "members": 60,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxiii.py",
+    "included": [
+      270,
+      271,
+      272,
+      273
+    ],
+    "omitted_lines_inside_selected_sections": [
+      37,
+      53
+    ],
+    "extract_sha256": "be2cb4484a931331572d2249ab7d2f0357a35a480c4604a9e13cc8fd90537a3b"
+  },
+  "LXXIV": {
+    "doi": "10.5281/zenodo.25190521",
+    "files": {
+      "README_PAPER_LXXIV.md": "415dbb5c863a7bc572f8402df324aa09efe59dfe071b6398bc6b4c074947b55b",
+      "SHA256SUMS_PAPER_LXXIV.txt": "5d84c89729ff784b1fc5349e7fb6e95d28dcf30e4356662c53479d18c484b3bc",
+      "PAPER_LXXIV_STATIC_BINDING_TRANSVERSE_FUSION_HELICAL_BEND_AND_SHARP_TURN_COST.md": "408a5cb9b6dd6873783e61f15fd093a6f410ca697a56cd70a1799f99c7d4d442",
+      "ZENODO_CARD_PAPER_LXXIV.md": "f5fdc41ffebbd3aeb54e880a5313e595e33a9d5c54bbfabfd23d60dc0833496e",
+      "PAPER_LXXIV_PRIMARY_INPUTS.zip": "0ef96ad8a6b013bf86c6ec57732795e0c5337b5c0eadcd2bd8c8d27ae26b342c",
+      "verify_paper_lxxiv.py": "ee5e6e787f33cd61eb6aea1791785b9b334691ee8fe9bd7db56bb1d1ef5eb415"
+    },
+    "members": 44,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxiv.py",
+    "included": [
+      274,
+      275,
+      276,
+      277
+    ],
+    "omitted_lines_inside_selected_sections": [
+      47,
+      59,
+      121
+    ],
+    "extract_sha256": "5669c887202967c7f33c416627c4ff1c2d13eac67f13193e07ad6d3c6b312c79"
+  },
+  "LXXV": {
+    "doi": "10.5281/zenodo.25196108",
+    "files": {
+      "ZENODO_CARD_PAPER_LXXV.md": "a3534752ff466074557c76691eb7915390f155f24caf3686620a96a75d23cb7f",
+      "verify_paper_lxxv.py": "c26157f71e3b0357e0574ad76347707de64865ba573d840b8f6ec160218a9c3b",
+      "PAPER_LXXV_CHIRAL_COLOUR_WAVES_OPEN_TRANSPORT_BACKGROUND_ARREST_AND_DUAL_FLUX_READOUT.md": "6339671982ec0a695e0eed9bd918cba985b3a947d12113b66bf1586e42d07c1a",
+      "README_PAPER_LXXV.md": "62200493eeaa9c567aa0756d00a6820b01c60fc169f02804941dc6ec24013672",
+      "SHA256SUMS_PAPER_LXXV.txt": "8f72c8a0fd7a060144509d508ce4cde7a5e9ab65be0b8f4237f3c4d84582a45b",
+      "PAPER_LXXV_PRIMARY_INPUTS.zip": "6a7b4fc554945d9071dbe8584b8557aee936b14c787d42a8ef4ab4e4efce48fc"
+    },
+    "members": 74,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxv.py",
+    "included": [
+      278,
+      279,
+      280,
+      281
+    ],
+    "omitted_lines_inside_selected_sections": [
+      49
+    ],
+    "extract_sha256": "28940f17a158b50d721b164ecd4f5402433d4762c467a94f2d377d829a86ab2b"
+  },
+  "LXXVI": {
+    "doi": "10.5281/zenodo.25202279",
+    "files": {
+      "PAPER_LXXVI_HOPF_VOLUME_RELEASE_STATIC_SIGN_OBSTRUCTIONS_MOMENTUM_VORTEX_RINGS_AND_TRAVELLING_RAY_INSTABILITIES.md": "58edf1fb73b3e83771117be1bc1b432d6ef7247847546db06dd0edb6fea392b7",
+      "SHA256SUMS_PAPER_LXXVI.txt": "3d8e7df6981b38a1b8c11831bedd5f794f9a13e1122a69187009d51c43a886fb",
+      "README_PAPER_LXXVI.md": "cef0b77613941dea71254946d8eac5392c5282b86b0df5b7ff0eea180222a137",
+      "ZENODO_CARD_PAPER_LXXVI.md": "c419e73cf9592c1fe366ca2342f46fae1842e3b235e139285149562efe44aa3c",
+      "PAPER_LXXVI_PRIMARY_INPUTS.zip": "fa7338226df36decac4cd64cfdb30068cebbd5d10d74c23e4a7568f9a9511b33",
+      "verify_paper_lxxvi.py": "869be7b75bdb6961ae6d999f478eae16157e1a7cc3fc46a681aca16faf1eee3b"
+    },
+    "members": 61,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxvi.py",
+    "included": [
+      282,
+      283,
+      284,
+      285
+    ],
+    "omitted_lines_inside_selected_sections": [
+      58
+    ],
+    "extract_sha256": "a1875560242f26c2cc676f2c283c3adf534017cd42198a4280ad1c24c8c4abb7"
+  },
+  "LXXVII": {
+    "doi": "10.5281/zenodo.25204041",
+    "files": {
+      "SHA256SUMS_PAPER_LXXVII.txt": "10d7bbd7876f600e9f599ef7d878df0a00c2f9f436fb4181a0e8fc6655005b0c",
+      "verify_paper_lxxvii.py": "a6fcdc7ab68273e025e7f09d5fc5f9fab069f502e486f8cfe465bb7d625f5195",
+      "PAPER_LXXVII_CONTINUUM_SPECTRUM_EMISSION_BREATHER_PERSISTENCE_TRANSVERSE_FLOQUET_INSTABILITY_AND_BENT_LAYER_WORK.md": "deb8f5b7404093d3132c3fd7f950888a6fea6e5c8c53e6f62fbc2aa3bc779edf",
+      "PAPER_LXXVII_PRIMARY_INPUTS.zip": "2a83d36c4f628e2980e0caa5eea0fd6c230f19b36b370cf761b0da58589d93be",
+      "README_PAPER_LXXVII.md": "5507bffd3404f14fbf655b7d00191f6f497558c9a5f2698a216ac3f47e44bbb0",
+      "ZENODO_CARD_PAPER_LXXVII.md": "cd740985c53deabd58e88a7de022f4d10f35a938a33e9b32b04ab0903edc642d"
+    },
+    "members": 68,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxvii.py",
+    "included": [
+      286,
+      287,
+      288,
+      289
+    ],
+    "omitted_lines_inside_selected_sections": [
+      58
+    ],
+    "extract_sha256": "fc06ae320ae0d97fc5144371df6b028abb1d3717c4cd4308db748782ba2e8cc5"
+  },
+  "LXXVIII": {
+    "doi": "10.5281/zenodo.25204862",
+    "files": {
+      "PAPER_LXXVIII_CYCLE_CURVATURE_ISOLATED_BEND_REVERSAL_CAUSAL_MOVING_SURPLUS_AND_NEUTRAL_CHARGE_SPLITTING.md": "a7aedb89267f5bd875e2efc66aa69fe0f41b4bb5e8174758ae1bad9188c9ff47",
+      "verify_paper_lxxviii.py": "66884c84244293452a8b5f69747d45ec182c5f0d464334a806bba2edd8d81b7f",
+      "README_PAPER_LXXVIII.md": "6c5eb70383bbdd6fb163159b4876f41ea1ca17288dd51c519510e2f39b3d9140",
+      "ZENODO_CARD_PAPER_LXXVIII.md": "8f8738046e4e11ff0584c7f9ef332074459185345f32ab0e03252aa098c1a36f",
+      "PAPER_LXXVIII_PRIMARY_INPUTS.zip": "7e609f52031e8a5bac5f96404d23e2a0a39c2dbfd0c5085e7f59543de34cc151",
+      "SHA256SUMS_PAPER_LXXVIII.txt": "6996467ee27ccc35b21292a6a7d69c2b2fd2ba5e2c4bdf84933e9d0b931bb213"
+    },
+    "members": 70,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxviii.py",
+    "included": [
+      290,
+      291,
+      292,
+      293
+    ],
+    "omitted_lines_inside_selected_sections": [
+      54
+    ],
+    "extract_sha256": "1c3ef31110acddd51de57859966588b935a6dfc853b619d68a2a138c344065f6"
+  },
+  "LXXIX": {
+    "doi": "10.5281/zenodo.25206175",
+    "files": {
+      "PAPER_LXXIX_CHARACTERISTIC_WINDING_TRANSVERSE_EDGE_RELEASE_TWO_CENTRE_READOUT_AND_FRONT_BENDING.md": "a69e78fb5d079f8747892fa050989666715a06024f9f9b09706c18dc70a016aa",
+      "ZENODO_CARD_PAPER_LXXIX.md": "505afc832a6556f091882f8c4fff1b1893f627a37fdbb4f8a3b69311206d3596",
+      "PAPER_LXXIX_PRIMARY_INPUTS.zip": "5d67181b2580cfb0d19379a3dc9b7c56fd2931bb5af0f8eb5b5f48d65f1ac427",
+      "verify_paper_lxxix.py": "713fe260d5652e8c79efa91008df2be364f8b30b44bcb5e38858728712024f30",
+      "SHA256SUMS_PAPER_LXXIX.txt": "28dbfb978d101e98d2d3e2e0838ca9d03fc029ccd0cc1c4cc57627c8eb0f819b",
+      "README_PAPER_LXXIX.md": "3bf2e62f9a84ccec8c7e1ba05ba464b6816bd9636984b755ffd3edb649e7cf61"
+    },
+    "members": 53,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxix.py",
+    "included": [
+      294,
+      295,
+      296,
+      297
+    ],
+    "omitted_lines_inside_selected_sections": [
+      54
+    ],
+    "extract_sha256": "f8ed7f1d637f47065b52a964853f5f37e6d391c97c235fd2509e4b5e64617ed9"
+  },
+  "LXXX": {
+    "doi": "10.5281/zenodo.25206812",
+    "files": {
+      "SHA256SUMS_PAPER_LXXX.txt": "018a8028103dfc185b83bf321322c0324b235504b9dd4db3fbc401bc6398dd77",
+      "ZENODO_CARD_PAPER_LXXX.md": "5a594301e8205d3b0616d4a74e07ba2e9e819819099698d5906bffa874f59aef",
+      "PAPER_LXXX_PRIMARY_INPUTS.zip": "dd8a7e6fcb4f6a8f0181e16c20b74a0c023db8fb8db208f82d41403100a1e9b4",
+      "PAPER_LXXX_CLOSED_SURFACE_STRESS_CORE_DESCENT_PHASE_CURRENT_AND_LINKED_TUBE_COUNTERFLOW.md": "686ff746d88a191ea325a2eb843954c8a8a71ff7bc8f198d385c3fa2d661a9d8",
+      "verify_paper_lxxx.py": "67bbe8bd88a10c1d0d1453f1846c8d3ca82a2f9a27f3fae76cd92a529db7756b",
+      "README_PAPER_LXXX.md": "bb0235c71e795fabefdb5c05c068267110015babf0c8a68f5186f2348be17b58"
+    },
+    "members": 44,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxx.py",
+    "included": [
+      298,
+      299,
+      300,
+      301
+    ],
+    "omitted_lines_inside_selected_sections": [
+      60
+    ],
+    "extract_sha256": "b9706230f338f945d237919b937854f16a1dbe937d63aa0a62f050717092a066"
+  },
+  "LXXXI": {
+    "doi": "10.5281/zenodo.25208279",
+    "files": {
+      "verify_paper_lxxxi.py": "0e129d5ebdac016c543d13f1e4cab5a9c57604bdfb5abd071e68ee0adcdc68f2",
+      "PAPER_LXXXI_BEND_COLLISION_RADIATION_DEGREE_TWO_COUNTERFLOW_WIDTH_NODES_AND_CURVED_THREAD_RIGIDITY.md": "369c7441788ea23ace6dc7e0239da6f2a9ce13c2de4bccc945ef016254784af4",
+      "SHA256SUMS_PAPER_LXXXI.txt": "739a1fc2397a01bad5ef6b2051d0793b1dfc9cb52950600b7b735953056b916a",
+      "ZENODO_CARD_PAPER_LXXXI.md": "6d1dbadefa8fcef7e5d5489fe60a01c6db9b608d99382b4af06b5ff6559aeff1",
+      "PAPER_LXXXI_PRIMARY_INPUTS.zip": "67dbfd6e940211a15211f76a6770dbad0f387a14c3a9b813bdd3e8af329d8288",
+      "README_PAPER_LXXXI.md": "fbfd24defc482a931accc98aec074ce7e4e695f28e73fd69fe5f2a6276eb4bc7"
+    },
+    "members": 41,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxxi.py",
+    "included": [
+      302,
+      303,
+      304,
+      305
+    ],
+    "omitted_lines_inside_selected_sections": [
+      62
+    ],
+    "extract_sha256": "53cc93219c8f3f4aa97a6e0229606aa02b9a183079d3d3a48c53bf55f593b6c8"
+  },
+  "LXXXII": {
+    "doi": "10.5281/zenodo.25208786",
+    "files": {
+      "PAPER_LXXXII_STATIC_BARRIERS_THREAD_EXCHANGE_TRAVELLING_CORES_AND_COLOUR_TRACTION.md": "9b7413e4eff2a9646226eb6aa9f77bbdded5aec2c997777f222d4c843227f72d",
+      "SHA256SUMS_PAPER_LXXXII.txt": "fe58dc5076f65c33d41fb4444fa2cd36032381556c58b9b98de9b10952215ff4",
+      "README_PAPER_LXXXII.md": "4fa0ffe8d2c295964711ba2fd7994cbefe2d1484fce076088e77c3fead6de97d",
+      "ZENODO_CARD_PAPER_LXXXII.md": "d243fcd307ebfa0272cf5c8acf0360daa8d8da984d04550a827b8b9be6dcb33e",
+      "PAPER_LXXXII_PRIMARY_INPUTS.zip": "90a9eabe043d0dbe7539ff735a5ac2b923aea8b2e234c747848dea428434e478",
+      "verify_paper_lxxxii.py": "559f67c37ec3764d31cd97fc7bd1bd08383f24381ae4009021597fb74560c3be"
+    },
+    "members": 47,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxxii.py",
+    "included": [
+      306,
+      307,
+      308,
+      309
+    ],
+    "omitted_lines_inside_selected_sections": [
+      52
+    ],
+    "extract_sha256": "db255001f1fd48d9ed34f1860c39e02ea7f66350bff8e00ac5f352dbdede47bd"
+  },
+  "LXXXIII": {
+    "doi": "10.5281/zenodo.25227908",
+    "files": {
+      "verify_paper_lxxxiii.py": "99530b89239d832d181c5b7351b4768aa8be9fcf2db8526af08be4652463bd01",
+      "SHA256SUMS_PAPER_LXXXIII.txt": "f120df19d5395afc774b4dea833aed3b848ee84346737303ba5e4e78a4de1854",
+      "ZENODO_CARD_PAPER_LXXXIII.md": "61ec2c6eb0935382564a2d36de6fc5b8bd926454ac76e79f44fd7ca559f09a71",
+      "PAPER_LXXXIII_PRIMARY_INPUTS.zip": "550124147e701afa396ef8352e0a0554d996fb2991097924649314d5ea8b025f",
+      "README_PAPER_LXXXIII.md": "34cbc897dd055965c4dcbd5d2330b3f142eecfcb9256355846f06aa0030471fc",
+      "PAPER_LXXXIII_FIBRE_BIRTH_ESCAPING_SIGN_ROTOR_CYCLES_AND_POLAR_MEMORY.md": "bc85d7958d799a682392d1005c6362cc671d008c5b0baaeb2107ca5cb9da7ac0"
+    },
+    "members": 49,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxxiii.py",
+    "included": [
+      310,
+      311,
+      312,
+      313
+    ],
+    "omitted_lines_inside_selected_sections": [
+      52
+    ],
+    "extract_sha256": "f5b178ae59d4fd68796535b2db255006c7bb65c4ef379b3569138009eff2d572"
+  },
+  "LXXXIV": {
+    "doi": "10.5281/zenodo.25229195",
+    "files": {
+      "PAPER_LXXXIV_PRIMARY_INPUTS.zip": "7415e576aba359cd17a3836c853d3862fe14e3dd82a4d2223511810c623aba1d",
+      "ZENODO_CARD_PAPER_LXXXIV.md": "7ffd00005c8b0806c354af41ac91aa77ea4708b5d238f9df49bf67d8d5279f8c",
+      "verify_paper_lxxxiv.py": "421424e9a3bb0fdedf0023cb0b4c7a0a88440efc71d405052fa76389ec133a1a",
+      "SHA256SUMS_PAPER_LXXXIV.txt": "93fe94eb65e037bc5cf24405558173ac519383d2e5394d012a03ca8ab0fc8e57",
+      "README_PAPER_LXXXIV.md": "820d2cd7f5ce8b4aa1f9a7122b547c86c3e94315c414677fc15f745a1cdfbf52",
+      "PAPER_LXXXIV_POLAR_RING_CURRENTS_WORK_CENTRES_LOOP_RETURN_AND_RUNNING_CHARGE.md": "872624dadcd55a77d19c72194b27b6a94ba49c49e3244f72bd89391b8f189e7e"
+    },
+    "members": 42,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxxiv.py",
+    "included": [
+      314,
+      315,
+      316,
+      317
+    ],
+    "omitted_lines_inside_selected_sections": [
+      58
+    ],
+    "extract_sha256": "e3d9d4f9591a04e6974ca0e99a5af054cf7334ae6e9bbee6b2e0ab9ca66f6b4c"
+  },
+  "LXXXV": {
+    "doi": "10.5281/zenodo.25230031",
+    "files": {
+      "PAPER_LXXXV_PRIMARY_INPUTS.zip": "b9ecadd3dd93de8c075d5b2d9b985da657094fb5fcf129d2a69d245e039e0237",
+      "ZENODO_CARD_PAPER_LXXXV.md": "1149ddc5bb6507666a42c55a29b4abde366fe3618d50dda6357f55f4b2d26280",
+      "PAPER_LXXXV_WEAK_JET_EXCLUSION_OBLIQUE_OBSERVABLES_INERTIA_BREATHERS_AND_CONJUGATE_RIGIDITY.md": "51fadb2150cc3b9a04bef1cddf5c654821e5efcffbc5e77c7484a76229e374fd",
+      "README_PAPER_LXXXV.md": "1b128606e28e5b7739b5fdd888d6e3193effa9b1564f86c18e2c41baa08f9178",
+      "verify_paper_lxxxv.py": "d1cf2e952cfa43145992ef06de9f1a98ea982cfe3fa2f15af15ee2290332b655",
+      "SHA256SUMS_PAPER_LXXXV.txt": "cb269dc6a4a1d24687bc45642458a4e23e177552d5789ee931802ca9e30f8e45"
+    },
+    "members": 31,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxxv.py",
+    "included": [
+      318,
+      319,
+      320,
+      321
+    ],
+    "omitted_lines_inside_selected_sections": [
+      70
+    ],
+    "extract_sha256": "266eee44a92875d05324ffd4b983cc9d67d3df3402c293ccccd9b008447990b2"
+  },
+  "LXXXVI": {
+    "doi": "10.5281/zenodo.25230482",
+    "files": {
+      "PAPER_LXXXVI_FRAME_CIRCULATION_RIGID_TRANSPORT_NEUTRAL_INSTABILITY_AND_HELICAL_SADDLES.md": "23b1c2321775b1eb9cd882e2ac66fd42c96e0cd0037394582509c14358c0c29a",
+      "SHA256SUMS_PAPER_LXXXVI.txt": "2d4643bc75deb5c3057348be29c77a50c21451e701a8d6f442d18cedc6ffca2c",
+      "README_PAPER_LXXXVI.md": "79ae40cdcce3430a7c2509e919cb07a7a689224c3442970fb71f7e49280618c3",
+      "PAPER_LXXXVI_PRIMARY_INPUTS.zip": "7a3c70d3acac7ce0422c4466346d3a32a37ef6bf02e462da01837c4ca0f6de5b",
+      "ZENODO_CARD_PAPER_LXXXVI.md": "881ac7f9aabb51a67e0160794a0bca31a4964c1e2a02f66bbd110fb65db2f2e3",
+      "verify_paper_lxxxvi.py": "28c737527b0f6c1231f6b6d079a4725d2147913238955d202b9363a6ec5e28c1"
+    },
+    "members": 34,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxxvi.py",
+    "included": [
+      322,
+      323,
+      324,
+      325
+    ],
+    "omitted_lines_inside_selected_sections": [
+      56
+    ],
+    "extract_sha256": "aabbdfb1f8f13311c67ffca25d641fadddd64cc08537e5ed3333c058861de11e"
+  },
+  "LXXXVII": {
+    "doi": "10.5281/zenodo.25234705",
+    "files": {
+      "verify_paper_lxxxvii.py": "967131d369191a43de4a6ab70d926c231bbb45a82b946d0c9308a19a9823a098",
+      "ZENODO_CARD_PAPER_LXXXVII.md": "8c6d20b014e0a39576625c2447c5c666e49ba8f2143d3cc768df7094d521a1cf",
+      "PAPER_LXXXVII_PRIMARY_INPUTS.zip": "c1edb144c0c139683b5ad004fe29899a84d1529f4a6c6d385fcc49a4742cbc44",
+      "README_PAPER_LXXXVII.md": "15121608650bc3963c14670101e70f07275e87e86f929289aeefbe548de8486d",
+      "SHA256SUMS_PAPER_LXXXVII.txt": "9c1f99a1a2572424790ec1f312696d0375933fe997a43cfe6e919b36d0219c19",
+      "PAPER_LXXXVII_FINITE_WINDOW_RESIDENCE_TRANSVERSE_INERTIA_SCATTERING_BANDS_AND_ANGULAR_DELAY.md": "fd0b9544cd4cdd50aac5732f0ca77e043cd3444dc8647a8bb7536c858b11c683"
+    },
+    "members": 29,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxxvii.py",
+    "included": [
+      326,
+      327,
+      328,
+      329
+    ],
+    "omitted_lines_inside_selected_sections": [
+      62
+    ],
+    "extract_sha256": "5b575c27860e4a1c004ac166db078560082de53e7891ad65ab4ec6ae78d45111"
+  },
+  "LXXXVIII": {
+    "doi": "10.5281/zenodo.25239398",
+    "files": {
+      "verify_paper_lxxxviii.py": "4c3445e34b5ba38b4dc3fe12aadf66053f242dc7dfd86a6b9d6c49d8708a0372",
+      "README_PAPER_LXXXVIII.md": "9088ca0c2e5a60c6dac0e61631dff800f4fa0dd87196de0ffbe418c8640a4d5d",
+      "PAPER_LXXXVIII_PRIMARY_INPUTS.zip": "f5d7df990fef94adb2e89588e0aba9a836e7b44f004faaa517a847eec6a9bf3a",
+      "ZENODO_CARD_PAPER_LXXXVIII.md": "267ea6af55737c1d0fb1b1e9c95cce2f0ec8879832be0cb712e5acd25857c73e",
+      "PAPER_LXXXVIII_FINITE_WORK_TRANSMISSION_ZERO_MOMENTUM_TRANSPORT_COLOUR_FOLDS_AND_TWO_REGION_TRANSFER.md": "236ac1a08944d499862e46460189db93e0bcce2c59c1fe6b2129ff38a577814d",
+      "SHA256SUMS_PAPER_LXXXVIII.txt": "7b4914e889cdda5511b76769ed96ce153d4d6af1eb8166a013b9b606e9c16991"
+    },
+    "members": 25,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxxviii.py",
+    "included": [
+      330,
+      331,
+      332,
+      333
+    ],
+    "omitted_lines_inside_selected_sections": [
+      54,
+      380,
+      392,
+      595
+    ],
+    "extract_sha256": "9487c7f7a6528dbd5322e214ffae25254a307355dd60bcd8e4209db5b2c614e0"
+  },
+  "LXXXIX": {
+    "doi": "10.5281/zenodo.25248402",
+    "files": {
+      "verify_paper_lxxxix.py": "657d6b2ba86aee91febc52174a30d5dc0cb7b81b0f9c872d2b9ba6a8d9678f1c",
+      "PAPER_LXXXIX_PRIMARY_INPUTS.zip": "26bbbde5abfd80c84208bb3420b7a743476e8e9d90a4be55dfddc20e3d1c79e8",
+      "ZENODO_CARD_PAPER_LXXXIX.md": "b07840dd25c3bfdb2bbcf83bdeb38d0c6b2c26d5c974a9d05e97f94f3ab7d4a0",
+      "README_PAPER_LXXXIX.md": "d3082e2629d35c9cd56f938a09ebb50ee7c1a0d99b7437ab9d8d2e9c715e1d5a",
+      "SHA256SUMS_PAPER_LXXXIX.txt": "f972c0273b337e3bfe64f5b5604ac4f1c9ee5f6157b80d22388bce22555ef790",
+      "PAPER_LXXXIX_WORK_CURRENT_SPLITTING_CYCLE_ACTION_ELLIPTIC_SHEET_EXCHANGE_AND_COMMUTATOR_MEMORY.md": "1b73d7da7d35d605667ecf9153d6532a1fb7efeb898139fccf0b4c1518a274ae"
+    },
+    "members": 31,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_lxxxix.py",
+    "included": [
+      334,
+      335,
+      336,
+      337
+    ],
+    "omitted_lines_inside_selected_sections": [
+      45,
+      46,
+      342,
+      416,
+      464
+    ],
+    "extract_sha256": "05b9b2f60c1e3a73bdefa3f81fd2beb28e28743bbca61a188a785209accec736"
+  },
+  "XC": {
+    "doi": "10.5281/zenodo.25250939",
+    "files": {
+      "verify_paper_xc.py": "c0a1d11f7fac4196cb0a97bc2efaafcfd4f55dfae5a165a14bcb6f52a4eeddfd",
+      "SHA256SUMS_PAPER_XC.txt": "b99f93767d1d006276a381ebefa7b14ed48e0484dd3a6a0985264ced08a85dd5",
+      "ZENODO_CARD_PAPER_XC.md": "0ee78ae81ca0e09cefd55b49d8b276523c11927d44bff5a860bc7321b9f9def3",
+      "PAPER_XC_PRIMARY_INPUTS.zip": "0be98db5bea0c316583d1dd704e8f4627944046ddd1847d561472b13760b5a07",
+      "PAPER_XC_COLLISION_WAKE_RESIDENCE_PAIR_LOCALIZATION_TRANSVERSE_TRANSFER_AND_RADIAL_CONCENTRATION.md": "5b16fd5f4c5cb17b195e7c15d4a5e5ea4907eba100b2ba0919d8917698f824b0",
+      "README_PAPER_XC.md": "ddfaa32862cb5d8a6b0a72e4ffc41c65927a24e0f1b6a69e13bc1587dc5920b3"
+    },
+    "members": 37,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xc.py",
+    "included": [
+      338,
+      339,
+      340,
+      341
+    ],
+    "omitted_lines_inside_selected_sections": [
+      45,
+      46,
+      72
+    ],
+    "extract_sha256": "7dd79b74311db4ce0ee9355290bee75c3ec4eb119f46fdded85fb1b7345fae25"
+  },
+  "XCI": {
+    "doi": "10.5281/zenodo.25251458",
+    "files": {
+      "verify_paper_xci.py": "e2d1bcdc15893563dfb9ae2348216af56244ca70c087b47c103e6802fc4d0167",
+      "SHA256SUMS_PAPER_XCI.txt": "8c6f36542999e22d5a1b4693f3cfe39aecb85fe8914d6fc631341c04530b5cc0",
+      "PAPER_XCI_OPEN_VOLUME_RESIDENCE_RECURRENCE_TRANSPORT_STRESS_RESPONSE_AND_DUAL_CURRENT_LOCKING.md": "e751492970a957bd168a290a0996f3dff0d60d1a12d66a45614ffd0292b1f905",
+      "ZENODO_CARD_PAPER_XCI.md": "4cdd6cab4a0a1a36f1e608dd0bb5b807cbb1fe6eccd5880ad0caa477d49e616c",
+      "README_PAPER_XCI.md": "b621a0cf4d4ca40107c60b526536653be70be15eb7bdd164c6c8d4d8b785f54f",
+      "PAPER_XCI_PRIMARY_INPUTS.zip": "6ba1331540a46889cf1c0bfff02d9f2f3726a4a79c712018fa3216ff8438daba"
+    },
+    "members": 27,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xci.py",
+    "included": [
+      342,
+      343,
+      344,
+      345
+    ],
+    "omitted_lines_inside_selected_sections": [
+      45,
+      46,
+      157,
+      406,
+      484,
+      529
+    ],
+    "extract_sha256": "07ae4f99dcc996da8643e22fdb5c1df743ba206131394dd467892a9978f99e66"
+  },
+  "XCII": {
+    "doi": "10.5281/zenodo.25252060",
+    "files": {
+      "PAPER_XCII_PRIMARY_INPUTS.zip": "3e596b74fa7bf7d6da8ffe952bf026dcac5e3b117905c5becdca5bea10340cb8",
+      "README_PAPER_XCII.md": "cfdf83873b938e1614f5749545dbfcd068ae14ee4e135e703ca45608ba1bb939",
+      "verify_paper_xcii.py": "49207fc2d50a8151dd8c6dc5fe24fea4a5c5b19eeeb2b071f87fb7d4a727a353",
+      "ZENODO_CARD_PAPER_XCII.md": "e77ce1e6acd4c42adae094d9f15d5a513a40a094fc9767342670698f5c66e8c9",
+      "PAPER_XCII_TRANSVERSE_MOVING_LAYER_COLOUR_TAG_SLIP_ROTOR_SIGN_AND_LOCAL_WINDOWS.md": "33b17831fc38ea919b23f33f4de547ef8ee62f1628f29292fb8dc5f2202eac20",
+      "SHA256SUMS_PAPER_XCII.txt": "32a053d812ee2b737bb6905a5b6336acb71d674ff9cd076f03efc904de37467e"
+    },
+    "members": 32,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xcii.py",
+    "included": [
+      346,
+      347,
+      348,
+      349
+    ],
+    "omitted_lines_inside_selected_sections": [
+      45,
+      46,
+      56,
+      104,
+      133,
+      209,
+      234,
+      273,
+      325
+    ],
+    "extract_sha256": "dcc63402068b1f5420e47345fcd7164a3f4548a5f0addda0de9eceea4308222c"
+  },
+  "XCIII": {
+    "doi": "10.5281/zenodo.25253927",
+    "files": {
+      "PAPER_XCIII_PRIMARY_INPUTS.zip": "6af161247f235aadff03767fd5c3cea35c4bd404fd6d155688e6d802dad19839",
+      "ZENODO_CARD_PAPER_XCIII.md": "3c1ffd44af4b8a4abb6d86301ae91c97e7ef6b0f0312dfb869df367b93d8c421",
+      "verify_paper_xciii.py": "1061adf71f944be466a438d29674c2b6683c7251088efcd2d35b2f9f6357ae50",
+      "PAPER_XCIII_COLOUR_FIBRE_HISTORY_ACOUSTIC_CHARGE_EXPANDING_MEMORY_AND_ISOTROPIC_RESPONSE.md": "a461ce8cb36459b70eb9ea1ecbb75f251472f2b8593bcf1e9fb45bc7ced738d4",
+      "SHA256SUMS_PAPER_XCIII.txt": "1e8ead221d1d9bf14413b01bb78ae5b5ce65e32e648af061d94aacb3af31bfe4",
+      "README_PAPER_XCIII.md": "487137c3d5a453bd755748dde9240debc9fed6e08158565e18b5e8067757467d"
+    },
+    "members": 32,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xciii.py",
+    "included": [
+      350,
+      351,
+      352,
+      353
+    ],
+    "omitted_lines_inside_selected_sections": [
+      45,
+      51,
+      69,
+      191,
+      211,
+      271,
+      593
+    ],
+    "extract_sha256": "5feecd15b0b1ba0be1ee8685daf452671ebb0dff9e75e5ca38f5ab5414fa2317"
+  },
+  "XCIV": {
+    "doi": "10.5281/zenodo.25254347",
+    "files": {
+      "PAPER_XCIV_PRIMARY_INPUTS.zip": "dd78e92f65d962d66af845499af294e197ed0ad70e4edc5b9e880dfc4ba1f3d1",
+      "README_PAPER_XCIV.md": "85d90ac709b113da1dbbf83a18aa582f72116a23de80d426620e4ce0b871c961",
+      "SHA256SUMS_PAPER_XCIV.txt": "e8a2ef84e41401a2c8a9a09735cd48c9ce0b1f58934ed3a39bbc7023944d512f",
+      "verify_paper_xciv.py": "8da9b7a2d47c95de3067ca858fe42fcf7004db1998d703ee74bfff8199136f70",
+      "PAPER_XCIV_MOVING_RETURN_TRANSPORT_FAMILIES_HIDDEN_ORIENTATION_AND_EXTERIOR_OBSTRUCTIONS.md": "ceaecf6ef3e31047333f00c4fa4d2be87a8509e952b167c21ee1f3344179b55a",
+      "ZENODO_CARD_PAPER_XCIV.md": "62777b6f351fca1a4843a44862c91b1951aaf618fff0494228e4def57b6eac50"
+    },
+    "members": 33,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xciv.py",
+    "included": [
+      354,
+      355,
+      356,
+      357
+    ],
+    "omitted_lines_inside_selected_sections": [
+      78,
+      124,
+      253,
+      276,
+      298,
+      312,
+      503,
+      512,
+      523
+    ],
+    "extract_sha256": "983acfdcb6373c35c07717495fe4f75364c3a8c67cb67a0d2550c49213f5ca2f"
+  },
+  "XCV": {
+    "doi": "10.5281/zenodo.25274220",
+    "files": {
+      "ZENODO_CARD_PAPER_XCV.md": "9d0052b12370b79c045866740f1403462552b88b70ce2c9a0e77772ebeccea8f",
+      "verify_paper_xcv.py": "8b2276756d1f3bd2e5c977f248ee5aae3497a9597d4745d2d6f386dca981df1b",
+      "PAPER_XCV_COLOUR_EXCHANGE_BOUNDS_LINKED_FIBRE_ACCELERATIONS_CORE_DENSITY_AND_CAUSAL_TRANSFER.md": "2bebc02d556f95adf5a0ba2dd41a37571abfc3eb13780c53b2a91f0dda71a353",
+      "README_PAPER_XCV.md": "d6faeda5ca118973f8c3c0035cb0fa69b588595e3a0daa5ee8d4841fa6f6680e",
+      "SHA256SUMS_PAPER_XCV.txt": "6434ca53b0c94d4e1561797aee883bd7f051adb69d278b9342bb4a9266955aab",
+      "PAPER_XCV_PRIMARY_INPUTS.zip": "5c6fb223d46a2852827fc7d86ddb4a7d718b76db5734cc11dd591b874799ac54"
+    },
+    "members": 36,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xcv.py",
+    "included": [
+      358,
+      359,
+      360,
+      361
+    ],
+    "omitted_lines_inside_selected_sections": [
+      72,
+      89,
+      91,
+      115
+    ],
+    "extract_sha256": "4bb5f47a7bec75f44e0e4eb33593274dd34393a53bc58533acde678d37d2d88f"
+  },
+  "XCVI": {
+    "doi": "10.5281/zenodo.25274479",
+    "files": {
+      "ZENODO_CARD_PAPER_XCVI.md": "105b1cf4cdb6859c7bc7e0f6d6e47fa41f60f7907075b6c35f14b82f44135228",
+      "verify_paper_xcvi.py": "527c30cb4fec118d17a48677d850fa6e77efd82fd9be7d073c07082e1215b90b",
+      "SHA256SUMS_PAPER_XCVI.txt": "338e4bbe00c6682a48a2ff25cc077e5f6d07ee112186519c981eba0c85cb0ad9",
+      "README_PAPER_XCVI.md": "3e1c07d2471479af01fc519df50518180e80896cae4c64db21818f1672e4f1c2",
+      "PAPER_XCVI_PRIMARY_INPUTS.zip": "10bbeb92525863d50fec2ce20f46038d5d879c0e27a8f9fa4aef5d1b0e53954a",
+      "PAPER_XCVI_CAUSAL_RETURN_NEUTRAL_SEPARATION_RING_TILT_OBSTRUCTIONS_AND_TRANSVERSE_AREA_READOUT.md": "c313b6bba661b5aa09ab3797844bb5154b031013941ab8ae01a8b54a558f7c92"
+    },
+    "members": 38,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xcvi.py",
+    "included": [
+      362,
+      363,
+      364,
+      365
+    ],
+    "omitted_lines_inside_selected_sections": [
+      72
+    ],
+    "extract_sha256": "5f39863d59f85d754a6e07ebc7e004847ce6b8b24767850cb557816ed48e360f"
+  },
+  "XCVII": {
+    "doi": "10.5281/zenodo.25281109",
+    "files": {
+      "README_PAPER_XCVII.md": "240bb5422dc4729c9dc9dec0a1624598c4d1b910ebb0e677cf66cb053c244fa4",
+      "verify_paper_xcvii.py": "a38824a206d95c1aa7008f54bebbe1ed28da241f5e5a08dbabafc2f3165f85cf",
+      "ZENODO_CARD_PAPER_XCVII.md": "a02c6a90790b8b1b447d53b176067f922fa1d7f965cede27e37a5ae28fe09912",
+      "PAPER_XCVII_INTERNAL_SIGN_STRAIN_LIFETIMES_RETURNING_WAVE_RECOIL_WINDING_SPIRAL_TRANSITIONS_AND_CUBIC_RESOLUTION.md": "8775f51f8b3445f144cd5a6ae30e92569763599adc1a7934a35180e1acdc4b47",
+      "PAPER_XCVII_PRIMARY_INPUTS.zip": "5ea863a144a09fe7845fae8d94ef39757097056941ac74c1c67e4bbc976ca0c7",
+      "SHA256SUMS_PAPER_XCVII.txt": "eddabcbebe795c4f75d46b8c681a6e77f649df257ea7ed3f47acd04460ead5c1"
+    },
+    "members": 74,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xcvii.py",
+    "included": [
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "omitted_lines_inside_selected_sections": [
+      84
+    ],
+    "extract_sha256": "1468d2625274aa1756a6a41117abdc9d96d8ae7197d488f634adf8339b6b2ffc"
+  },
+  "XCVIII": {
+    "doi": "10.5281/zenodo.25293110",
+    "files": {
+      "PAPER_XCVIII_PRIMARY_INPUTS.zip": "70ea911102cd24e8fb0fbae999a969463b4fd2b65dae3a99d77071e9b8ccb959",
+      "ZENODO_CARD_PAPER_XCVIII.md": "5fc7abf736ccd461463a537d655b1b8289e76e97f53709a0d692e254933ffe5a",
+      "verify_paper_xcviii.py": "070e1534540ddef3a19d98ac499e3459dbfad88d729366b972ed062a8f9346d3",
+      "PAPER_XCVIII_AXIAL_WAKES_WORK_REVERSAL_SHELL_REENTRY_COLUMN_ORBIT_RETURN_SPREADING_SHAPE_WORK_AND_BACKREACTION.md": "071e02279a524063b52a283e0d3c858f0874a76ae11dd2354e8569c402636747",
+      "SHA256SUMS_PAPER_XCVIII.txt": "fca06b35fc2b1a84c270a7d5939c589b7975c183bf0d0801df062ab7416c25f3",
+      "README_PAPER_XCVIII.md": "41f770a8d893c1ba1f70f509d382965d78011e306a5337c44049e22c496996b5"
+    },
+    "members": 67,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xcviii.py",
+    "included": [
+      374,
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      381
+    ],
+    "omitted_lines_inside_selected_sections": [
+      85
+    ],
+    "extract_sha256": "2c585418beacd64f8af91405315d8e66ba694132d7c4c221ba3ac64a4098318e"
+  },
+  "XCIX": {
+    "doi": "10.5281/zenodo.25295813",
+    "files": {
+      "ZENODO_CARD_PAPER_XCIX.md": "910b973f5c7289c6c555604fcac6e136a99a44c0c51a489ec9f9f5364a58a7a2",
+      "PAPER_XCIX_WORK_REPAYMENT_TRANSLATION_RANK_OPTICAL_CAPTURE_SECOND_CONTACT_IMPULSE_ORIENTED_COMPRESSION_AND_RELATIVE_CYCLES.md": "3325fb298bef1c1299ec073b85535aa7fc63e960db1c0728e25cf20235dd6a37",
+      "verify_paper_xcix.py": "f9a1d65cd24ffaeee898e928f627b7fb4f622823708b03d82fe740812c8c8dd8",
+      "PAPER_XCIX_PRIMARY_INPUTS.zip": "b55ca74f0bc414537e2ad090677f453aa5205f178f7d9272c94cd4bfb9868d9c",
+      "README_PAPER_XCIX.md": "5b3b5bd81830e7913b604e8f18159683bf56247b5992bb52d03cacb1b8f20cbf",
+      "SHA256SUMS_PAPER_XCIX.txt": "7280c5345134902685fadb6d3bc66f39b92173fb8a185c84c0b6411048fabbeb"
+    },
+    "members": 53,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_xcix.py",
+    "included": [
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389
+    ],
+    "omitted_lines_inside_selected_sections": [
+      85
+    ],
+    "extract_sha256": "ebf2b111f4241f150a27cb9cd314d8c5bafe92a2cbf872b32ecabe6b435d023c"
+  },
+  "C": {
+    "doi": "10.5281/zenodo.25305332",
+    "files": {
+      "SHA256SUMS_PAPER_C.txt": "448d48c95c5755b73f27060d17b09d9e0b1dea9e2cbf9a51b9a8eaa8c2c3b937",
+      "ZENODO_CARD_PAPER_C.md": "371a9d09166707781b4a81bfab6b6e62c542c38571717f40ae5114ca19f7bd5a",
+      "PAPER_C_RADIATIVE_GAIN_WIDTH_OSCILLATIONS_DIFFRACTION_THRESHOLDS_FREE_RINGS_CARLEMAN_OBSTRUCTIONS_STATIC_EXTERIORS_AND_OPTICAL_HOLONOMY.md": "35c97d161c38e450e58a4efb2af500115ce44b65bb9dbf938cbaf5c808bbb521",
+      "verify_paper_c.py": "4ede65f2eb816ddd8266dea3a018023737d46b2888e0aaa36aa4ea89606989b3",
+      "README_PAPER_C.md": "e795e6797769c6bb4f162109e7d03d828e52381cc94f2a7992c1c544855d3419",
+      "PAPER_C_PRIMARY_INPUTS.zip": "f5c286c18c60b931bb7ba2f135a8e196db04d319dc928edf163e2995e46fe6b4"
+    },
+    "members": 66,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_c.py",
+    "included": [
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      397
+    ],
+    "omitted_lines_inside_selected_sections": [
+      89
+    ],
+    "extract_sha256": "37d6c4a09a5bdbcb852950095b14b1baeb629d1b73fe037390203e7e65d07cd4"
+  },
+  "CI": {
+    "doi": "10.5281/zenodo.25305518",
+    "files": {
+      "SHA256SUMS_PAPER_CI.txt": "a0455af16fd566a4d2d390097cde50a04f09bd2e42dabb4e2b06b029a7fa1bff",
+      "PAPER_CI_PRIMARY_INPUTS.zip": "0ec97e459b274fcbe2661f768a0aabc5bd31106471467f8daf123513491b309d",
+      "verify_paper_ci.py": "e52dbba57bebc22b1b8ee6a0c0d86830635905205c412c132d9ab8ba428162cb",
+      "ZENODO_CARD_PAPER_CI.md": "31d547a893e2f5d1fe36da9ea7d3a89cc9ecb558eb8057bff55e1a3f3a01433d",
+      "PAPER_CI_PERIOD_BOUNDS_CHARGE_INSTABILITY_BENDING_PRESSURE_CHIRAL_ARRESTS_GYROSCOPIC_SPLITTING_QUARTIC_WELLS_AND_RATE_ORDERING.md": "4edf5231bc6853035f50bfd0b63feb2ae9ef57de1d9d70189c83b25e0f1a6d06",
+      "README_PAPER_CI.md": "bd497e561b0fd4cb62ce08ec2cb5e188ba9440fbc961df95153e495c418b46c1"
+    },
+    "members": 74,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_ci.py",
+    "included": [
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404,
+      405
+    ],
+    "omitted_lines_inside_selected_sections": [
+      86
+    ],
+    "extract_sha256": "f39eb470c89d9c2f40f3c41d877aa61f3962fe3a2491852cf59c3bcf01408e82"
+  },
+  "CII": {
+    "doi": "10.5281/zenodo.25319005",
+    "files": {
+      "README_PAPER_CII.md": "4b6400c531374fe147c4911da602dd28f2f9a99fd2389e427fbb493bef864cc5",
+      "PAPER_CII_PRIMARY_INPUTS.zip": "3fc9f445dccfa80200d637b3ef2e191db6b1f0e39ba4c0d78b64d28d8b55bf3e",
+      "SHA256SUMS_PAPER_CII.txt": "926cc4217f1e44a3ad86ab6728c22cdbcd4d72b94982a87330b769e72e3a348a",
+      "PAPER_CII_INTERNAL_FORCE_REVERSAL_CYCLE_INDEX_RECONSTRUCTION_HIDDEN_COLLISION_SHAPE_DEFICIT_MOVING_FRAME_OPEN_REPLACEMENT_AND_TRANSVERSE_SLIP.md": "683bf713929ef6940f2b23ddd214b3ba25f209bcd3bbce28a51fc193c78a81b3",
+      "verify_paper_cii.py": "bb6b13566a2d68f9e539cf0f397a8141304bb8d988175494422f97dea1bc32e6",
+      "ZENODO_CARD_PAPER_CII.md": "bab82bcd94f87c7a4741aafe20a9c890763b11e4d9acf551903fb3e056ed8bde"
+    },
+    "members": 73,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_cii.py",
+    "included": [
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413
+    ],
+    "omitted_lines_inside_selected_sections": [
+      87
+    ],
+    "extract_sha256": "0b2caccb32f512acc78fe47d9a8296389f98c762a6aa350e3a395d7b78e27f07"
+  },
+  "CIII": {
+    "doi": "10.5281/zenodo.25320328",
+    "files": {
+      "README_PAPER_CIII.md": "52ebc49177f1ad9a2723e28ac4787900f3e33c313d222350417fff97bc2d4c07",
+      "PAPER_CIII_PRIMARY_INPUTS.zip": "2d49b3cc2562c8a8c90ff8b8b037ccaa1c9eb2d9fd339b7326a7a1f0011387c5",
+      "ZENODO_CARD_PAPER_CIII.md": "53dec876c761dcc61885bcd426ef1c0a75ef89b4218d6f9cef5d884386ea4c88",
+      "verify_paper_ciii.py": "cc9f9fd07c26f95e3af261a2933d02ebabdfece1e88ed9a1fd1d9df792f7d30c",
+      "PAPER_CIII_COMPRESSION_BOUNDS_RELATIVE_HOPF_BIRTH_CAUSAL_PRICE_CAUCHY_LOOPS_INVERSE_OPTICS_RETENTION_CONCENTRATION_LINKED_REFLECTIONS_AND_UPPER_ACTIVITY.md": "83dfa94d28fe71329890cd925147a4aafcc7f073e650c6bdcbdf88418547d85e",
+      "SHA256SUMS_PAPER_CIII.txt": "c58f44fe104ff2d011e51dc8f03a63e10d5d0b32c65ea5dd14fbbbe328740d68"
+    },
+    "members": 70,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_ciii.py",
+    "included": [
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420,
+      421
+    ],
+    "omitted_lines_inside_selected_sections": [
+      77,
+      80
+    ],
+    "extract_sha256": "c0f02ff81efbf803daee27b4455bf03e4db460d7559f006c33046858c16372c9"
+  },
+  "CIV": {
+    "doi": "10.5281/zenodo.25371178",
+    "files": {
+      "README_PAPER_CIV.md": "89405dc27b5419296d8de9360578ec86a953f568c70f850e698837d2e730e416",
+      "PAPER_CIV_RADIAL_FOLD_TURNING_ORDER_MEAN_DECAY_SECTOR_RIGIDITY_STRIP_COMPRESSION_COLOUR_TRANSPORT_LATE_PROBE_AND_PHASE_RETURN.md": "722c64e0ebb2ce2f0bf66adea9d5b4753f39a1213716e8e9a5d09fe8f572d4a1",
+      "verify_paper_civ.py": "b385e1d7bfffa30a890d4270de5b4987e4e9f4ba59df797225203162be5b1620",
+      "PAPER_CIV_PRIMARY_INPUTS.zip": "548dc105d5634971e2483835a9860c722df70d7a3fa73a9a77d97dd52be60d97",
+      "ZENODO_CARD_PAPER_CIV.md": "67e18d8963278582d36204b66085bb0865ad59f2c70eb4058fa22953d7d47c89",
+      "SHA256SUMS_PAPER_CIV.txt": "db8b2511c8b2c4f402cfdcff93d58bea9da7caa440becc00e272733c9ab3bd6b"
+    },
+    "members": 62,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_civ.py",
+    "included": [
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
+      428,
+      429
+    ],
+    "omitted_lines_inside_selected_sections": [
+      78
+    ],
+    "extract_sha256": "0507e7fdad1a481037cb5aa8595071fe67f8facc5e9b8865c847901beca4a8dc"
+  },
+  "CV": {
+    "doi": "10.5281/zenodo.25371446",
+    "files": {
+      "README_PAPER_CV.md": "b498128a312110fd5fef124aed20615cae338b3f4f5a9c147c6a85bac62a630f",
+      "verify_paper_cv.py": "bde90490de34425e523ab7e5870fde9ac34d24dbf914072a0af0d4e905b1dbcd",
+      "PAPER_CV_PRIMARY_INPUTS.zip": "35d4deb3ad5e598087e1ebf101f4fcf8f897088c649892e817af0cf3043c70c7",
+      "PAPER_CV_FIBRE_BIRTH_MOVING_CLOCKS_CUBIC_RETURN_RECEIVER_EXCHANGE_CONFINEMENT_REPLACEMENT_RIM_INERTIA_AND_FLUX_LOCKING.md": "ea7123d2f5529370d09836ca33c2ffcbf06fab9a6740f53ff1f22c403357a573",
+      "SHA256SUMS_PAPER_CV.txt": "e79900fbb7bf362c1f327c9f29fa118e0f1a10d33fa5720456a56a37b18a4e27",
+      "ZENODO_CARD_PAPER_CV.md": "f1ab635f5584c9d80ebceb7a09ef43110286b58373e48da2c25a3f2bf62e3cc4"
+    },
+    "members": 72,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_cv.py",
+    "included": [
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437
+    ],
+    "omitted_lines_inside_selected_sections": [
+      86
+    ],
+    "extract_sha256": "9bae794c51748e4f3aeca048cf497b1397e256f00a92cdd1b85503a2d5ffa7c3"
+  },
+  "CVI": {
+    "doi": "10.5281/zenodo.25371798",
+    "files": {
+      "SHA256SUMS_PAPER_CVI.txt": "6319ffaca8539fd2ff068433ecb44f516c09235ee5e516d7db883c534328bcef",
+      "PAPER_CVI_COUNTERFLOW_RETURN_SCATTERING_SENSITIVITY_CAUSAL_AREA_DRIFT_QUARTET_MEMORY_ROTOR_EXCHANGE_COLLISION_INVARIANTS_AND_OPEN_DECAY.md": "46a41bd1bf2d998947d027d15f5564071ca3188978c157d7e07c426104b9a44f",
+      "PAPER_CVI_PRIMARY_INPUTS.zip": "976232e2455755804555a31369005438bd24d9e68f3c1829b223afdbe0704171",
+      "verify_paper_cvi.py": "a4b671710149bd696b821d7afdbec1afb0db283ce6b0df20b57bc0e61df9c7ca",
+      "README_PAPER_CVI.md": "6f7430f987392047fdab9412ef0ce2b56e1ce457c9455cc5fd08b8622aacec24",
+      "ZENODO_CARD_PAPER_CVI.md": "2f204b0a1e0d4731ea3444d22c58edad89a47bd937c9de461a710e0cac07f2b2"
+    },
+    "members": 62,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_cvi.py",
+    "included": [
+      438,
+      439,
+      440,
+      441,
+      442,
+      443,
+      444,
+      445
+    ],
+    "omitted_lines_inside_selected_sections": [
+      80
+    ],
+    "extract_sha256": "270ba3b7289dca5f1e6cb4b22ea6b476746eb2092a5d1b7f1003ce47b2910886"
+  },
+  "CVII": {
+    "doi": "10.5281/zenodo.25395942",
+    "files": {
+      "SHA256SUMS_PAPER_CVII.txt": "d3e14bb06c6056cb31e5112e1ff9d6704054c24a53daeef5181ba616a4bdc7db",
+      "README_PAPER_CVII.md": "0e2717f6aeb62a8786e6bb0c9ae843403545cd01f4342a6ce132e12bf16af6f2",
+      "PAPER_CVII_SPIN_STRESS_BOUNDS_AREA_VISIBILITY_COLOUR_EQUIPARTITION_MEROMORPHIC_SHEETS_PHASE_CROSSINGS_FRAMED_LINKING_AND_MOVING_TUBES.md": "a43297961c6cd92742b4e1b5619590b075729b7b85b21c4eb40bec4d6e501f9e",
+      "verify_paper_cvii.py": "2dea1ff1a28030f3479f6a82d6e386eac6eb333053d4c6cf7d609a666951cd5a",
+      "ZENODO_CARD_PAPER_CVII.md": "2f14c002d4c97204edd5246dd3f3cfae7419fb53b58c59bc3a781b03f4202ef5",
+      "PAPER_CVII_PRIMARY_INPUTS.zip": "9a48843c4c6d80e2703eb12d029eea3fa8e0202e3247d9c6a283c45513853221"
+    },
+    "members": 80,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_cvii.py",
+    "included": [
+      446,
+      447,
+      448,
+      449,
+      450,
+      451,
+      452,
+      453
+    ],
+    "omitted_lines_inside_selected_sections": [
+      82
+    ],
+    "extract_sha256": "80ad90bc083f5a607b3ba5c5adc2fada5b085b451a1e2bc56e4ef697e28af638"
+  },
+  "CVIII": {
+    "doi": "10.5281/zenodo.25420131",
+    "files": {
+      "PAPER_CVIII_PRIMARY_INPUTS.zip": "73a515347671f96288b8fdc9524998cfcf98605ab7abfe792405dd0ec7b1e5b4",
+      "ZENODO_CARD_PAPER_CVIII.md": "c5c49e6ceaa98674b8d41ff193dd30d90d6b681b0e294855f7ba8a292b913c74",
+      "verify_paper_cviii.py": "6c1d355419363b144b88baa5f05b3cc606f9824e1a7f8ac927b9885f37143e37",
+      "SHA256SUMS_PAPER_CVIII.txt": "ff5703da8a5cd6055873200ba081525359a76879489a9392829e8e88d6da8929",
+      "README_PAPER_CVIII.md": "638e2ee2d4a7af29c269e2e9f1b12c14dd14585c0b7b14345c95ac1cb20705e7",
+      "PAPER_CVIII_NULL_WEIGHT_TRANSPORT_SLOW_CELL_ORBITS_CONE_OPENING_PROBE_RECOVERY_LINKED_SHELL_CROSSINGS_PERIODIC_COLLARS_DELAY_BUDGETS_AND_HIDDEN_VELOCITIES.md": "1a9e4f4e07493d9e2508877da05c61217e1f892738a47af591a093422a50d313"
+    },
+    "members": 71,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_cviii.py",
+    "included": [
+      454,
+      455,
+      456,
+      457,
+      458,
+      459,
+      460,
+      461
+    ],
+    "omitted_lines_inside_selected_sections": [
+      82
+    ],
+    "extract_sha256": "4425a19c8156d3e082014a67cda0ccbce77ddea2f0fc809a9edd0c74ea62cc9b"
+  },
+  "CIX": {
+    "doi": "10.5281/zenodo.25424670",
+    "files": {
+      "ZENODO_CARD_PAPER_CIX.md": "2c5641acf3252008335ff8aaa516caf5e1175e53c720874bd48ea925c824dedc",
+      "PAPER_CIX_BOUNDED_RAY_RETURN_TRANSVERSE_IMPULSES_COLOUR_WORK_SLIP_HOPF_REVERSAL_DEGREE_FOUR_ANTI_CONCENTRATION_ROTOR_SAVINGS_TWO_CAP_TIGHTNESS_AND_COMOVING_DRIFT.md": "be032678c986fd6a6822fb099ed1394c5e201df967a53ada97d1f96ec31d4084",
+      "PAPER_CIX_PRIMARY_INPUTS.zip": "a2c0dfbf04e2657843ab030469c2aede472fb43f060440f994d3e4a9d0b08dbc",
+      "verify_paper_cix.py": "a2dff87153c849e2673a2076f0cead23055dd209f18111716d976c34ffee4690",
+      "README_PAPER_CIX.md": "80c281460e17481a4876a079d92935f4a3c6606acaca464db858fb6a402f32da",
+      "SHA256SUMS_PAPER_CIX.txt": "da43e84404618709185e947258772530e1663605d86d178b3f04ec5c12c3f6d6"
+    },
+    "members": 62,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_cix.py",
+    "included": [
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      468,
+      469
+    ],
+    "omitted_lines_inside_selected_sections": [
+      88
+    ],
+    "extract_sha256": "e41e85ac1ff65ec33d0cae22a279ccc1b595d6b2f3e8949f3df6b48b0c4c2dd4"
+  },
+  "CX": {
+    "doi": "10.5281/zenodo.25440064",
+    "files": {
+      "PAPER_CX_SLOW_HELICAL_COLUMNS_PLANAR_MEMORY_TRANSVERSE_SHEAR_WORK_RETURN_BEND_STRAIN_PARTIAL_REPAYMENT_ORBITAL_RETURN_AND_CUBIC_DETUNING.md": "bf3a86e8b2dd532704517bb26d4b1b4cfa48f3a4d0f6043523eea91ce2a98805",
+      "verify_paper_cx.py": "7ee7abd1d3619f767acd150870620d362c32be8a8dd61839aec80f960454412b",
+      "SHA256SUMS_PAPER_CX.txt": "930823425df2df1a2fe229cad7541501fdf2558f4251d676b18788bf5b7f4656",
+      "PAPER_CX_PRIMARY_INPUTS.zip": "b1bbb4d542831766810218cfd8e892e2d7b776eeeabc172cd9a34f86b0e825f0",
+      "ZENODO_CARD_PAPER_CX.md": "cc5d4ba408b55dba2ffe1eb38d8500d12f4566a3cabd67b808ad886f93c3177b",
+      "README_PAPER_CX.md": "de585db10955683337e098235c4993ad51c2dd2d3a50dae04836674bf9dcaf9b"
+    },
+    "members": 66,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_cx.py",
+    "included": [
+      470,
+      471,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477
+    ],
+    "omitted_lines_inside_selected_sections": [
+      84
+    ],
+    "extract_sha256": "8099e7b84a1f6ba4f9e2d04f4db20116fdd7ad9ecc3c839d9170c0db4d82b31c"
+  },
+  "CXI": {
+    "doi": "10.5281/zenodo.25445447",
+    "files": {
+      "SHA256SUMS_PAPER_CXI.txt": "ef9caad32f62471d3685a37593337a8079f44af9a45d46790f8d72e43d3c0bfd",
+      "verify_paper_cxi.py": "e288587316ddb2850bb27bf8cf0f58e1a65fb1941b60022cfe7dbf326177ffaf",
+      "PAPER_CXI_QUINTIC_PHASE_FEEDBACK_POLARIZATION_SHEAR_MIRROR_OBSTRUCTION_TRANSVERSE_PENDULUM_SWING_DRIFT_SHAPE_REGULATION_IMPULSE_CLOCKS_AND_PARTIAL_RETURN.md": "f32809e6b4bed2807333c929f940363133a23137182320ad2ee396d46cfb77d9",
+      "ZENODO_CARD_PAPER_CXI.md": "87d0f8db85f1fd36381b2c24c867b96794962b2f97668ca7f3ef54744e8f7bee",
+      "README_PAPER_CXI.md": "ee74537a99e42e5cedad2e2fdd16a6b3a0582ec1e5199b18731d960f30dbd656",
+      "PAPER_CXI_PRIMARY_INPUTS.zip": "0260fbdbb5726fc059b6c154257c037fe88d9c3d02659bf717a363d8d5d3908b"
+    },
+    "members": 71,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_cxi.py",
+    "included": [
+      478,
+      479,
+      480,
+      481,
+      482,
+      483,
+      484,
+      485
+    ],
+    "omitted_lines_inside_selected_sections": [
+      81
+    ],
+    "extract_sha256": "d1e00d7ab0490661c55d5945599bd8a9cc1f5cffdc7c3500ec49ab1ccfda96f5"
+  },
+  "CXII": {
+    "doi": "10.5281/zenodo.25453367",
+    "files": {
+      "PAPER_CXII_PRIMARY_INPUTS.zip": "754db44a3623313b0ba88f1e97a5fca63305def29390dd181db9ede49d405c18",
+      "verify_paper_cxii.py": "06197d502a879dc841bb8a0844c3c2dc7849110fdae6b4d22cf36ab8bd38c006",
+      "README_PAPER_CXII.md": "5caaa977e8c667d36a2a17fb1a7f3dbe75f773994dff9d0bdcd94a945cfd806a",
+      "PAPER_CXII_MULTI_BAND_PHASE_ALIGNMENT_ERROR_OBSTRUCTIONS_FIBRE_RETURN_ORDERS_LOGARITHMIC_TRANSMISSION_RANK_OBSTRUCTION_ANGULAR_SPLITTING_INTEGER_MULTIPLICITY_AND_DIPOLE_SPIN_RETURN.md": "3f203ed3f735951ce1ffc9661eb3f89b700e4f8fff2000a7cbde2fe5eec5a09e",
+      "ZENODO_CARD_PAPER_CXII.md": "4b9e4ef20cf4e38aefa592c36bc4d6c064906382fe01fe8439d28019d5ce8f36",
+      "SHA256SUMS_PAPER_CXII.txt": "ff5b1f68ba39c813c78e06c9af0eaf89b8a51550727a7fc28443dca9e67be269"
+    },
+    "members": 63,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_cxii.py",
+    "included": [
+      486,
+      487,
+      488,
+      489,
+      490,
+      491,
+      492,
+      493
+    ],
+    "omitted_lines_inside_selected_sections": [
+      84
+    ],
+    "extract_sha256": "8df742b20933b39ead4d1d4f7874c4d6e66849077caa377bbbbf3f3c816c7454"
+  },
+  "CXIII": {
+    "doi": "10.5281/zenodo.25457463",
+    "files": {
+      "SHA256SUMS_PAPER_CXIII.txt": "ad8f31c44ffdb8c8f92d46a64380e568ee520efbba4bf0c130420d488f62b93f",
+      "verify_paper_cxiii.py": "53d773e4bc6977c127d0b6002d5c3a7ee48b68efbafeaf346e84dc7f6e921532",
+      "PAPER_CXIII_PRIMARY_INPUTS.zip": "bb4bfb20552c9a067587e064eaab61ef5e36a506dda8138d4ae18ed107fa5b97",
+      "PAPER_CXIII_AMPLITUDE_INDEPENDENT_ESCAPE_FLOORS_EXTERIOR_LAYER_REPLENISHMENT_ECHO_COMPRESSION_FEEDBACK_LATERAL_FLUX_AXIS_SWITCHING_STRONG_REVERSAL_CAUSAL_RETURN_AND_TRANSVERSE_EXCHANGE.md": "4257b5e4bd01afb2ac90020bdd2473f0e3cfb4de9f2e86ac6761e09fbdb8aa4c",
+      "README_PAPER_CXIII.md": "27a73aabce2bd9de89e4db421b7c4e9ea1cc3142b6289877df765be61708876f",
+      "ZENODO_CARD_PAPER_CXIII.md": "62a81e8bc0a6589764335f202323f0f4ada03d7d9bce16fbdeef34754d735627"
+    },
+    "members": 54,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_cxiii.py",
+    "included": [
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500,
+      501
+    ],
+    "omitted_lines_inside_selected_sections": [
+      84
+    ],
+    "extract_sha256": "655fc162722f330d3dd36f90f6bb6fa02a4f0b9ca0f6daef66c9bfeb1d8894f1"
+  },
+  "CXIV": {
+    "doi": "10.5281/zenodo.25460986",
+    "files": {
+      "PAPER_CXIV_NONLINEAR_LONG_WAVE_ESCAPE_FALSE_THREE_WIDTH_RETURNS_SINE_GORDON_REFOCUSING_FREE_COLUMN_ENCOUNTERS_SCALE_DRIFT_CONTACT_DELAY_REVERSE_RADIAL_CURRENT_AND_TRANSVERSE_IMPULSE.md": "425af92ff835679312a5e2213daf2fcd83387952a57c4d64b3c5f02ea5b7d522",
+      "SHA256SUMS_PAPER_CXIV.txt": "778744480bc811a458b5f4484c96f9176ec5a842705fa63191be5bf55f0e46a6",
+      "PAPER_CXIV_PRIMARY_INPUTS.zip": "e4a8b30f0ad375a6a694ffe6606eba99f9da0cebda5497d733416b08370fa25d",
+      "verify_paper_cxiv.py": "e93a3180d7797311b5a3e86c6dff1087492fd8e337599fe019d66bd566d8f254",
+      "README_PAPER_CXIV.md": "85f5b9b349dd16db28d832fbf7ec0749fe9b4d5f6f80067db16f213f2e0a1dc5",
+      "ZENODO_CARD_PAPER_CXIV.md": "0c1463da236dbb39f65bce9101f07d5142fb337b4840a2f259bb6d912a62104b"
+    },
+    "members": 54,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_cxiv.py",
+    "included": [
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508,
+      509
+    ],
+    "omitted_lines_inside_selected_sections": [
+      78
+    ],
+    "extract_sha256": "d05b0e4bc59aaf227a7a684b82b8cbcb7a7c1139b2d5a7445e333af4e702738a"
+  },
+  "CXV": {
+    "doi": "10.5281/zenodo.25518093",
+    "files": {
+      "ZENODO_CARD_PAPER_CXV.md": "376f2da5d268d693b331aca7995e9f5a9e92b98b4573bf56fad5080aa2ecc0bd",
+      "README_PAPER_CXV.md": "52556896e1ec7f79c4b0fc5cc407b93ff1a0a017e0bbcd7c25ebc33f3581924b",
+      "PAPER_CXV_SPLIT_TRAIN_NEIGHBOR_RECOVERY_POLARIZATION_COHERENCE_PLANAR_HOLONOMY_SCALE_RIGIDITY_LOOP_THICKNESS_LOADED_CORE_AND_JOINT_WIDTH_TURNS.md": "b4e6b42880c495e1c4a0f5f356681ed9988bb300b5a044fd40f958e5ef3593b2",
+      "SHA256SUMS_PAPER_CXV.txt": "0cf631eaf411238565f84b2d90641ab972f6d858384e8e7c8aaac033a9264f7a",
+      "verify_paper_cxv.py": "8101eebaf0a3c344a08bd8f2deb0149721b8f615dfec8882e160ffc01ccb71b2",
+      "PAPER_CXV_PRIMARY_INPUTS.zip": "9ec1263d0578bf63864c851ca25acbc30c9c8148297d50d376dfdd48c892a574"
+    },
+    "members": 60,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_cxv.py",
+    "included": [
+      510,
+      511,
+      512,
+      513,
+      514,
+      515,
+      516,
+      517
+    ],
+    "omitted_lines_inside_selected_sections": [
+      78
+    ],
+    "extract_sha256": "2bf731f0286fa361649a24346766c2cf0584ceeefc228e985e3f87e49f29dc73"
+  },
+  "CXVI": {
+    "doi": "10.5281/zenodo.25518389",
+    "files": {
+      "PAPER_CXVI_BALANCED_STRESS_REVERSALS_FREE_ENCOUNTERS_JOINT_CURRENTS_COUNTERORIENTATION_WORK_CUTS_MOVING_TOMOGRAPHY_HIDDEN_WORK_AND_EXTERIOR_RETURN.md": "88d464537cb09b16173406771c352ab308335390a9488646a0539442b7b77f2a",
+      "verify_paper_cxvi.py": "1d6b66d4df3b651593d8fce2f95b84b9ee9445f770bac5b9800c308b0a937bf2",
+      "PAPER_CXVI_PRIMARY_INPUTS.zip": "ade762d1b3b2e38d8a510cd8c70d5247dea36ca2657cf44df2524087322b1668",
+      "SHA256SUMS_PAPER_CXVI.txt": "bc4fcd71ab56291ddb386c1fd9a305c5c91ed4a1ee0889b62b439d5f6cb9e7d0",
+      "README_PAPER_CXVI.md": "8e657f309e3ffb3de242afc58d5dbe8ae54be7f547dbe693e980515e57f06e61",
+      "ZENODO_CARD_PAPER_CXVI.md": "a4c764936328f9af20b28604a96d7eeed8f153ba506792f68d0c343771bf5b4b"
+    },
+    "members": 71,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_cxvi.py",
+    "included": [
+      518,
+      519,
+      520,
+      521,
+      522,
+      523,
+      524,
+      525
+    ],
+    "omitted_lines_inside_selected_sections": [
+      78,
+      1004
+    ],
+    "extract_sha256": "cb41ae541446e5d3c1d0b0b429c515240a4127bdaf21785b276b5847eee39340"
+  },
+  "CXVII": {
+    "doi": "10.5281/zenodo.25525393",
+    "files": {
+      "SHA256SUMS_PAPER_CXVII.txt": "5f7e2ff5825e4446877115e4331235c34295bb310d0aa280e68df2f85905c6c7",
+      "ZENODO_CARD_PAPER_CXVII.md": "951de71b2919e1bda95e2e69b06dbbb374273e45f3eb44a0a5cd63fefda60999",
+      "README_PAPER_CXVII.md": "7f8c2b023c807020d3a1bedb83feadb4272934f70adc595c76cbbc60b84749f0",
+      "verify_paper_cxvii.py": "6642ff01cda2aa02daf2c3c4b44fc98e928a3d0745d9241520e0405832caa20e",
+      "PAPER_CXVII_PRIMARY_INPUTS.zip": "d9f2fdf236e2cf710560ecc39cf6ff2c2f736adbe02e87dbd0f7dff6aa3fe500",
+      "PAPER_CXVII_SEPARATED_SPIN_JOINT_MEANS_ROTOR_PHASE_ROTATION_SPECTRUM_EXCHANGE_RETURN_MOVING_SHELLS_HYPERBOLOID_SCALES_AND_TIMELIKE_CONTINUATION.md": "fe07b3b53c90b27903b1c4e7a58dc48b40e5e1f4d27eb4c049eaaf0f36c04754"
+    },
+    "members": 58,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_cxvii.py",
+    "included": [
+      526,
+      527,
+      528,
+      529,
+      530,
+      531,
+      532,
+      533
+    ],
+    "omitted_lines_inside_selected_sections": [
+      80
+    ],
+    "extract_sha256": "f56c392d363c16baddb1bf683355f358c3f1cd49afef43ce17f368594a21bbaf"
+  },
+  "CXVIII": {
+    "doi": "10.5281/zenodo.25537740",
+    "files": {
+      "PAPER_CXVIII_PRIMARY_INPUTS.zip": "e0a768040e9dc864ed9e6bf63da75ab1d983e036e306558de193b472c8af30e7",
+      "SHA256SUMS_PAPER_CXVIII.txt": "e0cd00844f44fe5a659b4567e5d6d5d20897307736dfde0df09db0c6f8356565",
+      "ZENODO_CARD_PAPER_CXVIII.md": "fdf9ea1b36c4092f91963205e77cf845b7b2aea4c0fa8d72f9f2257dabc0059c",
+      "PAPER_CXVIII_MUTUAL_EXCHANGE_CONTACT_RECONSTRUCTION_SLOW_SELECTION_COALESCENCE_PAIRING_RIGIDITY_SPIN_TRANSPORT_AND_NULL_EXTERIORS.md": "616d785c46469dde39a69851bb0ea5936e639880cf88d75ebef302d6a678c6b9",
+      "README_PAPER_CXVIII.md": "d777ad27cbf1caad0318ed9f3b39d1c495fc0a36b4a619c61d16fea257a1a645",
+      "verify_paper_cxviii.py": "d8a6dd7d6c3aff4992aba4bb8ab8d1e45a4e8efc29f1319618feea19873a3a3f"
+    },
+    "members": 70,
+    "check": "exit 0, standard mode",
+    "command": "python3 -IBS verify_paper_cxviii.py",
+    "included": [
+      534,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540,
+      541
+    ],
+    "omitted_lines_inside_selected_sections": [
+      80
+    ],
+    "extract_sha256": "cba05d12fd65f451d2db76174e379cbc1d29db6f006cd793edee6efc9378170f"
+  }
+}

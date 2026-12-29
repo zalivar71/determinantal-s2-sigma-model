@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-title: "The Determinantal S^2 Sigma Model: Monographs, Exact Benchmarks, and Verification Suite"
-message: "If you use these monographs, benchmark datasets, or verification scripts in your research, please cite this work using the metadata below."
+title: "S² — The Determinantal S² Sigma Model"
+message: "Research edition. Cite the exact version, the section used and any underlying published sources."
 type: software
 authors:
   - family-names: "Zuikov"
@@ -10,9 +10,8 @@ authors:
 license: "MIT"
 repository-code: "https://github.com/zalivar71/determinantal-s2-sigma-model"
 url: "https://github.com/zalivar71/determinantal-s2-sigma-model"
-version: "4.0.1"
-doi: "10.5281/zenodo.25010325"
-date-released: "2026-12-09"
+version: "5.0.0"
+doi: "10.5281/zenodo.25755031"
 keywords:
   - "determinantal sigma model"
   - "S^2 wave maps"
@@ -672,7 +671,7 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25609847"
     notes: "Packages 550–557; Concept DOI: 10.5281/zenodo.25579065"
-  - type: dataset
+  - type: data
     title: "3+1D FP64 GPU Nonlinear Wave-Vacuum Simulations, Verified JSON Audits, High-Resolution Figures, and Movies for the Determinantal S² Sigma Model (Runs 5–9, Dataset V1)"
     authors:
       - family-names: "Zuikov"
@@ -756,3 +755,10 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25745245"
     notes: "Packages 665–695 (Milestone 130th Monograph, 31-Package Consolidation); Concept DOI: 10.5281/zenodo.25745244"
+  - type: generic
+    title: "S² — The Determinantal S² Sigma Model: Fifth Research Edition (v5.0.0, Studies 1–724)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25755031"
+    notes: "Version 5.0.0 Hard Freeze; Concept DOI: 10.5281/zenodo.25755030"

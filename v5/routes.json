@@ -1,0 +1,2567 @@
+[
+  {
+    "id": "Q01",
+    "question": "What is assumed at the start?",
+    "answer": "A smooth sphere-valued map on flat 3+1 spacetime, the determinant action at α = 0 and the regular branch D > 0. Uniqueness of this starting point remains open.",
+    "step": "0.1",
+    "path": "BLIND/00-field.md#s0.1",
+    "scope": "No selection of an action among alternatives.",
+    "previous": [],
+    "review": "docs/BLIND_00_DETERMINANTAL_S2_MODEL.md#review",
+    "kind": "input"
+  },
+  {
+    "id": "Q02",
+    "question": "How do I restart a calculation?",
+    "answer": "Specify the map and its tangent momentum on the same slice, the reference and the boundary data. Integrated charges alone lose information.",
+    "step": "0.2",
+    "path": "BLIND/00-field.md#s0.2",
+    "scope": "Pointwise recovery does not guarantee a global trajectory.",
+    "previous": [
+      "0.1"
+    ],
+    "review": "docs/BLIND_00_DETERMINANTAL_S2_MODEL.md#review",
+    "kind": "identity"
+  },
+  {
+    "id": "Q03",
+    "question": "How can a persistent object be distinguished from a passing wave?",
+    "answer": "Track work in moving and nested regions, control outgoing flux and repeat before boundary return. A bright maximum alone fails this test.",
+    "step": "10.6",
+    "path": "BLIND/10-tests.md#s10.6",
+    "scope": "The theorem needs two inequalities throughout the interval.",
+    "previous": [
+      "0.4"
+    ],
+    "review": "docs/BLIND_00_DETERMINANTAL_S2_MODEL.md#review",
+    "kind": "reduction"
+  },
+  {
+    "id": "Q04",
+    "question": "Does a displaced ring return?",
+    "answer": "Some preparations recover part of a displacement. Check both conjugate data and the radiated fraction before claiming recurrence.",
+    "step": "6.5",
+    "path": "BLIND/06-rings.md#s6.5",
+    "scope": "No degree transport follows from a radial scalar pulse.",
+    "previous": [
+      "4.3",
+      "4.4"
+    ],
+    "review": "docs/BLIND_00_DETERMINANTAL_S2_MODEL.md#review",
+    "kind": "numerical"
+  },
+  {
+    "id": "Q05",
+    "question": "How can a single field produce several effective descriptions?",
+    "answer": "Averaging separates slow exchange from fast phases under a scale assumption. Count each additional assumption explicitly.",
+    "step": "3.4",
+    "path": "BLIND/03-cells.md#s3.4",
+    "scope": "Control on growing slow intervals is distinct from eternal recurrence.",
+    "previous": [
+      "3.2"
+    ],
+    "review": "docs/BLIND_00_DETERMINANTAL_S2_MODEL.md#review",
+    "kind": "reduction"
+  },
+  {
+    "id": "Q06",
+    "question": "Does a unit link give the proton?",
+    "answer": "It provides a topological sector. A common stable state, measured current and independent mass scale are still missing.",
+    "step": "7.2",
+    "path": "BLIND/07-hopf.md#s7.2",
+    "scope": "Free static scaling makes no prediction about fixed nonzero momenta.",
+    "previous": [
+      "7.1"
+    ],
+    "review": "docs/BLIND_01_PROTON.md#review",
+    "kind": "obstruction"
+  },
+  {
+    "id": "Q07",
+    "question": "What would a PRad comparison measure?",
+    "answer": "An electric form factor needs the measured current operator. Fitting a geometric radius and transforming the work density does not specify that operator.",
+    "step": "7.3",
+    "path": "BLIND/07-hopf.md#s7.3",
+    "scope": "No stationary internal levels follow from these data.",
+    "previous": [
+      "7.1"
+    ],
+    "review": "docs/BLIND_01_PROTON.md#review",
+    "kind": "construction"
+  },
+  {
+    "id": "Q08",
+    "question": "Has the neutron–proton splitting been derived?",
+    "answer": "Orientation can change a relative energy on a rotor. The two observed charge states and their mass difference have no unique derivation here.",
+    "step": "7.3",
+    "path": "BLIND/07-hopf.md#s7.3",
+    "scope": "No stationary internal levels follow from these data.",
+    "previous": [
+      "7.1"
+    ],
+    "review": "docs/BLIND_01_PROTON.md#review",
+    "kind": "construction"
+  },
+  {
+    "id": "Q09",
+    "question": "Does weak interaction identify a neutrino?",
+    "answer": "Small response can follow from polarization or overlap. Identification also requires reproducible production, mixing and detection amplitudes.",
+    "step": "2.2",
+    "path": "BLIND/02-waves.md#s2.2",
+    "scope": "Integrated cancellation is weaker than section neutrality.",
+    "previous": [
+      "2.1"
+    ],
+    "review": "docs/BLIND_02_NEUTRINO.md#review",
+    "kind": "construction"
+  },
+  {
+    "id": "Q10",
+    "question": "Does merger imply nuclear binding?",
+    "answer": "Check a relaxed energy against separated states in the same sector after radiation has left. A transient common region is insufficient.",
+    "step": "8.2",
+    "path": "BLIND/08-assemblies.md#s8.2",
+    "scope": "Strict static binding by positive infima fails in this class.",
+    "previous": [
+      "7.2",
+      "8.1"
+    ],
+    "review": "docs/BLIND_03_NUCLEAR_BINDING.md#review",
+    "kind": "obstruction"
+  },
+  {
+    "id": "Q11",
+    "question": "Can one merger predict primordial abundances?",
+    "answer": "Reaction rates, reverse channels, freeze-out and a thermal history remain necessary. The merger test supplies no abundance.",
+    "step": "8.2",
+    "path": "BLIND/08-assemblies.md#s8.2",
+    "scope": "Strict static binding by positive infima fails in this class.",
+    "previous": [
+      "7.2",
+      "8.1"
+    ],
+    "review": "docs/BLIND_03_NUCLEAR_BINDING.md#review",
+    "kind": "obstruction"
+  },
+  {
+    "id": "Q12",
+    "question": "Are there two massless light modes?",
+    "answer": "The constant background has two tangent directions. On the homogeneous rotating background one branch has a gap. A universal light sector is open.",
+    "step": "1.1",
+    "path": "BLIND/01-medium.md#s1.1",
+    "scope": "No selection of a distant state.",
+    "previous": [
+      "0.2"
+    ],
+    "review": "docs/BLIND_04_LIGHT_AND_CHARGE.md#review",
+    "kind": "identity"
+  },
+  {
+    "id": "Q13",
+    "question": "Is there an electric inverse-square force?",
+    "answer": "A bounded conserved excess gives zero time-averaged net current flux. Inferring the absence of a scalar monopole also requires a controlled far remainder. No universal signed force is derived.",
+    "step": "1.6",
+    "path": "BLIND/01-medium.md#s1.6",
+    "scope": "Coarse data can lose local constraints. A family of six independent readings does not establish six independent local variables.",
+    "previous": [
+      "0.3",
+      "1.3",
+      "1.4"
+    ],
+    "review": "docs/BLIND_04_LIGHT_AND_CHARGE.md#review",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q14",
+    "question": "What is missing for hydrogen?",
+    "answer": "A stable light carrier, a signed static monopole coupling and a rule for discrete action are all needed. The value 137 is not a prediction here.",
+    "step": "1.6",
+    "path": "BLIND/01-medium.md#s1.6",
+    "scope": "Coarse data can lose local constraints. A family of six independent readings does not establish six independent local variables.",
+    "previous": [
+      "0.3",
+      "1.3",
+      "1.4"
+    ],
+    "review": "docs/BLIND_04_LIGHT_AND_CHARGE.md#review",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q15",
+    "question": "Can waves create a particle pair?",
+    "answer": "A change in the number of polar contours is measurable. Two separated opposite local link indices require independent boundary certificates.",
+    "step": "9.2",
+    "path": "BLIND/09-encounters.md#s9.2",
+    "scope": "One isolated root is insufficient for spectral completeness.",
+    "previous": [
+      "2.4"
+    ],
+    "review": "docs/BLIND_04_LIGHT_AND_CHARGE.md#review",
+    "kind": "numerical"
+  },
+  {
+    "id": "Q16",
+    "question": "Does a closed cycle fix Planck’s constant?",
+    "answer": "Integer winding counts turns. The canonical action integral can vary continuously in smooth families.",
+    "step": "0.5",
+    "path": "BLIND/00-field.md#s0.5",
+    "scope": "One signed turn does not set the action integral.",
+    "previous": [
+      "0.2"
+    ],
+    "review": "docs/BLIND_05_SPIN_AND_QUANTUM_PHASE.md#review",
+    "kind": "counterexample"
+  },
+  {
+    "id": "Q17",
+    "question": "What does Bell’s bound test?",
+    "answer": "With local bounded outcomes in [−1,1] and one setting-independent distribution the CHSH magnitude is at most two. Finite propagation alone does not supply these statistical assumptions. For fixed outcomes a, b, c, d the magnitude of a(c+d)+b(c−d) is at most |c+d|+|c−d| ≤ 2. Integrate with that same distribution.",
+    "step": "10.5",
+    "path": "BLIND/10-tests.md#s10.5",
+    "scope": "A slice does not certify later ownership.",
+    "previous": [
+      "10.4"
+    ],
+    "review": "docs/BLIND_05_SPIN_AND_QUANTUM_PHASE.md#review",
+    "kind": "construction"
+  },
+  {
+    "id": "Q18",
+    "question": "Does a double cover force half-integer spin?",
+    "answer": "A nontrivial return class permits a sign choice in a lifted description. Its realization as a measured spin requires a state rule.",
+    "step": "8.5",
+    "path": "BLIND/08-assemblies.md#s8.5",
+    "scope": "Signed count and number of passages require separate bounds.",
+    "previous": [
+      "0.5",
+      "8.3"
+    ],
+    "review": "docs/BLIND_05_SPIN_AND_QUANTUM_PHASE.md#review",
+    "kind": "reduction"
+  },
+  {
+    "id": "Q19",
+    "question": "Is the Born rule derived?",
+    "answer": "A deterministic propagation law evolves prescribed data. A common ensemble and a measurement rule yielding the observed frequencies remain open.",
+    "step": "10.5",
+    "path": "BLIND/10-tests.md#s10.5",
+    "scope": "A slice does not certify later ownership.",
+    "previous": [
+      "10.4"
+    ],
+    "review": "docs/BLIND_05_SPIN_AND_QUANTUM_PHASE.md#review",
+    "kind": "construction"
+  },
+  {
+    "id": "Q20",
+    "question": "Does eliminating a free G recover gravity?",
+    "answer": "Conditional response coefficients exist. A universal source, force and common clock for distinct bodies have not been obtained.",
+    "step": "9.8",
+    "path": "BLIND/09-encounters.md#s9.8",
+    "scope": "This is an asymptotic response in an open weak family. The controlled path has vanishing total excess. It supplies neither a universal sign nor a second bound turn.",
+    "previous": [
+      "9.7",
+      "2.5"
+    ],
+    "review": "docs/BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md#review",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q21",
+    "question": "What about SPARC rotation curves?",
+    "answer": "The earlier scalar test left a 0.668 dex discrepancy. Transferring that number to the pure branch would require deriving the same source and background.",
+    "step": "9.8",
+    "path": "BLIND/09-encounters.md#s9.8",
+    "scope": "This is an asymptotic response in an open weak family. The controlled path has vanishing total excess. It supplies neither a universal sign nor a second bound turn.",
+    "previous": [
+      "9.7",
+      "2.5"
+    ],
+    "review": "docs/BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md#review",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q22",
+    "question": "Is the sound horizon predicted?",
+    "answer": "The early medium, its sound mode and the clocks used at both ends must follow one history. A late distance fit cannot determine all three.",
+    "step": "1.4",
+    "path": "BLIND/01-medium.md#s1.4",
+    "scope": "Separate convergence, and the connection between different exteriors, require proof.",
+    "previous": [
+      "0.4"
+    ],
+    "review": "docs/BLIND_07_LATE_COSMOLOGY.md#review",
+    "kind": "identity"
+  },
+  {
+    "id": "Q23",
+    "question": "Does D > 0 cut off ultraviolet modes?",
+    "answer": "Regularity constrains derivatives jointly. A sufficiently small amplitude allows short wavelengths. A Planck spectrum still needs a statistical derivation.",
+    "step": "2.1",
+    "path": "BLIND/02-waves.md#s2.1",
+    "scope": "Total work diverges in an infinite transverse plane.",
+    "previous": [
+      "0.2"
+    ],
+    "review": "docs/BLIND_07_LATE_COSMOLOGY.md#review",
+    "kind": "construction"
+  },
+  {
+    "id": "Q24",
+    "question": "Could a ring be the electron?",
+    "answer": "A moving concentration is a candidate for further tests. Its mass, electric response, spin and lifetime have not been derived together.",
+    "step": "6.5",
+    "path": "BLIND/06-rings.md#s6.5",
+    "scope": "No degree transport follows from a radial scalar pulse.",
+    "previous": [
+      "4.3",
+      "4.4"
+    ],
+    "review": "docs/BLIND_08_ELECTRON.md#review",
+    "kind": "numerical"
+  },
+  {
+    "id": "Q25",
+    "question": "Can distinct encounter results be joined?",
+    "answer": "Only after matching the complete outgoing and incoming states, domain and boundary history. Equal totals alone allow different continuations.",
+    "step": "9.5",
+    "path": "BLIND/09-encounters.md#s9.5",
+    "scope": "A complete product table is insufficient for a common history.",
+    "previous": [
+      "9.3"
+    ],
+    "review": "docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md#review",
+    "kind": "identity"
+  },
+  {
+    "id": "Q26",
+    "question": "Which vacuum is selected?",
+    "answer": "Constant and rotating references give different spectra. The choice of observed reference is still external.",
+    "step": "1.1",
+    "path": "BLIND/01-medium.md#s1.1",
+    "scope": "No selection of a distant state.",
+    "previous": [
+      "0.2"
+    ],
+    "review": "docs/BLIND_00_DETERMINANTAL_S2_MODEL.md#review",
+    "kind": "identity"
+  },
+  {
+    "id": "Q27",
+    "question": "How would I test the whole proposal independently?",
+    "answer": "Start from the declared action, reproduce one consequence, retain its hypotheses and compare only after defining the same observable.",
+    "step": "0.1",
+    "path": "BLIND/00-field.md#s0.1",
+    "scope": "No selection of an action among alternatives.",
+    "previous": [],
+    "review": "docs/BLIND_00_DETERMINANTAL_S2_MODEL.md#review",
+    "kind": "input"
+  },
+  {
+    "id": "Q28",
+    "question": "Does common optical geometry imply the equivalence principle?",
+    "answer": "Compare inertial and gradient responses of two different compact solutions. A ray calculation alone leaves this comparison open.",
+    "step": "1.2",
+    "path": "BLIND/01-medium.md#s1.2",
+    "scope": "Only a per-area disturbance on an assigned exterior.",
+    "previous": [
+      "1.1"
+    ],
+    "review": "docs/BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md#review",
+    "kind": "construction"
+  },
+  {
+    "id": "Q29",
+    "question": "Would a resonator cancel optical anisotropy?",
+    "answer": "Cancellation requires the material length and clock to transform with the same cone. Their joint response is an independent test.",
+    "step": "1.2",
+    "path": "BLIND/01-medium.md#s1.2",
+    "scope": "Only a per-area disturbance on an assigned exterior.",
+    "previous": [
+      "1.1"
+    ],
+    "review": "docs/BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md#review",
+    "kind": "construction"
+  },
+  {
+    "id": "Q30",
+    "question": "Can quasar spectra detect a common clock drift?",
+    "answer": "A common multiplier cancels from frequency ratios. Species-dependent changes require a separate calculation of the dimensionless ratio.",
+    "step": "1.4",
+    "path": "BLIND/01-medium.md#s1.4",
+    "scope": "Separate convergence, and the connection between different exteriors, require proof.",
+    "previous": [
+      "0.4"
+    ],
+    "review": "docs/BLIND_07_LATE_COSMOLOGY.md#review",
+    "kind": "identity"
+  },
+  {
+    "id": "Q31",
+    "question": "Can small-angle transport predict large-angle spin correlations?",
+    "answer": "At a right angle the momentum transfer divided by the centre-of-mass momentum is √2. A small-transfer expansion lacks control there.",
+    "step": "7.1",
+    "path": "BLIND/07-hopf.md#s7.1",
+    "scope": "Linking parity does not determine the sign of a local charge.",
+    "previous": [
+      "0.2"
+    ],
+    "review": "docs/BLIND_01_PROTON.md#review",
+    "kind": "construction"
+  },
+  {
+    "id": "Q32",
+    "question": "Do analogous patterns predict detector counts?",
+    "answer": "Geometry alone gives neither ATLAS rates nor a material response in FeGe. Each comparison needs a preparation and detector map.",
+    "step": "1.1",
+    "path": "BLIND/01-medium.md#s1.1",
+    "scope": "No selection of a distant state.",
+    "previous": [
+      "0.2"
+    ],
+    "review": "docs/BLIND_00_DETERMINANTAL_S2_MODEL.md#review",
+    "kind": "identity"
+  },
+  {
+    "id": "Q33",
+    "question": "Must a linked core contain quarks?",
+    "answer": "Different preimages describe one map. No constituent spectrum or scattering law follows from counting them.",
+    "step": "7.1",
+    "path": "BLIND/07-hopf.md#s7.1",
+    "scope": "Linking parity does not determine the sign of a local charge.",
+    "previous": [
+      "0.2"
+    ],
+    "review": "docs/BLIND_01_PROTON.md#review",
+    "kind": "construction"
+  },
+  {
+    "id": "Q34",
+    "question": "Is the Berry connection a new free field?",
+    "answer": "Its curvature is the pullback of a two-form on the sphere. Its rank is at most two, and it has no independent initial data.",
+    "step": "1.6",
+    "path": "BLIND/01-medium.md#s1.6",
+    "scope": "Coarse data can lose local constraints. A family of six independent readings does not establish six independent local variables.",
+    "previous": [
+      "0.3",
+      "1.3",
+      "1.4"
+    ],
+    "review": "docs/BLIND_04_LIGHT_AND_CHARGE.md#review",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q35",
+    "question": "Can early and late distance estimates be combined?",
+    "answer": "Use the same clock, redshift, background evolution and acoustic ruler throughout. Mixed dictionaries can conceal an inconsistency.",
+    "step": "1.4",
+    "path": "BLIND/01-medium.md#s1.4",
+    "scope": "Separate convergence, and the connection between different exteriors, require proof.",
+    "previous": [
+      "0.4"
+    ],
+    "review": "docs/BLIND_07_LATE_COSMOLOGY.md#review",
+    "kind": "identity"
+  },
+  {
+    "id": "Q36",
+    "question": "Do stabilized cores survive the pure limit?",
+    "answer": "Positive α changes the scaling balance. Continuation to zero requires uniform localization and regularity estimates.",
+    "step": "8.1",
+    "path": "BLIND/08-assemblies.md#s8.1",
+    "scope": "Disjoint support and disjoint enclosing balls are different conditions.",
+    "previous": [
+      "7.1"
+    ],
+    "review": "docs/BLIND_03_NUCLEAR_BINDING.md#review",
+    "kind": "construction"
+  },
+  {
+    "id": "Q37",
+    "question": "Can three directions exchange work repeatedly?",
+    "answer": "In a prepared periodic system the leading slow return takes about 3.31036 slow-time units. The approximation has a finite control interval.",
+    "step": "3.4",
+    "path": "BLIND/03-cells.md#s3.4",
+    "scope": "Control on growing slow intervals is distinct from eternal recurrence.",
+    "previous": [
+      "3.2"
+    ],
+    "review": "docs/BLIND_00_DETERMINANTAL_S2_MODEL.md#review",
+    "kind": "reduction"
+  },
+  {
+    "id": "Q38",
+    "question": "Can two regions exchange internally at zero mechanical flux?",
+    "answer": "Yes in a prepared open-line solution. The internal moment changes even when mechanical transfer vanishes.",
+    "step": "4.9",
+    "path": "BLIND/04-layers.md#s4.9",
+    "scope": "An open line, a limit of oscillations and a repeating family have separate hypotheses.",
+    "previous": [
+      "4.7",
+      "4.8"
+    ],
+    "review": "docs/BLIND_00_DETERMINANTAL_S2_MODEL.md#review",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q39",
+    "question": "Can smooth data generate a closed line?",
+    "answer": "A local fold can create a regular contour. Linking, localization and subsequent survival need further checks.",
+    "step": "6.6",
+    "path": "BLIND/06-rings.md#s6.6",
+    "scope": "The local construction, the discrete samples and global persistence are different claims.",
+    "previous": [
+      "6.3",
+      "5.5"
+    ],
+    "review": "",
+    "kind": "construction"
+  },
+  {
+    "id": "Q40",
+    "question": "How much radial displacement returns?",
+    "answer": "In experiment 34A the late residual is at most 9.71% of the initial offset for either perturbation sign. This tests one coordinate.",
+    "step": "6.7",
+    "path": "BLIND/06-rings.md#s6.7",
+    "scope": "The compared releases match initial longitudinal momentum. Their axial integrals and initial works differ.",
+    "previous": [
+      "6.6",
+      "8.6"
+    ],
+    "review": "",
+    "kind": "numerical"
+  },
+  {
+    "id": "Q41",
+    "question": "What survives a sideways disturbance?",
+    "answer": "A winding survives while the defining projection avoids zero on its boundary. Loss of that condition ends the certificate.",
+    "step": "5.5",
+    "path": "BLIND/05-tubes.md#s5.5",
+    "scope": "Degree controls a sum over components while the wall excludes the chosen values.",
+    "previous": [
+      "5.1",
+      "0.3"
+    ],
+    "review": "",
+    "kind": "bound"
+  },
+  {
+    "id": "Q42",
+    "question": "How long can two local claims be combined?",
+    "answer": "Use the intersection of their certified time ranges with compatible data. Neither interval can extend the other.",
+    "step": "7.5",
+    "path": "BLIND/07-hopf.md#s7.5",
+    "scope": "The duration bound uses a quiet exterior and simultaneous full coverage across a fixed gap.",
+    "previous": [
+      "5.5",
+      "7.1"
+    ],
+    "review": "",
+    "kind": "bound"
+  },
+  {
+    "id": "Q43",
+    "question": "Can a whole packet train look like one number?",
+    "answer": "For co-moving equatorial profiles an axial linear transmission reading depends on the integrated squared derivative. Distinct profiles can agree.",
+    "step": "2.5",
+    "path": "BLIND/02-waves.md#s2.5",
+    "scope": "The transmitted linear map presupposes a common axis, synchronized comparisons and crossing modes.",
+    "previous": [
+      "1.5",
+      "2.1"
+    ],
+    "review": "",
+    "kind": "identity"
+  },
+  {
+    "id": "Q44",
+    "question": "Does a late peak prove a period?",
+    "answer": "Compare several successive phases of the full state against a freely propagating control. A single delayed maximum leaves the period open.",
+    "step": "4.5",
+    "path": "BLIND/04-layers.md#s4.5",
+    "scope": "Recovery of a sign leaves the magnitude, support and next source to be checked.",
+    "previous": [
+      "0.6",
+      "4.2"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q45",
+    "question": "Did the wake cause the later change?",
+    "answer": "A temporal ordering or amplitude difference cannot isolate causation. Change the wake independently while preserving the incoming state.",
+    "step": "9.6",
+    "path": "BLIND/09-encounters.md#s9.6",
+    "scope": "Equal initial totals alone cannot match the incident states.",
+    "previous": [
+      "9.1",
+      "0.3"
+    ],
+    "review": "",
+    "kind": "identity"
+  },
+  {
+    "id": "Q46",
+    "question": "How can motion be separated from shape change?",
+    "answer": "Compare translated profiles, momentum flux and motion of the work centre. A contour can deform while work passes through.",
+    "step": "8.6",
+    "path": "BLIND/08-assemblies.md#s8.6",
+    "scope": "A continuously tracked region can change shape and velocity.",
+    "previous": [
+      "0.6",
+      "8.2"
+    ],
+    "review": "",
+    "kind": "bound"
+  },
+  {
+    "id": "Q47",
+    "question": "Can a receiving region retransmit a disturbance?",
+    "answer": "A later response is measurable. Isolate direct propagation and require an independent second readout before inferring a relay.",
+    "step": "9.6",
+    "path": "BLIND/09-encounters.md#s9.6",
+    "scope": "Equal initial totals alone cannot match the incident states.",
+    "previous": [
+      "9.1",
+      "0.3"
+    ],
+    "review": "",
+    "kind": "identity"
+  },
+  {
+    "id": "Q48",
+    "question": "What can equal totals hide?",
+    "answer": "Different internal phases and gradients can preserve integrals on one slice and change the next response.",
+    "step": "9.7",
+    "path": "BLIND/09-encounters.md#s9.7",
+    "scope": "An observable internal orientation need not stay in a compact region once the probe leaves.",
+    "previous": [
+      "9.6",
+      "1.4"
+    ],
+    "review": "",
+    "kind": "counterexample"
+  },
+  {
+    "id": "Q49",
+    "question": "Can oscillation continue forever?",
+    "answer": "A restricted line solution admits continuing exchange. Stability under unrestricted three-dimensional perturbations is open.",
+    "step": "4.6",
+    "path": "BLIND/04-layers.md#s4.6",
+    "scope": "The argument requires the symmetric line and an isolated root. It does not extend through transverse contact in a finite three-dimensional realization.",
+    "previous": [
+      "4.5",
+      "1.1"
+    ],
+    "review": "",
+    "kind": "bound"
+  },
+  {
+    "id": "Q50",
+    "question": "Does a phase return reconstruct a state?",
+    "answer": "Recover momentum and spatial derivatives as well as the map. One returning phase does not determine the remaining data.",
+    "step": "4.7",
+    "path": "BLIND/04-layers.md#s4.7",
+    "scope": "The coefficient is a derivative at zero amplitude and small transverse wave number for a fixed number of turns.",
+    "previous": [
+      "4.6",
+      "2.5"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q51",
+    "question": "Did exactly the same ring come back?",
+    "answer": "Experiment 27 matched several totals on cutouts for both signs. The free continuations of those preparations remain untested here.",
+    "step": "6.7",
+    "path": "BLIND/06-rings.md#s6.7",
+    "scope": "The compared releases match initial longitudinal momentum. Their axial integrals and initial works differ.",
+    "previous": [
+      "6.6",
+      "8.6"
+    ],
+    "review": "",
+    "kind": "numerical"
+  },
+  {
+    "id": "Q52",
+    "question": "How is a genuine three-way contribution isolated?",
+    "answer": "Subtract all eight signed subset histories with the same clock and geometry. Pair terms alone can imitate a collective response.",
+    "step": "8.7",
+    "path": "BLIND/08-assemblies.md#s8.7",
+    "scope": "A finite contrast can be generated by one interacting pair. Ring identity and autonomous binding are unresolved.",
+    "previous": [
+      "8.3",
+      "9.7",
+      "6.7"
+    ],
+    "review": "",
+    "kind": "numerical"
+  },
+  {
+    "id": "Q53",
+    "question": "What changes under a roll of one pair?",
+    "answer": "The mixed change at time 33.3 reverses between zero and ninety degrees. One interacting pair suffices for that sign change.",
+    "step": "8.7",
+    "path": "BLIND/08-assemblies.md#s8.7",
+    "scope": "A finite contrast can be generated by one interacting pair. Ring identity and autonomous binding are unresolved.",
+    "previous": [
+      "8.3",
+      "9.7",
+      "6.7"
+    ],
+    "review": "",
+    "kind": "numerical"
+  },
+  {
+    "id": "Q54",
+    "question": "Can a compact outcome be excluded in advance?",
+    "answer": "Lower bounds on work in separated zones limit the share that fits inside a region of given diameter.",
+    "step": "10.8",
+    "path": "BLIND/10-tests.md#s10.8",
+    "scope": "The energy cap below uses finite total energy and a quiet exterior. Subtracting a rotating background need not preserve its inequalities.",
+    "previous": [
+      "10.3",
+      "8.7"
+    ],
+    "review": "",
+    "kind": "bound"
+  },
+  {
+    "id": "Q55",
+    "question": "Can matching local balances imitate a return?",
+    "answer": "Yes. Compare maps and momenta at multiple phases, with incoming and outgoing boundary terms retained.",
+    "step": "10.9",
+    "path": "BLIND/10-tests.md#s10.9",
+    "scope": "A failure of this inference does not rule out a localized relative cycle. No complete three-dimensional example passes all tests here.",
+    "previous": [
+      "10.8",
+      "4.6",
+      "9.7"
+    ],
+    "review": "",
+    "kind": "counterexample"
+  },
+  {
+    "id": "Q56",
+    "question": "Does the full three-dimensional state recur?",
+    "answer": "Two preparations passed early phase checks. After twelve periods the discrepancies reached 14.97% and 21.36%.",
+    "step": "4.8",
+    "path": "BLIND/04-layers.md#s4.8",
+    "scope": "The observations are finite and sampled. Neither periodicity nor a restoring family at fixed total work follows.",
+    "previous": [
+      "4.6",
+      "4.7",
+      "10.9"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q57",
+    "question": "Is the initial size restored?",
+    "answer": "More than 98% of a five-percent scale perturbation remained. The declared recovery threshold was at most fifty percent.",
+    "step": "4.8",
+    "path": "BLIND/04-layers.md#s4.8",
+    "scope": "The observations are finite and sampled. Neither periodicity nor a restoring family at fixed total work follows.",
+    "previous": [
+      "4.6",
+      "4.7",
+      "10.9"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q58",
+    "question": "Could ordinary linear propagation mimic the signal?",
+    "answer": "In a weak test the early discrepancy is close to the linear control. The ordering of the components matters.",
+    "step": "4.8",
+    "path": "BLIND/04-layers.md#s4.8",
+    "scope": "The observations are finite and sampled. Neither periodicity nor a restoring family at fixed total work follows.",
+    "previous": [
+      "4.6",
+      "4.7",
+      "10.9"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q59",
+    "question": "Where could an intermediary come from?",
+    "answer": "A changed region can affect a later encounter. Exclude direct paths and match the outgoing and incoming states before assigning it that role.",
+    "step": "9.8",
+    "path": "BLIND/09-encounters.md#s9.8",
+    "scope": "This is an asymptotic response in an open weak family. The controlled path has vanishing total excess. It supplies neither a universal sign nor a second bound turn.",
+    "previous": [
+      "9.7",
+      "2.5"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q60",
+    "question": "Can transverse approach coexist with axial separation?",
+    "answer": "The two projections can have different signs in the prepared expansion. This geometry does not establish a universal attraction.",
+    "step": "9.8",
+    "path": "BLIND/09-encounters.md#s9.8",
+    "scope": "This is an asymptotic response in an open weak family. The controlled path has vanishing total excess. It supplies neither a universal sign nor a second bound turn.",
+    "previous": [
+      "9.7",
+      "2.5"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q61",
+    "question": "Has a linked pair been born from waves?",
+    "answer": "Experiment 50.2 showed zero, two, three and zero closed lines. The measured mutual links were zero.",
+    "step": "6.8",
+    "path": "BLIND/06-rings.md#s6.8",
+    "scope": "Stored time slices give neither continuous certification between slices nor a topological index for each enclosed region.",
+    "previous": [
+      "6.6",
+      "6.7",
+      "8.7"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q62",
+    "question": "At which levels do fields appear?",
+    "answer": "Separate the map, coefficients of its linearization, transported perturbations and averaged observables. Each level has its own test.",
+    "step": "1.6",
+    "path": "BLIND/01-medium.md#s1.6",
+    "scope": "Coarse data can lose local constraints. A family of six independent readings does not establish six independent local variables.",
+    "previous": [
+      "0.3",
+      "1.3",
+      "1.4"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q63",
+    "question": "Can the work centre differ from the energy centre?",
+    "answer": "On a rotating reference the subtracted charge contributes to work. Centres weighted by different densities need not coincide.",
+    "step": "1.6",
+    "path": "BLIND/01-medium.md#s1.6",
+    "scope": "Coarse data can lose local constraints. A family of six independent readings does not establish six independent local variables.",
+    "previous": [
+      "0.3",
+      "1.3",
+      "1.4"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q64",
+    "question": "Does the whole packet return with the internal cycle?",
+    "answer": "The total work second moment grows on the controlled slow interval despite changes of the internal period.",
+    "step": "2.6",
+    "path": "BLIND/02-waves.md#s2.6",
+    "scope": "The orders are conditional on the specified probes and families. They are not point-source force exponents.",
+    "previous": [
+      "1.6",
+      "1.5",
+      "2.5"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q65",
+    "question": "Do six readings imply six independent fields?",
+    "answer": "Count independent initial data and response rank. Multiple readings can be functions of the same state.",
+    "step": "1.6",
+    "path": "BLIND/01-medium.md#s1.6",
+    "scope": "Coarse data can lose local constraints. A family of six independent readings does not establish six independent local variables.",
+    "previous": [
+      "0.3",
+      "1.3",
+      "1.4"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q66",
+    "question": "What limits a persistent sign?",
+    "answer": "Track the sign over the common observation interval and include the preparation cost as the width changes.",
+    "step": "2.6",
+    "path": "BLIND/02-waves.md#s2.6",
+    "scope": "The orders are conditional on the specified probes and families. They are not point-source force exponents.",
+    "previous": [
+      "1.6",
+      "1.5",
+      "2.5"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q67",
+    "question": "What is measured by 4√2?",
+    "answer": "A dimensionless product in a prepared directional test. Independence of speed there does not establish a unique coupling.",
+    "step": "9.9",
+    "path": "BLIND/09-encounters.md#s9.9",
+    "scope": "The invariant belongs to the leading common-velocity point kernel after the fronts. An entire class of angular potentials has the same invariant.",
+    "previous": [
+      "9.8",
+      "1.6"
+    ],
+    "review": "",
+    "kind": "identity"
+  },
+  {
+    "id": "Q68",
+    "question": "How can order be read from outside?",
+    "answer": "A cubic contribution has a sin(2β) dependence in the prepared comparison. Control the angle and reverse the order separately.",
+    "step": "10.10",
+    "path": "BLIND/10-tests.md#s10.10",
+    "scope": "The radial and ordered-path preparations are distinct. Neither result proves that every receiver can regenerate the recorded signal.",
+    "previous": [
+      "9.3",
+      "9.6",
+      "1.6"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q69",
+    "question": "Is the ordering transferred to the receiver?",
+    "answer": "A readout can distinguish order. Reproduction by the receiver in a further encounter remains open.",
+    "step": "10.10",
+    "path": "BLIND/10-tests.md#s10.10",
+    "scope": "The radial and ordered-path preparations are distinct. Neither result proves that every receiver can regenerate the recorded signal.",
+    "previous": [
+      "9.3",
+      "9.6",
+      "1.6"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q70",
+    "question": "Does one launch pass four tests?",
+    "answer": "Yes. One prescribed Gaussian passes the initial sign, strict gap, birth and branch checks within the recorded scope.",
+    "step": "6.9",
+    "path": "BLIND/06-rings.md#s6.9",
+    "scope": "The time history is a meridional calculation. Closed lines in the open-domain estimate need not be the same polar circle.",
+    "previous": [
+      "0.2",
+      "6.6",
+      "6.8"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q71",
+    "question": "Is the initial positive sign necessary for birth?",
+    "answer": "No. A sign control also gives birth. The sign condition and the fold test answer different questions.",
+    "step": "6.9",
+    "path": "BLIND/06-rings.md#s6.9",
+    "scope": "The time history is a meridional calculation. Closed lines in the open-domain estimate need not be the same polar circle.",
+    "previous": [
+      "0.2",
+      "6.6",
+      "6.8"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q72",
+    "question": "Can all the work disperse?",
+    "answer": "In the specified smooth open class a strict W < bP bound forces concentration somewhere and a family of closed lines. It need not preserve one line.",
+    "step": "6.9",
+    "path": "BLIND/06-rings.md#s6.9",
+    "scope": "The time history is a meridional calculation. Closed lines in the open-domain estimate need not be the same polar circle.",
+    "previous": [
+      "0.2",
+      "6.6",
+      "6.8"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q73",
+    "question": "How fast does the contour move?",
+    "answer": "On the fine grid the mismatch with its local speed was 0.0791% for finite differences and 31.38% for work transport.",
+    "step": "6.9",
+    "path": "BLIND/06-rings.md#s6.9",
+    "scope": "The time history is a meridional calculation. Closed lines in the open-domain estimate need not be the same polar circle.",
+    "previous": [
+      "0.2",
+      "6.6",
+      "6.8"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q74",
+    "question": "Is the exterior isolated from the preparation?",
+    "answer": "The prepared exterior participates in the balance. A free compact source has not been demonstrated by this trial.",
+    "step": "10.11",
+    "path": "BLIND/10-tests.md#s10.11",
+    "scope": "Exact global recurrence for a smooth compact disturbance is excluded in the stated class. Noncompact tails, tolerance tests and local returns remain distinct.",
+    "previous": [
+      "10.9",
+      "10.10",
+      "6.9"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q75",
+    "question": "Can the effect be carried into another encounter?",
+    "answer": "After contact with C, region D changes the bending of E. The direct input differs even after delay and rotation corrections.",
+    "step": "9.10",
+    "path": "BLIND/09-encounters.md#s9.10",
+    "scope": "A finite sequence is demonstrated. Arbitrarily long transmission within one initial compact support is open.",
+    "previous": [
+      "9.8",
+      "9.9"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q76",
+    "question": "Is there a smallest positive saving?",
+    "answer": "In the continuous small-momentum family the saving scales cubically and tends to zero.",
+    "step": "6.9",
+    "path": "BLIND/06-rings.md#s6.9",
+    "scope": "The time history is a meridional calculation. Closed lines in the open-domain estimate need not be the same polar circle.",
+    "previous": [
+      "0.2",
+      "6.6",
+      "6.8"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q77",
+    "question": "Can the entire field repeat exactly?",
+    "answer": "A virial obstruction excludes global repetition in the specified smooth compact class. Local returns and boundary-driven motion have different hypotheses.",
+    "step": "10.11",
+    "path": "BLIND/10-tests.md#s10.11",
+    "scope": "Exact global recurrence for a smooth compact disturbance is excluded in the stated class. Noncompact tails, tolerance tests and local returns remain distinct.",
+    "previous": [
+      "10.9",
+      "10.10",
+      "6.9"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q78",
+    "question": "Does the work disappear when one line vanishes?",
+    "answer": "In the moving window its final change was +0.099% and +0.113% on two grids at time 18. The count changed repeatedly.",
+    "step": "6.10",
+    "path": "BLIND/06-rings.md#s6.10",
+    "scope": "The preparation differs from 6.9. Only a finite axisymmetric interval is tested. The winding on a meridian gives no full linking certificate.",
+    "previous": [
+      "6.9",
+      "10.3"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q79",
+    "question": "Does an internal oscillation stabilize the second shape?",
+    "answer": "A tested mode grows by about 29% by time 8. This is a separate branch and no stability claim follows for either branch.",
+    "step": "6.10",
+    "path": "BLIND/06-rings.md#s6.10",
+    "scope": "The preparation differs from 6.9. Only a finite axisymmetric interval is tested. The winding on a meridian gives no full linking certificate.",
+    "previous": [
+      "6.9",
+      "10.3"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q80",
+    "question": "Can a rigid ring simply slow to rest?",
+    "answer": "With work bounded away from zero and bounded momentum the lower virial bound excludes that limit. Internal change escapes this argument.",
+    "step": "8.9",
+    "path": "BLIND/08-assemblies.md#s8.9",
+    "scope": "The argument requires localization and a vanishing averaged boundary term. A time-dependent internal motion contributes to the balance.",
+    "previous": [
+      "1.4",
+      "6.6",
+      "10.3"
+    ],
+    "review": "",
+    "kind": "identity"
+  },
+  {
+    "id": "Q81",
+    "question": "How can the sign of the internal moment be read?",
+    "answer": "Vary the duration along compatible returns and retain the side integral. Dropping it can reverse the inferred sign.",
+    "step": "10.12",
+    "path": "BLIND/10-tests.md#s10.12",
+    "scope": "A full return is assumed. The annular calculation tests the boundary formula. It gives no existence result for a free localized branch.",
+    "previous": [
+      "0.5",
+      "10.11",
+      "8.9"
+    ],
+    "review": "",
+    "kind": "identity"
+  },
+  {
+    "id": "Q82",
+    "question": "When is inertia equal to W plus aQ?",
+    "answer": "For the stated smooth branch through rest with sufficient decay, the longitudinal coefficient equals the rest energy. Slow tails require checking a surface term.",
+    "step": "1.7",
+    "path": "BLIND/01-medium.md#s1.7",
+    "scope": "Differentiability through rest, finite first moments or justified cutoffs and full compatible recurrence are hypotheses. No such family is constructed by this identity.",
+    "previous": [
+      "1.4",
+      "10.12"
+    ],
+    "review": "",
+    "kind": "identity"
+  },
+  {
+    "id": "Q83",
+    "question": "Must all masses share one charge magnitude?",
+    "answer": "At a common nonzero rotation with fixed W/M and vanishing boundary correction, unequal positive masses exclude a common nonzero magnitude.",
+    "step": "1.7",
+    "path": "BLIND/01-medium.md#s1.7",
+    "scope": "Differentiability through rest, finite first moments or justified cutoffs and full compatible recurrence are hypotheses. No such family is constructed by this identity.",
+    "previous": [
+      "1.4",
+      "10.12"
+    ],
+    "review": "",
+    "kind": "identity"
+  },
+  {
+    "id": "Q84",
+    "question": "How fast can a field zero move?",
+    "answer": "A regular zero can outrun the work speed. Its position alone cannot be used as a signal or mass trajectory.",
+    "step": "6.9",
+    "path": "BLIND/06-rings.md#s6.9",
+    "scope": "The time history is a meridional calculation. Closed lines in the open-domain estimate need not be the same polar circle.",
+    "previous": [
+      "0.2",
+      "6.6",
+      "6.8"
+    ],
+    "review": "",
+    "kind": "comparison"
+  },
+  {
+    "id": "Q85",
+    "question": "Can one shape admit three signs of excess moment?",
+    "answer": "Prepared equal maps can have positive, negative or zero integrated excess despite several matched mechanical readings. The momentum matters.",
+    "step": "10.12",
+    "path": "BLIND/10-tests.md#s10.12",
+    "scope": "A full return is assumed. The annular calculation tests the boundary formula. It gives no existence result for a free localized branch.",
+    "previous": [
+      "0.5",
+      "10.11",
+      "8.9"
+    ],
+    "review": "",
+    "kind": "identity"
+  },
+  {
+    "id": "Q86",
+    "question": "How long must the boundary be observed?",
+    "answer": "A stationary ball requires strictly more than a diameter crossing time in a sufficiently small neighbourhood of the uniform reference.",
+    "step": "10.13",
+    "path": "BLIND/10-tests.md#s10.13",
+    "scope": "The theorem concerns a fixed sphere and a full trace. Integrated fluxes alone and a moving sphere require separate tests.",
+    "previous": [
+      "10.11"
+    ],
+    "review": "",
+    "kind": "theorem"
+  },
+  {
+    "id": "Q87",
+    "question": "What information survives a local return?",
+    "answer": "A surrounding layer can retain a signed distribution of turns over transverse sizes. The same incoming test then gives different directions.",
+    "step": "9.11",
+    "path": "BLIND/09-encounters.md#s9.11",
+    "scope": "The incoming test is prepared. The numerical separation is a broad-support linear-response limit. No spontaneous repetition follows.",
+    "previous": [
+      "9.3"
+    ],
+    "review": "",
+    "kind": "construction"
+  },
+  {
+    "id": "Q88",
+    "question": "Can two outgoing shells restore work to a ball?",
+    "answer": "A nonlinear mixed term produces an interval of gain where either single release still loses work. The recovered fraction is very small.",
+    "step": "9.12",
+    "path": "BLIND/09-encounters.md#s9.12",
+    "scope": "The recovered fraction scales as the 44th power of amplitude. Both shells escape. There is no surviving centre in this example.",
+    "previous": [
+      "9.4"
+    ],
+    "review": "",
+    "kind": "construction"
+  },
+  {
+    "id": "Q89",
+    "question": "Can angular momentum come back with the work?",
+    "answer": "Three phased shells give simultaneous inward work and signed angular momentum on one finite interval. Changing the relative phases reverses the angular sign.",
+    "step": "9.13",
+    "path": "BLIND/09-encounters.md#s9.13",
+    "scope": "First choose T large, then the amplitude small. Moving the window changes the preparation. Both contents eventually decay.",
+    "previous": [
+      "9.12"
+    ],
+    "review": "",
+    "kind": "construction"
+  },
+  {
+    "id": "Q90",
+    "question": "Can the surrounding layer turn an initially identical interior?",
+    "answer": "Opposite prepared twists give opposite contributions to the interior angular balance. The local sign agrees across three meshes.",
+    "step": "8.10",
+    "path": "BLIND/08-assemblies.md#s8.10",
+    "scope": "The absolute transfer still moves with resolution. The surrounding layer was prepared with both directions of propagation. An autonomous return cycle remains open.",
+    "previous": [
+      "8.7"
+    ],
+    "review": "",
+    "kind": "numerical"
+  },
+  {
+    "id": "Q91",
+    "question": "Does a persistent integer fix an inertial response?",
+    "answer": "A spatial interpolation can retain its class during stretching. The inferred response depends on how the centre and the interval are chosen.",
+    "step": "8.11",
+    "path": "BLIND/08-assemblies.md#s8.11",
+    "scope": "The starts differ. Late image contamination is possible. Marker ratios are finite-interval readings. A common rest branch has not been established.",
+    "previous": [
+      "8.10"
+    ],
+    "review": "",
+    "kind": "numerical"
+  },
+  {
+    "id": "Q92",
+    "question": "Which part of an observed return survives the resolution test?",
+    "answer": "A meridional history retains winding and loses work. In a separate three-dimensional pulse experiment the late deflection falls beyond the angular cutoff.",
+    "step": "10.14",
+    "path": "BLIND/10-tests.md#s10.14",
+    "scope": "The disk is a symmetry reduction. Its winding is distinct from a three-dimensional linking number. A finite internal rate does not give a discrete action unit.",
+    "previous": [
+      "10.13"
+    ],
+    "review": "",
+    "kind": "numerical"
+  },
+  {
+    "id": "Q93",
+    "question": "Must the two angular transfers have opposite signs?",
+    "answer": "Both signs can be chosen independently in a two-channel family with equal initial mechanical and axial currents. All four cases gain work in the same scaled interval.",
+    "step": "9.14",
+    "path": "BLIND/09-encounters.md#s9.14",
+    "scope": "These are distinct prepared solutions. Zero net transfer on a time interval can conceal nonzero rates. No universal conversion factor or repeated self-excitation is inferred.",
+    "previous": [
+      "9.13"
+    ],
+    "review": "",
+    "kind": "construction"
+  },
+  {
+    "id": "Q94",
+    "question": "Can a local full turn leave a noncontractible loop?",
+    "answer": "With an odd linked start and a pole-free surrounding layer, a prescribed turn and erasure give a loop of order two. A second traversal contracts.",
+    "step": "8.12",
+    "path": "BLIND/08-assemblies.md#s8.12",
+    "scope": "This path is prescribed in configuration space. The periodic evolution did not demonstrate it. Neither a dynamical phase nor a rule for quantizing the path follows.",
+    "previous": [
+      "8.11"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q95",
+    "question": "Can a layer recover the interior path in one period?",
+    "answer": "Yes under a convexity test if the entire pair returns inside. Matching boundary snapshots alone is insufficient.",
+    "step": "10.15",
+    "path": "BLIND/10-tests.md#s10.15",
+    "scope": "The weight is a condition on an interior solution. A repeated trace supplies neither existence nor a full interior return.",
+    "previous": [
+      "10.13"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q96",
+    "question": "Whose work crossed the surface twice?",
+    "answer": "Part of an inward balance can be delayed incident work. A positive balance can occur with no second crossing of an emitted portion.",
+    "step": "9.15",
+    "path": "BLIND/09-encounters.md#s9.15",
+    "scope": "The incoming family is prepared. The label formula uses the plane reduction and its starting gap.",
+    "previous": [
+      "9.14"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q97",
+    "question": "When can a section turn imitate a spatial turn?",
+    "answer": "A coincidence of initial velocities can be lost in free evolution, even when mechanical axial symmetry persists.",
+    "step": "8.13",
+    "path": "BLIND/08-assemblies.md#s8.13",
+    "scope": "A local equality of directions does not test the density or arbitrary radial rearrangements.",
+    "previous": [
+      "8.12"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q98",
+    "question": "What can an arbitrary disc rearrangement hide?",
+    "answer": "The pulled-back momentum one-form tests whether all small disc loops have zero axial moment. Its derivative suffices for area-preserving loops.",
+    "step": "8.14",
+    "path": "BLIND/08-assemblies.md#s8.14",
+    "scope": "The circuit parameter is spatial. A loop of sections by itself gives no temporal recurrence.",
+    "previous": [
+      "8.13"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q99",
+    "question": "Can a later encounter read an integer mechanically?",
+    "answer": "A local stress readout in a second encounter recovers the relative winding for a calibrated family with an independent tangent direction.",
+    "step": "9.16",
+    "path": "BLIND/09-encounters.md#s9.16",
+    "scope": "Requires the specified input directions, calibrated derivatives and a regular point with nonzero B. A reflection of the whole preparation preserves the mechanical record.",
+    "previous": [
+      "9.15"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q100",
+    "question": "Which centre does a conserved impulse move?",
+    "answer": "The centre of all work follows the total impulse. Geometric centres can move in opposite directions at equal totals.",
+    "step": "10.16",
+    "path": "BLIND/10-tests.md#s10.16",
+    "scope": "These are short-time responses. The template is part of the measurement. Long-time motion requires another test.",
+    "previous": [
+      "10.15"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q101",
+    "question": "When does a long time average resolve the response?",
+    "answer": "Equal drift can coexist with persistent disagreement of two linearized velocity readings. A common event or smooth endpoint weights can remove it.",
+    "step": "10.17",
+    "path": "BLIND/10-tests.md#s10.17",
+    "scope": "The extended example has finite excess per transverse area. The three-dimensional construction realizes predetermined finite intervals with increasing support.",
+    "previous": [
+      "10.16"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q102",
+    "question": "Can separated outgoing groups retain an orientation signal?",
+    "answer": "Two initially disjoint groups can redistribute work according to relative tangent direction even when the initial mechanical tensors coincide.",
+    "step": "9.17",
+    "path": "BLIND/09-encounters.md#s9.17",
+    "scope": "This construction compares escaping groups. It provides no bound-state survival or static force. The portable calculation checks coefficients.",
+    "previous": [
+      "9.16"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q103",
+    "question": "Can nine fixed integrals stabilize a local minimum at rest?",
+    "answer": "At zero total momentum a nontrivial local minimum is excluded under unrestricted compact variations, including on a uniformly rotating exterior.",
+    "step": "8.15",
+    "path": "BLIND/08-assemblies.md#s8.15",
+    "scope": "Comparison with a lower-cost initial state supplies no decay trajectory. Conditional momentum sums, a fixed outer wall and non-minimizing recurrent solutions need separate arguments.",
+    "previous": [
+      "8.14"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q104",
+    "question": "Can the mean period conceal a nonlinear departure?",
+    "answer": "Yes. Opposite local time shifts grow on a planar returning solution while their first-order mean cancels.",
+    "step": "10.18",
+    "path": "BLIND/10-tests.md#s10.18",
+    "scope": "Saturation, recovery, generic instability of compact three-dimensional carriers and the fate of a moving pair remain open.",
+    "previous": [
+      "10.17"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q105",
+    "question": "Can a layer of different clocks repair the planar repeat?",
+    "answer": "Within the prescribed family the two ends and the centre force a common rotated planar solution.",
+    "step": "10.19",
+    "path": "BLIND/10-tests.md#s10.19",
+    "scope": "The obstruction concerns this section ansatz. More general varying profiles and finite transverse boundaries remain open.",
+    "previous": [
+      "10.18"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q106",
+    "question": "Can a returned shape have a different orientation at zero total moment?",
+    "answer": "Yes for the entire canonical pair in a prescribed ball on a finite interval. The exterior participates.",
+    "step": "9.18",
+    "path": "BLIND/09-encounters.md#s9.18",
+    "scope": "The release is prepared outside the ball as well. This gives a finite local return, with no recurrence of the whole open release.",
+    "previous": [
+      "9.17"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q107",
+    "question": "How much time can fixed work buy inside a ball?",
+    "answer": "For an equatorial map with a controlled tail, the integral of the work in a fixed ball is at most 144 times radius times total work.",
+    "step": "10.20",
+    "path": "BLIND/10-tests.md#s10.20",
+    "scope": "The hypothesis controls the actual history. This does not exclude strong configurations outside the inequalities or impose the same bound on a rotating exterior.",
+    "previous": [
+      "10.19"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q108",
+    "question": "Does a rotating exterior change the cost of residence?",
+    "answer": "At fixed total work a broad family can keep a positive fraction for times of order radius squared. The aperture grows with the preparation.",
+    "step": "10.21",
+    "path": "BLIND/10-tests.md#s10.21",
+    "scope": "The limit changes both the initial data and the observation radius. Persistent work for arbitrarily long times at one fixed radius is a separate problem.",
+    "previous": [
+      "10.20"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q109",
+    "question": "Can a section cover both poles with zero rim winding?",
+    "answer": "Yes. Two signed degrees can agree while their difference vanishes. A prepared disk can reach oriented area four pi in finite time.",
+    "step": "10.22",
+    "path": "BLIND/10-tests.md#s10.22",
+    "scope": "These are section degrees. They determine neither three-dimensional linking nor a persistent separated pair. A prescribed preparation does not select a universal unit of work.",
+    "previous": [
+      "10.21"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q110",
+    "question": "Does an inverse square impulse identify a steady force?",
+    "answer": "No. The outgoing pulse contrast has a negative second-order impulse after passage. The leading power can change with the profile.",
+    "step": "9.19",
+    "path": "BLIND/09-encounters.md#s9.19",
+    "scope": "The asymptotic result takes the weak coefficient first, full passage second and large separation last. At fixed time the contrast vanishes for sufficiently distant compact data. The observable includes waves.",
+    "previous": [
+      "9.18"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q111",
+    "question": "Can all initial lines disappear while the two degrees stay fixed?",
+    "answer": "Yes. Both signed counts can survive replacement of every initial line. An oriented surface can connect the end slices by folding in time.",
+    "step": "10.23",
+    "path": "BLIND/10-tests.md#s10.23",
+    "scope": "A fold can preserve both degrees while reversing temporal order. An observed level can also move outside the signal cone.",
+    "previous": [
+      "10.22"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q112",
+    "question": "Which target values travel with positive work?",
+    "answer": "Test the derivative along the current using one common frame. A closed regular line obeys a conditional time bound on a quiet exterior.",
+    "step": "9.20",
+    "path": "BLIND/09-encounters.md#s9.20",
+    "scope": "Fitting the axes independently on each trajectory would remove the test. A single target coordinate can travel even when this test fails.",
+    "previous": [
+      "9.19"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q113",
+    "question": "Can height be carried while the angular rate reverses?",
+    "answer": "Yes. An exact travelling level retains its height while the angle measured on a work trajectory changes direction twice.",
+    "step": "9.21",
+    "path": "BLIND/09-encounters.md#s9.21",
+    "scope": "This translating example is local. The compact regular levels constructed separately have stationary surfaces. At a pole the height test loses first-order sensitivity.",
+    "previous": [
+      "9.20"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q114",
+    "question": "Can a positive volume of work complete a spatial turn?",
+    "answer": "Yes, for a prescribed finite duration. Each path in an annular band returns on its own clock. Longer guarantees can require a larger preparation.",
+    "step": "9.22",
+    "path": "BLIND/09-encounters.md#s9.22",
+    "scope": "The construction gives one finite release for each prescribed duration. It does not give indefinite recurrence on one fixed input or stability after the edge signal arrives.",
+    "previous": [
+      "9.21"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q115",
+    "question": "Does zero side traction balance the whole cylinder?",
+    "answer": "No. The end contribution is then the negative of a positive response difference. It can be measured by two opposite boosts on each axis.",
+    "step": "9.23",
+    "path": "BLIND/09-encounters.md#s9.23",
+    "scope": "An instantaneous common boost probes a prepared volume. Its response is not an inertial law for a freely moving family.",
+    "previous": [
+      "9.22"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q116",
+    "question": "Can a single connected cell turn and balance all three axes?",
+    "answer": "Yes, in a small-amplitude family on a finite interval. The stress integrates to zero while the interface still transmits traction and internal current.",
+    "step": "9.24",
+    "path": "BLIND/09-encounters.md#s9.24",
+    "scope": "The adjacent continuation is present at launch and causally accessible before a full turn. Its regeneration, robustness after the remote edge arrives and autonomous localization remain open.",
+    "previous": [
+      "9.23"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q117",
+    "question": "Can an indefinitely stationary exterior support the turning cell?",
+    "answer": "No for the stationary open exterior with the specified asymptotic rotation. Its limiting rotation is incompatible with the normal current of the turning cell at rest.",
+    "step": "9.25",
+    "path": "BLIND/09-encounters.md#s9.25",
+    "scope": "This obstruction needs full pointwise stationarity in a connected exterior with the stated far limit. A moving or time-dependent support, averaged balance alone and a finite preparation are different tests.",
+    "previous": [
+      "9.24"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q118",
+    "question": "Can a changing exterior return work without radiating it away?",
+    "answer": "A periodic exterior exchanges positive work in both directions through a sphere.",
+    "step": "9.26",
+    "path": "BLIND/09-encounters.md#s9.26",
+    "scope": "Only a finite interval is realized in a full smooth release. See study 691 for the obstruction at the inner boundary.",
+    "previous": [
+      "9.25"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q119",
+    "question": "Does a work map at zero total impulse fix its drift?",
+    "answer": "Even the same pointwise work admits opposite transport.",
+    "step": "9.27",
+    "path": "BLIND/09-encounters.md#s9.27",
+    "scope": "The centre velocity is an instantaneous first moment. It does not determine the history.",
+    "previous": [
+      "9.26"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q120",
+    "question": "How can the centre stay fixed while everything leaves?",
+    "answer": "A symmetry with no common invariant vector fixes the centre for the smooth lifetime.",
+    "step": "9.28",
+    "path": "BLIND/09-encounters.md#s9.28",
+    "scope": "Stationary position gives no lower bound on local work.",
+    "previous": [
+      "9.27"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q121",
+    "question": "When does changing the clock preserve the far rotation?",
+    "answer": "On a great circle a simultaneous change of time and space on the solution graph preserves the rotor.",
+    "step": "9.29",
+    "path": "BLIND/09-encounters.md#s9.29",
+    "scope": "The great-circle transformation has no universal local extension of the tested type to moving planes.",
+    "previous": [
+      "9.28"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q122",
+    "question": "Can a section repeat while its surroundings change?",
+    "answer": "The full local pair can repeat with nonzero exchange through a cut.",
+    "step": "9.30",
+    "path": "BLIND/09-encounters.md#s9.30",
+    "scope": "Longer guaranteed windows use new preparations.",
+    "previous": [
+      "9.29"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q123",
+    "question": "Can a mechanical tensor determine the linking integer?",
+    "answer": "A nonvanishing internal moment and an extendible far frame permit reconstruction.",
+    "step": "7.6",
+    "path": "BLIND/07-hopf.md#s7.6",
+    "scope": "The reconstruction requires the frame hypotheses everywhere used.",
+    "previous": [
+      "7.5"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q124",
+    "question": "Does the local degree travel with work?",
+    "answer": "The minimum speed of a regular value can differ from the work velocity.",
+    "step": "7.7",
+    "path": "BLIND/07-hopf.md#s7.7",
+    "scope": "An integer supplies no common material trajectory.",
+    "previous": [
+      "7.6"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q125",
+    "question": "Can a plane pattern initiate its own drift?",
+    "answer": "Even initially meridional normals with zero connection can generate transverse transport.",
+    "step": "9.31",
+    "path": "BLIND/09-encounters.md#s9.31",
+    "scope": "The calculation concerns the slow equation on the quadratic time scale.",
+    "previous": [
+      "9.30"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q126",
+    "question": "Can opposite local integers appear across a zero-work cut?",
+    "answer": "A constant initial map can lead to integers +1 and −1 on separate sides with total zero.",
+    "step": "7.8",
+    "path": "BLIND/07-hopf.md#s7.8",
+    "scope": "The cut can carry topological change with zero normal work. Equal initial budgets also allow a zero-output control.",
+    "previous": [
+      "7.7"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q127",
+    "question": "Do equal budgets predict the next acceleration?",
+    "answer": "Two separated outputs with equal marks and integrated budgets can accelerate differently.",
+    "step": "7.9",
+    "path": "BLIND/07-hopf.md#s7.9",
+    "scope": "A late snapshot does not select an equation for a point centre.",
+    "previous": [
+      "7.8"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q128",
+    "question": "Can a zero-index probe read a remote sign?",
+    "answer": "A short transmitted arc sampled across the source can recover the integer in a controlled family.",
+    "step": "7.10",
+    "path": "BLIND/07-hopf.md#s7.10",
+    "scope": "The method needs spatially resolved data and the stated probe regime.",
+    "previous": [
+      "7.9"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q129",
+    "question": "Can a narrow near-front region keep a finite relative mass?",
+    "answer": "A region carrying a fixed work fraction at sublinear lag needs linear width to retain a positive mass fraction.",
+    "step": "9.32",
+    "path": "BLIND/09-encounters.md#s9.32",
+    "scope": "This tests the leading edge, not slower interior motion.",
+    "previous": [
+      "9.31"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q130",
+    "question": "Does approach of two centres imply radial contraction?",
+    "answer": "The two outputs can approach while the mean radius increases and radial dispersion decreases.",
+    "step": "6.11",
+    "path": "BLIND/06-rings.md#s6.11",
+    "scope": "The stress cancellation is integrated over a finite window.",
+    "previous": [
+      "6.10"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q131",
+    "question": "Can work circulate after side signals arrive?",
+    "answer": "A positive fraction completes a transverse passage after the lateral edges enter the domain of dependence.",
+    "step": "6.12",
+    "path": "BLIND/06-rings.md#s6.12",
+    "scope": "Small width errors still permit distortion of the field.",
+    "previous": [
+      "6.11"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q132",
+    "question": "Can both the mean radius and its velocity return exactly?",
+    "answer": "The two endpoint conditions can be imposed on large compact preparations.",
+    "step": "6.13",
+    "path": "BLIND/06-rings.md#s6.13",
+    "scope": "The initial data depend on the requested duration.",
+    "previous": [
+      "6.12"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q133",
+    "question": "How many exact windows does one radius certify?",
+    "answer": "Two consecutive returns of radius and velocity can coexist with a forced mismatch of velocity in the third.",
+    "step": "6.14",
+    "path": "BLIND/06-rings.md#s6.14",
+    "scope": "The third-window obstruction is specific to this constructed family.",
+    "previous": [
+      "6.13"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q134",
+    "question": "Can common alignment remove the curvature error?",
+    "answer": "A first-order shape discrepancy survives even on the radius-return preparations.",
+    "step": "6.15",
+    "path": "BLIND/06-rings.md#s6.15",
+    "scope": "The obstruction concerns the circular sections in the two preceding tests.",
+    "previous": [
+      "6.14"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q135",
+    "question": "Can every finite-cost projection vanish at first order?",
+    "answer": "A centred degree-two family at the correct scale cancels the projected bend.",
+    "step": "6.16",
+    "path": "BLIND/06-rings.md#s6.16",
+    "scope": "A finite second moment excludes these examples.",
+    "previous": [
+      "6.15"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q136",
+    "question": "Can a compact correction reset eighteen readings?",
+    "answer": "Eighteen degree-five readings and two radial conditions can return together for one phase turn.",
+    "step": "6.17",
+    "path": "BLIND/06-rings.md#s6.17",
+    "scope": "A full return of the strong pair remains unresolved here.",
+    "previous": [
+      "6.16"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q137",
+    "question": "Do decaying periodic modes supply the missing balance?",
+    "answer": "Finite transverse cost allows periodic linear modes but their mean scale projection has the wrong sign.",
+    "step": "6.18",
+    "path": "BLIND/06-rings.md#s6.18",
+    "scope": "The reference is a straight strong circular section with its clock fixed.",
+    "previous": [
+      "6.17"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q138",
+    "question": "How much does relative return cost with a free clock?",
+    "answer": "A fixed strong reference requires a strictly positive added work budget for the specified relative return.",
+    "step": "6.19",
+    "path": "BLIND/06-rings.md#s6.19",
+    "scope": "The lower bound excludes vanishing total corrections in this regime.",
+    "previous": [
+      "6.18"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q139",
+    "question": "Can marks and two returning sizes coexist at rest?",
+    "answer": "A compact linked example combines zero impulse, both vector moments zero, a fixed centre, repeated internal turns and four endpoint conditions.",
+    "step": "8.16",
+    "path": "BLIND/08-assemblies.md#s8.16",
+    "scope": "An arbitrarily long prescribed interval requires a family of increasingly long preparations.",
+    "previous": [
+      "8.15"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q140",
+    "question": "Can the same size test pass after neighbouring sections interact?",
+    "answer": "A connected closed tube allows passage between neighbours and exact endpoint return of two sizes and both rates after a prescribed number of periods.",
+    "step": "8.17",
+    "path": "BLIND/08-assemblies.md#s8.17",
+    "scope": "One duration per input. The full pair does not return to first order in the bend.",
+    "previous": [
+      "8.16"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q141",
+    "question": "Can one connected linked tube satisfy all four returns at zero moments?",
+    "answer": "Yes. One preparation combines a fixed centre, nonzero linking, parallel normal rotation, zero impulse and both vector moments zero.",
+    "step": "8.18",
+    "path": "BLIND/08-assemblies.md#s8.18",
+    "scope": "A first-order difference survives common alignment. This closes a finite compatibility test only.",
+    "previous": [
+      "8.17"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q142",
+    "question": "Can a single slowly varying section describe the entire passage?",
+    "answer": "A uniform second-moment bound conflicts with the specified accurate single-profile description over a radius-scale time.",
+    "step": "8.19",
+    "path": "BLIND/08-assemblies.md#s8.19",
+    "scope": "This excludes a simultaneous set of bounds. It does not show that the full work diverges.",
+    "previous": [
+      "8.18"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q143",
+    "question": "What controls the transverse translation of a straight section?",
+    "answer": "A weak long-window response is fixed by the change of transverse impulse and section degree.",
+    "step": "8.20",
+    "path": "BLIND/08-assemblies.md#s8.20",
+    "scope": "Weak convergence of the derivative alone does not control a finite-amplitude profile.",
+    "previous": [
+      "8.19"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q144",
+    "question": "Can the translation step be observed in the full equation?",
+    "answer": "Two exact histories with one localized initial difference realize the predicted shift on an expanding strip.",
+    "step": "8.21",
+    "path": "BLIND/08-assemblies.md#s8.21",
+    "scope": "The physical amplitude of the perturbation tends to zero in this limit.",
+    "previous": [
+      "8.20"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q145",
+    "question": "Does removing initial drift protect the transverse profile?",
+    "answer": "Longitudinal rearrangement can cancel the initial centre discrepancy even with unequal section work.",
+    "step": "8.22",
+    "path": "BLIND/08-assemblies.md#s8.22",
+    "scope": "The shape still changes in this example.",
+    "previous": [
+      "8.21"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q146",
+    "question": "Can a profile and its work centre move in opposite directions?",
+    "answer": "One free release has opposite initial drifts of profile and total work centre.",
+    "step": "8.23",
+    "path": "BLIND/08-assemblies.md#s8.23",
+    "scope": "The growing-window statement does not imply persistent counterflow.",
+    "previous": [
+      "8.22"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q147",
+    "question": "How wide is the remaining shape signal?",
+    "answer": "After translation removal a localized input can leave shape change on a strip of order duration divided by its logarithm.",
+    "step": "8.24",
+    "path": "BLIND/08-assemblies.md#s8.24",
+    "scope": "The same translation is also compatible with a vanishing signal in this measure.",
+    "previous": [
+      "8.23"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q148",
+    "question": "Does work per length determine the moving edge?",
+    "answer": "At fixed degree the mean work per length fixes edge speed but leaves a profile freedom.",
+    "step": "8.25",
+    "path": "BLIND/08-assemblies.md#s8.25",
+    "scope": "Speed alone does not determine the edge shape.",
+    "previous": [
+      "8.24"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q149",
+    "question": "Does cancelling the first bend eliminate slow deformation?",
+    "answer": "Degree two still admits a growing-time deformation in the circular core.",
+    "step": "8.26",
+    "path": "BLIND/08-assemblies.md#s8.26",
+    "scope": "This comparison uses a longer time scale than the cancellation in study 668.",
+    "previous": [
+      "8.25"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q150",
+    "question": "Does isotropic translation cost select a scale?",
+    "answer": "The uniform large-ring branch selects one transverse scale per degree under a fixed-map cost.",
+    "step": "8.27",
+    "path": "BLIND/08-assemblies.md#s8.27",
+    "scope": "No scale selection follows from that cost once the map can readjust freely.",
+    "previous": [
+      "8.26"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q151",
+    "question": "Can moving poles absorb the projected bend?",
+    "answer": "Moving poles can satisfy all finite-norm directions of the straight kernel.",
+    "step": "8.28",
+    "path": "BLIND/08-assemblies.md#s8.28",
+    "scope": "The test does not control the entire exterior.",
+    "previous": [
+      "8.27"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q152",
+    "question": "Can one smooth angle produce arbitrary opposite integers?",
+    "answer": "For each prescribed integer k a constant map and compact variation of velocity direction at constant speed give k and −k after one far-field turn.",
+    "step": "7.11",
+    "path": "BLIND/07-hopf.md#s7.11",
+    "scope": "The compact initial angle is designed. Neither the integer nor its probability is selected dynamically.",
+    "previous": [
+      "7.10"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q153",
+    "question": "Does the sign of a local link determine three moment signs?",
+    "answer": "All sixteen strict sign choices for linking, two components of internal excess and one spatial moment occur at fixed direction of transport.",
+    "step": "7.12",
+    "path": "BLIND/07-hopf.md#s7.12",
+    "scope": "The signs do not determine universal magnitudes or an interaction law.",
+    "previous": [
+      "7.11"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q154",
+    "question": "Can an outgoing linked portion have a stationary centre?",
+    "answer": "A marked outer output can have zero impulse, nonzero internal moment and a stationary work centre for a radius-scale time.",
+    "step": "7.13",
+    "path": "BLIND/07-hopf.md#s7.13",
+    "scope": "The outer portion expands. The time bound scales with its initial size.",
+    "previous": [
+      "7.12"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q155",
+    "question": "Can a single moving profile return under two bends?",
+    "answer": "Two noncollinear bends obstruct strict first-order return on a single moving reference.",
+    "step": "8.29",
+    "path": "BLIND/08-assemblies.md#s8.29",
+    "scope": "A regular first-order expansion is assumed.",
+    "previous": [
+      "8.28"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q156",
+    "question": "Does a single bend still obstruct a degree-four return?",
+    "answer": "For thin separated poles and the stated bounds on rotation and mean cubed speed, nonzero linking obstructs this relative return.",
+    "step": "8.30",
+    "path": "BLIND/08-assemblies.md#s8.30",
+    "scope": "This is restricted to the degree-four asymptotic class.",
+    "previous": [
+      "8.29"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q157",
+    "question": "Can the leading work loss vanish throughout an interval?",
+    "answer": "For the outgoing thin spherical band that condition forces zero integer and zero internal moment along each ray.",
+    "step": "7.14",
+    "path": "BLIND/07-hopf.md#s7.14",
+    "scope": "Cancellation at one time cannot be extrapolated to a lossless interval.",
+    "previous": [
+      "7.13"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q158",
+    "question": "Can a strong interior prolong the exact exterior of study 651?",
+    "answer": "For small nonzero amplitude and a centred leading maximum, matching fails on any fixed interval longer than twice the reference radius divided by the far speed.",
+    "step": "9.33",
+    "path": "BLIND/09-encounters.md#s9.33",
+    "scope": "This concerns a specific exterior and two full traces. Two scalar readings do not establish this obstruction.",
+    "previous": [
+      "9.32"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q159",
+    "question": "Can an exterior turn without a net outward flux?",
+    "answer": "An exterior with nontrivial latitude motion can have cancelling inward and outward currents on every observed sphere.",
+    "step": "9.34",
+    "path": "BLIND/09-encounters.md#s9.34",
+    "scope": "An exterior construction alone does not provide a smooth interior.",
+    "previous": [
+      "9.33"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q160",
+    "question": "Can a separated output receive another impulse?",
+    "answer": "In a prepared encounter a marked part acquires impulse and its measured centre changes velocity in the same direction.",
+    "step": "9.35",
+    "path": "BLIND/09-encounters.md#s9.35",
+    "scope": "The sign test is tied to this family of preparations and probes.",
+    "previous": [
+      "9.34"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q161",
+    "question": "Does a displaced centre establish translation of the profile?",
+    "answer": "Impulse can retain its sign while changing by its own order over a time comparable with the initial radius.",
+    "step": "9.36",
+    "path": "BLIND/09-encounters.md#s9.36",
+    "scope": "A displaced centroid alone cannot determine a rigid inertia.",
+    "previous": [
+      "9.35"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q162",
+    "question": "How long can a closed preparation retain its organization?",
+    "answer": "The central second moment bounds the duration of a sustained lower bound on spatial area per work.",
+    "step": "8.31",
+    "path": "BLIND/08-assemblies.md#s8.31",
+    "scope": "Finite second moment is essential. Substitution of rotating relative work into this inequality is unjustified.",
+    "previous": [
+      "8.30"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q163",
+    "question": "What is left after cancelling a change of drift?",
+    "answer": "In a tilted encounter the leading net work transfer cancels with the total translational change.",
+    "step": "9.37",
+    "path": "BLIND/09-encounters.md#s9.37",
+    "scope": "The cancellation is at the calculated order. Higher orders are open.",
+    "previous": [
+      "9.36"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q164",
+    "question": "Can an internal phase survive unchanged total readings?",
+    "answer": "A relative phase survives the restoration of two frequencies, magnitudes and integrated stores.",
+    "step": "4.10",
+    "path": "BLIND/04-layers.md#s4.10",
+    "scope": "The reading is perturbative. A full volume calculation is absent.",
+    "previous": [
+      "4.9"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q165",
+    "question": "What can two successive arrivals leave behind?",
+    "answer": "The exact line solution restores the speed while retaining a shift and a phase.",
+    "step": "9.38",
+    "path": "BLIND/09-encounters.md#s9.38",
+    "scope": "The exact balance is per transverse area. A finite transverse realization has an edge horizon.",
+    "previous": [
+      "9.37"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q166",
+    "question": "When does a recurring pattern lose its internal clock?",
+    "answer": "For phase Ωt + Kx the sign of Ω² − K² distinguishes three longitudinal regimes.",
+    "step": "4.11",
+    "path": "BLIND/04-layers.md#s4.11",
+    "scope": "A repeating value at a fixed coordinate need not travel with a localized perturbation.",
+    "previous": [
+      "4.10"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q167",
+    "question": "Can the first arc change the response of the next one?",
+    "answer": "Two finite inputs can amplify a small directional change into a finite rotation of a later arc.",
+    "step": "4.12",
+    "path": "BLIND/04-layers.md#s4.12",
+    "scope": "The finite amplification requires its prepared overlap and has a time cost.",
+    "previous": [
+      "4.11"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q168",
+    "question": "What limits renewed motion after the last arrival?",
+    "answer": "A local second tangent direction can reappear, subject to a budget for both directed stores of work.",
+    "step": "9.39",
+    "path": "BLIND/09-encounters.md#s9.39",
+    "scope": "A single regeneration across a zero does not establish a repeated cycle.",
+    "previous": [
+      "9.38"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q169",
+    "question": "Can a bounded region support indefinitely fast transport?",
+    "answer": "Under the no-input flux condition, sustained positive mean work and a work-weighted mean transport speed at least √3/2 imply a finite duration in a fixed ball.",
+    "step": "9.40",
+    "path": "BLIND/09-encounters.md#s9.40",
+    "scope": "This bounds current transport on the quiet branch. Slower motion and centroid speeds require separate tests.",
+    "previous": [
+      "9.39"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q170",
+    "question": "Can a fixed region turn with exactly zero work travel?",
+    "answer": "With vanishing work travel and no input in every direction the map in the bounded region is constant.",
+    "step": "4.13",
+    "path": "BLIND/04-layers.md#s4.13",
+    "scope": "Exact vanishing cannot be inferred from small measured drift.",
+    "previous": [
+      "4.12"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q171",
+    "question": "Can an outgoing probe transmit the order of many encounters?",
+    "answer": "A probe that crosses a sequence can convey its order to another input.",
+    "step": "9.41",
+    "path": "BLIND/09-encounters.md#s9.41",
+    "scope": "A limiting action need not be realized by one finite wave.",
+    "previous": [
+      "9.40"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q172",
+    "question": "Can an outgoing field turn an initially quiet centre again?",
+    "answer": "After direct waves leave, a prepared outgoing solution can return a complete projected turn to the centre.",
+    "step": "4.14",
+    "path": "BLIND/04-layers.md#s4.14",
+    "scope": "The construction concerns small smooth data on a quiet exterior. Fixed distinguishability limits the observation time.",
+    "previous": [
+      "4.13"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q173",
+    "question": "How long is a local turn visible on a rotating exterior?",
+    "answer": "A nonzero conserved transverse integral Q forces decaying returns for small smooth data on the rotating branch.",
+    "step": "4.15",
+    "path": "BLIND/04-layers.md#s4.15",
+    "scope": "A turn approaching the background period at vanishing amplitude is insufficient evidence of retention.",
+    "previous": [
+      "4.14"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q174",
+    "question": "Can initially impulse-free inputs leave opposite impulses?",
+    "answer": "Two separated spherical inputs with zero individual initial impulse can leave outputs with opposite impulses at fixed total centre.",
+    "step": "9.42",
+    "path": "BLIND/09-encounters.md#s9.42",
+    "scope": "A persistent partition of impulse alone gives no surviving compact pair.",
+    "previous": [
+      "9.41"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q175",
+    "question": "When do mechanical histories fix a linear height response?",
+    "answer": "Compact smooth changes of one great circle on a quiet exterior have a uniqueness property that extended layers can lose.",
+    "step": "4.16",
+    "path": "BLIND/04-layers.md#s4.16",
+    "scope": "Equal integrated readings alone are weaker. Extended preparations admit ambiguity.",
+    "previous": [
+      "4.15"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q176",
+    "question": "Can a cell switch its motion without changing its totals?",
+    "answer": "A small initial error can produce a transition between two great-circle motions while retaining mechanical data, winding and total internal moment.",
+    "step": "3.6",
+    "path": "BLIND/03-cells.md#s3.6",
+    "scope": "The spatial cell and characteristic preparation are part of the construction.",
+    "previous": [
+      "3.5"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q177",
+    "question": "Can a finite encounter sustain unlimited resolved turning?",
+    "answer": "A finite encounter can complete one switch and carry its difference away.",
+    "step": "4.17",
+    "path": "BLIND/04-layers.md#s4.17",
+    "scope": "Changing the resolution or continually supplying new inputs changes the bound.",
+    "previous": [
+      "4.16"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q178",
+    "question": "Do two internal clocks record the same accumulated angle?",
+    "answer": "For a small compact perturbation of a rotating exterior, relative longitude can remain bounded while a scaled height pair keeps turning.",
+    "step": "4.18",
+    "path": "BLIND/04-layers.md#s4.18",
+    "scope": "The two angles are distinct observables. Turn count alone does not fix a unit of action.",
+    "previous": [
+      "4.17"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q179",
+    "question": "Can the centre repeat while a longitudinal channel remains open?",
+    "answer": "A return of the leading core coordinates is compatible with a forced exterior wave.",
+    "step": "4.19",
+    "path": "BLIND/04-layers.md#s4.19",
+    "scope": "The exclusion applies to the specified weighted limit of this family. It is not a general exclusion of moving rings.",
+    "previous": [
+      "4.18"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q180",
+    "question": "Can closing the first outgoing channel protect a local clock?",
+    "answer": "The second harmonic gives a nonzero outgoing projection across the interior of the periodic family.",
+    "step": "4.20",
+    "path": "BLIND/04-layers.md#s4.20",
+    "scope": "This excludes continuations with the stated weighted convergence, finite spatial norm and unit-modulus period multiplier. It does not exclude other oscillations or decide the fate of a compact ring.",
+    "previous": [
+      "4.19"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q181",
+    "question": "Can the edge distinguish encounters with equal central readings?",
+    "answer": "The early ratio of transverse impulse contrasts is (1 − cos δ)/2 for two incoming orientations separated by δ.",
+    "step": "9.43",
+    "path": "BLIND/09-encounters.md#s9.43",
+    "scope": "This gives a finite edge measurement for the specified preparations. The initial local mechanical records do not distinguish them. No recurring carrier or force law follows.",
+    "previous": [
+      "9.42"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q182",
+    "question": "How much mechanical history fixes the hidden shape?",
+    "answer": "Under a rank and curvature condition, two time derivatives of momentum in addition to energy and momentum determine the state up to one target isometry.",
+    "step": "4.21",
+    "path": "BLIND/04-layers.md#s4.21",
+    "scope": "Reconstruction in this class uses spatially resolved derivatives and regularity. Neither a global integral nor a reading at the centre provides those data.",
+    "previous": [
+      "4.20"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q183",
+    "question": "Can one variation recover an outgoing curve after separation?",
+    "answer": "In a protected region the response over a full set of ordered pairs supplies a Gram matrix for the transported tangent vectors.",
+    "step": "4.22",
+    "path": "BLIND/04-layers.md#s4.22",
+    "scope": "This requires the full continuum response on the stated support and its linear variation. A single number, the curvature magnitude alone or a few samples cannot guarantee the reconstruction.",
+    "previous": [
+      "4.21"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q184",
+    "question": "Can a missing preimage have a predictable return?",
+    "answer": "A spatially constant map can retain a pattern in its conjugate data that determines the linking of two later curves.",
+    "step": "6.20",
+    "path": "BLIND/06-rings.md#s6.20",
+    "scope": "The argument holds for a fixed finite list of times and controlled phase data. Work grows as R³ and the observation window shrinks as R⁻². The same lines need not survive the gap. This is a geometric and coefficient check without a full three-dimensional evolution.",
+    "previous": [
+      "6.19"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q185",
+    "question": "What is left between two outgoing fronts?",
+    "answer": "A pair of narrow, initially separate rotations can leave a mixed contribution of second order in width inside the cleared region.",
+    "step": "9.44",
+    "path": "BLIND/09-encounters.md#s9.44",
+    "scope": "This is a fixed-time expansion strictly inside the outgoing cone. D* denotes a coefficient, separate from the determinant. No persistent line or survival after the transverse edge is implied.",
+    "previous": [
+      "9.43"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q186",
+    "question": "Does the interior remainder affect another input?",
+    "answer": "An early angular measurement predicts the leading local response to a third input in the balanced family. It generally misses part of the full signal.",
+    "step": "9.45",
+    "path": "BLIND/09-encounters.md#s9.45",
+    "scope": "The scale here is the third width times the square of the first width. The incoming pulse also crosses an outgoing front. That direct contribution can dominate an absolute reading. Propagation of information does not establish a self-sustaining form.",
+    "previous": [
+      "9.44"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q187",
+    "question": "Do identical neighbourhoods of two lines fix their later linking?",
+    "answer": "Two smooth releases agree near both lines at rest and have different later connectivity.",
+    "step": "6.21",
+    "path": "BLIND/06-rings.md#s6.21",
+    "scope": "The construction concerns mutual linking of two components of a single preimage on prescribed intervals. It does not change the global Hopf invariant. Fixed resolution, indefinite retention and the degenerate plateau are separate questions.",
+    "previous": [
+      "6.20"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q188",
+    "question": "Do the initial map and the complete early stress determine later connectivity?",
+    "answer": "Two independent signs of the initial conjugate field can distinguish later fibre types even at identical initial map and early mechanical history.",
+    "step": "6.22",
+    "path": "BLIND/06-rings.md#s6.22",
+    "scope": "The construction assumes a constant stationary exterior. Equal stress through the later encounter has not been shown. Resolution of the distinguishing signal requires sensitivity on the scale δ².",
+    "previous": [
+      "6.21"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q189",
+    "question": "Can a late mechanical flux recover the connection of two lines?",
+    "answer": "A calibrated family admits a late sign test. For unknown preparation even the complete stress history over the interval can miss the connection.",
+    "step": "6.23",
+    "path": "BLIND/06-rings.md#s6.23",
+    "scope": "With identical initial map the late equality has only been shown to leading order. The reading assumes the family, known cut directions and a time before side influences arrive.",
+    "previous": [
+      "6.22"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q190",
+    "question": "Can a mixed remainder influence a later outgoing signal in open space?",
+    "answer": "For small radial data on one great circle the directed outgoing reading retains a fifth-order three-input contribution.",
+    "step": "9.46",
+    "path": "BLIND/09-encounters.md#s9.46",
+    "scope": "The map itself weakens with distance. This is a joint coefficient in a directional derivative. The angle may retain earlier direct contacts. Neither a bound object nor a law for general large data follows.",
+    "previous": [
+      "9.45"
+    ],
+    "review": "",
+    "kind": "conditional"
+  },
+  {
+    "id": "Q191",
+    "question": "Can two independently generated outputs affect the same later reading?",
+    "answer": "Two early scalars predict the leading joint change of an outgoing derivative behind the direct fronts in a small radial family.",
+    "step": "9.47",
+    "path": "BLIND/09-encounters.md#s9.47",
+    "scope": "This is a ninth-order contribution to a difference. The two early readings need not predict the entire signal from one run. The two groups are prepared, and no energetically isolated objects have been established.",
+    "previous": [
+      "9.46"
+    ],
+    "review": "",
+    "kind": "conditional"
+  }
+]

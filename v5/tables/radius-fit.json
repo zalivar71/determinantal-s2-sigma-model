@@ -1,0 +1,26 @@
+{
+  "source_sha256": "55b0197be2f31719eebbbea6c96aff04ba1a0c01d67bf461dbb08a631488afe3",
+  "scope": "Rational fit on a synthetic, radius-normalized curve. No independent radius prediction.",
+  "prad": {
+    "sympy_exact_Q3_coeff_over_A6": "pi**2/12",
+    "H1_tail_A6_soliton_units": 1.4869993765692247e-05,
+    "H1_tail_A6_spread_rel": 0.019967305706547343,
+    "H1_c3_fm3": 0.0030511670413664385,
+    "H1_c3_GeV_m3": 0.39710611436223886,
+    "Q3_magnitude_at_Q2_0p06": 0.005836244123560726,
+    "H1_PRad_2grid_max_abs_err": 0.00014066459534323172,
+    "true_calibrated_r_p_fm": 0.84075,
+    "PRad_Rational11_extracted_r_p_fm": 0.8365778145528574,
+    "Rational11_bias_fm": -0.004172185447142596,
+    "nonanalytic_fit_extracted_r_p_fm": 0.8423006925463786,
+    "affects_rp_above_0p001fm": true,
+    "five_of_33_gt1_audit": {
+      "expected_gt1_pure_monotonic_zero_norm_shift": 4.176209439078626,
+      "p_value_ge5_zero_norm_shift": 0.4096680575292598,
+      "expected_gt1_with_0p15pct_norm_shift": 5.727775340567341,
+      "p_value_ge5_with_0p15pct_norm_shift": 0.754446770327021,
+      "PRad_vs_CODATA_tension_sigma": 0.6964285714285741,
+      "consistent_with_Gaussian_noise_no_exotic_bump": true
+    }
+  }
+}

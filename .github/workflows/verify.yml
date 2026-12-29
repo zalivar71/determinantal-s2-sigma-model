@@ -6,8 +6,12 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   verify:
+    timeout-minutes: 10
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -21,6 +25,10 @@ jobs:
       - name: Verify SHA-256 manifest
         run: sha256sum -c SHA256SUMS
 
+      - name: Verify the full reader and the embedded mathematical set
+        run: python3 -IBS -O v5/verify_all.py
+      - name: Run the frozen ratio prediction independently
+        run: python3 -IBS -O predictions/2026-12-06-proton-electron-mass-ratio-drift/verify_frozen_prediction.py
       - name: Run standalone verification and tamper self-tests
         run: |
           python3 -B -O verify_all.py --self-test-tamper

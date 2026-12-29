@@ -1,0 +1,8 @@
+{
+  "reason": "Different exterior at launch. Never include these runs in a transfer estimate.",
+  "outside": [
+    "0ace05e4b664317f623dd2eff67f1ddfa1bb1c8e2ec5cd6436bab18acfd5f24f",
+    "ee6e4f7c5273ccbe984178d22eb12982156c56132e3a3d47059d5920c7838adb",
+    "2ac6b773823de543a3f38c47cd7f2f203e1e082178f5a2f46a330280420cc9cf"
+  ]
+}

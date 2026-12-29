@@ -1,0 +1,122 @@
+{
+  "baseline": {
+    "N": 64,
+    "L": 58.0,
+    "a": 0.4,
+    "dt": 0.05,
+    "T": 16.0,
+    "first_fail_t": 2.65,
+    "first_fail_reason": "theta=48.82>45.0",
+    "t_adm_end": 2.0,
+    "n_adm_frames": 2,
+    "outer": 251.99973
+  },
+  "static": {
+    "N": 64,
+    "L": 58.0,
+    "a": 0.4,
+    "dt": 0.05,
+    "T": 16.0,
+    "first_fail_t": 2.2,
+    "first_fail_reason": "theta=97.68>45.0",
+    "t_adm_end": 2.0,
+    "n_adm_frames": 2,
+    "outer": 0.0
+  },
+  "radial35": {
+    "N": 64,
+    "L": 58.0,
+    "a": 0.4,
+    "dt": 0.05,
+    "T": 16.0,
+    "first_fail_t": 3.0,
+    "first_fail_reason": "theta=57.64>45.0",
+    "t_adm_end": 2.0,
+    "n_adm_frames": 2,
+    "outer": 0.0
+  },
+  "radial55": {
+    "N": 64,
+    "L": 58.0,
+    "a": 0.4,
+    "dt": 0.05,
+    "T": 16.0,
+    "first_fail_t": 3.35,
+    "first_fail_reason": "theta=55.05>45.0",
+    "t_adm_end": 2.0,
+    "n_adm_frames": 2,
+    "outer": 0.0
+  },
+  "turn": {
+    "N": 64,
+    "L": 58.0,
+    "a": 0.4,
+    "dt": 0.05,
+    "T": 16.0,
+    "first_fail_t": 2.3,
+    "first_fail_reason": "theta=74.24>45.0",
+    "t_adm_end": 2.0,
+    "n_adm_frames": 2,
+    "outer": 0.0
+  },
+  "radial55half": {
+    "N": 64,
+    "L": 58.0,
+    "a": 0.4,
+    "dt": 0.025,
+    "T": 16.0,
+    "first_fail_t": 3.35,
+    "first_fail_reason": "theta=55.05>45.0",
+    "t_adm_end": 2.0,
+    "n_adm_frames": 2,
+    "outer": 0.0
+  },
+  "coaxialOpposite": {
+    "N": 64,
+    "L": 58.0,
+    "a": 0.4,
+    "dt": 0.05,
+    "T": 16.0,
+    "first_fail_t": 0.0,
+    "first_fail_reason": "theta=120.02>45.0",
+    "t_adm_end": -1.0,
+    "n_adm_frames": 0,
+    "outer": 3.21164
+  },
+  "coaxialSame": {
+    "N": 64,
+    "L": 58.0,
+    "a": 0.4,
+    "dt": 0.05,
+    "T": 16.0,
+    "first_fail_t": 0.0,
+    "first_fail_reason": "theta=120.02>45.0",
+    "t_adm_end": -1.0,
+    "n_adm_frames": 0,
+    "outer": 3.21164
+  },
+  "sheath": {
+    "N": 64,
+    "L": 58.0,
+    "a": 0.4,
+    "dt": 0.05,
+    "T": 16.0,
+    "first_fail_t": 0.0,
+    "first_fail_reason": "theta=45.17>45.0",
+    "t_adm_end": -1.0,
+    "n_adm_frames": 0,
+    "outer": 14.05083
+  },
+  "reversed": {
+    "N": 64,
+    "L": 58.0,
+    "a": 0.4,
+    "dt": 0.05,
+    "T": 16.0,
+    "first_fail_t": 1.1,
+    "first_fail_reason": "theta=52.02>45.0",
+    "t_adm_end": 0.0,
+    "n_adm_frames": 1,
+    "outer": 64.26396
+  }
+}

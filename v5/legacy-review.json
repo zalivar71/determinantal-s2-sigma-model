@@ -1,0 +1,2282 @@
+{
+  "00/25": {
+    "treatment": "record",
+    "reason": "Rebuild the empirical comparison for a specified state and detector before reusing a score.",
+    "step": "10.6",
+    "original_lines": [
+      25,
+      47
+    ],
+    "sha256": "3b7b5529926b68b5e031b4bdc52bfbc936edc8c85e2b1dfdd119fe84c39d84ca"
+  },
+  "00/48": {
+    "treatment": "record",
+    "reason": "Rebuild the empirical comparison for a specified state and detector before reusing a score.",
+    "step": "10.6",
+    "original_lines": [
+      48,
+      77
+    ],
+    "sha256": "060c799b067ddc0f301a27723ad64d2412c4ec8e93610eace3afe73605ddc6d7"
+  },
+  "00/78": {
+    "treatment": "shared",
+    "reason": "Keep the determinant identity and symmetry. Differentiate the selected cost anew.",
+    "step": "0.2",
+    "original_lines": [
+      78,
+      107
+    ],
+    "sha256": "73d135133e0c67f1f10c7bafd18b40f6a3031d12500fa354073770af482366a7"
+  },
+  "00/108": {
+    "treatment": "shared",
+    "reason": "Keep the determinant identity and symmetry. Differentiate the selected cost anew.",
+    "step": "0.2",
+    "original_lines": [
+      108,
+      123
+    ],
+    "sha256": "44d9731b700aa9f3449ead39ceaffaff9f4dd7ecbc6641d1e3b31ade32cf2057"
+  },
+  "00/124": {
+    "treatment": "shared",
+    "reason": "Keep the determinant identity and symmetry. Differentiate the selected cost anew.",
+    "step": "0.2",
+    "original_lines": [
+      124,
+      154
+    ],
+    "sha256": "ff10d7db9f247adfaf7b1a242d5cb3158b9834a7eadea4b038cf7e2986655cd8"
+  },
+  "00/155": {
+    "treatment": "conditional",
+    "reason": "A compactified slice with a constant limit supplies the linking class.",
+    "step": "7.1",
+    "original_lines": [
+      155,
+      156
+    ],
+    "sha256": "638531542607885bd07de67609214d7e693f6f236d24b6ca460ff69d6c582c07"
+  },
+  "00/157": {
+    "treatment": "conditional",
+    "reason": "A compactified slice with a constant limit supplies the linking class.",
+    "step": "7.1",
+    "original_lines": [
+      157,
+      166
+    ],
+    "sha256": "a2646ff0320b5addae90cabde3abde5b767a462c5c3b7c9eb28d9958d8a9ed55"
+  },
+  "00/167": {
+    "treatment": "conditional",
+    "reason": "Check strict regularity, the exterior and the principal symbol before comparing finite frequencies.",
+    "step": "1.1",
+    "original_lines": [
+      167,
+      170
+    ],
+    "sha256": "d87e27f463d0082b01c7c843e23dd7bc189627d6a71b9a770ff29c190be0f688"
+  },
+  "00/171": {
+    "treatment": "conditional",
+    "reason": "Check strict regularity, the exterior and the principal symbol before comparing finite frequencies.",
+    "step": "1.1",
+    "original_lines": [
+      171,
+      211
+    ],
+    "sha256": "8bcb21119e66e28cbb2aafeaba72849654e794678e1bdeaa97efc98c2df9cf17"
+  },
+  "00/212": {
+    "treatment": "calibration",
+    "reason": "Two dimensional anchors cannot be counted again as predictions.",
+    "step": "0.1",
+    "original_lines": [
+      212,
+      228
+    ],
+    "sha256": "f96da3ffbf4d55323cf6288f5deafa94449b196962115ca0ae5d34fb30f928dc"
+  },
+  "00/229": {
+    "treatment": "record",
+    "reason": "Read the theorem lists and version notes against the assumptions on the date of the comparison.",
+    "step": "0.1",
+    "original_lines": [
+      229,
+      243
+    ],
+    "sha256": "a697b6721ec4328ebebaffb996a3e194e5c2078648f1ec07a82c1b226b77d9cf"
+  },
+  "00/244": {
+    "treatment": "record",
+    "reason": "Read the theorem lists and version notes against the assumptions on the date of the comparison.",
+    "step": "0.1",
+    "original_lines": [
+      244,
+      245
+    ],
+    "sha256": "8d1002e07e1476b873f10f9806f4d0df396f5ea0be26b987ac4625a43c426fc9"
+  },
+  "00/246": {
+    "treatment": "record",
+    "reason": "Read the theorem lists and version notes against the assumptions on the date of the comparison.",
+    "step": "0.1",
+    "original_lines": [
+      246,
+      251
+    ],
+    "sha256": "23ed123336f34f9bd3ea25a2fb8269c60f392cea243ffa1c7e5383d83f480e70"
+  },
+  "00/252": {
+    "treatment": "record",
+    "reason": "Read the theorem lists and version notes against the assumptions on the date of the comparison.",
+    "step": "0.1",
+    "original_lines": [
+      252,
+      256
+    ],
+    "sha256": "1c19ff1dc2820f9edcbc9002fe7b2c9f09b4d0a1e033056c7ddaeff62c23fd45"
+  },
+  "00/257": {
+    "treatment": "record",
+    "reason": "Read the theorem lists and version notes against the assumptions on the date of the comparison.",
+    "step": "0.1",
+    "original_lines": [
+      257,
+      268
+    ],
+    "sha256": "1624c88faa1bba9501274c2287ed54622e8a82ad977933bf4195e56a1fb8bdfb"
+  },
+  "00/269": {
+    "treatment": "record",
+    "reason": "Read the theorem lists and version notes against the assumptions on the date of the comparison.",
+    "step": "0.1",
+    "original_lines": [
+      269,
+      288
+    ],
+    "sha256": "25d16128ad51a7be7c455cd51ee1291d556479f2e46daf87859e457b23adb2c1"
+  },
+  "00/289": {
+    "treatment": "record",
+    "reason": "Read the theorem lists and version notes against the assumptions on the date of the comparison.",
+    "step": "0.1",
+    "original_lines": [
+      289,
+      311
+    ],
+    "sha256": "9282127ee4f2fca9a2abccaa9305972157f9b65d82ce377c62024df3fa7dd48d"
+  },
+  "00/312": {
+    "treatment": "record",
+    "reason": "Read the theorem lists and version notes against the assumptions on the date of the comparison.",
+    "step": "0.1",
+    "original_lines": [
+      312,
+      322
+    ],
+    "sha256": "484a8e8988ca7ba247f9cebc1dc389aa5f6a9c3fab577b8049be477c86b44c88"
+  },
+  "00/323": {
+    "treatment": "record",
+    "reason": "Read the theorem lists and version notes against the assumptions on the date of the comparison.",
+    "step": "0.1",
+    "original_lines": [
+      323,
+      328
+    ],
+    "sha256": "f5f0277e197cfcb01f32a092b384f7a69eeed23b7fc7d74f4cbb979601f099e6"
+  },
+  "01/26": {
+    "treatment": "shared",
+    "reason": "Separate the determinant from its positive-correction constitutive derivative.",
+    "step": "0.2",
+    "original_lines": [
+      26,
+      27
+    ],
+    "sha256": "775d13cc2d0410c412a696ed7f7d0dd951f27adb459a1c5e401c251f3fb85ddd"
+  },
+  "01/28": {
+    "treatment": "shared",
+    "reason": "Separate the determinant from its positive-correction constitutive derivative.",
+    "step": "0.2",
+    "original_lines": [
+      28,
+      81
+    ],
+    "sha256": "4c47b49b6ea4a54dd1ff29833a26b9fb3ceb2e32336e95f0ee3d5414a7120dca"
+  },
+  "01/82": {
+    "treatment": "conditional",
+    "reason": "Unit linking is a property of the map with the assigned exterior.",
+    "step": "7.1",
+    "original_lines": [
+      82,
+      105
+    ],
+    "sha256": "1296805be6a49a597d9c1af60214ec917e255c8523710c9f5f2426fb62ca243d"
+  },
+  "01/106": {
+    "treatment": "comparison",
+    "reason": "The positive scale floor uses the extra area penalty. Test dilation when that penalty vanishes.",
+    "step": "7.2",
+    "original_lines": [
+      106,
+      109
+    ],
+    "sha256": "cf73a147d22b33b8d7ebc6119ee62e504cea734271f9f246f73a99ed4f2c69d6"
+  },
+  "01/110": {
+    "treatment": "comparison",
+    "reason": "The positive scale floor uses the extra area penalty. Test dilation when that penalty vanishes.",
+    "step": "7.2",
+    "original_lines": [
+      110,
+      151
+    ],
+    "sha256": "927f5aeeaf254d313d3edf6060e76f5342aa12938561c084b66328755e687443"
+  },
+  "01/152": {
+    "treatment": "comparison",
+    "reason": "The positive scale floor uses the extra area penalty. Test dilation when that penalty vanishes.",
+    "step": "7.2",
+    "original_lines": [
+      152,
+      183
+    ],
+    "sha256": "bd195c8b1f3ecd9c505109d5a81d1ecc29e313e1f791dd29296f2705b2d62620"
+  },
+  "01/184": {
+    "treatment": "numerical",
+    "reason": "Relaxation in an axial class probes the corrected functional under symmetry restrictions.",
+    "step": "7.2",
+    "original_lines": [
+      184,
+      185
+    ],
+    "sha256": "0a780c03af56c97b82c37b89a3c1ab317cfc23d096e3fd62a32c7d7737d36246"
+  },
+  "01/186": {
+    "treatment": "numerical",
+    "reason": "Relaxation in an axial class probes the corrected functional under symmetry restrictions.",
+    "step": "7.2",
+    "original_lines": [
+      186,
+      203
+    ],
+    "sha256": "8b861dab5e36d5b3df40a786c58b0519e9d37993a211aef76314a2c431d640a6"
+  },
+  "01/204": {
+    "treatment": "calibration",
+    "reason": "Label the input scale, the density and which slope was fitted.",
+    "step": "8.4",
+    "original_lines": [
+      204,
+      223
+    ],
+    "sha256": "8c6474bd75474b07462de322ec96c6307259eb9c4000ad05b22719ed6b4cc99a"
+  },
+  "01/224": {
+    "treatment": "calibration",
+    "reason": "Label the input scale, the density and which slope was fitted.",
+    "step": "8.4",
+    "original_lines": [
+      224,
+      252
+    ],
+    "sha256": "a2d20c90471c2ec093523a2f178d8c397a0048006a14bafc2bd708f78471540e"
+  },
+  "01/253": {
+    "treatment": "conditional",
+    "reason": "An inertia identity or charge crossing on a branch requires that branch and a separate probe law.",
+    "step": "10.3",
+    "original_lines": [
+      253,
+      254
+    ],
+    "sha256": "bde20be3a2a13162edee625464752d6c397baf462793650434ba3f03f32c1895"
+  },
+  "01/255": {
+    "treatment": "conditional",
+    "reason": "An inertia identity or charge crossing on a branch requires that branch and a separate probe law.",
+    "step": "10.3",
+    "original_lines": [
+      255,
+      270
+    ],
+    "sha256": "47e0c7a9bdf5a05873787bc2975651dd020f4dc125c29ad38d579c56e40a5e69"
+  },
+  "01/271": {
+    "treatment": "conditional",
+    "reason": "An inertia identity or charge crossing on a branch requires that branch and a separate probe law.",
+    "step": "10.3",
+    "original_lines": [
+      271,
+      309
+    ],
+    "sha256": "e89c387055a1dc5fb5fef99fb19b8f83d8134afa28735b72abbe32da6d3d0e47"
+  },
+  "01/310": {
+    "treatment": "numerical",
+    "reason": "Recompute the spectral operator about an existing background before transferring these mode labels.",
+    "step": "9.2",
+    "original_lines": [
+      310,
+      313
+    ],
+    "sha256": "f0d8aadb780fa4c5759d9656788801b92b02c9b60167808b946101ca3b47f650"
+  },
+  "01/314": {
+    "treatment": "numerical",
+    "reason": "Recompute the spectral operator about an existing background before transferring these mode labels.",
+    "step": "9.2",
+    "original_lines": [
+      314,
+      326
+    ],
+    "sha256": "933f07ee544b6ca53b6811cd578f870f9d062be6bcb422a24d65da1989d20767"
+  },
+  "01/327": {
+    "treatment": "numerical",
+    "reason": "Recompute the spectral operator about an existing background before transferring these mode labels.",
+    "step": "9.2",
+    "original_lines": [
+      327,
+      332
+    ],
+    "sha256": "6eb0d5b406ec71b0e8dfaef2402c4c64ec02d79c4266dc6f5bc63d2bbe31f15e"
+  },
+  "01/333": {
+    "treatment": "record",
+    "reason": "The old status lists preserve their parameters and symmetry class.",
+    "step": "7.2",
+    "original_lines": [
+      333,
+      336
+    ],
+    "sha256": "584ba8eae4206dec97f0e792628d9430230f40e1127d830cc292e8b84ca963b9"
+  },
+  "01/337": {
+    "treatment": "record",
+    "reason": "The old status lists preserve their parameters and symmetry class.",
+    "step": "7.2",
+    "original_lines": [
+      337,
+      347
+    ],
+    "sha256": "fc9e9cfaa78058a1603609091e7c9c99144c4bbd4cef0531332b8aeed62833bc"
+  },
+  "01/348": {
+    "treatment": "record",
+    "reason": "The old status lists preserve their parameters and symmetry class.",
+    "step": "7.2",
+    "original_lines": [
+      348,
+      353
+    ],
+    "sha256": "e2ccdc5d6b0eebb2b48dab480c7cb3f3a16db880a74b28d481c03e495ad52375"
+  },
+  "01/354": {
+    "treatment": "record",
+    "reason": "The old status lists preserve their parameters and symmetry class.",
+    "step": "7.2",
+    "original_lines": [
+      354,
+      358
+    ],
+    "sha256": "7d1188f7f03a5f5172ebab639897f28d0f242857f0fb8b2a74e860a64935b4ab"
+  },
+  "01/359": {
+    "treatment": "record",
+    "reason": "The old status lists preserve their parameters and symmetry class.",
+    "step": "7.2",
+    "original_lines": [
+      359,
+      371
+    ],
+    "sha256": "8717ef92984293fe0949bc2a1c13fe4246f0b24dac4738ccf45ebc4cbc4cba44"
+  },
+  "01/372": {
+    "treatment": "record",
+    "reason": "The old status lists preserve their parameters and symmetry class.",
+    "step": "7.2",
+    "original_lines": [
+      372,
+      395
+    ],
+    "sha256": "85520097fb0a210d3d0cc3a1f3bcb7e38f382d3c30b2ee040aa8d5d55eefcb67"
+  },
+  "01/396": {
+    "treatment": "record",
+    "reason": "The old status lists preserve their parameters and symmetry class.",
+    "step": "7.2",
+    "original_lines": [
+      396,
+      405
+    ],
+    "sha256": "2adf6f323c8b045481c5952ee5e7839351652e6f6dc5ee75e74a9b48eff87223"
+  },
+  "01/406": {
+    "treatment": "record",
+    "reason": "The old status lists preserve their parameters and symmetry class.",
+    "step": "7.2",
+    "original_lines": [
+      406,
+      410
+    ],
+    "sha256": "4cb0d08ba979558ce9ae12d39cba272f4df30adb8e3e3d574516a605d4421ee9"
+  },
+  "02/26": {
+    "treatment": "shared",
+    "reason": "Recompute the current with the chosen momentum and component convention.",
+    "step": "0.4",
+    "original_lines": [
+      26,
+      27
+    ],
+    "sha256": "c5f2f10cbc11d7f49961e510c3127b92db4929e816217ecb596c3b85c040651b"
+  },
+  "02/28": {
+    "treatment": "shared",
+    "reason": "Recompute the current with the chosen momentum and component convention.",
+    "step": "0.4",
+    "original_lines": [
+      28,
+      51
+    ],
+    "sha256": "cbbd417e3271d55c445b31385b8f50ae03bdc84e2b7e903836f9611de0f43de3"
+  },
+  "02/52": {
+    "treatment": "shared",
+    "reason": "Recompute the current with the chosen momentum and component convention.",
+    "step": "0.4",
+    "original_lines": [
+      52,
+      69
+    ],
+    "sha256": "0e190bca61740b9c27c725fe1c2c43cb3d3988e22a762e539db41498a9a0b1bc"
+  },
+  "02/70": {
+    "treatment": "conditional",
+    "reason": "Keep both the support assumption and the axial cancellation in the neutral construction.",
+    "step": "2.2",
+    "original_lines": [
+      70,
+      73
+    ],
+    "sha256": "1f474719238e3e34fe1d1c6149108b780c026f44a54439e71f514303b500f149"
+  },
+  "02/74": {
+    "treatment": "conditional",
+    "reason": "Keep both the support assumption and the axial cancellation in the neutral construction.",
+    "step": "2.2",
+    "original_lines": [
+      74,
+      81
+    ],
+    "sha256": "50de5066c020a565662986e9546dad163154dc0dfd1820819124685d6a00f779"
+  },
+  "02/82": {
+    "treatment": "conditional",
+    "reason": "Keep both the support assumption and the axial cancellation in the neutral construction.",
+    "step": "2.2",
+    "original_lines": [
+      82,
+      97
+    ],
+    "sha256": "be0582d1dfcf4774b50627f46522be670c92221f2f110b850530621632a9f79a"
+  },
+  "02/98": {
+    "treatment": "conditional",
+    "reason": "Transport along a prescribed path requires a frame and a return convention.",
+    "step": "0.5",
+    "original_lines": [
+      98,
+      99
+    ],
+    "sha256": "59c78bfda59e9677e1ba99b9919805472e32282c9c7dd2e23b96d28c49a90f6a"
+  },
+  "02/100": {
+    "treatment": "conditional",
+    "reason": "Transport along a prescribed path requires a frame and a return convention.",
+    "step": "0.5",
+    "original_lines": [
+      100,
+      115
+    ],
+    "sha256": "e7fdcfcca5ad53401188e078b77415f59ee6e7e57ed94c88e71bad939b9fd0d1"
+  },
+  "02/116": {
+    "treatment": "conditional",
+    "reason": "Transport along a prescribed path requires a frame and a return convention.",
+    "step": "0.5",
+    "original_lines": [
+      116,
+      167
+    ],
+    "sha256": "2f1294179f8d6cb7e7e6c0dd6df43a569818800ca98506915791db6fcef084f5"
+  },
+  "02/168": {
+    "treatment": "numerical",
+    "reason": "Finite-window transfer contrasts depend on the aperture, sign and incoming data.",
+    "step": "10.4",
+    "original_lines": [
+      168,
+      180
+    ],
+    "sha256": "6b37fbaa8e19a4f057d17c7e10e70853031713c2711b9371b48ca8ddd0381e86"
+  },
+  "02/181": {
+    "treatment": "numerical",
+    "reason": "Finite-window transfer contrasts depend on the aperture, sign and incoming data.",
+    "step": "10.4",
+    "original_lines": [
+      181,
+      182
+    ],
+    "sha256": "22fb22b316316dd3cdd0ade5e5ff53322d1c9a18d9f9548615ca32746c8cfa85"
+  },
+  "02/183": {
+    "treatment": "numerical",
+    "reason": "Finite-window transfer contrasts depend on the aperture, sign and incoming data.",
+    "step": "10.4",
+    "original_lines": [
+      183,
+      197
+    ],
+    "sha256": "b9f599eacfad1546fac1d7793f402eebb48a4e64096495b47a8dae0a19b7b64d"
+  },
+  "02/198": {
+    "treatment": "numerical",
+    "reason": "Finite-window transfer contrasts depend on the aperture, sign and incoming data.",
+    "step": "10.4",
+    "original_lines": [
+      198,
+      205
+    ],
+    "sha256": "c7b1ee5693130d0e41d298526b45f10d86759ac7ac3ad4b0d4e06e10ada99a73"
+  },
+  "02/206": {
+    "treatment": "conditional",
+    "reason": "Separate high-frequency speed and finite-frequency gap.",
+    "step": "1.1",
+    "original_lines": [
+      206,
+      237
+    ],
+    "sha256": "1258412e72ddca1a58af738ade4b78b5c6df8fec29fef1daddb87c9dae2d51a6"
+  },
+  "02/238": {
+    "treatment": "conditional",
+    "reason": "A propagation test needs both production and detection on compatible states.",
+    "step": "9.3",
+    "original_lines": [
+      238,
+      249
+    ],
+    "sha256": "f540ea720e866f2885c5aa4b1fa4607b8f690be2c786941613f4773c115a4222"
+  },
+  "02/250": {
+    "treatment": "conditional",
+    "reason": "A propagation test needs both production and detection on compatible states.",
+    "step": "9.3",
+    "original_lines": [
+      250,
+      267
+    ],
+    "sha256": "2435ec1d9d1b78b71565c6afd3d46547cf93e05aab472d980591ad259882836c"
+  },
+  "02/268": {
+    "treatment": "record",
+    "reason": "Keep neutrality, transport and empirical identification separate.",
+    "step": "2.2",
+    "original_lines": [
+      268,
+      269
+    ],
+    "sha256": "dee07f939cf3253da2a7683a7ed5cc05bc07d340ce1e70b50a302e7dee8bd773"
+  },
+  "02/270": {
+    "treatment": "record",
+    "reason": "Keep neutrality, transport and empirical identification separate.",
+    "step": "2.2",
+    "original_lines": [
+      270,
+      281
+    ],
+    "sha256": "bc923138bc1be81eb54ebbdcb9814d0c74038f74b30af1bf9d066180ca8d62b7"
+  },
+  "02/282": {
+    "treatment": "record",
+    "reason": "Keep neutrality, transport and empirical identification separate.",
+    "step": "2.2",
+    "original_lines": [
+      282,
+      308
+    ],
+    "sha256": "ffe63d340bb962b115a2b7e0c4f3bdfa5349d9637420b51dc043df046342af23"
+  },
+  "02/309": {
+    "treatment": "record",
+    "reason": "Keep neutrality, transport and empirical identification separate.",
+    "step": "2.2",
+    "original_lines": [
+      309,
+      312
+    ],
+    "sha256": "4f8db02e48b13eb44ee965bf484675bc14977a59fdc0779ca9d99128fcd4b97e"
+  },
+  "03/24": {
+    "treatment": "conditional",
+    "reason": "Separate topology from the calibration of a one-unit minimum.",
+    "step": "7.1",
+    "original_lines": [
+      24,
+      25
+    ],
+    "sha256": "2538cc311f4a1bdf50c3c795cc834bb8f9e15365efccc1f7f02f072bb102b376"
+  },
+  "03/26": {
+    "treatment": "conditional",
+    "reason": "Separate topology from the calibration of a one-unit minimum.",
+    "step": "7.1",
+    "original_lines": [
+      26,
+      67
+    ],
+    "sha256": "f3732f6f5709c55093801b851adc86789dd86b87fff4a0400e4349d89b5f859b"
+  },
+  "03/68": {
+    "treatment": "conditional",
+    "reason": "Separate topology from the calibration of a one-unit minimum.",
+    "step": "7.1",
+    "original_lines": [
+      68,
+      93
+    ],
+    "sha256": "46452d6cbf807a9d0e00d396b79decadd9bdf9882da6fe61833c564619468e85"
+  },
+  "03/94": {
+    "treatment": "conditional",
+    "reason": "Retain the exterior expansion, cut, moment cancellations and radiation hypotheses of each bound.",
+    "step": "9.4",
+    "original_lines": [
+      94,
+      95
+    ],
+    "sha256": "86d8f00b4e89dc6cc6c2b00af4bd7a2a5eabca74c7352b6cfa01bb60ea6ca357"
+  },
+  "03/96": {
+    "treatment": "conditional",
+    "reason": "Retain the exterior expansion, cut, moment cancellations and radiation hypotheses of each bound.",
+    "step": "9.4",
+    "original_lines": [
+      96,
+      135
+    ],
+    "sha256": "bfafaec380a32845a290013c4afc12f903ced2b16e81494187b553b09f2d0e45"
+  },
+  "03/136": {
+    "treatment": "conditional",
+    "reason": "Retain the exterior expansion, cut, moment cancellations and radiation hypotheses of each bound.",
+    "step": "9.4",
+    "original_lines": [
+      136,
+      175
+    ],
+    "sha256": "a19dc0ad6bf4cbdbbfd20b71ea9530bb35cc1bfad2eb42831481440ebc484537"
+  },
+  "03/176": {
+    "treatment": "conditional",
+    "reason": "Retain the exterior expansion, cut, moment cancellations and radiation hypotheses of each bound.",
+    "step": "9.4",
+    "original_lines": [
+      176,
+      211
+    ],
+    "sha256": "6999f365a284aa2eb4972e8fb5c20524c712835b7b92e4919eb8ae9152b768c1"
+  },
+  "03/212": {
+    "treatment": "conditional",
+    "reason": "Retain the exterior expansion, cut, moment cancellations and radiation hypotheses of each bound.",
+    "step": "9.4",
+    "original_lines": [
+      212,
+      223
+    ],
+    "sha256": "15ec942e0555dd78ef72842b359a9fd34fe9554eb6b720934e97e0ef35ad4f07"
+  },
+  "03/224": {
+    "treatment": "comparison",
+    "reason": "The constrained energy and corrected profiles give no strict inequality of pure static infima.",
+    "step": "8.2",
+    "original_lines": [
+      224,
+      225
+    ],
+    "sha256": "52640ea630f612ff2cafb6db009d6ace54977873d674dc87c260887d8d83a7da"
+  },
+  "03/226": {
+    "treatment": "comparison",
+    "reason": "The constrained energy and corrected profiles give no strict inequality of pure static infima.",
+    "step": "8.2",
+    "original_lines": [
+      226,
+      242
+    ],
+    "sha256": "cab3d1c1073216cb05f3c45e14db4aa60a35c4b27614f302f5e95242f3ddbb9a"
+  },
+  "03/243": {
+    "treatment": "comparison",
+    "reason": "The constrained energy and corrected profiles give no strict inequality of pure static infima.",
+    "step": "8.2",
+    "original_lines": [
+      243,
+      257
+    ],
+    "sha256": "8671fefb30fe27a1e2372022acb62a302ddd05ce50e809f5d297a5838e522104"
+  },
+  "03/258": {
+    "treatment": "numerical",
+    "reason": "Free evolution, descent and radiation in a fixed window answer distinct questions.",
+    "step": "4.3",
+    "original_lines": [
+      258,
+      268
+    ],
+    "sha256": "bc169837a657c7d710aa4ee36b4f0f38ab38a88cbe79c10c3f0fbf56450e2906"
+  },
+  "03/269": {
+    "treatment": "numerical",
+    "reason": "Free evolution, descent and radiation in a fixed window answer distinct questions.",
+    "step": "4.3",
+    "original_lines": [
+      269,
+      301
+    ],
+    "sha256": "7ec2920f1977c8876be3022b290a1e40f51f4e226b4cb13b567a291098f39339"
+  },
+  "03/302": {
+    "treatment": "numerical",
+    "reason": "Free evolution, descent and radiation in a fixed window answer distinct questions.",
+    "step": "4.3",
+    "original_lines": [
+      302,
+      325
+    ],
+    "sha256": "7a7d21dcbd57a7125a679ab0ce6c0c025a572296f7fa0cbb9ffa3f88b62b1b81"
+  },
+  "03/326": {
+    "treatment": "comparison",
+    "reason": "Test every partition at the same conserved totals and with the same conversion of units.",
+    "step": "8.4",
+    "original_lines": [
+      326,
+      327
+    ],
+    "sha256": "9f96eec42b86bac521b8a65023a7e2209e989658d6bbbf96267052f1d77ebb66"
+  },
+  "03/328": {
+    "treatment": "comparison",
+    "reason": "Test every partition at the same conserved totals and with the same conversion of units.",
+    "step": "8.4",
+    "original_lines": [
+      328,
+      341
+    ],
+    "sha256": "35417be9dc79c8f931bb9f1cbb55f65c6c6395cf2ce823868b70484a41f0baaf"
+  },
+  "03/342": {
+    "treatment": "comparison",
+    "reason": "Test every partition at the same conserved totals and with the same conversion of units.",
+    "step": "8.4",
+    "original_lines": [
+      342,
+      360
+    ],
+    "sha256": "fcb53a11debc02b2db2288a592f976f8ae03ba877ca718bb6e649c4ecf94ad9f"
+  },
+  "03/361": {
+    "treatment": "record",
+    "reason": "Preserve old numerical evidence within its original variational problem.",
+    "step": "8.2",
+    "original_lines": [
+      361,
+      362
+    ],
+    "sha256": "8d1002e07e1476b873f10f9806f4d0df396f5ea0be26b987ac4625a43c426fc9"
+  },
+  "03/363": {
+    "treatment": "record",
+    "reason": "Preserve old numerical evidence within its original variational problem.",
+    "step": "8.2",
+    "original_lines": [
+      363,
+      369
+    ],
+    "sha256": "ebd49a146a0b805baa225ffef42eb141918eb66d445788e7e73813f745910853"
+  },
+  "03/370": {
+    "treatment": "record",
+    "reason": "Preserve old numerical evidence within its original variational problem.",
+    "step": "8.2",
+    "original_lines": [
+      370,
+      377
+    ],
+    "sha256": "6e096a261efa305a2fd312429ff5edccc17306d3c7f504e2d6a186f169fb67c9"
+  },
+  "03/378": {
+    "treatment": "record",
+    "reason": "Preserve old numerical evidence within its original variational problem.",
+    "step": "8.2",
+    "original_lines": [
+      378,
+      382
+    ],
+    "sha256": "9a8b4fee8549295f948933f4004bb3f6eb60bc4cf52bea232c4f50677c1b3870"
+  },
+  "03/383": {
+    "treatment": "record",
+    "reason": "Preserve old numerical evidence within its original variational problem.",
+    "step": "8.2",
+    "original_lines": [
+      383,
+      392
+    ],
+    "sha256": "79260664354f79732ab8d27f78d8bdf1e86329ea143bee7cdc1b7991a5454d7d"
+  },
+  "03/393": {
+    "treatment": "record",
+    "reason": "Preserve old numerical evidence within its original variational problem.",
+    "step": "8.2",
+    "original_lines": [
+      393,
+      416
+    ],
+    "sha256": "f2ef18d15b3444401eaab5663f5a2b8f50ec2c4f792b55d49582e61c7a98cbaf"
+  },
+  "03/417": {
+    "treatment": "record",
+    "reason": "Preserve old numerical evidence within its original variational problem.",
+    "step": "8.2",
+    "original_lines": [
+      417,
+      426
+    ],
+    "sha256": "8fb7a45e7188432372ef0c448a3f3c352c4a866481748aee594eb6689e11e5d1"
+  },
+  "03/427": {
+    "treatment": "record",
+    "reason": "Preserve old numerical evidence within its original variational problem.",
+    "step": "8.2",
+    "original_lines": [
+      427,
+      431
+    ],
+    "sha256": "f75de3c35c00d2c802fb237e8d32cfce92769db6c575e5177bd0b70d39d6a7d3"
+  },
+  "04/26": {
+    "treatment": "shared",
+    "reason": "The internal current uses one selected generator and the conjugate momentum.",
+    "step": "0.4",
+    "original_lines": [
+      26,
+      27
+    ],
+    "sha256": "c737f89f4c3c39433ff8b0c861d020ccd80d9d42365f57dc83a62f8976f8f966"
+  },
+  "04/28": {
+    "treatment": "shared",
+    "reason": "The internal current uses one selected generator and the conjugate momentum.",
+    "step": "0.4",
+    "original_lines": [
+      28,
+      61
+    ],
+    "sha256": "d506cae4d20f74a2896d58eb0607a49a1267de401ce741026fdf341226f801bc"
+  },
+  "04/62": {
+    "treatment": "conditional",
+    "reason": "Use the actual exterior for the cone and the gap.",
+    "step": "1.1",
+    "original_lines": [
+      62,
+      132
+    ],
+    "sha256": "8010ead3be436a364b137495e778019dac50313fbfc03a929577f0813d3ed6f6"
+  },
+  "04/133": {
+    "treatment": "conditional",
+    "reason": "Keep the tube limit, regular exterior and stationary or averaged hypotheses distinct.",
+    "step": "1.4",
+    "original_lines": [
+      133,
+      170
+    ],
+    "sha256": "112b9fee67520891535174bf20b55eff14c08b182474433c38091e4c16e85781"
+  },
+  "04/171": {
+    "treatment": "conditional",
+    "reason": "Keep the tube limit, regular exterior and stationary or averaged hypotheses distinct.",
+    "step": "1.4",
+    "original_lines": [
+      171,
+      172
+    ],
+    "sha256": "dc82ed987ecf855a94b4693db156b68c496ceee07855affd01446dfdfa1c806a"
+  },
+  "04/173": {
+    "treatment": "conditional",
+    "reason": "Keep the tube limit, regular exterior and stationary or averaged hypotheses distinct.",
+    "step": "1.4",
+    "original_lines": [
+      173,
+      188
+    ],
+    "sha256": "b078e12136be83ab29683d7d55bab188473ca5237235abe19f8fb5cf1de15016"
+  },
+  "04/189": {
+    "treatment": "conditional",
+    "reason": "Keep the tube limit, regular exterior and stationary or averaged hypotheses distinct.",
+    "step": "1.4",
+    "original_lines": [
+      189,
+      208
+    ],
+    "sha256": "cbbf4106fe670ac40be0c0e1d58ee4986104760fe7f961fc6ce1e7e687f09ccf"
+  },
+  "04/209": {
+    "treatment": "conditional",
+    "reason": "One-dimensional exact propagation has work per unit transverse area.",
+    "step": "2.1",
+    "original_lines": [
+      209,
+      212
+    ],
+    "sha256": "bb6383304960c3d166aab86a5466457149bda373fd509f3b92f12d5f3b047e50"
+  },
+  "04/213": {
+    "treatment": "conditional",
+    "reason": "One-dimensional exact propagation has work per unit transverse area.",
+    "step": "2.1",
+    "original_lines": [
+      213,
+      234
+    ],
+    "sha256": "8ae00e62c7677b9aa49e07f294cb7951457e4049826389be39d6e5b7aa1307eb"
+  },
+  "04/235": {
+    "treatment": "comparison",
+    "reason": "Redo the characteristic construction for the current constitutive law.",
+    "step": "2.4",
+    "original_lines": [
+      235,
+      258
+    ],
+    "sha256": "3f6c2b6b4345119b54f355acd60797a2a7ed2035d4dcddb2c137ed38fbd821bc"
+  },
+  "04/259": {
+    "treatment": "numerical",
+    "reason": "Keep the emission geometry, multipole assumptions and observation time with each reported signal.",
+    "step": "10.1",
+    "original_lines": [
+      259,
+      274
+    ],
+    "sha256": "1f31d66ca6460c81a34d50b3cd7edd8c1d996400a80525d91915626d204d42a8"
+  },
+  "04/275": {
+    "treatment": "numerical",
+    "reason": "Keep the emission geometry, multipole assumptions and observation time with each reported signal.",
+    "step": "10.1",
+    "original_lines": [
+      275,
+      276
+    ],
+    "sha256": "c6c89e1f9f892854f8ab4d924331d39be966f58203596e601bc9f0f25ebe4d9a"
+  },
+  "04/277": {
+    "treatment": "numerical",
+    "reason": "Keep the emission geometry, multipole assumptions and observation time with each reported signal.",
+    "step": "10.1",
+    "original_lines": [
+      277,
+      282
+    ],
+    "sha256": "33808daa102a82a23cec55216dcf400649431ee55d86164ee6567c6b698d27af"
+  },
+  "04/283": {
+    "treatment": "numerical",
+    "reason": "Keep the emission geometry, multipole assumptions and observation time with each reported signal.",
+    "step": "10.1",
+    "original_lines": [
+      283,
+      312
+    ],
+    "sha256": "8e5d9cfb415d17d94d3f8264a7c09b1935fc907431c1dfc537599680bbc25f48"
+  },
+  "04/313": {
+    "treatment": "numerical",
+    "reason": "Keep the emission geometry, multipole assumptions and observation time with each reported signal.",
+    "step": "10.1",
+    "original_lines": [
+      313,
+      322
+    ],
+    "sha256": "990e2101b6841f6e0a10d3879ffc849052d558e3d8dc116d24d9ec69d594b4e3"
+  },
+  "04/323": {
+    "treatment": "record",
+    "reason": "Persistence, signed separation and the measured force require a common solution.",
+    "step": "6.4",
+    "original_lines": [
+      323,
+      324
+    ],
+    "sha256": "8d1002e07e1476b873f10f9806f4d0df396f5ea0be26b987ac4625a43c426fc9"
+  },
+  "04/325": {
+    "treatment": "record",
+    "reason": "Persistence, signed separation and the measured force require a common solution.",
+    "step": "6.4",
+    "original_lines": [
+      325,
+      334
+    ],
+    "sha256": "fca9f5d144dd2cbb98691e375446d9fa804db6a6e444e59a430d5bb88f311884"
+  },
+  "04/335": {
+    "treatment": "record",
+    "reason": "Persistence, signed separation and the measured force require a common solution.",
+    "step": "6.4",
+    "original_lines": [
+      335,
+      340
+    ],
+    "sha256": "0b383c2bed6c07b2299249e9187f75f09038d372c60634bb8481b94ab4466cbd"
+  },
+  "04/341": {
+    "treatment": "record",
+    "reason": "Persistence, signed separation and the measured force require a common solution.",
+    "step": "6.4",
+    "original_lines": [
+      341,
+      345
+    ],
+    "sha256": "267636bd129f1261192b60999ee85ca62bb10f1d7325d2161f7d63b6fe40d598"
+  },
+  "04/346": {
+    "treatment": "record",
+    "reason": "Persistence, signed separation and the measured force require a common solution.",
+    "step": "6.4",
+    "original_lines": [
+      346,
+      354
+    ],
+    "sha256": "5bf6ad611bc7cbb30b431c694b88df11e369d080d2b42d2ab1ce0af7cd26d299"
+  },
+  "04/355": {
+    "treatment": "record",
+    "reason": "Persistence, signed separation and the measured force require a common solution.",
+    "step": "6.4",
+    "original_lines": [
+      355,
+      375
+    ],
+    "sha256": "bc5b95f1c0e8b7eed666bcab489b51bf48b7dbec172d198fce9db96ccb5f9699"
+  },
+  "04/376": {
+    "treatment": "record",
+    "reason": "Persistence, signed separation and the measured force require a common solution.",
+    "step": "6.4",
+    "original_lines": [
+      376,
+      382
+    ],
+    "sha256": "9f01b64e34f826232cd6dd41f9d1ae664c93c8c450fb259826bacd6ca1a78a68"
+  },
+  "05/26": {
+    "treatment": "conditional",
+    "reason": "Specify the reference and the generator before subtracting a rotating background.",
+    "step": "1.4",
+    "original_lines": [
+      26,
+      83
+    ],
+    "sha256": "06a6fa6938a7ff2ba13bf9011f5cf0d654199062bd6d84fccbf4bf4599b33799"
+  },
+  "05/84": {
+    "treatment": "conditional",
+    "reason": "The based loop and its reflection constrain topology without constructing a periodic trajectory.",
+    "step": "8.5",
+    "original_lines": [
+      84,
+      93
+    ],
+    "sha256": "422f59ae03565715c800697caad60fc17d6c541e57bc5df3307244ad10dc91fb"
+  },
+  "05/94": {
+    "treatment": "conditional",
+    "reason": "The based loop and its reflection constrain topology without constructing a periodic trajectory.",
+    "step": "8.5",
+    "original_lines": [
+      94,
+      119
+    ],
+    "sha256": "a60ad0d4898229ea2ea43abd411c64edf3226f30f20d52fd1a7548f1973cd3be"
+  },
+  "05/120": {
+    "treatment": "conditional",
+    "reason": "The based loop and its reflection constrain topology without constructing a periodic trajectory.",
+    "step": "8.5",
+    "original_lines": [
+      120,
+      145
+    ],
+    "sha256": "a8aca8472d91d43d81084851fa91977b2e37c50c63683f1689c71c7eb9fbb3dd"
+  },
+  "05/146": {
+    "treatment": "conditional",
+    "reason": "Preserve the fixed-period class, functional and norm in each estimate.",
+    "step": "0.5",
+    "original_lines": [
+      146,
+      147
+    ],
+    "sha256": "8fb62f798e08fd6a080551b9ab8d3ee84745582acda37c9d3337888b66cecbea"
+  },
+  "05/148": {
+    "treatment": "conditional",
+    "reason": "Preserve the fixed-period class, functional and norm in each estimate.",
+    "step": "0.5",
+    "original_lines": [
+      148,
+      174
+    ],
+    "sha256": "106a1654bbd17ceb0bd8754f79bb878634abd39e2d3cde447a3a60013d21404e"
+  },
+  "05/175": {
+    "treatment": "conditional",
+    "reason": "Preserve the fixed-period class, functional and norm in each estimate.",
+    "step": "0.5",
+    "original_lines": [
+      175,
+      188
+    ],
+    "sha256": "3dc5923ccea3d3014d6f6d9e6050110375508ccbef7a8db78cb9afdc16c686b7"
+  },
+  "05/189": {
+    "treatment": "conditional",
+    "reason": "Preserve the fixed-period class, functional and norm in each estimate.",
+    "step": "0.5",
+    "original_lines": [
+      189,
+      242
+    ],
+    "sha256": "851d8c4f89a4fa4f8124f3660d4ad7b6621f17f5f20b3580deadb8f08c701a26"
+  },
+  "05/243": {
+    "treatment": "conditional",
+    "reason": "A closure condition on frequency leaves the mechanical action to be calculated.",
+    "step": "0.5",
+    "original_lines": [
+      243,
+      280
+    ],
+    "sha256": "e944ca4adfded73027cefb40b47b200fff41327ebf60eb650a72284f67ed28d3"
+  },
+  "05/281": {
+    "treatment": "conditional",
+    "reason": "A local obstruction or identity keeps its neighbourhood, static class and regularity assumptions.",
+    "step": "10.3",
+    "original_lines": [
+      281,
+      284
+    ],
+    "sha256": "695e58a7c9a8d487b8eb32403b51792c492f154f03f0a49f90c78d56ee2bd0f1"
+  },
+  "05/285": {
+    "treatment": "conditional",
+    "reason": "A local obstruction or identity keeps its neighbourhood, static class and regularity assumptions.",
+    "step": "10.3",
+    "original_lines": [
+      285,
+      326
+    ],
+    "sha256": "09d2e1b105216bbc8436eedda1ac8c21c1362110caa2435f197ae165e736d8f2"
+  },
+  "05/327": {
+    "treatment": "conditional",
+    "reason": "A local obstruction or identity keeps its neighbourhood, static class and regularity assumptions.",
+    "step": "10.3",
+    "original_lines": [
+      327,
+      361
+    ],
+    "sha256": "62e1ece13625ff15aaac18fc737cf21c2fb5ab633ab69f211698dc69fffef359"
+  },
+  "05/362": {
+    "treatment": "record",
+    "reason": "Do not convert old exclusions into a global classification of periodic trajectories.",
+    "step": "8.5",
+    "original_lines": [
+      362,
+      363
+    ],
+    "sha256": "8d1002e07e1476b873f10f9806f4d0df396f5ea0be26b987ac4625a43c426fc9"
+  },
+  "05/364": {
+    "treatment": "record",
+    "reason": "Do not convert old exclusions into a global classification of periodic trajectories.",
+    "step": "8.5",
+    "original_lines": [
+      364,
+      374
+    ],
+    "sha256": "87edfc42053ceedf46148a9beabcbac3b1171954cf7de21bfb1726aa3ecb7c4b"
+  },
+  "05/375": {
+    "treatment": "record",
+    "reason": "Do not convert old exclusions into a global classification of periodic trajectories.",
+    "step": "8.5",
+    "original_lines": [
+      375,
+      382
+    ],
+    "sha256": "267e3c47c337eb9d03c55e965ef4bdb4284383a10d1e6fa7895cffbdd5654e79"
+  },
+  "05/383": {
+    "treatment": "record",
+    "reason": "Do not convert old exclusions into a global classification of periodic trajectories.",
+    "step": "8.5",
+    "original_lines": [
+      383,
+      409
+    ],
+    "sha256": "410c8197db097bef8045bf9e1cd227e51a4a1989ff3b7d514d03fbe3d059ed97"
+  },
+  "05/410": {
+    "treatment": "record",
+    "reason": "Do not convert old exclusions into a global classification of periodic trajectories.",
+    "step": "8.5",
+    "original_lines": [
+      410,
+      419
+    ],
+    "sha256": "05926322cdd44fef7342e4f61813faf7043925767fcaa01b4e6051965bc125ca"
+  },
+  "05/420": {
+    "treatment": "record",
+    "reason": "Do not convert old exclusions into a global classification of periodic trajectories.",
+    "step": "8.5",
+    "original_lines": [
+      420,
+      424
+    ],
+    "sha256": "863062900c54590d357b145e7b1dd0d39f46918cf1ee191128631026809fa2f4"
+  },
+  "06/29": {
+    "treatment": "conditional",
+    "reason": "Identify the background derivative before extracting the leading metric term and its polarization dependence.",
+    "step": "1.1",
+    "original_lines": [
+      29,
+      65
+    ],
+    "sha256": "87d727ee2a4b608658231d1f4984e5a44e8a5c4da0bcac71f61e3d7b1a1869c3"
+  },
+  "06/66": {
+    "treatment": "conditional",
+    "reason": "Identify the background derivative before extracting the leading metric term and its polarization dependence.",
+    "step": "1.1",
+    "original_lines": [
+      66,
+      67
+    ],
+    "sha256": "fe13f64e217a92b8b60f89dfe1d325f9a9c03eece623a04ac331ed8e7e9c99e4"
+  },
+  "06/68": {
+    "treatment": "conditional",
+    "reason": "Identify the background derivative before extracting the leading metric term and its polarization dependence.",
+    "step": "1.1",
+    "original_lines": [
+      68,
+      109
+    ],
+    "sha256": "23f41ca565d8cef2e7e25fbed2c575fde599a420a4cbc3e425cc699bccec2b7b"
+  },
+  "06/110": {
+    "treatment": "conditional",
+    "reason": "Identify the background derivative before extracting the leading metric term and its polarization dependence.",
+    "step": "1.1",
+    "original_lines": [
+      110,
+      133
+    ],
+    "sha256": "16f93e74d5c53c712e1f2d0a0d09f335e03fdcea315651c4e4b30fe2f3bc5e9e"
+  },
+  "06/134": {
+    "treatment": "conditional",
+    "reason": "Assign the actual equatorial solution and the same asymptotic cone at both ends.",
+    "step": "1.2",
+    "original_lines": [
+      134,
+      135
+    ],
+    "sha256": "85bfb068122c5b7109cecad29dbf768b7fc43c4bbd7d85d827e5d90508e3824a"
+  },
+  "06/136": {
+    "treatment": "conditional",
+    "reason": "Assign the actual equatorial solution and the same asymptotic cone at both ends.",
+    "step": "1.2",
+    "original_lines": [
+      136,
+      154
+    ],
+    "sha256": "9ed5ae5496a3f58ccd8e47681c35aa6ad887a7e0cbe8f841b80e997bbc3cffbe"
+  },
+  "06/155": {
+    "treatment": "conditional",
+    "reason": "Assign the actual equatorial solution and the same asymptotic cone at both ends.",
+    "step": "1.2",
+    "original_lines": [
+      155,
+      188
+    ],
+    "sha256": "712348cf984c880745639232735908d44410bbb147d41d52835a2db79957b524"
+  },
+  "06/189": {
+    "treatment": "conditional",
+    "reason": "Assign the actual equatorial solution and the same asymptotic cone at both ends.",
+    "step": "1.2",
+    "original_lines": [
+      189,
+      216
+    ],
+    "sha256": "4414734a599c58988d8c4af0a06501114f05fd3651428e84ca3873f6ea23b5b2"
+  },
+  "06/217": {
+    "treatment": "conditional",
+    "reason": "A device requires its path, material response and time observable in addition to the characteristics.",
+    "step": "9.3",
+    "original_lines": [
+      217,
+      218
+    ],
+    "sha256": "a5cfd77b3cca1a9e8b472054eb560aafdc2122b3a136c9bc584213064d1474d5"
+  },
+  "06/219": {
+    "treatment": "conditional",
+    "reason": "A device requires its path, material response and time observable in addition to the characteristics.",
+    "step": "9.3",
+    "original_lines": [
+      219,
+      238
+    ],
+    "sha256": "c3c53427ab51a5b530b3178087963d14bf53c2f943d9b20440755c1dc3205bf4"
+  },
+  "06/239": {
+    "treatment": "conditional",
+    "reason": "A device requires its path, material response and time observable in addition to the characteristics.",
+    "step": "9.3",
+    "original_lines": [
+      239,
+      254
+    ],
+    "sha256": "781dae023b42f36ffc3e848f33edc8449606e6f870b054d0734d983682fce0da"
+  },
+  "06/255": {
+    "treatment": "conditional",
+    "reason": "A device requires its path, material response and time observable in addition to the characteristics.",
+    "step": "9.3",
+    "original_lines": [
+      255,
+      282
+    ],
+    "sha256": "d7cf4ca99c802e446e27dd00eaa4a1d6c8b8d6a11a7a56e7320cdab4c1bc0e5d"
+  },
+  "06/283": {
+    "treatment": "numerical",
+    "reason": "Keep the historical galaxy residual with its source model and its specified estimator.",
+    "step": "10.3",
+    "original_lines": [
+      283,
+      286
+    ],
+    "sha256": "c08079d76e0d1c523893154ae2b1e688a660b5f189318ef1e539fcc094a46916"
+  },
+  "06/287": {
+    "treatment": "numerical",
+    "reason": "Keep the historical galaxy residual with its source model and its specified estimator.",
+    "step": "10.3",
+    "original_lines": [
+      287,
+      312
+    ],
+    "sha256": "56113300e420b6b9db8b9697b738dfbd30d57c6dff91fc4462e5c963c78e05b5"
+  },
+  "06/313": {
+    "treatment": "numerical",
+    "reason": "Keep the historical galaxy residual with its source model and its specified estimator.",
+    "step": "10.3",
+    "original_lines": [
+      313,
+      334
+    ],
+    "sha256": "4c945d885b400c00b563b47ed62f8d78a4e7aeb1758995885ac0f00563455045"
+  },
+  "06/335": {
+    "treatment": "conditional",
+    "reason": "A sheet kernel, a trapped mode and a spatial average each require a realizable reference solution.",
+    "step": "3.3",
+    "original_lines": [
+      335,
+      336
+    ],
+    "sha256": "c02d2dd7802746318cd812d10f60470caece8a800e1fe670f0d11d557bcf0180"
+  },
+  "06/337": {
+    "treatment": "conditional",
+    "reason": "A sheet kernel, a trapped mode and a spatial average each require a realizable reference solution.",
+    "step": "3.3",
+    "original_lines": [
+      337,
+      344
+    ],
+    "sha256": "e7abe4332e1bf555560ee8bfd6aea0ffd7f65dce31aa6328c3216522ddf0e2b2"
+  },
+  "06/345": {
+    "treatment": "conditional",
+    "reason": "A sheet kernel, a trapped mode and a spatial average each require a realizable reference solution.",
+    "step": "3.3",
+    "original_lines": [
+      345,
+      390
+    ],
+    "sha256": "a0485f8e9499b4dd5517c371972ae6e769da35867c64cd77294f348f5cd84d1c"
+  },
+  "06/391": {
+    "treatment": "conditional",
+    "reason": "A sheet kernel, a trapped mode and a spatial average each require a realizable reference solution.",
+    "step": "3.3",
+    "original_lines": [
+      391,
+      435
+    ],
+    "sha256": "0e3e82ae20daf9ef570e08aa0ac109c33d346eb9fe604cb871d41a3cadba7c13"
+  },
+  "06/436": {
+    "treatment": "record",
+    "reason": "A common gravitational response has to be tested on one branch with compatible probes.",
+    "step": "10.6",
+    "original_lines": [
+      436,
+      450
+    ],
+    "sha256": "e43db4eb047938d7b98e012798e8b7590b8c69666ca7d9a3c3e8e7237eee2b5c"
+  },
+  "06/451": {
+    "treatment": "record",
+    "reason": "A common gravitational response has to be tested on one branch with compatible probes.",
+    "step": "10.6",
+    "original_lines": [
+      451,
+      466
+    ],
+    "sha256": "87a844ed45040f2e040c0bf292aaacfc76aad8756279f4995e0ebd65ca6ae0c8"
+  },
+  "06/467": {
+    "treatment": "record",
+    "reason": "A common gravitational response has to be tested on one branch with compatible probes.",
+    "step": "10.6",
+    "original_lines": [
+      467,
+      468
+    ],
+    "sha256": "8d1002e07e1476b873f10f9806f4d0df396f5ea0be26b987ac4625a43c426fc9"
+  },
+  "06/469": {
+    "treatment": "record",
+    "reason": "A common gravitational response has to be tested on one branch with compatible probes.",
+    "step": "10.6",
+    "original_lines": [
+      469,
+      479
+    ],
+    "sha256": "8c6a19ff71f2212604d5998d407a4ecea7bd8feb3b749a0cd5ccee39e14da335"
+  },
+  "06/480": {
+    "treatment": "record",
+    "reason": "A common gravitational response has to be tested on one branch with compatible probes.",
+    "step": "10.6",
+    "original_lines": [
+      480,
+      485
+    ],
+    "sha256": "bc828a219aa71a2986e960ac6c990bc1c7573b921262b6066eee8f62fc76bc72"
+  },
+  "06/486": {
+    "treatment": "record",
+    "reason": "A common gravitational response has to be tested on one branch with compatible probes.",
+    "step": "10.6",
+    "original_lines": [
+      486,
+      492
+    ],
+    "sha256": "5131b5c3ffa0a1a739252aa7669d812beddd26e9cf005beb0956734ab199a108"
+  },
+  "06/493": {
+    "treatment": "record",
+    "reason": "A common gravitational response has to be tested on one branch with compatible probes.",
+    "step": "10.6",
+    "original_lines": [
+      493,
+      519
+    ],
+    "sha256": "b9c2df0bd708b676633079412c65579480997540ac806825b66b7f31afbbf03d"
+  },
+  "06/520": {
+    "treatment": "record",
+    "reason": "A common gravitational response has to be tested on one branch with compatible probes.",
+    "step": "10.6",
+    "original_lines": [
+      520,
+      533
+    ],
+    "sha256": "30e2e4bf13a893b2b62cfc94f44ca1ed8722f983b5bb76a8d03458da7556dad7"
+  },
+  "06/534": {
+    "treatment": "record",
+    "reason": "A common gravitational response has to be tested on one branch with compatible probes.",
+    "step": "10.6",
+    "original_lines": [
+      534,
+      539
+    ],
+    "sha256": "706e3f777ba1ff07a3650461b6c1b571334f3ba30878870d28010a69439632dd"
+  },
+  "07/24": {
+    "treatment": "shared",
+    "reason": "The flat action is the starting input. A cosmological metric or volume history is a further input.",
+    "step": "0.1",
+    "original_lines": [
+      24,
+      25
+    ],
+    "sha256": "e8b1e313345e9ac7baff0cc4c80754fd14c1467cd5bf9a09d1f98e90ca4dfb94"
+  },
+  "07/26": {
+    "treatment": "shared",
+    "reason": "The flat action is the starting input. A cosmological metric or volume history is a further input.",
+    "step": "0.1",
+    "original_lines": [
+      26,
+      47
+    ],
+    "sha256": "69d91f19f2652d9f9fee1a2839285f9a126b5834a2fe4414062d1edd91e51cb5"
+  },
+  "07/48": {
+    "treatment": "conditional",
+    "reason": "Hold fixed the current convention, volume history and definition of the clock.",
+    "step": "1.1",
+    "original_lines": [
+      48,
+      81
+    ],
+    "sha256": "2ccf16c9a0c24f1d01d52360851bce8bce67ddc5385c81954e4a455fa36ec4c5"
+  },
+  "07/82": {
+    "treatment": "conditional",
+    "reason": "Hold fixed the current convention, volume history and definition of the clock.",
+    "step": "1.1",
+    "original_lines": [
+      82,
+      112
+    ],
+    "sha256": "0c3b92733c7e8a905a3552e18b79a18743bb7f13e9503a835e6a1041006ad47a"
+  },
+  "07/113": {
+    "treatment": "conditional",
+    "reason": "Hold fixed the current convention, volume history and definition of the clock.",
+    "step": "1.1",
+    "original_lines": [
+      113,
+      130
+    ],
+    "sha256": "5a9f4b514405008c0f06f031b5bcda1f48e1345381c8fad3b080b29f0e1fe67a"
+  },
+  "07/131": {
+    "treatment": "numerical",
+    "reason": "Match data cuts, covariance, distance ruler and likelihood before comparing late fits.",
+    "step": "10.6",
+    "original_lines": [
+      131,
+      132
+    ],
+    "sha256": "fbd78fb25fb1ace54429662a9748030c10ac8ed141d2091f0087c94af0514f23"
+  },
+  "07/133": {
+    "treatment": "numerical",
+    "reason": "Match data cuts, covariance, distance ruler and likelihood before comparing late fits.",
+    "step": "10.6",
+    "original_lines": [
+      133,
+      168
+    ],
+    "sha256": "cf285600bd4727836ef6291e954f8912e650899d3e14ba3e7e7f3b13a9a35863"
+  },
+  "07/169": {
+    "treatment": "numerical",
+    "reason": "Match data cuts, covariance, distance ruler and likelihood before comparing late fits.",
+    "step": "10.6",
+    "original_lines": [
+      169,
+      193
+    ],
+    "sha256": "17b0496e799221478baf6b58065c5a0b4db775a2e2732ec913c46b45e437c551"
+  },
+  "07/194": {
+    "treatment": "numerical",
+    "reason": "Match data cuts, covariance, distance ruler and likelihood before comparing late fits.",
+    "step": "10.6",
+    "original_lines": [
+      194,
+      195
+    ],
+    "sha256": "10dbf08229623b9bfbcf371c434cc73d0e388dc0eeb88d630d1489f348e1db73"
+  },
+  "07/196": {
+    "treatment": "numerical",
+    "reason": "Match data cuts, covariance, distance ruler and likelihood before comparing late fits.",
+    "step": "10.6",
+    "original_lines": [
+      196,
+      205
+    ],
+    "sha256": "0c87a8708dbe5fd79655eafbe3c4118747b40e942783171e0776e4c7e1bc6b39"
+  },
+  "07/206": {
+    "treatment": "conditional",
+    "reason": "Line ratios test differential frequency changes after any common clock factor cancels.",
+    "step": "9.3",
+    "original_lines": [
+      206,
+      215
+    ],
+    "sha256": "b2f00d9d7809e19013cff8da09e0ba6b92491d749b3bc39c06b7be5062dab97a"
+  },
+  "07/216": {
+    "treatment": "comparison",
+    "reason": "A homogeneous extrapolation is a specified early history. Mixing requires independent effective dynamics.",
+    "step": "3.3",
+    "original_lines": [
+      216,
+      244
+    ],
+    "sha256": "b90180dff91509985de7fa4b00fcaff5c3a9d1251a69f26345fa12855dd022c5"
+  },
+  "07/245": {
+    "treatment": "comparison",
+    "reason": "A homogeneous extrapolation is a specified early history. Mixing requires independent effective dynamics.",
+    "step": "3.3",
+    "original_lines": [
+      245,
+      269
+    ],
+    "sha256": "d5c44982e2ac1179f187c92682a56bd4117fbf9e68eac2dfa969cbed59bf4a78"
+  },
+  "07/270": {
+    "treatment": "conditional",
+    "reason": "The same exterior and clock must enter the laboratory control and the extrapolation.",
+    "step": "1.4",
+    "original_lines": [
+      270,
+      273
+    ],
+    "sha256": "51aeba366539e61379d5594d8efbb971d7ea4a1ad21b3a71be9876929d89ee11"
+  },
+  "07/274": {
+    "treatment": "conditional",
+    "reason": "The same exterior and clock must enter the laboratory control and the extrapolation.",
+    "step": "1.4",
+    "original_lines": [
+      274,
+      322
+    ],
+    "sha256": "c18575ab9f68315b4548e89279004ef7ff46f1a7830e2183affb55845c282e3b"
+  },
+  "07/323": {
+    "treatment": "record",
+    "reason": "Retain the archived status of each fit and its input assumptions.",
+    "step": "10.6",
+    "original_lines": [
+      323,
+      324
+    ],
+    "sha256": "e1d8c3da0ee72940123df9d5f45f9beb6992b299fd8426f307cbc9b1f91a78f5"
+  },
+  "07/325": {
+    "treatment": "record",
+    "reason": "Retain the archived status of each fit and its input assumptions.",
+    "step": "10.6",
+    "original_lines": [
+      325,
+      331
+    ],
+    "sha256": "0b1234f17172b6f67ca3c5e2740c3355c4bd2f2fca461b361e6956f5c0e1ecaf"
+  },
+  "07/332": {
+    "treatment": "record",
+    "reason": "Retain the archived status of each fit and its input assumptions.",
+    "step": "10.6",
+    "original_lines": [
+      332,
+      337
+    ],
+    "sha256": "b0dedd610f90ae05c7295c1ead8acfa79818eb5b717b76bbca1d44796ba25589"
+  },
+  "07/338": {
+    "treatment": "record",
+    "reason": "Retain the archived status of each fit and its input assumptions.",
+    "step": "10.6",
+    "original_lines": [
+      338,
+      343
+    ],
+    "sha256": "bf45eec62564cd48d0f2331f64ccc6181ce77190ab71cf0a5cda06063d3a1288"
+  },
+  "07/344": {
+    "treatment": "record",
+    "reason": "Retain the archived status of each fit and its input assumptions.",
+    "step": "10.6",
+    "original_lines": [
+      344,
+      376
+    ],
+    "sha256": "2ff50bcfa4df8a820310981b9822deb48be68debb1703003e78f8e66507fd8aa"
+  },
+  "07/377": {
+    "treatment": "record",
+    "reason": "Retain the archived status of each fit and its input assumptions.",
+    "step": "10.6",
+    "original_lines": [
+      377,
+      386
+    ],
+    "sha256": "4929f9da6fcd35e0a48a69bd7421b8421ea8c801a1b76bf5580e353410bd132e"
+  },
+  "07/387": {
+    "treatment": "record",
+    "reason": "Retain the archived status of each fit and its input assumptions.",
+    "step": "10.6",
+    "original_lines": [
+      387,
+      394
+    ],
+    "sha256": "1090c464d7e3c343ef6a4d5bf08472b103537c81c4c51913b18c872cb980469a"
+  },
+  "08/26": {
+    "treatment": "conditional",
+    "reason": "Recheck the background, the gap, the current generator and the dimension in each exclusion.",
+    "step": "1.1",
+    "original_lines": [
+      26,
+      27
+    ],
+    "sha256": "53675e9acc47fbe0636a5793ddca1d920e8b81772bc7347985ca496f050d5dce"
+  },
+  "08/28": {
+    "treatment": "conditional",
+    "reason": "Recheck the background, the gap, the current generator and the dimension in each exclusion.",
+    "step": "1.1",
+    "original_lines": [
+      28,
+      49
+    ],
+    "sha256": "00cd89878753d1959fb95905d4b6edb3c5391edf413f518672448a63b6e637d2"
+  },
+  "08/50": {
+    "treatment": "conditional",
+    "reason": "Recheck the background, the gap, the current generator and the dimension in each exclusion.",
+    "step": "1.1",
+    "original_lines": [
+      50,
+      61
+    ],
+    "sha256": "f7f427592f5cbb1ccf5bf521de296b82b93ced2ae549932d627550ebcd7806d4"
+  },
+  "08/62": {
+    "treatment": "conditional",
+    "reason": "Recheck the background, the gap, the current generator and the dimension in each exclusion.",
+    "step": "1.1",
+    "original_lines": [
+      62,
+      77
+    ],
+    "sha256": "a375349a335f446ff211aa5a6d3ee2eebd70ea97c2e446fef43e31ddad2ac490"
+  },
+  "08/78": {
+    "treatment": "conditional",
+    "reason": "A profile calculation, a radiative release and a persistent carrier require separate tests.",
+    "step": "6.4",
+    "original_lines": [
+      78,
+      79
+    ],
+    "sha256": "838040da42af567ede10002e65886197b99cff02ddae4e080b38d5fde39ca5ed"
+  },
+  "08/80": {
+    "treatment": "conditional",
+    "reason": "A profile calculation, a radiative release and a persistent carrier require separate tests.",
+    "step": "6.4",
+    "original_lines": [
+      80,
+      105
+    ],
+    "sha256": "6318c9048ae9b7987f8e3452ed139a7a56833af1395d69f9e362f8442b66bb5b"
+  },
+  "08/106": {
+    "treatment": "conditional",
+    "reason": "A profile calculation, a radiative release and a persistent carrier require separate tests.",
+    "step": "6.4",
+    "original_lines": [
+      106,
+      123
+    ],
+    "sha256": "f6811dea88526d3d4c90afdbddb2b298b6d96798d79dbdd0f3097f21c91e3595"
+  },
+  "08/124": {
+    "treatment": "conditional",
+    "reason": "A profile calculation, a radiative release and a persistent carrier require separate tests.",
+    "step": "6.4",
+    "original_lines": [
+      124,
+      156
+    ],
+    "sha256": "3a9cdb42abb5c16b69f306fe544d3074d79ebdc49c0687d5a6271b7642e397a5"
+  },
+  "08/157": {
+    "treatment": "conditional",
+    "reason": "Verify the ring label, the regular value and the transported signed quantity separately.",
+    "step": "6.1",
+    "original_lines": [
+      157,
+      158
+    ],
+    "sha256": "ad3ef5f7a6033de5e5b40a96e89322384243bf44d268f627f89c37381c733cbb"
+  },
+  "08/159": {
+    "treatment": "conditional",
+    "reason": "Verify the ring label, the regular value and the transported signed quantity separately.",
+    "step": "6.1",
+    "original_lines": [
+      159,
+      184
+    ],
+    "sha256": "5f70a8748b0d5767c8b278264a0d815451cc4d407378279e562393c65ccdd5e3"
+  },
+  "08/185": {
+    "treatment": "conditional",
+    "reason": "Verify the ring label, the regular value and the transported signed quantity separately.",
+    "step": "6.1",
+    "original_lines": [
+      185,
+      208
+    ],
+    "sha256": "bffc99121c576710164450e432abe86cde311c9a137252a909dc4cbca35821ce"
+  },
+  "08/209": {
+    "treatment": "conditional",
+    "reason": "An exterior dipole amplitude alone cannot set a monopole coefficient or a mass.",
+    "step": "9.4",
+    "original_lines": [
+      209,
+      210
+    ],
+    "sha256": "0b1a59264e97e1270f955f5702a6de83eb982986dbaffd93762ad32943f5524e"
+  },
+  "08/211": {
+    "treatment": "conditional",
+    "reason": "An exterior dipole amplitude alone cannot set a monopole coefficient or a mass.",
+    "step": "9.4",
+    "original_lines": [
+      211,
+      224
+    ],
+    "sha256": "c0af4eee6827dfb5732f6a90e27da64678d51faf00c1563512e51785ad2c80a3"
+  },
+  "08/225": {
+    "treatment": "conditional",
+    "reason": "An exterior dipole amplitude alone cannot set a monopole coefficient or a mass.",
+    "step": "9.4",
+    "original_lines": [
+      225,
+      254
+    ],
+    "sha256": "40bd2c757bad5ec59950bc1d104455c609e3f37ac95b5feaa907dfde4572fc87"
+  },
+  "08/255": {
+    "treatment": "calibration",
+    "reason": "A mass ratio requires two independently defined rest states in identical units.",
+    "step": "8.4",
+    "original_lines": [
+      255,
+      271
+    ],
+    "sha256": "68d4f1e9cb211fe8eb8cddf4b0ad93058c2d80fab9993f38ab0a3939f8389b9f"
+  },
+  "08/272": {
+    "treatment": "conditional",
+    "reason": "Keep the imposed moments, support, stress conditions and mode class of each vortex or spectral estimate.",
+    "step": "6.2",
+    "original_lines": [
+      272,
+      273
+    ],
+    "sha256": "87442c5b110745e5125f22d48f631603db65fd63c999f1a15c9d2b7ae145c73c"
+  },
+  "08/274": {
+    "treatment": "conditional",
+    "reason": "Keep the imposed moments, support, stress conditions and mode class of each vortex or spectral estimate.",
+    "step": "6.2",
+    "original_lines": [
+      274,
+      290
+    ],
+    "sha256": "694b17090b5fda97e4ee2f76e7a1cdad5fa0812c0de7c0151be80b3a16f89d9c"
+  },
+  "08/291": {
+    "treatment": "conditional",
+    "reason": "Keep the imposed moments, support, stress conditions and mode class of each vortex or spectral estimate.",
+    "step": "6.2",
+    "original_lines": [
+      291,
+      312
+    ],
+    "sha256": "d76b85d49029a63f302e2f06841abc379e204533851433864ac3e9cfda112583"
+  },
+  "08/313": {
+    "treatment": "conditional",
+    "reason": "Keep the imposed moments, support, stress conditions and mode class of each vortex or spectral estimate.",
+    "step": "6.2",
+    "original_lines": [
+      313,
+      343
+    ],
+    "sha256": "891c4221aa555e8a2fca8af5c2f52a43f2e060978cb6be830a809533d8ddecaf"
+  },
+  "08/344": {
+    "treatment": "conditional",
+    "reason": "Keep the imposed moments, support, stress conditions and mode class of each vortex or spectral estimate.",
+    "step": "6.2",
+    "original_lines": [
+      344,
+      376
+    ],
+    "sha256": "ac95cb5707233fd401e739aa8bfe7e2de97c6cf4121dcf730a990646774812b7"
+  },
+  "08/377": {
+    "treatment": "record",
+    "reason": "The requested simultaneous mass, sign and persistence test remains open.",
+    "step": "6.4",
+    "original_lines": [
+      377,
+      378
+    ],
+    "sha256": "8d1002e07e1476b873f10f9806f4d0df396f5ea0be26b987ac4625a43c426fc9"
+  },
+  "08/379": {
+    "treatment": "record",
+    "reason": "The requested simultaneous mass, sign and persistence test remains open.",
+    "step": "6.4",
+    "original_lines": [
+      379,
+      389
+    ],
+    "sha256": "c5c2f5048059fe7d979f6bfb1079fda742bcca0dd320c34d8479b0b414a80983"
+  },
+  "08/390": {
+    "treatment": "record",
+    "reason": "The requested simultaneous mass, sign and persistence test remains open.",
+    "step": "6.4",
+    "original_lines": [
+      390,
+      400
+    ],
+    "sha256": "ede58e45721052f646e5d9910988ac097951c4b503274847eb10202b31139244"
+  },
+  "08/401": {
+    "treatment": "record",
+    "reason": "The requested simultaneous mass, sign and persistence test remains open.",
+    "step": "6.4",
+    "original_lines": [
+      401,
+      432
+    ],
+    "sha256": "d54309918a13f3256c7b566c828f33f74695adb10ca021f8ddf54f1eff2b939e"
+  },
+  "08/433": {
+    "treatment": "record",
+    "reason": "The requested simultaneous mass, sign and persistence test remains open.",
+    "step": "6.4",
+    "original_lines": [
+      433,
+      446
+    ],
+    "sha256": "7d6331ea3e47c96cddf184ae46348cd7e98c6b1cca8fd284b578a2b5b3957388"
+  },
+  "08/447": {
+    "treatment": "record",
+    "reason": "The requested simultaneous mass, sign and persistence test remains open.",
+    "step": "6.4",
+    "original_lines": [
+      447,
+      451
+    ],
+    "sha256": "3fce0726eec5ef7a1311a02f76eabe6bde6841c38d7b884761240cfa659fd4ff"
+  },
+  "09/32": {
+    "treatment": "conditional",
+    "reason": "Check which identities depend on the constitutive derivative and which follow from matrix algebra.",
+    "step": "0.2",
+    "original_lines": [
+      32,
+      33
+    ],
+    "sha256": "37317ca7425f8174bb3f1ecccb29689ff8b5661fce5e39199d8ebe867f4dbf77"
+  },
+  "09/34": {
+    "treatment": "conditional",
+    "reason": "Check which identities depend on the constitutive derivative and which follow from matrix algebra.",
+    "step": "0.2",
+    "original_lines": [
+      34,
+      54
+    ],
+    "sha256": "55829cdaf7406eb1d666b8b65e42bb61da8b211d448c0a17200c78bb745fd26f"
+  },
+  "09/55": {
+    "treatment": "conditional",
+    "reason": "Check which identities depend on the constitutive derivative and which follow from matrix algebra.",
+    "step": "0.2",
+    "original_lines": [
+      55,
+      76
+    ],
+    "sha256": "a7ce66fc8cf6ea05c3fa5680e739167b6b1d791ea26c5893d6b0b66ae16a1138"
+  },
+  "09/77": {
+    "treatment": "conditional",
+    "reason": "Check which identities depend on the constitutive derivative and which follow from matrix algebra.",
+    "step": "0.2",
+    "original_lines": [
+      77,
+      116
+    ],
+    "sha256": "00b351ad7f16ece24efef2d2f604bcf2aa13bf4347dbc2da0f62d031252c4f5b"
+  },
+  "09/117": {
+    "treatment": "conditional",
+    "reason": "Check which identities depend on the constitutive derivative and which follow from matrix algebra.",
+    "step": "0.2",
+    "original_lines": [
+      117,
+      135
+    ],
+    "sha256": "4bef4b3b35e0aa3dcead3a7f14661555c0b8d19179ea77d68072574f3d0ebd86"
+  },
+  "09/136": {
+    "treatment": "conditional",
+    "reason": "A null wave, a winding cell and a prescribed spatial ansatz occupy different solution classes.",
+    "step": "2.1",
+    "original_lines": [
+      136,
+      137
+    ],
+    "sha256": "1172fd9539c9bc8ed51781ef009309edbfbd53a932f7a3f0b3a277c0475faafd"
+  },
+  "09/138": {
+    "treatment": "conditional",
+    "reason": "A null wave, a winding cell and a prescribed spatial ansatz occupy different solution classes.",
+    "step": "2.1",
+    "original_lines": [
+      138,
+      156
+    ],
+    "sha256": "ae906d54031db66fde3d77b2f081a7cb72688489b2d12673bf9a4763c759483d"
+  },
+  "09/157": {
+    "treatment": "conditional",
+    "reason": "A null wave, a winding cell and a prescribed spatial ansatz occupy different solution classes.",
+    "step": "2.1",
+    "original_lines": [
+      157,
+      173
+    ],
+    "sha256": "cd038e53cdf8c3dad8f7a1b290a36e2fa66f91155cb725546f2861488c91bb29"
+  },
+  "09/174": {
+    "treatment": "conditional",
+    "reason": "A null wave, a winding cell and a prescribed spatial ansatz occupy different solution classes.",
+    "step": "2.1",
+    "original_lines": [
+      174,
+      195
+    ],
+    "sha256": "b6ffe9aea03f31ea5bfd36a0e7412436bcc368e7cc4aa39de27b66d5b51d6cc2"
+  },
+  "09/196": {
+    "treatment": "conditional",
+    "reason": "A null wave, a winding cell and a prescribed spatial ansatz occupy different solution classes.",
+    "step": "2.1",
+    "original_lines": [
+      196,
+      219
+    ],
+    "sha256": "09ef307535739e71bd9c9f678f2de5a5e8088f5f05aa308c8d969297a142cb3e"
+  },
+  "09/220": {
+    "treatment": "comparison",
+    "reason": "Re-evaluate branch bounds and singular limits at zero correction before importing one-dimensional dynamics.",
+    "step": "2.4",
+    "original_lines": [
+      220,
+      221
+    ],
+    "sha256": "b7bb63a67ff352828fea63d3e3a956dd5736a9a953ccc3704199e42b0b698714"
+  },
+  "09/222": {
+    "treatment": "comparison",
+    "reason": "Re-evaluate branch bounds and singular limits at zero correction before importing one-dimensional dynamics.",
+    "step": "2.4",
+    "original_lines": [
+      222,
+      238
+    ],
+    "sha256": "cd734654d01664404204a5768216ea7c4fafd9c707b7d36094fd790b4a1ef191"
+  },
+  "09/239": {
+    "treatment": "comparison",
+    "reason": "Re-evaluate branch bounds and singular limits at zero correction before importing one-dimensional dynamics.",
+    "step": "2.4",
+    "original_lines": [
+      239,
+      260
+    ],
+    "sha256": "fbab6342b5bf2325b70f73a405dfd89892a9514629c0aa048efd3df9917d8f74"
+  },
+  "09/261": {
+    "treatment": "comparison",
+    "reason": "Re-evaluate branch bounds and singular limits at zero correction before importing one-dimensional dynamics.",
+    "step": "2.4",
+    "original_lines": [
+      261,
+      284
+    ],
+    "sha256": "cc3db84d78ba2856e4def7454d95d7ec19a304777d356a3e2c04d41dc63afb12"
+  },
+  "09/285": {
+    "treatment": "comparison",
+    "reason": "Re-evaluate branch bounds and singular limits at zero correction before importing one-dimensional dynamics.",
+    "step": "2.4",
+    "original_lines": [
+      285,
+      306
+    ],
+    "sha256": "dc40e02a4906595c1c46dce8f1f7d97db04eb2405e46684c6591da3e30613a79"
+  },
+  "09/307": {
+    "treatment": "conditional",
+    "reason": "Keep the constraint space, characteristic family and finite-energy assumptions of each statement.",
+    "step": "3.2",
+    "original_lines": [
+      307,
+      308
+    ],
+    "sha256": "5f75645846b12926c47977196224ec7dcb876b094beab9452dbc2738ed0edc2b"
+  },
+  "09/309": {
+    "treatment": "conditional",
+    "reason": "Keep the constraint space, characteristic family and finite-energy assumptions of each statement.",
+    "step": "3.2",
+    "original_lines": [
+      309,
+      332
+    ],
+    "sha256": "af707d982fc9dbd24c4092eb0e3d2794ac806e55b8eaac09c36b4af30e229e7c"
+  },
+  "09/333": {
+    "treatment": "conditional",
+    "reason": "Keep the constraint space, characteristic family and finite-energy assumptions of each statement.",
+    "step": "3.2",
+    "original_lines": [
+      333,
+      357
+    ],
+    "sha256": "ed78bb0cee679b6a40ce567ebd8da187271a4a6e3da01641948c96b57db79f47"
+  },
+  "09/358": {
+    "treatment": "conditional",
+    "reason": "Keep the constraint space, characteristic family and finite-energy assumptions of each statement.",
+    "step": "3.2",
+    "original_lines": [
+      358,
+      383
+    ],
+    "sha256": "9c6b6a22caa8437b8c9afe9007f6a5bf53caa0496d3555648263c52bf5a43e54"
+  },
+  "09/384": {
+    "treatment": "conditional",
+    "reason": "Keep the constraint space, characteristic family and finite-energy assumptions of each statement.",
+    "step": "3.2",
+    "original_lines": [
+      384,
+      409
+    ],
+    "sha256": "d37fb217613123ac35eaa36e46a1bed8ee34809a8745f85cc93c689afd48b8a5"
+  },
+  "09/410": {
+    "treatment": "record",
+    "reason": "A classification within a declared cost family does not select the family itself.",
+    "step": "0.1",
+    "original_lines": [
+      410,
+      411
+    ],
+    "sha256": "5055f699c81bd5c1b4c344b1745d5fb307ae6cba97c568e77d08d7872e7465d5"
+  },
+  "09/412": {
+    "treatment": "record",
+    "reason": "A classification within a declared cost family does not select the family itself.",
+    "step": "0.1",
+    "original_lines": [
+      412,
+      429
+    ],
+    "sha256": "f414d052f169824a5608d20f98b6da6e7dc703acd1a4d4e05aafdb3bf870751c"
+  },
+  "09/430": {
+    "treatment": "record",
+    "reason": "A classification within a declared cost family does not select the family itself.",
+    "step": "0.1",
+    "original_lines": [
+      430,
+      451
+    ],
+    "sha256": "2675fea926a07185ec4f113968e9ea8c0bb419016c559095911abeec1626b4a6"
+  },
+  "09/452": {
+    "treatment": "record",
+    "reason": "A classification within a declared cost family does not select the family itself.",
+    "step": "0.1",
+    "original_lines": [
+      452,
+      462
+    ],
+    "sha256": "e9e16c40d29b5888c833100360dac347ed7053ff03ac83fd78646e09a92fea5e"
+  }
+}

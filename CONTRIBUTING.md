@@ -1,18 +1,24 @@
 # Contributing & Scientific Governance
 
-This repository is an open, falsifiable mathematical-physics research program built on the **potential-free determinantal $S^2$ sigma model**. Contributions — new exact theorems, sharper analytical bounds, independent numerical benchmarks, and rigorous falsifications — are warmly welcomed under the four non-negotiable governance rules below.
+This repository is an open, falsifiable mathematical-physics research program built on the **potential-free determinantal $`S^2`$ sigma model**. Contributions — new exact theorems, sharper analytical bounds, independent numerical benchmarks, and rigorous falsifications — are warmly welcomed under the four non-negotiable governance rules below.
 
 ---
+
+## Reports on the fifth edition
+
+Include the exact section, branch, initial and boundary data, command, expected result and earliest discrepancy. Distinguish an independent derivation from a rerun with the original code. Keep empirical targets outside the mathematical archive. Follow [the checking instructions](v5/CHECKING.md) and run the repository checks below.
 
 ## 1. The Unaltered Action Rule
 
 All proposed theorems, analytical bounds, numerical benchmarks, or falsifications **must be derived strictly from the unaltered potential-free action**:
 
-$$\mathcal{L}_\alpha = -\bigl[F_\alpha(D) - F_\alpha(b)\bigr], \qquad F_\alpha(D) = \frac{\sqrt{D} + \alpha D}{1 + 2\alpha} \quad (\alpha \ge 0), \qquad D = -\det(\eta + dN^\top dN) > 0,$$
+```math
+\mathcal{L}_\alpha = -\bigl[F_\alpha(D) - F_\alpha(b)\bigr], \qquad F_\alpha(D) = \frac{\sqrt{D} + \alpha D}{1 + 2\alpha} \quad (\alpha \ge 0), \qquad D = -\det(\eta + dN^\top dN) > 0,
+```
 
-with unit-sphere target $N : \mathbb{R}^{1,3} \to S^2$ ($|N| = 1$) and homogeneous co-rotating background $N_{\mathrm{bg}}(t) = (\cos(at), \sin(at), 0)$, $0 \le |a| < 1$, $b = 1 - a^2$.
+with unit-sphere target $`N : \mathbb{R}^{1,3} \to S^2`$ ($`|N| = 1`$) and homogeneous co-rotating background $`N_{\mathrm{bg}}(t) = (\cos(at), \sin(at), 0)`$, $`0 \le |a| < 1`$, $`b = 1 - a^2`$.
 
-- **Zero free parameters added:** no added potential $V(N)$, no auxiliary gauge fields, no phenomenological fit constants, and no ad-hoc modifications to $F_\alpha(D)$.
+- **Zero free parameters added:** no added potential $`V(N)`$, no auxiliary gauge fields, no phenomenological fit constants, and no ad-hoc modifications to $`F_\alpha(D)`$.
 - Any comparison against external observational catalogs (e.g., SPARC, BAO/SN) must explicitly declare every external input and report zero-fit residuals alongside any conditional scaling assumptions.
 
 ---
@@ -31,7 +37,7 @@ Every proposed law, analytical derivation, numerical benchmark, or falsification
 
 To be eligible for independent re-verification, every Pull Request or Issue proposing a quantitative or analytical result must include:
 
-1. **Exact Formulas & Hypotheses:** Full statement of assumptions (e.g., $\alpha = 0$ vs $\alpha > 0$, quiet vs rotating background $a$, regularity domain $D > 0$, boundary conditions, and exact normalization conventions).
+1. **Exact Formulas & Hypotheses:** Full statement of assumptions (e.g., $`\alpha = 0`$ vs $`\alpha > 0`$, quiet vs rotating background $`a`$, regularity domain $`D > 0`$, boundary conditions, and exact normalization conventions).
 2. **Minimal Standalone Data (`data/*.json` or `.csv`):** Machine-readable primary numbers extracted directly from the solver or quadrature — never hand-rounded estimates without primary values.
 3. **Deterministic Verification Script:**
    - Must run cleanly under `PYTHONDONTWRITEBYTECODE=1 python3 -B -O`.

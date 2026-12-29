@@ -1,0 +1,167 @@
+{
+  "00": {
+    "title": "A field and a choice of exterior",
+    "body": "A constant map is an exact zero-work state. The homogeneous great circle and the running null path are different exact references. Compare the work, Noether density and both linear branches before making an identification.",
+    "gap": "The action alone has not selected a present-day reference or one joint history for all measurements.",
+    "sections": [
+      "1.1",
+      "1.4",
+      "3.4",
+      "10.6"
+    ],
+    "studies": [
+      542,
+      543,
+      548,
+      550
+    ]
+  },
+  "01": {
+    "title": "A unit link and an observed proton",
+    "body": "Construct a unit link, reflect it and dilate it at fixed exterior. Confirm the strict static scaling sign. Repeat the argument with the positive area correction and isolate the term singular at small scale.",
+    "gap": "A stable carrier on the main branch, its measured coupling and independent mass and form factor on one scale remain unresolved. Static freely dilatable data face a proved obstruction. Moving and constrained states need separate tests.",
+    "sections": [
+      "7.1",
+      "7.2",
+      "7.3",
+      "10.4"
+    ],
+    "studies": [
+      299,
+      351,
+      359,
+      513
+    ]
+  },
+  "02": {
+    "title": "A neutral pulse and a detection rule",
+    "body": "Compare packets by dispersion, total current, polarization and the sign of transfer at matched incidence. Vary direction and phase at fixed input budgets. In the six-component example an orthogonal exchange coefficient vanishes at a special scale.",
+    "gap": "Zero transfer in one channel has no unique species interpretation. The production law, separate propagation modes and flavour-selective detection on one preparation have not been derived.",
+    "sections": [
+      "2.2",
+      "2.4",
+      "10.2"
+    ],
+    "studies": [
+      278,
+      443,
+      550
+    ]
+  },
+  "03": {
+    "title": "Composite states and binding",
+    "body": "Fix the exterior and constrained sector before comparing separated thresholds. Test mutual linking separately. Measure work in nested regions after free release and subtract the outgoing part.",
+    "gap": "A joined level has not established a stable composite with a measured binding energy in the main branch. Reaction rates and a common thermal history are also required for abundances.",
+    "sections": [
+      "8.1",
+      "8.2",
+      "8.3",
+      "8.4"
+    ],
+    "studies": [
+      264,
+      274,
+      526,
+      546
+    ]
+  },
+  "04": {
+    "title": "Signal modes and charge",
+    "body": "Compare the dispersion at zero and nonzero reference rate. Distinguish the sign of an integrated current, oriented area and remote force. In the travelling exterior compare boundary-only solutions with full histories.",
+    "gap": "Two gapless linear modes fail on the specified uniform rotating branch. No universal signed inverse-square law, derived detector coupling or atomic spectrum follows from the present candidates.",
+    "sections": [
+      "1.1",
+      "1.4",
+      "9.2",
+      "10.2"
+    ],
+    "studies": [
+      330,
+      339,
+      540,
+      541
+    ]
+  },
+  "05": {
+    "title": "Phase, spin and correlations",
+    "body": "Separate the degree of a trace from the canonical loop integral. Test the double traversal in the specified path space, then test factorization and setting independence for the measurement functional in H.",
+    "gap": "Topology alone has not fixed an action unit or outcome probabilities. For bounded local responses with a shared setting-independent measure and factorization the four-correlation bound is two. Changing any hypothesis needs an explicit model.",
+    "sections": [
+      "0.5",
+      "8.5",
+      "9.5"
+    ],
+    "studies": [
+      356,
+      417,
+      549
+    ]
+  },
+  "06": {
+    "title": "Optical transport and gravity",
+    "body": "Compute the characteristic cone and compare the two far-field hypotheses. Check first the transport of a probe, then the momentum flux between two freely evolving sources. The two calculations have different inputs.",
+    "gap": "A universal mass coupling, a common law for massive bodies and rays and the measured galactic response are open. A vanishing coefficient under specified tail conditions is a restriction on that channel.",
+    "sections": [
+      "1.2",
+      "1.4",
+      "10.3"
+    ],
+    "studies": [
+      540,
+      541,
+      543
+    ]
+  },
+  "07": {
+    "title": "Cosmology and the observer",
+    "body": "In I write the distance integral with its clock, expansion rate, propagation speed and lower limit. In the future cone compare volume averages with limits weighted by work. A closure result in one spatial dimension supplies a controlled example only.",
+    "gap": "A shared history deriving the clocks, early transport, mixture and standard ruler and fitting all observations is missing. A good restricted distance fit leaves these quantities undetermined.",
+    "sections": [
+      "1.4",
+      "3.4",
+      "10.1"
+    ],
+    "studies": [
+      527,
+      542,
+      543,
+      548
+    ]
+  },
+  "08": {
+    "title": "A loop and a persistent electron candidate",
+    "body": "Follow the locus, the inner work, the charge passing a cut and the distant readout separately. Use the repeat bound at fixed radius to distinguish same-sign trains from alternating events.",
+    "gap": "A lasting localized carrier with a reproducible signed response, mass ratio and spin on the same history remains open. A repeated exchange on a periodic cube does not meet the open-space test.",
+    "sections": [
+      "6.3",
+      "6.4",
+      "6.5",
+      "9.4"
+    ],
+    "studies": [
+      314,
+      517,
+      546,
+      547,
+      550
+    ]
+  },
+  "09": {
+    "title": "Structural identities and common-history tests",
+    "body": "Start with the exact determinant inversion. Test the rank of the product table, then phase compatibility, endpoint data and regional integrals. Compare derivative error growth with the intended observation interval.",
+    "gap": "Uniqueness within a restricted family does not give uniqueness of the action or a universal reconstruction from measured means. Matching each event separately leaves joint realizability open.",
+    "sections": [
+      "0.2",
+      "3.4",
+      "9.5",
+      "10.6"
+    ],
+    "studies": [
+      535,
+      537,
+      544,
+      548,
+      549
+    ]
+  }
+}

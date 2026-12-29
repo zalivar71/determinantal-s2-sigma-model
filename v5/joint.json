@@ -1,0 +1,1656 @@
+{
+  "criteria": {
+    "positivestart": "Positive initial component of absolute internal moment",
+    "priorring": "Ring present before exterior change",
+    "magnitudewrite": "Change by magnitude alone at fixed directions",
+    "nativedriver": "Change produced by a second freely evolving region",
+    "gapcontained": "Verified strict gap on this input",
+    "branchidentity": "Continuous tracking of a branch on the same release",
+    "boundedwidth": "Resolved layer of controlled width",
+    "meanentry": "Mean velocity consistent with integrated budgets",
+    "patterncarry": "Carried internal pattern motion",
+    "nativebirth": "New contour from smooth loop-free data",
+    "samepush": "Matched impulse under opposite deformations",
+    "localq": "Positive local fourth correction",
+    "sustainedq": "Positive region stays near the object",
+    "shapereturn": "Delayed shape recovery on both sides",
+    "onlyjoint": "Isolated and subset controls exclude the response",
+    "directgone": "Primary waves absent from the next interaction",
+    "writesnext": "Secondary signal enters another nonlinear encounter",
+    "freeowner": "Persistent local source after release",
+    "freshread": "Independent readout by a new receiver",
+    "localbalance": "Closed balance in a free moving region",
+    "restbranch": "Rest frame and positive inertia",
+    "independentcarry": "Local feature travels with the body after separation",
+    "freeray": "External free probe resolves the sign",
+    "staticflux": "Persistent nonzero flux at finite cost",
+    "twobodyforce": "Same channel supplies a signed two-body force",
+    "areamirror": "Mirror change at matched mechanical readings",
+    "fieldread": "Stable external reading of the sign",
+    "fieldcarry": "Sign predicts the response of another preparation",
+    "jointstart": "Both readings in one map",
+    "steadymeans": "Both means nonzero over a fixed turn",
+    "crossmeans": "Both readings survive the layer crossing on the same budget",
+    "samefield": "Local pair meets the simplicity condition",
+    "equilibrium4": "Overlapping verified thermal equilibrium windows",
+    "coretrace": "Matched tail and momentum control isolates the core",
+    "closedaxis": "Regular closed axis at large scale",
+    "heightreturn": "Free recovery in height and in the plane",
+    "recoil": "Recoil effect after single-source subtraction",
+    "sameinternal": "Same internal motion after accounting for losses",
+    "costmatch": "Momentum cost matches independent inertia",
+    "compactlife": "Concentration of required size persists for the test duration",
+    "dualreturn": "Both projections return in one cycle beyond free passage",
+    "linktotal": "Total linking controlled with regularity and boundary checks",
+    "vectorrule": "Input vector sum and ambiguity of erasing magnitude",
+    "singleout": "One resolved outgoing track",
+    "localvector": "Track carries the predicted vector with a surface balance",
+    "equivprobe": "Linear and mixed oblique probes match the single reference",
+    "nextcontact": "Output substitutes for the reference at a further encounter",
+    "intrinsic": "Nonzero intrinsic full-cycle action",
+    "emitter": "Independent emission and reception",
+    "lines": "Independent prediction of selected frequencies",
+    "exchange": "Exchange sign and statistics",
+    "photon2": "Emission and reception with two transverse gapless modes",
+    "electric": "Additive signed source with common unit",
+    "proton": "Stable rest and moving states with measured internal properties",
+    "universal": "Common law for different bodies",
+    "quantized": "Common action unit, levels, spin and statistics",
+    "onehistory": "Both laboratories embedded in one history",
+    "measure": "Common normalization across frequencies",
+    "step": "Smallest positive transfer of action",
+    "correlation": "Observed joint responses derived",
+    "together": "One remnant carries all required properties locally",
+    "unit": "Common magnitude of distant electric charge",
+    "oddturn": "Sign under one turn for all participants",
+    "spectrum": "Common mass scale and neutral output spectrum",
+    "band": "Linear growth maximum",
+    "saturate": "Localized remnant after nonlinear saturation",
+    "trace": "Measured wake",
+    "feedback": "Back reaction of the wake",
+    "propagate": "Signal transmission",
+    "rank": "Two independent projections",
+    "soft": "Both branches gapless in all directions",
+    "static": "Nonzero static component",
+    "singlepole": "Leading response from one Maxwell channel",
+    "source": "Nonzero integrated source",
+    "sign": "Sign transported by a free body",
+    "law": "Far force with the required sign",
+    "repeat": "Repetition without external supply",
+    "balanced": "Matched initial budgets",
+    "recover": "Recovery of both absolute measures",
+    "ray": "Ray tracked",
+    "matter": "Free massive body tracked",
+    "clock": "Clock rate measured",
+    "outstart": "Data and pointwise fluxes outward at launch",
+    "gainwork": "Inward work after direct passage",
+    "gainspin": "Simultaneous positive spatial angular momentum input",
+    "earlycore": "Initially pole-free and later carrying winding",
+    "tracerate": "Positive mean internal action rate in the same window",
+    "traceloss": "Work loss and local excess reversal in that window",
+    "selfwrite": "A localized core autonomously leaves the exterior record",
+    "renewal": "The same core recovers losses over repeated cycles",
+    "preparedread": "Same interior responds to a prepared surrounding twist",
+    "stablemass": "Common impulse ratio across markers and windows",
+    "axisempty": "Both meridians begin with zero boundary winding",
+    "axisopposite": "Two sections record opposite windings on the two halves",
+    "axisflux": "All measured signed increments pass through the axis",
+    "axisreset": "Winding returns to zero by time twelve",
+    "separatedlinks": "Two disjoint capped volumes have independently verified opposite linking",
+    "persistentwork": "Both released products retain a positive work share at fixed radius",
+    "turnwork": "A positive volume of work completes a full spatial turn",
+    "stresszero": "All six volume-integrated stress components vanish throughout the interval",
+    "cellone": "A single connected region is bounded by the first nodal faces",
+    "seamcurrent": "A normal derivative transmits transverse current across a face",
+    "repair": "The cell restores its balance after a local change outside the collar",
+    "fixedcost": "Repeated returns persist beyond edge contact at bounded preparation cost",
+    "unitWindow": "Opposite local unit indices recorded on four wall pairs",
+    "stepGap": "A continuous interpolation with excluded directions over 168 recorded steps",
+    "likeExcess": "Both internal excesses negative on the five common samples",
+    "freeBound": "Survival at fixed resources after clearing the outgoing field and excluding return through a box",
+    "sameShape": "Converged internal deformation after common alignment"
+  },
+  "tests": {
+    "cleanbirth": [
+      "positivestart",
+      "gapcontained",
+      "nativebirth",
+      "branchidentity"
+    ],
+    "fieldcarrier": [
+      "priorring",
+      "magnitudewrite",
+      "nativedriver",
+      "independentcarry",
+      "freshread"
+    ],
+    "survive": [
+      "nativebirth",
+      "gapcontained",
+      "branchidentity",
+      "boundedwidth",
+      "localbalance",
+      "shapereturn"
+    ],
+    "onepattern": [
+      "gapcontained",
+      "meanentry",
+      "branchidentity",
+      "patterncarry",
+      "localbalance",
+      "shapereturn",
+      "independentcarry"
+    ],
+    "pulsecycle": [
+      "nativebirth",
+      "samepush",
+      "localq",
+      "sustainedq",
+      "shapereturn",
+      "repeat"
+    ],
+    "nativefield": [
+      "onlyjoint",
+      "directgone",
+      "writesnext",
+      "freeowner",
+      "freshread"
+    ],
+    "bodymove": [
+      "localbalance",
+      "restbranch",
+      "shapereturn",
+      "independentcarry"
+    ],
+    "outside": [
+      "nativebirth",
+      "freeray",
+      "staticflux",
+      "twobodyforce"
+    ],
+    "signature": [
+      "areamirror",
+      "fieldread",
+      "fieldcarry",
+      "recover",
+      "repeat"
+    ],
+    "jointlayer": [
+      "jointstart",
+      "steadymeans",
+      "crossmeans",
+      "repeat"
+    ],
+    "mcfield": [
+      "samefield",
+      "equilibrium4",
+      "repeat"
+    ],
+    "shellsource": [
+      "heightreturn",
+      "recoil",
+      "repeat"
+    ],
+    "loopfield": [
+      "coretrace",
+      "closedaxis",
+      "recover",
+      "repeat"
+    ],
+    "restprice": [
+      "sameinternal",
+      "costmatch",
+      "repeat"
+    ],
+    "survival": [
+      "compactlife",
+      "dualreturn",
+      "balanced",
+      "recover",
+      "repeat"
+    ],
+    "ringbind": [
+      "linktotal",
+      "balanced",
+      "recover",
+      "repeat"
+    ],
+    "ringwave": [
+      "emitter",
+      "photon2",
+      "exchange",
+      "repeat"
+    ],
+    "ringsign": [
+      "sign",
+      "recover",
+      "nextcontact"
+    ],
+    "triad": [
+      "vectorrule",
+      "singleout",
+      "localvector",
+      "recover",
+      "equivprobe",
+      "nextcontact"
+    ],
+    "transition": [
+      "intrinsic",
+      "emitter",
+      "step",
+      "lines"
+    ],
+    "labs": [
+      "photon2",
+      "electric",
+      "proton",
+      "universal",
+      "quantized",
+      "onehistory"
+    ],
+    "quantum": [
+      "measure",
+      "step",
+      "correlation",
+      "repeat",
+      "oddturn",
+      "exchange",
+      "lines"
+    ],
+    "beta": [
+      "together",
+      "unit",
+      "oddturn",
+      "spectrum"
+    ],
+    "formation": [
+      "band",
+      "saturate",
+      "recover"
+    ],
+    "readback": [
+      "trace",
+      "feedback",
+      "sign"
+    ],
+    "light": [
+      "propagate",
+      "rank",
+      "soft",
+      "static",
+      "singlepole"
+    ],
+    "small": [
+      "balanced",
+      "repeat",
+      "recover"
+    ],
+    "body": [
+      "balanced",
+      "repeat",
+      "recover"
+    ],
+    "gravity": [
+      "recover",
+      "ray",
+      "matter",
+      "clock"
+    ],
+    "charge": [
+      "source",
+      "sign",
+      "law"
+    ],
+    "signedreturn": [
+      "outstart",
+      "gainwork",
+      "gainspin"
+    ],
+    "changingexcess": [
+      "earlycore",
+      "tracerate",
+      "traceloss"
+    ],
+    "selfcycle": [
+      "earlycore",
+      "selfwrite",
+      "gainwork",
+      "gainspin",
+      "renewal",
+      "stablemass"
+    ],
+    "axispass": [
+      "axisempty",
+      "axisopposite",
+      "axisflux",
+      "axisreset"
+    ],
+    "boundpair": [
+      "axisempty",
+      "axisopposite",
+      "separatedlinks",
+      "persistentwork"
+    ],
+    "cellturn": [
+      "turnwork",
+      "stresszero",
+      "cellone",
+      "seamcurrent"
+    ],
+    "selfrepair": [
+      "turnwork",
+      "stresszero",
+      "cellone",
+      "seamcurrent",
+      "repair",
+      "fixedcost"
+    ],
+    "shortpair": [
+      "unitWindow",
+      "stepGap",
+      "likeExcess"
+    ],
+    "lastingpair": [
+      "unitWindow",
+      "stepGap",
+      "freeBound",
+      "sameShape"
+    ]
+  },
+  "trials": {
+    "rest68": {
+      "restbranch": "~",
+      "independentcarry": "~"
+    },
+    "moving68": {
+      "independentcarry": "~"
+    },
+    "jointaxes": {
+      "localbalance": "~",
+      "restbranch": "~",
+      "independentcarry": "~"
+    },
+    "insidecarry": {
+      "independentcarry": "~",
+      "restbranch": "~"
+    },
+    "star64": {
+      "shapereturn": "~",
+      "localbalance": "~"
+    },
+    "tress49": {
+      "localbalance": "~",
+      "independentcarry": "~"
+    },
+    "closed65": {
+      "restbranch": "~",
+      "localbalance": "~"
+    },
+    "jrpair": {
+      "shapereturn": "~",
+      "localbalance": "~"
+    },
+    "jrpass": {
+      "localbalance": "~",
+      "independentcarry": "~"
+    },
+    "jrgrowth": {
+      "shapereturn": "~"
+    },
+    "kickback": {
+      "restbranch": "~",
+      "independentcarry": "~"
+    },
+    "fixedq": {
+      "restbranch": "~",
+      "independentcarry": "~"
+    },
+    "statepair": {
+      "independentcarry": "~"
+    },
+    "phasepair": {
+      "independentcarry": "~"
+    },
+    "wave67": {
+      "independentcarry": "~"
+    },
+    "twin66": {
+      "localbalance": "~"
+    },
+    "threecycles": {
+      "shapereturn": "-",
+      "restbranch": "~",
+      "localbalance": "~"
+    },
+    "clockdrive": {
+      "independentcarry": "~",
+      "restbranch": "~"
+    },
+    "combinedinput": {
+      "positivestart": "+",
+      "gapcontained": "+",
+      "nativebirth": "+",
+      "branchidentity": "+",
+      "localbalance": "~"
+    },
+    "cleanstart": {
+      "positivestart": "+",
+      "nativebirth": "+"
+    },
+    "movingaxis": {
+      "positivestart": "+",
+      "nativebirth": "+",
+      "gapcontained": "-"
+    },
+    "turnthree": {
+      "patterncarry": "~",
+      "localbalance": "~"
+    },
+    "twoaxes": {
+      "priorring": "+",
+      "magnitudewrite": "+",
+      "nativedriver": "-",
+      "independentcarry": "~"
+    },
+    "isolated": {
+      "priorring": "+",
+      "independentcarry": "-",
+      "branchidentity": "~"
+    },
+    "phasewindow": {
+      "priorring": "+",
+      "localbalance": "~"
+    },
+    "flowpulse": {
+      "nativebirth": "+",
+      "branchidentity": "+",
+      "localbalance": "~",
+      "independentcarry": "~"
+    },
+    "pulsegap": {
+      "gapcontained": "+",
+      "nativebirth": "~"
+    },
+    "fibrearea": {
+      "gapcontained": "+",
+      "branchidentity": "~"
+    },
+    "disks618": {
+      "gapcontained": "+",
+      "branchidentity": "~",
+      "boundedwidth": "-"
+    },
+    "smallcost": {
+      "gapcontained": "+"
+    },
+    "taper63": {
+      "gapcontained": "~",
+      "meanentry": "-"
+    },
+    "drivenstart": {
+      "gapcontained": "~",
+      "meanentry": "~"
+    },
+    "inside60": {
+      "localbalance": "~",
+      "restbranch": "~"
+    },
+    "trackpulse": {
+      "nativebirth": "+"
+    },
+    "rootloop": {
+      "nativebirth": "+"
+    },
+    "rootmatch": {
+      "nativebirth": "+"
+    },
+    "bornpath": {
+      "nativebirth": "+",
+      "freeray": "~",
+      "independentcarry": "~"
+    },
+    "frontfour": {
+      "nativebirth": "+",
+      "onlyjoint": "~"
+    },
+    "bornlayer": {
+      "nativebirth": "+",
+      "localq": "+",
+      "sustainedq": "-"
+    },
+    "bornreturn": {
+      "nativebirth": "+",
+      "shapereturn": "-"
+    },
+    "bornpush": {
+      "nativebirth": "+",
+      "samepush": "+",
+      "localq": "+",
+      "sustainedq": "-",
+      "shapereturn": "-"
+    },
+    "silentthree": {
+      "onlyjoint": "+",
+      "directgone": "+"
+    },
+    "sixagain": {
+      "onlyjoint": "+",
+      "directgone": "+",
+      "writesnext": "+"
+    },
+    "pass612": {
+      "writesnext": "+",
+      "freshread": "~"
+    },
+    "pathtrio": {
+      "onlyjoint": "-",
+      "freshread": "~"
+    },
+    "pathorder": {
+      "freshread": "~",
+      "freeray": "~"
+    },
+    "crosscarry": {
+      "writesnext": "+",
+      "freshread": "~"
+    },
+    "areacost": {
+      "staticflux": "-"
+    },
+    "boundarea": {
+      "staticflux": "-"
+    },
+    "movingbox": {
+      "localbalance": "~"
+    },
+    "tress35": {
+      "localbalance": "~",
+      "restbranch": "~"
+    },
+    "twist58": {
+      "localbalance": "~"
+    },
+    "cut59": {
+      "twobodyforce": "~"
+    },
+    "twinprobe": {
+      "freeray": "~",
+      "fieldread": "~"
+    },
+    "mirror21": {
+      "areamirror": "+"
+    },
+    "costlayer": {
+      "jointstart": "+"
+    },
+    "beatlayer": {
+      "jointstart": "+",
+      "steadymeans": "+"
+    },
+    "berrytest": {
+      "samefield": "-"
+    },
+    "mcproxy": {
+      "equilibrium4": "-"
+    },
+    "sizezero": {
+      "recover": "~"
+    },
+    "coremask": {
+      "coretrace": "-",
+      "closedaxis": "+"
+    },
+    "macroloop": {
+      "closedaxis": "~"
+    },
+    "wavehoop": {
+      "closedaxis": "+"
+    },
+    "saddleflow": {
+      "closedaxis": "+"
+    },
+    "feedback605": {
+      "recoil": "+"
+    },
+    "price18": {
+      "sameinternal": "-",
+      "costmatch": "-"
+    },
+    "shellorbit": {
+      "heightreturn": "~"
+    },
+    "unitmodes": {
+      "soft": "-",
+      "photon2": "-"
+    },
+    "triads": {
+      "vectorrule": "+"
+    },
+    "pass578": {
+      "equivprobe": "~"
+    },
+    "free34a": {
+      "recover": "~"
+    },
+    "free34b": {
+      "recover": "~"
+    },
+    "outside575": {
+      "repeat": "~"
+    },
+    "origin576": {
+      "repeat": "~"
+    },
+    "strong577": {
+      "recover": "-"
+    },
+    "hit27": {
+      "recover": "~"
+    },
+    "smallpeaks": {
+      "recover": "~"
+    },
+    "dualflow": {
+      "balanced": "~",
+      "repeat": "~"
+    },
+    "weaklocal": {
+      "recover": "-"
+    },
+    "freephase": {
+      "recover": "-",
+      "repeat": "-"
+    },
+    "electroncycle": {
+      "recover": "~"
+    },
+    "massfirst": {
+      "recover": "~",
+      "intrinsic": "-"
+    },
+    "eqstairs": {
+      "emitter": "-",
+      "recover": "-"
+    },
+    "rotorphase": {
+      "intrinsic": "-",
+      "emitter": "-"
+    },
+    "cellaction": {
+      "intrinsic": "-",
+      "emitter": "-",
+      "step": "-",
+      "measure": "~",
+      "quantized": "-"
+    },
+    "stressedge": {
+      "intrinsic": "-",
+      "emitter": "-"
+    },
+    "scalarclass": {
+      "unit": "-"
+    },
+    "signedsize": {
+      "source": "-"
+    },
+    "writtenpair": {
+      "photon2": "~",
+      "electric": "~",
+      "proton": "-",
+      "universal": "-",
+      "quantized": "-",
+      "onehistory": "~",
+      "repeat": "~",
+      "recover": "~",
+      "step": "-",
+      "correlation": "-"
+    },
+    "historyrel": {
+      "photon2": "~",
+      "electric": "~",
+      "proton": "-",
+      "universal": "-",
+      "quantized": "-",
+      "onehistory": "-",
+      "rank": "~",
+      "law": "~",
+      "recover": "-",
+      "step": "-",
+      "correlation": "-"
+    },
+    "twolabs": {
+      "photon2": "~",
+      "electric": "~",
+      "proton": "-",
+      "universal": "-",
+      "quantized": "-",
+      "onehistory": "-",
+      "rank": "~",
+      "law": "~",
+      "recover": "-",
+      "step": "-",
+      "correlation": "-"
+    },
+    "renewlaws": {
+      "repeat": "~",
+      "recover": "-",
+      "step": "-",
+      "correlation": "~"
+    },
+    "continuousworld": {
+      "repeat": "~",
+      "recover": "-",
+      "step": "-",
+      "balanced": "~"
+    },
+    "selectionworld": {
+      "repeat": "~",
+      "recover": "-",
+      "step": "-",
+      "balanced": "~"
+    },
+    "speedreturn": {
+      "repeat": "~",
+      "recover": "-",
+      "step": "-",
+      "balanced": "~"
+    },
+    "inverseclosure": {
+      "step": "~",
+      "correlation": "~",
+      "repeat": "~"
+    },
+    "quantumworld": {
+      "repeat": "~",
+      "measure": "~",
+      "step": "-",
+      "correlation": "-"
+    },
+    "coherent": {
+      "recover": "~",
+      "repeat": "~",
+      "propagate": "~",
+      "sign": "~"
+    },
+    "commongas": {
+      "source": "~",
+      "sign": "~",
+      "law": "~",
+      "recover": "~"
+    },
+    "wholeworld": {
+      "recover": "~",
+      "propagate": "~"
+    },
+    "mutual": {
+      "recover": "~",
+      "propagate": "~"
+    },
+    "renewal": {
+      "recover": "~",
+      "propagate": "~"
+    },
+    "worldhistory": {
+      "recover": "~",
+      "propagate": "~"
+    },
+    "exterior": {
+      "rank": "~",
+      "sign": "~",
+      "balanced": "+"
+    },
+    "statecycle": {
+      "recover": "~",
+      "propagate": "~"
+    },
+    "freeonset": {
+      "recover": "~",
+      "propagate": "~"
+    },
+    "longwake": {
+      "recover": "~",
+      "propagate": "~"
+    },
+    "throughflow": {
+      "recover": "-",
+      "propagate": "~"
+    },
+    "livingexchange": {
+      "repeat": "~",
+      "recover": "-",
+      "propagate": "~"
+    },
+    "selfrepair": {
+      "recover": "-"
+    },
+    "worldstrip": {
+      "repeat": "+"
+    },
+    "signedrefill": {
+      "recover": "~",
+      "repeat": "~"
+    },
+    "cut526": {
+      "repeat": "~"
+    },
+    "dualrefill": {
+      "recover": "~",
+      "repeat": "~"
+    },
+    "cut525": {
+      "repeat": "~"
+    },
+    "fourexits": {
+      "recover": "~",
+      "repeat": "~"
+    },
+    "bodyshare": {
+      "recover": "~",
+      "repeat": "~"
+    },
+    "crossturn": {
+      "balanced": "+",
+      "recover": "~",
+      "repeat": "~"
+    },
+    "cut524": {
+      "recover": "~"
+    },
+    "cut523": {
+      "repeat": "~"
+    },
+    "jointflux": {
+      "balanced": "+",
+      "recover": "~",
+      "repeat": "~"
+    },
+    "latehold": {
+      "balanced": "+",
+      "recover": "~",
+      "repeat": "~"
+    },
+    "hidorder": {
+      "balanced": "+",
+      "recover": "~",
+      "repeat": "~"
+    },
+    "cut522": {
+      "repeat": "~"
+    },
+    "stressback": {
+      "balanced": "+",
+      "recover": "~",
+      "repeat": "~"
+    },
+    "freebuild": {
+      "balanced": "+",
+      "recover": "-",
+      "repeat": "~"
+    },
+    "jointbirth": {
+      "balanced": "+",
+      "band": "~",
+      "saturate": "~",
+      "repeat": "~"
+    },
+    "relativearea": {
+      "balanced": "+",
+      "propagate": "~"
+    },
+    "mediumfloor": {
+      "propagate": "+",
+      "rank": "+"
+    },
+    "carriedsign": {
+      "balanced": "+",
+      "sign": "~"
+    },
+    "jointflow": {
+      "balanced": "+"
+    },
+    "edgeclock": {
+      "balanced": "~"
+    },
+    "exreset": {
+      "recover": "~"
+    },
+    "cycleselect": {
+      "recover": "~"
+    },
+    "innerbeat": {
+      "recover": "~"
+    },
+    "cyclequant": {
+      "recover": "~"
+    },
+    "sharedimp": {
+      "recover": "~"
+    },
+    "movinglink": {
+      "recover": "~"
+    },
+    "rotorpass": {
+      "recover": "~"
+    },
+    "binddensity": {
+      "recover": "~"
+    },
+    "stream519": {
+      "recover": "-"
+    },
+    "loop515": {
+      "balanced": "+",
+      "recover": "~"
+    },
+    "stress518": {
+      "balanced": "+"
+    },
+    "turn517": {
+      "balanced": "+",
+      "repeat": "~",
+      "recover": "~"
+    },
+    "edge513": {
+      "recover": "~"
+    },
+    "radselect": {
+      "repeat": "~",
+      "recover": "~"
+    },
+    "sectiondelay": {
+      "repeat": "~",
+      "recover": "~"
+    },
+    "freegeometry": {
+      "repeat": "~",
+      "recover": "~"
+    },
+    "contactseq": {
+      "balanced": "+",
+      "repeat": "~"
+    },
+    "folddelay": {
+      "balanced": "+",
+      "recover": "-"
+    },
+    "threesectors": {
+      "balanced": "+",
+      "trace": "~"
+    },
+    "jointdecay": {
+      "together": "~",
+      "oddturn": "-"
+    },
+    "axialkernel": {
+      "propagate": "+",
+      "rank": "+",
+      "soft": "~",
+      "static": "+",
+      "singlepole": "-",
+      "law": "~"
+    },
+    "carrierload": {
+      "source": "~",
+      "sign": "~",
+      "balanced": "~"
+    },
+    "contacttrace": {
+      "balanced": "+",
+      "trace": "+"
+    },
+    "shearcycle": {
+      "repeat": "+",
+      "recover": "~"
+    },
+    "cyclepass": {
+      "repeat": "+",
+      "propagate": "+",
+      "recover": "~"
+    },
+    "transmit": {
+      "propagate": "+",
+      "rank": "+",
+      "soft": "~",
+      "static": "~",
+      "sign": "~",
+      "feedback": "~"
+    },
+    "layerpair": {
+      "balanced": "+",
+      "recover": "~",
+      "sign": "~"
+    },
+    "movingband": {
+      "balanced": "+",
+      "recover": "~",
+      "sign": "~"
+    },
+    "coupledreturn": {
+      "balanced": "+",
+      "repeat": "~"
+    },
+    "weaveflow": {
+      "balanced": "+",
+      "recover": "-"
+    },
+    "selectescape": {
+      "repeat": "~"
+    },
+    "jointreturn": {
+      "repeat": "~"
+    },
+    "localprice": {
+      "balanced": "~",
+      "recover": "~"
+    },
+    "phasesize": {
+      "balanced": "~",
+      "repeat": "~",
+      "recover": "~"
+    },
+    "layercycle": {
+      "repeat": "+",
+      "recover": "~",
+      "feedback": "~"
+    },
+    "turn90": {
+      "balanced": "~"
+    },
+    "flower90": {
+      "balanced": "~"
+    },
+    "pyramid": {
+      "balanced": "~"
+    },
+    "neckspin": {
+      "balanced": "~",
+      "recover": "~"
+    },
+    "shellpair": {
+      "balanced": "~",
+      "recover": "~"
+    },
+    "slideorder": {
+      "balanced": "+",
+      "recover": "~"
+    },
+    "braidturn": {
+      "balanced": "+"
+    },
+    "areapair": {
+      "balanced": "~",
+      "repeat": "~",
+      "recover": "~"
+    },
+    "wavebind": {
+      "balanced": "~",
+      "repeat": "~",
+      "recover": "~"
+    },
+    "pulsepair": {
+      "balanced": "~",
+      "repeat": "+",
+      "recover": "-"
+    },
+    "loopbulk": {
+      "repeat": "+",
+      "ray": "+"
+    },
+    "fibrejerk": {
+      "balanced": "+",
+      "recover": "~"
+    },
+    "unitknot": {
+      "balanced": "+",
+      "recover": "~"
+    },
+    "tiltstart": {
+      "balanced": "+",
+      "propagate": "+",
+      "sign": "~",
+      "recover": "~"
+    },
+    "linkcost": {
+      "recover": "~"
+    },
+    "arcturn": {
+      "recover": "~"
+    },
+    "scaledrift": {
+      "repeat": "+",
+      "trace": "+",
+      "recover": "~"
+    },
+    "backin": {
+      "balanced": "+",
+      "trace": "+"
+    },
+    "flowflip": {
+      "balanced": "+"
+    },
+    "innerreturn": {
+      "repeat": "+",
+      "recover": "~"
+    },
+    "commonport": {
+      "propagate": "+",
+      "rank": "+",
+      "soft": "-",
+      "static": "+",
+      "law": "~"
+    },
+    "doublebind": {
+      "balanced": "+",
+      "repeat": "~"
+    },
+    "freecarrier": {
+      "balanced": "+",
+      "sign": "+",
+      "propagate": "+"
+    },
+    "openbind": {
+      "balanced": "+"
+    },
+    "wholepass": {
+      "ray": "+",
+      "matter": "~",
+      "clock": "~",
+      "feedback": "~",
+      "recover": "~"
+    },
+    "freefall": {
+      "ray": "+",
+      "matter": "~",
+      "clock": "~"
+    },
+    "movingzero": {
+      "propagate": "+",
+      "rank": "+",
+      "soft": "-",
+      "balanced": "+",
+      "repeat": "+"
+    },
+    "pressurecycle": {
+      "balanced": "+",
+      "repeat": "+"
+    },
+    "pressureorder": {
+      "balanced": "+"
+    },
+    "twotubes": {
+      "balanced": "+"
+    },
+    "orbitreturn": {
+      "ray": "+",
+      "repeat": "~"
+    },
+    "lockorbit": {
+      "ray": "+"
+    },
+    "inside459": {
+      "repeat": "~"
+    },
+    "slippair": {
+      "balanced": "+",
+      "ray": "+"
+    },
+    "sweepsharp": {
+      "ray": "+"
+    },
+    "periodskin": {
+      "repeat": "~"
+    },
+    "insidepair": {
+      "balanced": "+",
+      "repeat": "-"
+    },
+    "inwardcone": {
+      "recover": "~"
+    },
+    "returncut": {
+      "balanced": "+",
+      "recover": "~"
+    },
+    "contactpeak": {
+      "balanced": "+"
+    },
+    "sliceimpulse": {
+      "balanced": "+"
+    },
+    "passdipole": {
+      "sign": "~",
+      "trace": "+",
+      "feedback": "-"
+    },
+    "turnband": {
+      "band": "+"
+    },
+    "afterband": {
+      "band": "~",
+      "balanced": "+"
+    },
+    "beatbirth": {
+      "balanced": "+"
+    },
+    "beatcontact": {
+      "balanced": "+"
+    },
+    "screensum": {
+      "ray": "~"
+    },
+    "bandray": {
+      "ray": "~"
+    },
+    "pulsewake": {
+      "balanced": "+",
+      "sign": "~"
+    },
+    "beatshift": {
+      "balanced": "+"
+    },
+    "areaprint": {
+      "sign": "-",
+      "source": "-",
+      "static": "~"
+    },
+    "normalpair": {
+      "propagate": "+",
+      "rank": "+",
+      "soft": "-",
+      "static": "~"
+    },
+    "dslow": {
+      "propagate": "+"
+    },
+    "dspread": {
+      "recover": "-"
+    },
+    "dray": {
+      "ray": "~"
+    },
+    "outcircle": {
+      "propagate": "+",
+      "rank": "+",
+      "soft": "-"
+    },
+    "spinwave": {
+      "propagate": "+",
+      "rank": "+",
+      "soft": "-"
+    },
+    "oddflux": {
+      "balanced": "+"
+    },
+    "onset4": {
+      "balanced": "+"
+    },
+    "fourstart": {
+      "balanced": "+"
+    },
+    "wallread": {
+      "propagate": "+",
+      "balanced": "+",
+      "static": "-"
+    },
+    "train": {
+      "propagate": "+",
+      "balanced": "+",
+      "repeat": "~",
+      "source": "-"
+    },
+    "nullread": {
+      "propagate": "+",
+      "rank": "-",
+      "soft": "-",
+      "static": "+"
+    },
+    "hoop": {
+      "balanced": "+"
+    },
+    "layers": {
+      "balanced": "+",
+      "recover": "-"
+    },
+    "rebound": {
+      "balanced": "+",
+      "recover": "-"
+    },
+    "axis": {
+      "propagate": "+",
+      "rank": "+",
+      "soft": "-"
+    },
+    "phase": {
+      "static": "+",
+      "source": "-"
+    },
+    "order": {
+      "propagate": "+",
+      "rank": "+",
+      "static": "-",
+      "ray": "+"
+    },
+    "half": {
+      "law": "~"
+    },
+    "seam": {
+      "sign": "~"
+    },
+    "cell": {
+      "repeat": "+"
+    },
+    "lift": {
+      "repeat": "+"
+    },
+    "recoil": {
+      "recover": "-"
+    },
+    "reach": {
+      "balanced": "+",
+      "recover": "-"
+    },
+    "inverse30": {
+      "repeat": "~",
+      "dualreturn": "~",
+      "balanced": "~",
+      "recover": "-"
+    },
+    "wavecopy30": {
+      "repeat": "~"
+    },
+    "signed30": {
+      "sign": "-"
+    },
+    "shell602": {
+      "repeat": "-"
+    },
+    "section48": {
+      "recover": "~"
+    },
+    "shape17": {
+      "balanced": "~"
+    },
+    "budget30": {
+      "balanced": "+"
+    },
+    "couple": {
+      "recover": "-"
+    },
+    "ray": {
+      "ray": "+"
+    },
+    "out625": {
+      "gainwork": "+",
+      "gainspin": "-"
+    },
+    "out626": {
+      "outstart": "+",
+      "gainwork": "+",
+      "gainspin": "+",
+      "renewal": "-"
+    },
+    "trace030": {
+      "earlycore": "+",
+      "tracerate": "+",
+      "traceloss": "+"
+    },
+    "trace025": {
+      "earlycore": "+",
+      "tracerate": "+",
+      "traceloss": "+"
+    },
+    "layer69": {
+      "preparedread": "+",
+      "selfwrite": "~"
+    },
+    "three63": {
+      "stablemass": "-"
+    },
+    "kick65": {
+      "stablemass": "-"
+    },
+    "pulse65": {
+      "stablemass": "~"
+    },
+    "ax64": {
+      "axisempty": "+",
+      "axisopposite": "+",
+      "axisflux": "+",
+      "axisreset": "+"
+    },
+    "ax80": {
+      "axisempty": "+",
+      "axisopposite": "+",
+      "axisflux": "+",
+      "axisreset": "+"
+    },
+    "ax96": {
+      "axisempty": "+",
+      "axisopposite": "+",
+      "axisflux": "+",
+      "axisreset": "+"
+    },
+    "ax64half": {
+      "axisempty": "+",
+      "axisopposite": "+",
+      "axisflux": "+",
+      "axisreset": "+"
+    },
+    "ax64round": {
+      "axisempty": "+",
+      "axisopposite": "+",
+      "axisflux": "+",
+      "axisreset": "+"
+    },
+    "axsingle": {
+      "axisempty": "+",
+      "axisopposite": "-"
+    },
+    "radial647": {
+      "turnwork": "+",
+      "stresszero": "-"
+    },
+    "side648": {
+      "turnwork": "+",
+      "stresszero": "-"
+    },
+    "connected649": {
+      "turnwork": "+",
+      "stresszero": "+",
+      "cellone": "+",
+      "seamcurrent": "+"
+    },
+    "filtered74": {
+      "unitWindow": "+",
+      "stepGap": "+",
+      "likeExcess": "+"
+    },
+    "moving73": {
+      "sameShape": "~",
+      "freeBound": "~"
+    }
+  },
+  "passes": {
+    "cleanbirth": [
+      "combinedinput"
+    ],
+    "fieldcarrier": [],
+    "survive": [],
+    "onepattern": [],
+    "pulsecycle": [],
+    "nativefield": [],
+    "bodymove": [],
+    "outside": [],
+    "signature": [],
+    "jointlayer": [],
+    "mcfield": [],
+    "shellsource": [],
+    "loopfield": [],
+    "restprice": [],
+    "survival": [],
+    "ringbind": [],
+    "ringwave": [],
+    "ringsign": [],
+    "triad": [],
+    "transition": [],
+    "labs": [],
+    "quantum": [],
+    "beta": [],
+    "formation": [],
+    "readback": [],
+    "light": [],
+    "small": [],
+    "body": [],
+    "gravity": [],
+    "charge": [],
+    "signedreturn": [
+      "out626"
+    ],
+    "changingexcess": [
+      "trace030",
+      "trace025"
+    ],
+    "selfcycle": [],
+    "axispass": [
+      "ax64",
+      "ax80",
+      "ax96",
+      "ax64half",
+      "ax64round"
+    ],
+    "boundpair": [],
+    "cellturn": [
+      "connected649"
+    ],
+    "selfrepair": [],
+    "shortpair": [
+      "filtered74"
+    ],
+    "lastingpair": []
+  },
+  "targets": {
+    "K": {
+      "name": "Quantization",
+      "tests": [
+        "cleanbirth",
+        "survive",
+        "loopfield",
+        "ringsign",
+        "transition",
+        "labs",
+        "quantum",
+        "beta",
+        "charge"
+      ],
+      "status": "OPEN"
+    },
+    "M": {
+      "name": "Common medium",
+      "tests": [
+        "cleanbirth",
+        "fieldcarrier",
+        "survive",
+        "onepattern",
+        "pulsecycle",
+        "nativefield",
+        "bodymove",
+        "triad",
+        "labs",
+        "quantum",
+        "formation",
+        "readback",
+        "small",
+        "body"
+      ],
+      "status": "OPEN"
+    },
+    "F": {
+      "name": "Light",
+      "tests": [
+        "nativefield",
+        "outside",
+        "mcfield",
+        "ringwave",
+        "transition",
+        "labs",
+        "quantum",
+        "light"
+      ],
+      "status": "OPEN"
+    },
+    "Q": {
+      "name": "Charge",
+      "tests": [
+        "fieldcarrier",
+        "onepattern",
+        "nativefield",
+        "outside",
+        "signature",
+        "jointlayer",
+        "mcfield",
+        "ringsign",
+        "transition",
+        "labs",
+        "quantum",
+        "beta",
+        "readback",
+        "light",
+        "charge"
+      ],
+      "status": "OPEN"
+    },
+    "E": {
+      "name": "Electron and positron",
+      "tests": [
+        "bodymove",
+        "signature",
+        "transition",
+        "labs",
+        "quantum",
+        "beta",
+        "charge"
+      ],
+      "status": "OPEN"
+    },
+    "P": {
+      "name": "Proton",
+      "tests": [
+        "cleanbirth",
+        "fieldcarrier",
+        "survive",
+        "onepattern",
+        "pulsecycle",
+        "nativefield",
+        "bodymove",
+        "signature",
+        "shellsource",
+        "loopfield",
+        "restprice",
+        "survival",
+        "ringbind",
+        "triad",
+        "transition",
+        "labs",
+        "quantum",
+        "beta",
+        "formation",
+        "small",
+        "body",
+        "gravity",
+        "charge"
+      ],
+      "status": "OPEN"
+    },
+    "G": {
+      "name": "Universal gravity",
+      "tests": [
+        "outside",
+        "jointlayer",
+        "labs",
+        "quantum",
+        "gravity"
+      ],
+      "status": "OPEN"
+    }
+  }
+}

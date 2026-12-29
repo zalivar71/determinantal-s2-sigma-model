@@ -1,5 +1,9 @@
 # Credits & Authoritative Attribution Ledger
 
+## Fifth Edition
+
+Vladimir Zuikov · [Research edition](v5/README.md) · [Reviewed historical editions and source checks](v5/HISTORY.md). The ledger below records prior contributions. No new deposit is claimed here.
+
 ## Authorship Policy
 
 **Every contributor who discovers an additional theorem, verified numerical benchmark, analytical refinement, or rigorous falsification in this program retains full named authorship and discovery credit.**

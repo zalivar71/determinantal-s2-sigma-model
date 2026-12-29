@@ -1,4 +1,26 @@
-# The Determinantal S^2 Sigma Model (v4.0.0) — Canonical Verification & Monograph Hub
+# S² — The Determinantal S² Sigma Model
+
+> One field. One action. How much of physics follows?
+> Vladimir Zuikov · Fifth Edition · v5.0.0
+
+- [Research edition](v5/README.md)
+- [Conditional starting point](v5/BLIND/base/CORE.md)
+- [Questions and boundaries](v5/routes.json)
+- [Open questions and declared inputs](v5/programme.json)
+- [Derivation graph](v5/FROM_FIRST_PRINCIPLES.html)
+- [Candidate record and limits](v5/PASSPORT.md)
+- [Repeat a three-dimensional release](v5/BLIND/survival/flight/README.md)
+- [Survival checks and opposite local links](v5/BLIND/survival/README.md)
+- [Circulation and connected balance](v5/BLIND/circulation/README.md)
+- [Two degrees and 3D replay](v5/BLIND/limits/README.md)
+- [Feedback and resolution](v5/BLIND/feedback/README.md)
+- [Same-history tests](v5/joint.json)
+- [Verification scope](v5/CHECKING.md)
+
+For a blind test use only v5/BLIND/. Check the reader with python3 -IBS -O v5/verify_all.py from the repository root. All seven physical goals are open. Published identifiers below are historical.
+
+## Fourth edition
+
 
 > Potential-free Born-Infeld-type determinantal field theory for a single unit-sphere field N : M^4 -> S^2 (L_alpha = -[F_alpha(D) - F_alpha(b)], F_alpha(D) = (sqrt(D) + alpha*D)/(1 + 2*alpha)), indexing a curated core series of 29 CERN Zenodo Concept DOIs (58 live deposits through BLIND_00-BLIND_08 v4.0, BLIND_09 v1.0, Paper XLVII, and Paper XLVIII; out of the full public ORCID 0009-0006-5973-0085 catalog including companion and historical releases) with a 2-second zero-dependency Python verification suite.
 

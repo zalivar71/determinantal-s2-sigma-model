@@ -1,0 +1,30 @@
+# Reading the historical comparisons
+
+These are limits on interpretation. The full original runs for these five comparisons are outside this compact edition.
+
+<a id="M-localnull"></a>
+## Background choice
+
+A localized wave on a periodic background probes the optical response on that specified background. Selecting this background and evolving it over cosmic time would require further input.
+
+<a id="M-inverseclosure"></a>
+## Single pulses
+
+Smooth initial data can reproduce a single prescribed pulse. Discreteness calls for an exclusion of intermediate action values over the admissible preparations, including changes in amplitude.
+
+<a id="M-jointflow"></a>
+## Moving branch
+
+A comparison at different momenta must retain the internal state and account for work leaving the control region. Two independently prepared profiles need not lie on one branch.
+
+<a id="M-signsum"></a>
+## Two-sided readout
+
+Leading addition in a prepared two-sided reception test constrains a response coefficient. A far force would require a free repeatable source and a second accelerating body.
+
+<a id="T-exact-anchor-calibration-2026-12-02"></a>
+## Calibration
+
+The positive-correction radius exercise compares differently defined observables. Fixing a scale with a radius cannot predict that radius independently. For a first-harmonic rotor coupling the diagonal average over independent uniform phases vanishes. Degenerate mixing needs a separate calculation.
+
+In the [radius example](tables/radius-fit.json), inspect which length sets the scale before comparing with the [measurement](BENCHMARKS.md).

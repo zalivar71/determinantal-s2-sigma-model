@@ -1,0 +1,73 @@
+# S² v5.0.0 · Fifth research edition
+
+The starting point is the conditional zero-regulator field on flat spacetime. The ambition is a common derivation across physics. We have reached finite histories of organized structures, conditional estimates and tests of mechanical response. A self-sustaining body, universal interaction and independent physical calibration remain open.
+
+## What readers can test in this edition
+
+* [Free flight](BLIND/survival/flight/README.md). Start with a numerical meridional map, compute momentum, advance the field and compare the measurements. The separate [candidate record](PASSPORT.md) covers the unchanged start, a second angular mode and an initially irregular perturbation. Each history has its own numerical endpoint.
+* [Contour counterexample](BLIND/survival/windows.md). The larger local work fraction can coincide with the disappearance of a polar line, under two definitions of the observation window.
+* [Studies 713–716](BLIND/recent.md#p713). An open second harmonic limits a proposed localized continuation. Equal mechanical snapshots can hide distinct internal shapes. Under specified conditions a time-dependent response distinguishes them.
+* [Historical assessments](HISTORY.md). The ten previous topics retain their published identifiers. The eleven mathematical volumes have separate scopes. No new identifier or empirical confirmation is implied.
+
+## Changes since beta.13
+
+* [Candidate record 01](PASSPORT.md) tracks a ring on a specified background. The [interactive traces](reader.html#ring14) end at the last admitted sample. A control on the same field measures the effect of moving the observation centre.
+* [Studies 692–712](BLIND/recent.md#p692) include a bound on sustained transport, late returns at finite resolution, and a restriction on extending a recurring core into an open channel.
+* The [tests](CHECKING.md) reproduce the new principal numerical tables and reduce separate measurement records. The seven physical goals remain open. No release DOI is assigned here.
+
+## Changes since beta.11
+
+* [Opposite local indices](BLIND/survival/README.md#construction) are accessible on designed smooth data. [Independent sign choices](BLIND/recent.md#p686) restrict identification by a single integer.
+* [Two sizes and both rates](BLIND/08-assemblies.md#s8.18) can return in one linked tube. The complete state has a residual. [Study 691](BLIND/recent.md#p691) rules out a particular long matching of a periodic exterior.
+* [Twenty-one grid records](BLIND/survival/README.md) include all cutoffs. The formation replay and the moving-window experiment are separate. The [joint tests](JOINT.md#persistence) keep them apart.
+* The intermediate number was reserved. The comparison baseline is beta.11.
+
+## Changes since beta.10
+
+* [644–646](BLIND/recent.md#p644) distinguish preserved counting, causal continuity, transport of the entire map and transport of one coordinate. The extra sampling retains the failed three-point prediction.
+* [647–649](BLIND/09-encounters.md#s9.22) show complete turns, the missing axial contribution of a radial cylinder and a connected cell with full integrated balance. The neighbouring field still matters. The [interactive page](CELL.html) separates the nonlinear profiles from a leading-order removal experiment.
+* [Reproduction and sign controls](BLIND/circulation/README.md) include seven fresh calculations, reduced 3D momentum histories and an independently executable smooth-wave control. A sign pattern and two speeds do not identify a force law.
+* [650](BLIND/09-encounters.md#s9.25) excludes a stationary continuation of the regular interface at rest for the specified open rotating exterior. The finite preparation remains admissible.
+* [Separate periodic example](BLIND/circulation/periodic.py). Vanishing mean stress is compatible with a growing linear perturbation on a three-torus. The spectrum of the cylindrical cell remains open.
+* [Same-history checks](JOINT.md#cell) distinguish an analytical finite-time construction from a sampled auxiliary profile and from evidence for self-maintenance.
+
+## Changes retained from beta.10
+
+* [628–643](BLIND/recent.md#p628) add observation tests, centre and impulse distinctions, constraints on minimization, delayed changes, oriented returns, residence bounds and two polar degrees. The [eleven volumes](BLIND/books/README.md) include selected derivations and condensed arguments. Full proofs of every estimate and every historical evolution are outside this archive.
+* [Reproduce a 3D event](BLIND/limits/README.md). A sampled boundary winding starts and ends at zero. The smooth disk construction and the sampled three-dimensional run have different input data. Their conclusions cannot be multiplied together.
+* [Correction](BLIND/feedback/README.md). The old enlarged-domain comparison had different exteriors at launch. We withdrew it, retained the three mismatched digests and supplied a common-exterior comparison. The global seam remains a control on interpreting signs.
+* [Impulse after passage](BLIND/09-encounters.md#s9.19). An inverse-square dependence of an integrated contrast can arise between prepared waves. The order of limits matters.
+* [Sign audit](BLIND/limits/README.md). The sign of a raw reflection contrast and the ordering by winding times reflection differ for one of the two preparations. Neither establishes a distance law.
+* [Research programme](OPEN_PROBLEMS.md) and [input ledger](ASSUMPTIONS.md) distinguish predictions, conditional calculations and goals. The [interactive graph](FROM_FIRST_PRINCIPLES.html) follows the reading dependencies. It is not a formal proof checker.
+
+## How to challenge the release
+
+First reconstruct a signed count with the rim removed and then restored. Test the same program on a chart with both degrees nonzero and winding zero. For dynamics change the time step and axial preparation separately. To dispute an identification, give the exact question, exterior, observation interval and the first inference that fails. Versions and [older topics](HISTORY.md) retain their historical roles. This candidate assigns no new publication identifier.
+
+[Independent cutoffs and sign timing](BLIND/survival/flight/README.md) limit the interpretation of a long axial trace and distinguish reversal during a polar signal from reversal after its loss.
+
+[Study 717](BLIND/recent.md#p717) · A spatially constant map can retain a pattern in its conjugate data that determines the linking of two later curves.
+
+[Study 718](BLIND/recent.md#p718) · A pair of narrow, initially separate rotations can leave a mixed contribution of second order in width inside the cleared region.
+
+[Study 719](BLIND/recent.md#p719) · An early angular measurement predicts the leading local response to a third input in the balanced family. It generally misses part of the full signal.
+
+[Study 720](BLIND/recent.md#p720) · Two smooth releases agree near both lines at rest and have different later connectivity.
+
+[Study 721](BLIND/recent.md#p721) · Two independent signs of the initial conjugate field can distinguish later fibre types even at identical initial map and early mechanical history.
+
+[Study 722](BLIND/recent.md#p722) · A calibrated family admits a late sign test. For unknown preparation even the complete stress history over the interval can miss the connection.
+
+[Study 723](BLIND/recent.md#p723) · For small radial data on one great circle the directed outgoing reading retains a fifth-order three-input contribution.
+
+[Study 724](BLIND/recent.md#p724) · Two early scalars predict the leading joint change of an outgoing derivative behind the direct fronts in a small radial family.
+
+[Different volumes and two separated polar episodes](BLIND/survival/flight/README.md). The travelling control now has a comparison at the same spacing with changed box proportions. The separate environmental experiment distinguishes a second appearance from persistent identity.
+
+[One, two and three prepared rings](BLIND/survival/flight/README.md). Two axial meshes now reach 200. A separate encounter loses its lines before its central work disperses. A signed field response near a third ring passes the two-grid comparison. Neither geometry nor sign evidence proves continuous identity.
+
+[Reusing an outgoing field](BLIND/survival/flight/README.md) gives different outcomes at equal recorded integral budgets. Independent changes to the conjugate data also distinguish later connectivity in [a separate stationary-exterior construction](BLIND/recent.md#p721).
+
+[Oblique releases](BLIND/survival/flight/README.md) give one bent loop in three unrestricted runs. The separate [calibrated flux test](BLIND/recent.md#p722) and [outgoing radial coefficient](BLIND/recent.md#p723) state which parts of an interaction can be read under different assumptions.
+
+[Two earlier outputs](BLIND/recent.md#p724) determine the leading joint contribution to a later outgoing derivative for a prepared small radial family. The controlled difference uses all 64 input subsets.
