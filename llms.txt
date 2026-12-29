@@ -3,6 +3,10 @@
 > One field. One action. How much of physics follows?
 > Vladimir Zuikov · Fifth Edition · v5.0.0
 
+- [Illustrated introduction for readers](guide/README.md)
+- [Physical questions and missing evidence](guide/map.md)
+- [First reproducible calculation](guide/verify.md)
+- [AI reading modes](guide/ai.md)
 - [Research edition](v5/README.md)
 - [Conditional starting point](v5/BLIND/base/CORE.md)
 - [Questions and boundaries](v5/routes.json)

@@ -1,0 +1,71 @@
+# 5 · Check one claim, then the whole edition
+
+[Home](../README.md) · [Mathematical collection](../v5/BLIND/README.md) · [What the checks cover](../v5/CHECKING.md)
+
+## With a calculator
+
+Open the [ring measurements](../v5/BLIND/survival/ring.md#full-space-and-axial-restriction). Find **Cube 128³**, spacing 0.375. Use the first and last work readings.
+
+```text
+100 × (262.7056 / 261.3339 − 1) = +0.525%   (rounded)
+100 × (3.9191 / 4.0709 − 1)    = −3.73%    (rounded)
+```
+
+The first number is the percentage change in work inside the moving window. The second is the change in mean radius. Neither gives the fraction of the original material that survived. A window can gain work from its surroundings.
+
+## With Python, no extra packages
+
+[Download and extract the ZIP](https://github.com/zalivar71/determinantal-s2-sigma-model/archive/refs/heads/main.zip) or use Git. For an exact snapshot record the commit you tested. These examples use a terminal at the repository root and Python 3.10 or later.
+
+```sh
+git clone https://github.com/zalivar71/determinantal-s2-sigma-model.git
+cd determinantal-s2-sigma-model
+git rev-parse HEAD
+```
+
+If you used the ZIP, just open a terminal in the extracted folder. Read the control samples directly in Python.
+
+```python
+import json
+from pathlib import Path
+
+data = json.loads(Path("v5/BLIND/survival/profiles.json").read_text())
+run = data["series"]["CORE128_CTRL_128"]
+if run["first_fail_t"] is not None:
+    raise ValueError("Check the first failed step before using the endpoint")
+frames = run["frames"]
+print(len(frames), frames[-1]["t"])
+for key in ("W8_cm", "r_mean"):
+    print(key, round(100 * (frames[-1][key] / frames[0][key] - 1), 3))
+```
+
+Expect 21 samples through 39.99, then 0.525 and −3.729. The following commands check both illustrations against their sources, test the saved flight records and repeat the three-run comparison of bent loops.
+
+```sh
+python3 -IBS -O guide/figures.py
+python3 -IBS -O v5/BLIND/survival/flight/check.py
+python3 -IBS -O v5/BLIND/survival/flight/geometry.py
+```
+
+The [drawing code](figures.py) uses the accepted samples of [profiles.json](../v5/BLIND/survival/profiles.json) and the [analytical pulse](equation.md). Add `--write` to the first command only to regenerate the two SVGs. Open `v5/reader.html` in your local browser to explore other cases.
+
+## Run the field equation
+
+With NumPy installed, try a short evolution from the supplied initial map.
+
+```sh
+python3 -IB -O v5/BLIND/survival/flight/run.py smoke
+```
+
+This advances two steps on a 40³ grid. The [full procedure](../v5/BLIND/survival/flight/README.md#full-flight) uses different settings and can use CUDA and CuPy. For a blind run, save the new trajectory before consulting the reference. The supplied profile remains an input.
+
+## Audit the distribution
+
+```sh
+python3 -IBS -O v5/verify_all.py
+python3 -IBS -O verify_all.py --self-test-tamper
+```
+
+Require exit status zero. The first command checks the edition and selected calculations. The second verifies the repository inventory, earlier benchmarks, links and rejection of altered copies. Neither proves every theorem or reruns a long GPU trajectory.
+
+If a result differs, [report](../CONTRIBUTING.md) the commit, command, environment, case, first differing time and quantity, expected and actual readings, and the first failed tolerance. A changed stopping time is itself a discrepancy.

@@ -102,7 +102,17 @@ STANDARD_FILES = (
     f"{STANDARD_DIR}/s2_pattern_language_data.json",
     f"{STANDARD_DIR}/verify_s2_pattern_language.py",
 )
+GUIDE_DOCS = (
+    "V4_INDEX.md",
+    "guide/README.md",
+    "guide/ai.md",
+    "guide/equation.md",
+    "guide/experiments.md",
+    "guide/map.md",
+    "guide/verify.md",
+)
 RELEASE_FILES = (
+    *GUIDE_DOCS, "guide/figures.py", "guide/flight.svg", "guide/wave.svg",
     'v5/ASSUMPTIONS.md',
     'v5/BENCHMARKS.md',
     'v5/BLIND/00-field.md',
@@ -1776,7 +1786,7 @@ def verify_blind_09_doc_binding(repo_root, data):
     doc_path = repo_root / "docs" / "BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md"
     doc_text = doc_path.read_text(encoding="utf-8")
     b00_text = (repo_root / "docs" / "BLIND_00_DETERMINANTAL_S2_MODEL.md").read_text(encoding="utf-8")
-    readme_text = (repo_root / "README.md").read_text(encoding="utf-8")
+    index_text = (repo_root / "V4_INDEX.md").read_text(encoding="utf-8")
     citation_text = (repo_root / "CITATION.cff").read_text(encoding="utf-8")
 
     require("10.5281/zenodo.25003685" in doc_text, "BLIND_09 missing live Paper XLVIII Version DOI 10.5281/zenodo.25003685")
@@ -1784,7 +1794,7 @@ def verify_blind_09_doc_binding(repo_root, data):
     require("cef9167c" not in doc_text, "BLIND_09 still contains stale pre-GO Paper XLVIII bundle hash cef9167c")
     require("[PENDING PACKAGE 173" not in doc_text, "BLIND_09 still contains stale PENDING PACKAGE 173 placeholder")
 
-    # Full cross-file staging-vs-release DOI consistency check across BLIND_09, BLIND_00, README.md, and CITATION.cff.
+    # Full cross-file staging-vs-release DOI consistency check across BLIND_09, BLIND_00, V4_INDEX.md, and CITATION.cff.
     concept_match = re.search(r"^\*\*Concept DOI:\*\*\s*(.+)$", doc_text, re.MULTILINE)
     require(concept_match is not None, "BLIND_09 missing **Concept DOI:** metadata header line")
     concept_val = concept_match.group(1).strip()
@@ -1806,8 +1816,8 @@ def verify_blind_09_doc_binding(repo_root, data):
             "Cross-file DOI mismatch: BLIND_09 is in staging mode but BLIND_00 lacks BLIND_09 PENDING marker",
         )
         require(
-            "[PENDING ZENODO DOI" in readme_text,
-            "Cross-file DOI mismatch: BLIND_09 is in staging mode but README.md lacks PENDING ZENODO DOI marker",
+            "[PENDING ZENODO DOI" in index_text,
+            "Cross-file DOI mismatch: BLIND_09 is in staging mode but V4_INDEX.md lacks PENDING ZENODO DOI marker",
         )
         require(
             citation_version.endswith("-staging"),
@@ -1844,7 +1854,7 @@ def verify_blind_09_doc_binding(repo_root, data):
         )
         for rel_name, companion_text in (
             ("docs/BLIND_00_DETERMINANTAL_S2_MODEL.md", b00_text),
-            ("README.md", readme_text),
+            ("V4_INDEX.md", index_text),
             ("CITATION.cff", citation_text),
         ):
             require(
@@ -1854,7 +1864,7 @@ def verify_blind_09_doc_binding(repo_root, data):
         for rel_name, check_text in (
             ("docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md", doc_text),
             ("docs/BLIND_00_DETERMINANTAL_S2_MODEL.md", b00_text),
-            ("README.md", readme_text),
+            ("V4_INDEX.md", index_text),
             ("CITATION.cff", citation_text),
         ):
             m_pend = pending_doi_re.search(check_text)
@@ -2296,9 +2306,19 @@ def verify_repo_hygiene(repo_root):
     citation_text = (repo_root / "CITATION.cff").read_text(encoding="utf-8")
     pred_readme_text = (repo_root / "predictions/README.md").read_text(encoding="utf-8")
 
+    guide = {name: (repo_root / name).read_text(encoding="utf-8") for name in GUIDE_DOCS}
+    index_text = guide["V4_INDEX.md"]
+    for entry in ("guide/README.md", "guide/experiments.md", "guide/equation.md", "v5/BLIND/README.md",
+                  "guide/verify.md", "guide/map.md", "guide/ai.md", "guide/flight.svg", "V4_INDEX.md"):
+        require("](" + entry + ")" in readme_text or "](" + entry + "#" in readme_text,
+                f"README.md missing route {entry}")
+    for doi in ("10.5281/zenodo.25755031", "10.5281/zenodo.25755030"):
+        require(doi in readme_text, f"README.md missing edition DOI {doi}")
+    require("10.5281/zenodo.25755031" in citation_text, "Missing fifth edition citation")
+    require("cef9167c" not in index_text, "Stale pre-GO Paper XLVIII hash in the historical index")
     # Concept DOIs & Paper XL..XLVIII / Frozen Prediction DOI check
     for doi in CONCEPT_DOIS:
-        require(doi in readme_text, f"README.md missing Concept DOI {doi}")
+        require(doi in index_text, f"V4_INDEX.md missing Concept DOI {doi}")
     for live_doi, label in (
         ("10.5281/zenodo.24867801", "Paper XL"),
         ("10.5281/zenodo.24872398", "Paper XLI"),
@@ -2312,13 +2332,13 @@ def verify_repo_hygiene(repo_root):
         ("10.5281/zenodo.25003312", "Paper XLVII"),
         ("10.5281/zenodo.25003685", "Paper XLVIII"),
     ):
-        require(live_doi in readme_text, f"README.md missing {label} DOI {live_doi}")
+        require(live_doi in index_text, f"V4_INDEX.md missing {label} DOI {live_doi}")
         require(live_doi in citation_text, f"CITATION.cff missing {label} DOI {live_doi}")
     for concept_doi, label in (
         ("10.5281/zenodo.25003311", "Paper XLVII Concept"),
         ("10.5281/zenodo.25003684", "Paper XLVIII Concept"),
     ):
-        require(concept_doi in readme_text, f"README.md missing {label} DOI {concept_doi}")
+        require(concept_doi in index_text, f"V4_INDEX.md missing {label} DOI {concept_doi}")
     require("cef9167c" not in readme_text, "README.md still contains stale pre-GO Paper XLVIII hash cef9167c")
     require("cef9167c" not in citation_text, "CITATION.cff still contains stale pre-GO Paper XLVIII hash cef9167c")
     require("10.5281/zenodo.24933358" in credits_text, "CREDITS.md missing Paper XLIV DOI")
@@ -2329,9 +2349,10 @@ def verify_repo_hygiene(repo_root):
     require(ZENODO_ORCID_URL in readme_text, f"README.md missing Zenodo ORCID URL {ZENODO_ORCID_URL}")
     require(GITHUB_URL in citation_text, f"CITATION.cff missing GitHub URL {GITHUB_URL}")
     require(GITHUB_URL in credits_text and ZENODO_ORCID_URL in credits_text, "CREDITS.md missing bidirectional URLs")
-    require("General Relativity Docking Scoreboard" in readme_text, "README.md missing General Relativity Docking Scoreboard")
+    require("General Relativity Docking Scoreboard" in index_text, "V4_INDEX.md missing General Relativity Docking Scoreboard")
 
     markdown = {
+        **guide,
         "README.md": readme_text,
         "AGENTS.md": (repo_root / "AGENTS.md").read_text(encoding="utf-8"),
         "CONTRIBUTING.md": (repo_root / "CONTRIBUTING.md").read_text(encoding="utf-8"),
@@ -2364,13 +2385,13 @@ def verify_repo_hygiene(repo_root):
     w_px = int.from_bytes(hdr[16:20], "big")
     h_px = int.from_bytes(hdr[20:24], "big")
     require((w_px, h_px) == (2560, 1280), f"Hero preview dimensions {(w_px, h_px)} != (2560, 1280)")
-    require("assets/hero_preview_determinantal_s2.png" in readme_text, "README.md missing hero preview embed")
-    require("10.5281/zenodo.25161580" in readme_text, "README.md missing S2 Pattern Language Version DOI")
-    require("10.5281/zenodo.25161579" in readme_text, "README.md missing S2 Pattern Language Concept DOI")
-    require("Talk With Your Own AI" in readme_text, "README.md missing AI exploration guide section")
-    require("12-Sector Internal Audit Scoreboard" in readme_text, "README.md missing 12-Sector Internal Audit Scoreboard")
+    require("assets/hero_preview_determinantal_s2.png" in index_text, "V4_INDEX.md missing hero preview embed")
+    require("10.5281/zenodo.25161580" in index_text, "V4_INDEX.md missing S2 Pattern Language Version DOI")
+    require("10.5281/zenodo.25161579" in index_text, "V4_INDEX.md missing S2 Pattern Language Concept DOI")
+    require("Talk With Your Own AI" in index_text, "V4_INDEX.md missing AI exploration guide section")
+    require("12-Sector Internal Audit Scoreboard" in index_text, "V4_INDEX.md missing 12-Sector Internal Audit Scoreboard")
     for sector_idx in range(1, 13):
-        require(f"| {sector_idx} |" in readme_text, f"README.md missing audit sector row {sector_idx}")
+        require(f"| {sector_idx} |" in index_text, f"V4_INDEX.md missing audit sector row {sector_idx}")
     verbatim_math_re = re.compile(r"\$`([^`\n]+?)`\$")
     bare_math_re = re.compile(r"(?<!\\)\$(?!\$)([^$\n]+?)(?<!\\)\$")
     hyphen_math_re = re.compile(r"[A-Za-z0-9-]-\$")
@@ -2394,6 +2415,7 @@ def verify_repo_hygiene(repo_root):
     )
 
     audited_md = {
+        **guide,
         "README.md": readme_text,
         "V4_0_RELEASE_READINESS_FOR_AUDIT.md": markdown["V4_0_RELEASE_READINESS_FOR_AUDIT.md"],
         "BLIND_AUTONOMY_AUDIT_v4_0.md": markdown["BLIND_AUTONOMY_AUDIT_v4_0.md"],
@@ -2677,7 +2699,7 @@ def run_release_transition_positive_probe(repo_root):
             "docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md",
             "docs/BLIND_00_DETERMINANTAL_S2_MODEL.md",
             "docs/00_HOW_TO_DISCUSS_WITH_AI.md",
-            "README.md",
+            "V4_INDEX.md",
             "CITATION.cff",
         ):
             fp = replica / rel
@@ -2704,7 +2726,7 @@ def run_tamper_self_tests(repo_root):
         ("email_injection", "Email address found",
          lambda d: (d / "CREDITS.md").write_text((d / "CREDITS.md").read_text() + "\n" + fake_email)),
         ("concept_doi", "missing Concept DOI",
-         lambda d: (d / "README.md").write_text((d / "README.md").read_text().replace("24793340", "99999999"))),
+         lambda d: (d / "V4_INDEX.md").write_text((d / "V4_INDEX.md").read_text().replace("24793340", "99999999"))),
         ("virial_ceiling", "GL(3) upper bound",
          lambda d: mutate_json(d / stored, lambda x: x["corotating_gl3_tensor_virial_fa32127d1"].__setitem__("exact_upper_bound", 0.35))),
         ("missing_docs", "Missing doc:",
@@ -2754,7 +2776,7 @@ def run_tamper_self_tests(repo_root):
         ("extra_untracked_file", "Unexpected untracked file(s) outside SHA256SUMS",
          lambda d: (d / "stray_untracked_probe.txt").write_text("untracked\n", encoding="utf-8")),
         ("changed_readme_number", "SHA-256 mismatch: README.md",
-         lambda d: (d / "README.md").write_text((d / "README.md").read_text().replace("0.07556", "9.99999"))),
+         lambda d: (d / "README.md").write_text((d / "README.md").read_text().replace("39.99", "99.99"))),
     )
     for name, reason, mutate in probes:
         with tempfile.TemporaryDirectory(prefix="det_s2_tamper_") as tmp:
