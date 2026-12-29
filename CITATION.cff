@@ -742,3 +742,17 @@ references:
         given-names: "Vladimir"
     doi: "10.5281/zenodo.25725588"
     notes: "Packages 620–633 (14-Package Consolidation); Concept DOI: 10.5281/zenodo.25725587"
+  - type: generic
+    title: "Paper CXXIX: Cycle Responses, Polar Section Transport, Stress-Balanced Circulation, Mechanical Hopf Readouts, and Post-Contact Section Orbits in the Canonical Zero-Parameter Determinantal S² Sigma Model (Packages 634–664)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25744866"
+    notes: "Packages 634–664 (31-Package Consolidation); Concept DOI: 10.5281/zenodo.25744865"
+  - type: generic
+    title: "Paper CXXX: Balanced Post-Contact Orbits, Curvature Obstructions, Variable-Edge Strip Transport, Open Creation, Continuation Turning Points, and Lifetime Bounds in the Determinantal S² Sigma Model (Packages 665–695)"
+    authors:
+      - family-names: "Zuikov"
+        given-names: "Vladimir"
+    doi: "10.5281/zenodo.25745245"
+    notes: "Packages 665–695 (Milestone 130th Monograph, 31-Package Consolidation); Concept DOI: 10.5281/zenodo.25745244"
