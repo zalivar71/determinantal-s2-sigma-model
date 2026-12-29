@@ -1,0 +1,45 @@
+name: Publish existing S2 v5.0.0 tag
+on:
+  push:
+    branches: [publish-existing-v5-0-0]
+    paths: ['.github/workflows/release-v5-0-0.yml']
+permissions: {}
+jobs:
+  publish:
+    if: github.repository == 'zalivar71/determinantal-s2-sigma-model'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - name: Check the fixed annotated tag and publish its release notes once
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: zalivar71/determinantal-s2-sigma-model
+        run: |
+          set -eu
+          tag=$(gh api repos/$GH_REPO/git/ref/tags/v5.0.0 --jq .object.sha)
+          test "$tag" = 08efe3f1f19a27c7a52a911c8d56718788b552fd
+          test "$(gh api repos/$GH_REPO/git/tags/$tag --jq .object.sha)" = e3d83eca53f2dc46cfc3ef706da81de7c43aaf87
+          gh release create v5.0.0 --verify-tag --title 'S² — The Determinantal S² Sigma Model · Fifth Research Edition' --notes-file - <<'NOTES'
+          **One field. One action. How much of physics follows?**
+
+          This is the fifth research edition of the determinantal S² sigma model, through study 724. The starting assumptions include a unit-vector field on flat spacetime, the pure area action (α = 0) and its regular branch.
+
+          - [Read the edition](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.0.0/v5/README.md) or start with [eleven mathematical volumes](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.0.0/v5/BLIND/README.md).
+          - [Inspect a travelling ring](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.0.0/v5/PASSPORT.md). The measured transport concerns a prepared state on a rotating background. Its spontaneous formation and long-term stability remain open.
+          - [Explore sixteen questions](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.0.0/v5/OPEN_PROBLEMS.md). All seven joint physical goals remain open.
+
+          Download and unpack the source archive, then open `v5/reader.html` offline. From the extracted root run
+
+          ```sh
+          python3 -IBS -O v5/verify_all.py
+          python3 -IBS -O verify_all.py --self-test-tamper
+          ```
+
+          These checks cover integrity and selected calculations. Full numerical evolution requires separate runs.
+
+          **Reading note.** In the oblique encounter, the three runs agree on two lines through 12.80. At 13.44 only the 120³ record resolves two lines. The 96³ and 128³ records mark this sample as uncertain. All three resolve one loop from 14.08 through 17.28. See [the recorded stages](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.0.0/v5/BLIND/survival/flight/geometry.json).
+
+          [Edition DOI](https://doi.org/10.5281/zenodo.25755031) · [Current illustrated guide, maintained separately](https://github.com/zalivar71/determinantal-s2-sigma-model/tree/main/guide)
+          NOTES
