@@ -56,4 +56,4 @@ At a = 0 both frequencies approach zero for long waves. At a = 0.60 the tilt fre
 
 **[4 · Derive from the declared inputs in eleven mathematical volumes →](../v5/BLIND/README.md)**
 
-For a blind derivation use a fresh reader with only the mathematical collection. A reader who has seen this worked example can still do an informed reconstruction. [5 · Verify a numerical result](verify.md)
+For a fresh attempt give another reader just [one unanswered problem](../v5/ASK.md). After reading this example you can still reconstruct it independently and report which results you knew.

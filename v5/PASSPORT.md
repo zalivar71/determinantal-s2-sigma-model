@@ -1,5 +1,9 @@
 # S² · Candidate record 01 · A travelling ring
 
+**5.1 · Diversity and internal structure.** [New evidence](diversity/README.md) · [Independent task](diversity/question.md) · [Verification scope](diversity/README.md#contrast). The historical inventory below keeps its original scope.
+
+For the later meeting series and the separately prepared triple link see [the 5.1 history comparison](encounters/README.md). The single-ring measurements below remain separate.
+
 [Reproduce a flight](BLIND/survival/flight/README.md) · [Inspect the traces offline](reader.html#ring14) · [Mathematical construction and limitations](BLIND/survival/ring.md) · [Recalculate the record](BLIND/survival/profile.py) · [Open question](OPEN_PROBLEMS.md#P04)
 
 **Finite localization on a prescribed rotating background.** The ring is prepared on a branch with zero initial Hopf class. Its motion, response and dependence on the surrounding state can be tested independently. The following entries have different witnesses. None identifies a known particle.

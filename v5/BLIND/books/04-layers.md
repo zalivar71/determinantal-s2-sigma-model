@@ -354,7 +354,7 @@ Further arguments with their own hypotheses · [584](#p584) · [585](#p585) · [
 
 Prior steps · [0.6](#s0.6) · [1.1](#s1.1)
 
-An imposed equatorial exterior has a signed rate a in radians per unit time. In turns use $`a/(2\pi)`$ and conjugate density $`2\pi q`$. Their product and the available work agree. The two linear branches satisfy $`\omega^2=c^2|k|^2`$ and $`\omega^2=a^2+c^2|k|^2`$. Thus $`c/|a|`$ compares terms in the second dispersion relation. It diverges on approaching rest and cannot serve as a fixed calibration across exteriors. In particular a peak in a rotating experiment and a crossing of a spatially twisted initial state do not by themselves define successive stages of one history. Test the latter by evolving one common initial state and monitoring all spatial components of the phase gradient. An axial component alone can fall while a transverse component grows.
+An imposed equatorial exterior has a signed rate a in radians per unit time. In turns use $`a/(2\pi)`$ and conjugate density $`2\pi q`$. Their product and the available work agree. Write $`c=\sqrt{1-a^2}`$, the quantity denoted by $`s`$ in §1.1. The two linear branches satisfy $`\omega^2=c^2|k|^2`$ and $`\omega^2=a^2+c^2|k|^2`$. Thus $`c/|a|`$ compares terms in the second dispersion relation. It diverges on approaching rest and cannot serve as a fixed calibration across exteriors. In particular a peak in a rotating experiment and a crossing of a spatially twisted initial state do not by themselves define successive stages of one history. Test the latter by evolving one common initial state and monitoring all spatial components of the phase gradient. An axial component alone can fall while a transverse component grows.
 
 **Limit.** No common exterior or clock is selected by these examples.
 
@@ -378,9 +378,13 @@ for a fixed axis $`u_0`$. Integrating gives finite work per unit area. Multiplyi
 
 Prior steps · [1.5](#s1.5) · [2.1](#s2.1)
 
-On the equator use $`s=(t-a\theta)/c,\ u=(\theta-at)/c`$, $`U=s-z`$, $`u=f(U)`$ with compact smooth f. Set $`p=f'`$, $`1+ap>0`$. This null profile has $`ct-z=U+af`$ and $`\sqrt D=c/(1+ap)`$. Since $`w=cp^2/(1+ap)`$, integration on a time slice gives $`W=cE,\ P_z=E,\ E=\int p^2dU`$ per transverse area. The last identity uses $`\int p=0`$.
+Take $`0<a<1`$ and $`c=\sqrt{1-a^2}`$ as in §0.6. Write $`\phi=at+\theta`$ for the full equatorial angle, with $`\theta`$ the perturbation of §1.1. Use $`\tau=(t-a\phi)/c,\ u=(\phi-at)/c`$, $`U=\tau-z`$, $`u=F(U)`$ with smooth compactly supported F. Set $`p=F'`$ and require $`1+ap>0`$. The inverse is $`t=(\tau+au)/c,\ \phi=(u+a\tau)/c`$, so $`ct-z=U+aF`$ and $`\sqrt D=c/(1+ap)`$. On a time slice $`dz=-(1+ap)dU`$. With $`q_3=(a+p)/c`$, $`\phi_z=-cp/(1+ap)`$ and $`w=cp^2/(1+ap)`$, integration gives
+```math
+ E=\int p^2\,dU,\quad W=cE,\quad P_z=E,\quad \Delta Q_3=aE/c,\quad\Delta H=E/c .
+```
+All integrals are per transverse area. The momentum relation uses $`\int p\,dU=0`$. Here E denotes a profile integral. The excess translation energy is $`\Delta H=W+a\Delta Q_3`$.
 
-Put $`I=\int_{-\infty}^U p^2`$, $`V=s+z-I`$, $`B=a/(2c)`$ and $`\Xi=U+2f/a+I`$. The background metric becomes $`-dU\,dV+dy^2`$. In the two linear equations the operator $`-4\partial_U\partial_V+\Delta_y`$ acts alone on the angle variation and with potential $`-4B^2\Xi'`$ on the latitude variation. For transverse wave vector q and factor $`\exp(i kV+i q\cdot y)`$, $`k\ne0`$, integration adds phase $`|q|^2 U/(4k)`$ and, for latitude, $`B^2\Xi/k`$. Beyond the group V shifts by −E and $`\Xi`$ by E. Relative to the reference the two factors are
+Put $`I=\int_{-\infty}^U p^2`$, $`V=\tau+z-I`$, $`B=a/(2c)`$ and $`\Xi=U+2F/a+I`$. The background metric becomes $`-dU\,dV+dy^2`$. In the two linear equations the operator $`-4\partial_U\partial_V+\Delta_y`$ acts alone on the angle variation and with potential $`-4B^2\Xi'`$ on the latitude variation. For transverse wave vector q and factor $`\exp(i kV+i q\cdot y)`$, $`k\ne0`$, integration adds phase $`|q|^2 U/(4k)`$ and, for latitude, $`B^2\Xi/k`$. Beyond the group V shifts by −E and $`\Xi`$ by E. Relative to the reference the two factors are
 ```math
 T_u=e^{-ikE},\qquad T_d=e^{i(-k+B^2/k)E}.
 ```

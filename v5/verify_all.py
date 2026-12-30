@@ -140,9 +140,12 @@ if __name__=='__main__':
  else:
   req(len(sys.argv)==1,'use --legacy ID FILE or --source ID DIRECTORY')
   links();matrix();index()
+  runpy.run_path(str(d/'check_reader.py'))['verify']()
   cell=json.loads((d/'CELL.html').read_text().split('id="records">')[1].split('</script>')[0])
   req(cell['cells']==get('BLIND/circulation/s649.json')['cells'],'cell coefficients')
   req(cell['test']=={key:get('BLIND/circulation/more649.json')[-1]['rows'][0][key] for key in ('L','Q')},'removal curve')
   runpy.run_path(str(d/'check_programme.py'))['main']()
   subprocess.run([sys.executable,'-IBS','-O','verify_all.py'],cwd=d/'BLIND',check=True)
-  print('PASS v5.0.0 | integrity and scoped checks only')
+  subprocess.run([sys.executable,'-IBS','-O','check.py'],cwd=d/'encounters',check=True)
+  subprocess.run([sys.executable,'-IBS','-O','check.py'],cwd=d/'diversity',check=True)
+  print('PASS 5.1.0 | integrity and scoped checks only')

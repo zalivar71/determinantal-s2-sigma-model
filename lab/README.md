@@ -1,6 +1,6 @@
 # S² field laboratory
 
-[Open the lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) · [Download the standalone HTML](https://github.com/zalivar71/determinantal-s2-sigma-model/raw/refs/heads/main/lab/index.html) · [Introduction](../guide/README.md) · [Research edition](../v5/README.md)
+[Explore the 5.1 atlas](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/diversity/) · [Open the lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) · [Download the standalone HTML](https://github.com/zalivar71/determinantal-s2-sigma-model/raw/refs/heads/main/lab/index.html) · [Introduction](../guide/README.md) · [Research edition](../v5/README.md)
 
 Open the lab in a browser with JavaScript enabled. To work offline, save `index.html` and open the saved file. If GitHub shows the source, use **Download raw file** on [the file page](index.html). Playback runs locally without an account or installation. The reference links open the public source files online.
 
@@ -29,7 +29,7 @@ GitHub Pages serves a copy of the verified `lab/index.html` from the root of the
 curl -fsSL https://zalivar71.github.io/determinantal-s2-sigma-model/ | cmp lab/index.html -
 ```
 
-An exit status of zero means the files match byte for byte.
+An exit status of zero means the files match byte for byte. The same test applies to the five HTML files under v5 on Pages. Preserve the paths when copying them. The hosted pages link to the tagged sources for text and data. Local copies keep their relative links.
 
 ## CSV columns
 

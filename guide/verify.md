@@ -1,5 +1,7 @@
 # 5 · Check one claim, then the whole edition
 
+**Field atlas** · [Explore five families](../v5/diversity/README.md) · [Try one question without the solution](../v5/diversity/question.md) · [Test the measurements](../v5/diversity/check.py)
+
 [Home](../README.md) · [Mathematical collection](../v5/BLIND/README.md) · [What the checks cover](../v5/CHECKING.md)
 
 ## With a calculator

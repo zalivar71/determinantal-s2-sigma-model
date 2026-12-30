@@ -4,7 +4,13 @@
 
 *Vladimir Zuikov · Fifth Edition*
 
-v5.0.0 · 29 December 2026 · Research edition through study 724
+**5.1.0** · [Release](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.1.0) · [Online reader](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/reader.html) · [Interactive atlas](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/diversity/)
+
+**Diversity and internal structure** · [Field atlas](diversity/README.md) · [Offline tree](diversity/index.html) · [What the densities miss](diversity/DERIVATION.md) · [Independent question](diversity/question.md)
+
+**What can one encounter pass to another?** [Start with the evidence](encounters/README.md) · [Compare line histories](encounters/viewer.html) · [Derive the tests](encounters/DERIVATION.md) · [Studies 725–798](encounters/INDEX.md) · [Run the checks](encounters/REPLAY.md)
+
+[Choose one unanswered problem](ASK.md) · [Notation](NOTATION.md) · [Reproduction levels](REPRODUCIBILITY.md) · [Separate assumptions](ADDITIONAL_ASSUMPTIONS.md)
 
 The long-term goal is one quantitative account of matter, interactions, measurement and cosmology derived from the same field. We start conditionally with a map into S² on flat spacetime. The first release asks which links can already be checked and which observations could rule out a proposed identification.
 
@@ -45,7 +51,8 @@ Each link opens the evidence, its limits and a test with two possible outcomes. 
 
 |What you want to do|Where to begin|
 |---|---|
-|Derive consequences without a proposed physical identity|Use only the [mathematical edition](BLIND/README.md). Begin with the [input](BLIND/base/CORE.md) or one of the [eleven volumes](BLIND/books/README.md).|
+|Attempt a problem before seeing its answer|Send just [one problem](ASK.md) to a fresh reader.|
+|Reconstruct a known result|Use the [worked mathematical edition](BLIND/README.md). Begin with the [input](BLIND/base/CORE.md) or one of the [eleven volumes](BLIND/books/README.md).|
 |Ask about a proton, charge, light or gravity|Use the [question index](QUESTIONS.md) and follow the linked mathematical step. Then compare with the [measurements](BENCHMARKS.md).|
 |Try to disprove an identification|Find which tests must hold in [one solution](JOINT.md). Look for a failed control, missing assumption or incompatible background.|
 |Trace an older claim|Read the [ten reviewed fourth-edition topics](HISTORY.md), [five proposed laboratory tests](docs/protocols/README.md) and [limits on comparisons](COMPARISONS.md).|

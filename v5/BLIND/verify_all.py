@@ -97,12 +97,12 @@ def audit_shape():
 def verify():
  verify_tree(root)
  p=json.loads((root/'paths.json').read_text())
- allowed=set('ABCDEFGHIJ')|{'N1','N2','N3'}
+ allowed=set('ABCDEFGJ')|{'N1','N2','N3'}
  must(set(p['dependencies'])==allowed,'derivation keys')
  def walk(k,seen):
   must(k not in seen,k)
   if k not in allowed:
-   must(k in {'measurement','square','radial','expansion','envelope'},k)
+   must(k in {'square','radial','envelope'},k)
    return
   for sub in p['dependencies'][k]:walk(sub,seen|{k})
  for k in allowed:walk(k,set())
@@ -203,7 +203,7 @@ def verify():
    elif type(x)==float:must(abs(x-y)<=1e-8*(1+abs(y)),(x,y))
    else:must(x==y,(x,y))
   compare(gen,saved)
- for f in ['base/test_algebra.py','base/test.py','exchange.py']:
+ for f in ['base/profile_check.py','base/test_algebra.py','base/test.py','exchange.py']:
   subprocess.run([sys.executable,'-IBS','-O',f],check=True,cwd=root,timeout=60)
  print('PASS | 11 volumes, 190 routes, 79 grouped studies, 183 continuations | integrity and selected calculations only')
 def check_markup(base):

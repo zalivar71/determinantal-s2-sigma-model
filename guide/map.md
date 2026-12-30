@@ -1,5 +1,7 @@
 # Which parts of physics can we test?
 
+**Field atlas** · [Explore five families](../v5/diversity/README.md) · [Try one question without the solution](../v5/diversity/question.md) · [Test the measurements](../v5/diversity/check.py)
+
 [Home](../README.md) · [Study a travelling ring](experiments.md) · [Full question index](../v5/QUESTIONS.md)
 
 A familiar name in the first column identifies the **question**. The second column gives a result or a way to test it. The third is a missing link. Follow any row for its assumptions, mathematical steps and a test that could change the conclusion.

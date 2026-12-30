@@ -75,4 +75,25 @@ function cut(){
  $('cv').textContent=x.toFixed(3);$('terms').textContent='Linear '+(x*L).toFixed(6)+'  +  quadratic '+(Q*x*x).toFixed(6)+'  =  '+f(x).toFixed(6)
 }
 data.cells.forEach((v,i)=>$('profile').add(new Option(v.eps+' · '+v.N+' × '+v.M,i)));$('profile').value='5';$('profile').onchange=select;$('r').oninput=radius;$('cut').oninput=cut;select();cut()
-</script></html>
+</script>
+<script>
+if(location.hostname==='zalivar71.github.io' && location.pathname.startsWith('/determinantal-s2-sigma-model/')){
+ const root='/determinantal-s2-sigma-model/';
+ function sources(el){
+  for(const a of el.querySelectorAll('a[href]')){
+   const u=new URL(a.href,location.href);
+   if(u.origin===location.origin && u.pathname.startsWith(root) && /[.](md|py|json|cpp|txt|png)$/.test(u.pathname)){
+    a.href='https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.1.0/'+u.pathname.slice(root.length)+u.hash;
+   }
+  }
+ }
+ sources(document);
+ new MutationObserver(list=>{
+  for(const event of list){
+   if(event.type==='attributes')sources(event.target.parentElement||document);
+   else if(event.addedNodes.length)sources(event.target);
+  }
+ }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['href']});
+}
+</script>
+</html>

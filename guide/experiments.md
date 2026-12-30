@@ -1,5 +1,9 @@
 # 2 · What travels, and what lasts?
 
+**Field atlas** · [Explore five families](../v5/diversity/README.md) · [Try one question without the solution](../v5/diversity/question.md) · [Test the measurements](../v5/diversity/check.py)
+
+[New experiment](../v5/encounters/README.md) · [Inspect two grids offline](../v5/encounters/viewer.html). Follow the forward line and compare the work that stays near it.
+
 [Home](../README.md) · [Previous · Arrows](README.md) · [Next · Equation](equation.md)
 
 ## Follow the ring
@@ -39,7 +43,7 @@ The moving window finishes within one percent of its starting reading, yet the r
 | 14.08–17.28 | One bent loop at six shared samples |
 | 17.92 | All three reach a numerical safety limit |
 
-The [stage codes](../v5/BLIND/survival/flight/geometry.json) qualify the original text at 13.44. The [interactive lab](../lab/README.md) shows all three rows side by side. The last row means the calculation can no longer resolve the outcome reliably. We cannot infer a breakup at 17.92 or claim a permanently bound state. [Read the measurements and the stopping rule](../v5/BLIND/survival/flight/README.md#varying-the-exterior-and-releasing-two-tilted-inputs).
+The [stage codes](../v5/BLIND/survival/flight/geometry.json) explain the uncertainty at 13.44. The [interactive lab](../lab/README.md) shows all three rows side by side. The last row means the calculation can no longer resolve the outcome reliably. We cannot infer a breakup at 17.92 or claim a permanently bound state. [Read the measurements and the stopping rule](../v5/BLIND/survival/flight/README.md#varying-the-exterior-and-releasing-two-tilted-inputs).
 
 ## Could a field pattern behave like a body?
 

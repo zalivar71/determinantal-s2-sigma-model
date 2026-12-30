@@ -1,5 +1,9 @@
 # Open problems · v5.0.0
 
+**5.1 · Diversity and internal structure.** [New evidence](diversity/README.md) · [Independent task](diversity/question.md) · [Verification scope](diversity/README.md#contrast). The historical inventory below keeps its original scope.
+
+**5.1.** [Two levels of meetings](encounters/README.md) leave a sharper test. Can the output enter another encounter after its accompanying disturbance has left, with a work budget closed across moving surfaces?
+
 These are proposed tests. No new measurement is asserted. The sixteen areas organize the [seven joint physical goals](JOINT.md) and their wider consequences. One solution must supply compatible properties wherever an identification requires them. Use the [input](BLIND/base/CORE.md) first, consult [assumptions](ASSUMPTIONS.md) before switching regimes and keep [external benchmarks](BENCHMARKS.md) outside the reconstruction. A failed numerical tolerance leaves the question open beyond that time.
 
 <a id="P01"></a>

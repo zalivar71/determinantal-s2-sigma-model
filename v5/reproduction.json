@@ -1,0 +1,782 @@
+{
+  "checks": {
+    "text": {
+      "level": "R0",
+      "scope": "Read the stated claim and reconstruct its argument.",
+      "inputs": [
+        "BLIND/paths.json"
+      ],
+      "command": "",
+      "limit": "No proof certification follows from a file check. R0 alone means no higher task has been assigned in this register."
+    },
+    "jets": {
+      "level": "R2",
+      "scope": "Substitute tangent data and check a one-turn identity.",
+      "inputs": [
+        "BLIND/base/test_algebra.py"
+      ],
+      "command": "python3 -IBS -O BLIND/base/test_algebra.py",
+      "limit": "Finite substitutions only."
+    },
+    "profile": {
+      "level": "R2",
+      "scope": "Check the change of coordinates and the excess densities with rational inputs.",
+      "inputs": [
+        "BLIND/02-waves.md"
+      ],
+      "command": "python3 -IBS -O BLIND/base/profile_check.py",
+      "limit": "Algebra at sampled slopes. No global scattering or profile selection test."
+    },
+    "cell": {
+      "level": "R2",
+      "scope": "Periodic square quadratures and shear coefficient.",
+      "inputs": [
+        "BLIND/base/NUMERICS.md",
+        "BLIND/base/derive.py"
+      ],
+      "command": "python3 -IBS -O BLIND/base/test.py",
+      "limit": "A prescribed cell geometry is supplied. This check does not evolve the full field."
+    },
+    "radial": {
+      "level": "R2",
+      "scope": "Radial characteristic crossings.",
+      "inputs": [
+        "BLIND/base/NUMERICS.md",
+        "BLIND/base/derive.py"
+      ],
+      "command": "python3 -IBS -O BLIND/base/test.py",
+      "limit": "A reduced radial trajectory is supplied. This check does not evolve the full field."
+    },
+    "spectrum": {
+      "level": "R2",
+      "scope": "Root of the auxiliary spectral ODE and the associated window estimates.",
+      "inputs": [
+        "BLIND/base/NUMERICS.md",
+        "BLIND/base/derive.py"
+      ],
+      "command": "python3 -IBS -O BLIND/base/test.py",
+      "limit": "A focusing envelope and a one-level rule is supplied. This check does not evolve the full field."
+    },
+    "survey": {
+      "level": "R2",
+      "scope": "Repeat regressions and comparisons on sampled data.",
+      "inputs": [
+        "BLIND/cuts.json",
+        "BLIND/observations.json"
+      ],
+      "command": "python3 -IBS -O BLIND/survey.py",
+      "limit": "The full trajectories are not regenerated."
+    },
+    "parts": {
+      "level": "R2",
+      "scope": "Recompute signed contrasts and balances.",
+      "inputs": [
+        "BLIND/intervals.json"
+      ],
+      "command": "python3 -IBS -O BLIND/outcomes.py",
+      "limit": "Changes in loop count do not identify their origin."
+    },
+    "feedback": {
+      "level": "R2",
+      "scope": "Check recorded transfers, shifts and resolution cutoffs.",
+      "inputs": [
+        "BLIND/feedback/README.md",
+        "BLIND/feedback/layer.json",
+        "BLIND/feedback/cutoff.json"
+      ],
+      "command": "python3 -IBS -O BLIND/feedback/read.py",
+      "limit": "The underlying histories remain inputs."
+    },
+    "tables": {
+      "level": "R1",
+      "scope": "Check the contents against the distributed manifest.",
+      "inputs": [
+        "BLIND/SHA256SUMS"
+      ],
+      "command": "python3 -IBS -O BLIND/verify_all.py",
+      "limit": "The verifier also performs separate checks. Integrity alone does not establish a trajectory."
+    },
+    "windows": {
+      "level": "R2",
+      "scope": "Classify four separate releases using fixed and moving windows.",
+      "inputs": [
+        "BLIND/survival/windows.json"
+      ],
+      "command": "python3 -IBS -O BLIND/survival/windows.py",
+      "limit": "These releases are separate from the 128³ control."
+    },
+    "geometry": {
+      "level": "R2",
+      "scope": "Compare three grids and the ambiguous sample at 13.44.",
+      "inputs": [
+        "BLIND/survival/flight/geometry.json"
+      ],
+      "command": "python3 -IBS -O BLIND/survival/flight/geometry.py",
+      "limit": "Counts of contours give no proof of persistence beyond the cutoff."
+    },
+    "control": {
+      "level": "R2",
+      "scope": "Recompute changes of work and radius from saved frames.",
+      "inputs": [
+        "BLIND/survival/profiles.json",
+        "BLIND/survival/flight/cases.json"
+      ],
+      "command": "python3 -IBS -O BLIND/survival/flight/check.py",
+      "limit": "Admission flags are recorded. The interval minimum seg_w_min cannot be recovered from this reduction."
+    },
+    "smoke": {
+      "level": "R3",
+      "scope": "Advance two steps on a 40³ grid from the supplied data.",
+      "inputs": [
+        "BLIND/survival/flight/start.json",
+        "BLIND/survival/flight/cases.json"
+      ],
+      "command": "python3 -IB -O BLIND/survival/flight/run.py smoke",
+      "limit": "Requires NumPy. Shorter taper and step. No long-run replication."
+    },
+    "flight": {
+      "level": "R3",
+      "scope": "Available full replay from an initial map, CORE128_CTRL_128.",
+      "inputs": [
+        "BLIND/survival/flight/start.json",
+        "BLIND/survival/flight/cases.json",
+        "BLIND/survival/flight/README.md"
+      ],
+      "command": "python3 -IB -O BLIND/survival/flight/run.py CORE128_CTRL_128 --backend cupy --out \"${OUT:?}/control\" --compare",
+      "limit": "Requires NumPy, CuPy, CUDA and a fresh path outside the edition. Not rerun for this draft. Formation and map optimization remain open."
+    },
+    "turn": {
+      "level": "R2",
+      "scope": "Recompute the finite-turn coefficient and projections.",
+      "inputs": [
+        "BLIND/intervals.json"
+      ],
+      "command": "python3 -IBS -O BLIND/outcomes.py",
+      "limit": "Finite turns with a prescribed geometry."
+    },
+    "shape": {
+      "level": "R2",
+      "scope": "Rebuild the specified degree-two shape.",
+      "inputs": [
+        "BLIND/replay.py"
+      ],
+      "command": "python3 -IBS -O BLIND/replay.py",
+      "limit": "An auxiliary calculation on the prescribed family."
+    },
+    "root": {
+      "level": "R2",
+      "scope": "Reconstruct a coefficient from a retarded root.",
+      "inputs": [
+        "BLIND/DERIVE.md"
+      ],
+      "command": "python3 -IBS -O BLIND/from_root.py",
+      "limit": "Limited to the stated asymptotic family."
+    },
+    "cap": {
+      "level": "R3",
+      "scope": "Available full 64³ evolution of the selected cap test.",
+      "inputs": [
+        "BLIND/limits/launch.json",
+        "BLIND/limits/README.md"
+      ],
+      "command": "python3 -IB -O BLIND/limits/evolve.py GENTLE-64-0-1",
+      "limit": "Requires NumPy and C++17. Not rerun for this draft. This is a separate preparation from the flight."
+    }
+  },
+  "claims": {
+    "0.1": [
+      "text"
+    ],
+    "0.2": [
+      "text",
+      "jets"
+    ],
+    "0.3": [
+      "text"
+    ],
+    "0.4": [
+      "text"
+    ],
+    "0.5": [
+      "text"
+    ],
+    "1.1": [
+      "text"
+    ],
+    "1.2": [
+      "text"
+    ],
+    "1.3": [
+      "text"
+    ],
+    "1.4": [
+      "text"
+    ],
+    "2.1": [
+      "text"
+    ],
+    "2.2": [
+      "text"
+    ],
+    "2.3": [
+      "text"
+    ],
+    "2.4": [
+      "text"
+    ],
+    "3.1": [
+      "text",
+      "cell"
+    ],
+    "3.2": [
+      "text"
+    ],
+    "3.3": [
+      "text"
+    ],
+    "3.4": [
+      "text"
+    ],
+    "4.1": [
+      "text"
+    ],
+    "4.2": [
+      "text"
+    ],
+    "4.3": [
+      "text"
+    ],
+    "4.4": [
+      "text"
+    ],
+    "5.1": [
+      "text"
+    ],
+    "5.2": [
+      "text"
+    ],
+    "5.3": [
+      "text"
+    ],
+    "5.4": [
+      "text",
+      "shape"
+    ],
+    "6.1": [
+      "text"
+    ],
+    "6.2": [
+      "text"
+    ],
+    "6.3": [
+      "text"
+    ],
+    "6.4": [
+      "text"
+    ],
+    "6.5": [
+      "text",
+      "radial"
+    ],
+    "7.1": [
+      "text"
+    ],
+    "7.2": [
+      "text"
+    ],
+    "7.3": [
+      "text"
+    ],
+    "7.4": [
+      "text"
+    ],
+    "8.1": [
+      "text"
+    ],
+    "8.2": [
+      "text"
+    ],
+    "8.3": [
+      "text"
+    ],
+    "8.4": [
+      "text"
+    ],
+    "8.5": [
+      "text"
+    ],
+    "9.1": [
+      "text"
+    ],
+    "9.2": [
+      "text",
+      "spectrum"
+    ],
+    "9.3": [
+      "text"
+    ],
+    "9.4": [
+      "text"
+    ],
+    "9.5": [
+      "text"
+    ],
+    "10.1": [
+      "text"
+    ],
+    "10.2": [
+      "text"
+    ],
+    "10.3": [
+      "text"
+    ],
+    "10.4": [
+      "text"
+    ],
+    "10.5": [
+      "text"
+    ],
+    "10.6": [
+      "text"
+    ],
+    "0.6": [
+      "text",
+      "jets"
+    ],
+    "1.5": [
+      "text",
+      "profile"
+    ],
+    "2.5": [
+      "text",
+      "profile"
+    ],
+    "3.5": [
+      "text"
+    ],
+    "4.5": [
+      "text"
+    ],
+    "5.5": [
+      "text"
+    ],
+    "6.6": [
+      "text"
+    ],
+    "7.5": [
+      "text"
+    ],
+    "8.6": [
+      "text"
+    ],
+    "9.6": [
+      "text"
+    ],
+    "10.7": [
+      "text",
+      "survey"
+    ],
+    "6.7": [
+      "text",
+      "survey"
+    ],
+    "9.7": [
+      "text"
+    ],
+    "4.6": [
+      "text"
+    ],
+    "4.7": [
+      "text",
+      "turn"
+    ],
+    "8.7": [
+      "text",
+      "parts"
+    ],
+    "8.8": [
+      "text"
+    ],
+    "10.8": [
+      "text"
+    ],
+    "10.9": [
+      "text"
+    ],
+    "4.8": [
+      "text"
+    ],
+    "9.8": [
+      "text"
+    ],
+    "6.8": [
+      "text"
+    ],
+    "1.6": [
+      "text"
+    ],
+    "2.6": [
+      "text"
+    ],
+    "9.9": [
+      "text",
+      "root"
+    ],
+    "10.10": [
+      "text"
+    ],
+    "6.9": [
+      "text"
+    ],
+    "4.9": [
+      "text"
+    ],
+    "9.10": [
+      "text"
+    ],
+    "10.11": [
+      "text"
+    ],
+    "6.10": [
+      "text"
+    ],
+    "8.9": [
+      "text"
+    ],
+    "10.12": [
+      "text"
+    ],
+    "1.7": [
+      "text"
+    ],
+    "10.13": [
+      "text"
+    ],
+    "9.11": [
+      "text"
+    ],
+    "9.12": [
+      "text"
+    ],
+    "9.13": [
+      "text"
+    ],
+    "8.10": [
+      "text",
+      "feedback"
+    ],
+    "8.11": [
+      "text",
+      "feedback"
+    ],
+    "10.14": [
+      "text",
+      "feedback"
+    ],
+    "9.14": [
+      "text"
+    ],
+    "8.12": [
+      "text"
+    ],
+    "10.15": [
+      "text"
+    ],
+    "9.15": [
+      "text"
+    ],
+    "8.13": [
+      "text"
+    ],
+    "8.14": [
+      "text"
+    ],
+    "9.16": [
+      "text"
+    ],
+    "10.16": [
+      "text"
+    ],
+    "10.17": [
+      "text"
+    ],
+    "9.17": [
+      "text"
+    ],
+    "8.15": [
+      "text"
+    ],
+    "10.18": [
+      "text"
+    ],
+    "10.19": [
+      "text"
+    ],
+    "9.18": [
+      "text"
+    ],
+    "10.20": [
+      "text"
+    ],
+    "10.21": [
+      "text"
+    ],
+    "10.22": [
+      "text"
+    ],
+    "9.19": [
+      "text"
+    ],
+    "10.23": [
+      "text"
+    ],
+    "9.20": [
+      "text"
+    ],
+    "9.21": [
+      "text"
+    ],
+    "9.22": [
+      "text"
+    ],
+    "9.23": [
+      "text"
+    ],
+    "9.24": [
+      "text"
+    ],
+    "9.25": [
+      "text"
+    ],
+    "9.26": [
+      "text"
+    ],
+    "9.27": [
+      "text"
+    ],
+    "9.28": [
+      "text"
+    ],
+    "9.29": [
+      "text"
+    ],
+    "9.30": [
+      "text"
+    ],
+    "7.6": [
+      "text"
+    ],
+    "7.7": [
+      "text"
+    ],
+    "9.31": [
+      "text"
+    ],
+    "7.8": [
+      "text"
+    ],
+    "7.9": [
+      "text"
+    ],
+    "7.10": [
+      "text"
+    ],
+    "9.32": [
+      "text"
+    ],
+    "6.11": [
+      "text"
+    ],
+    "6.12": [
+      "text"
+    ],
+    "6.13": [
+      "text"
+    ],
+    "6.14": [
+      "text"
+    ],
+    "6.15": [
+      "text"
+    ],
+    "6.16": [
+      "text"
+    ],
+    "6.17": [
+      "text"
+    ],
+    "6.18": [
+      "text"
+    ],
+    "6.19": [
+      "text"
+    ],
+    "8.16": [
+      "text"
+    ],
+    "8.17": [
+      "text"
+    ],
+    "8.18": [
+      "text"
+    ],
+    "8.19": [
+      "text"
+    ],
+    "8.20": [
+      "text"
+    ],
+    "8.21": [
+      "text"
+    ],
+    "8.22": [
+      "text"
+    ],
+    "8.23": [
+      "text"
+    ],
+    "8.24": [
+      "text"
+    ],
+    "8.25": [
+      "text"
+    ],
+    "8.26": [
+      "text"
+    ],
+    "8.27": [
+      "text"
+    ],
+    "8.28": [
+      "text"
+    ],
+    "7.11": [
+      "text"
+    ],
+    "7.12": [
+      "text"
+    ],
+    "7.13": [
+      "text"
+    ],
+    "8.29": [
+      "text"
+    ],
+    "8.30": [
+      "text"
+    ],
+    "7.14": [
+      "text"
+    ],
+    "9.33": [
+      "text"
+    ],
+    "9.34": [
+      "text"
+    ],
+    "9.35": [
+      "text"
+    ],
+    "9.36": [
+      "text"
+    ],
+    "8.31": [
+      "text"
+    ],
+    "9.37": [
+      "text"
+    ],
+    "4.10": [
+      "text"
+    ],
+    "9.38": [
+      "text"
+    ],
+    "4.11": [
+      "text"
+    ],
+    "4.12": [
+      "text"
+    ],
+    "9.39": [
+      "text"
+    ],
+    "9.40": [
+      "text"
+    ],
+    "4.13": [
+      "text"
+    ],
+    "9.41": [
+      "text"
+    ],
+    "4.14": [
+      "text"
+    ],
+    "4.15": [
+      "text"
+    ],
+    "9.42": [
+      "text"
+    ],
+    "4.16": [
+      "text"
+    ],
+    "3.6": [
+      "text"
+    ],
+    "4.17": [
+      "text"
+    ],
+    "4.18": [
+      "text"
+    ],
+    "4.19": [
+      "text"
+    ],
+    "4.20": [
+      "text"
+    ],
+    "9.43": [
+      "text"
+    ],
+    "4.21": [
+      "text"
+    ],
+    "4.22": [
+      "text"
+    ],
+    "6.20": [
+      "text"
+    ],
+    "9.44": [
+      "text"
+    ],
+    "9.45": [
+      "text"
+    ],
+    "6.21": [
+      "text"
+    ],
+    "6.22": [
+      "text"
+    ],
+    "6.23": [
+      "text"
+    ],
+    "9.46": [
+      "text"
+    ],
+    "9.47": [
+      "text"
+    ],
+    "ring": [
+      "tables",
+      "control",
+      "smoke",
+      "flight",
+      "windows",
+      "geometry"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
 
 ### From one map to its observable consequences
 
-Vladimir Zuikov · Fifth Edition · v5.0.0. Begin with [the input and its consequences](base/CORE.md). The starting point is conditional. The metric, dimension, target, regular branch and zero correction are specified. The answer may be known in advance. Use it for comparison only. An independent proof with the same hypotheses is admissible.
+Vladimir Zuikov · Fifth Edition · 5.1.0 based on v5.0.0. This collection contains worked answers and historical terminology. Use it for reconstruction after recording an independent attempt. Begin with [the input and its consequences](base/CORE.md). The starting point is conditional. The metric, dimension, target, regular branch and zero correction are specified. The answer may be known in advance. Use it for comparison only. An independent proof with the same hypotheses is admissible.
 
 [Read each volume as one file with its prerequisites and selected studies](books/README.md)
 
@@ -93,6 +93,6 @@ Run python3 -IBS replay.py without any table. In 5.4 set P=3/2 and Q=3. For each
 
 ## A moving window and a visible return
 
-[Compare the ring preparations](survival/ring.md) · [Distinguish a decaying return](recent.md#p706) · [Check the open channel](recent.md#p712). Readings through study 724 include the main numerical tables and their calculation procedures.
+[Compare the ring preparations](survival/ring.md) · [Distinguish a decaying return](recent.md#p706) · [Check the open channel](recent.md#p712). The baseline readings through study 724 include the main numerical tables and their calculation procedures.
 
 [Start from a numerical map](survival/flight/README.md) · [Test an outgoing harmonic](recent.md#p713) · [Recover an internal curve](recent.md#p716)

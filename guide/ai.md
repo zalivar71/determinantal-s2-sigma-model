@@ -1,5 +1,9 @@
 # Explore S² with an AI reader
 
+**Field atlas** · [Explore five families](../v5/diversity/README.md) · [Try one question without the solution](../v5/diversity/question.md) · [Test the measurements](../v5/diversity/check.py)
+
+For a standalone challenge on motion and transport, provide [one question](../v5/encounters/question.md) alone. For a guided check start at [the new chapter](../v5/encounters/README.md).
+
 [Home](../README.md) · [Physics map](map.md) · [Verification](verify.md)
 
 First check whether the assistant can actually open the files. If it cannot, supply the relevant files from a local copy. Ask it to cite a section and distinguish a calculation it ran from a number it read. Choose **one** of the following tasks.
@@ -16,10 +20,14 @@ Use [the fifth edition](../v5/README.md), [the question index](../v5/QUESTIONS.m
 
 > Choose the question I specify. Identify the action, background and data in the proposed answer. Find the strongest result and the first missing step. Separate exact results, numerical observations, hypotheses and open questions. Flag any change of assumptions between steps and link each claim to the files you read.
 
-## Reconstruct independently
+## Try a problem without its answer
 
-For this task use a fresh session with **only the contents of** `v5/BLIND/`. Do not send the whole repository, this guide or expected physical identities. Use the prompt below on its own.
+In a terminal at the repository root run `python3 -IBS -O v5/ask.py 2.1 --blind`. Send only the printed problem to a new reader without repository access. Save their reasoning and missing premises before showing the worked material. The [task guide](../v5/ASK.md) lists the available prompts.
 
-> Start at base/CORE.md and DEPENDENCIES.md. Pick a step from paths.json, state its inputs and reconstruct its dependencies in order. Separate proof from measurement. Report the first implication you cannot justify and what would settle it. Where code is provided, list exactly what you executed and what remains unchecked.
+## Reconstruct a known claim
 
-If the reader already saw an interpretation, label the work an informed reconstruction. For a direct challenge to the authors, follow [the referee guide](../AGENTS.md) and [report the first discrepancy](../CONTRIBUTING.md).
+Run `python3 -IBS -O v5/ask.py 2.1 --text` for a short example or `python3 -IBS -O v5/ask.py ring` for the release experiment. The worked collection includes answers and terminology from earlier studies.
+
+> State the inputs. Derive each step in order. Cite the section or the code you actually ran. Separate recorded numbers from fresh calculations. Report the first implication you cannot justify and what would settle it.
+
+Check [the notation](../v5/NOTATION.md) and [the scope of each run](../v5/REPRODUCIBILITY.md). For a direct challenge to the authors follow [the referee guide](../AGENTS.md) and [report the first discrepancy](../CONTRIBUTING.md).

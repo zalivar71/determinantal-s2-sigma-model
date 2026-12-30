@@ -1,5 +1,7 @@
 # When one contour vanishes, where does the work go?
 
+**5.1 · Diversity and internal structure.** [New evidence](diversity/README.md) · [Independent task](diversity/question.md) · [Verification scope](diversity/README.md#contrast). The historical inventory below keeps its original scope.
+
 [Interactive record](reader.html) · [Derivation](BLIND/06-rings.md#s6.10) · [Measurements](BLIND/motion/jr-recross.json) · [Solver and controls](BLIND/motion/README.md)
 
 A polar contour is a locus of field values. Work is an integral over a region. This test tracks both after release. It uses axial symmetry, a rotating exterior at $`a=0.6`$, a frame translating at $`v=0.72425`$ and a perturbation of magnitude 0.045. The earlier [single-input experiment](BLIND/06-rings.md#s6.9) used a different preparation.

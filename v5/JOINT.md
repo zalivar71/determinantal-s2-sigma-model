@@ -1,5 +1,9 @@
 # What one history must explain
 
+**5.1 · Diversity and internal structure.** [New evidence](diversity/README.md) · [Independent task](diversity/question.md) · [Verification scope](diversity/README.md#contrast). The historical inventory below keeps its original scope.
+
+**5.1 compatibility boundary.** [Meeting histories](encounters/README.md), prepared translating links and initial momentum compensation belong to different runs. There is no new intersection in the baseline matrix.
+
 A row passes only if one trial supplies every required plus sign. A minus records a failed test in scope. A tilde records partial evidence. An absent mark gives no conclusion. Never take the union of different trials. These [annotations](joint.json) are a curated index. The checker recomputes intersections, not the underlying research for each annotation. The [dependency map](map.json) records directed links between study identifiers.
 
 ## Seven open goals

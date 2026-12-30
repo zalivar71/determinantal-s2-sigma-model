@@ -1,12 +1,16 @@
 # AI Agent & Adversarial Referee Guide (`AGENTS.md`)
 
+For the new internal-motion test give a fresh reader [one question](v5/diversity/question.md) alone. For an audit, run `python3 -IBS -O v5/diversity/check.py`. The curve viewer and reductions do not replay high-resolution evolution.
+
+For this release check [the new replay scopes](v5/encounters/REPLAY.md). Keep the 3D histories distinct. The 5.0.0 DOI identifies the previous edition.
+
 This public guide covers the Fifth Edition and the earlier benchmark suite.
 
 ---
 
-## Fifth Edition · v5.0.0
+## Fifth Edition · 5.1.0 based on v5.0.0
 
-For a blind reconstruction use only `v5/BLIND/`. Start with `base/CORE.md` in that directory. State the branch, reconstruct the result, then report the first unsupported implication. Read a proposed physical interpretation only after that step. Run `python3 -IBS -O v5/verify_all.py` from the repository root for the reader. A passed check has the limited scope documented in [CHECKING.md](v5/CHECKING.md). Use one compatible solution for a joint claim.
+For an answer-free attempt send only the output of `python3 -IBS -O v5/ask.py 2.1 --blind` to a fresh reader. See [task selection](v5/ASK.md). The worked collection `v5/BLIND/` contains answers. Record which materials the reader saw. Check the [reproduction level](v5/REPRODUCIBILITY.md) and use one compatible history for a joint claim. Run `python3 -IBS -O v5/verify_all.py` to verify the edition.
 
 ## 1. Repository and historical verification
 

@@ -1,5 +1,7 @@
 # Questions and boundaries
 
+**5.1 · Diversity and internal structure.** [New evidence](diversity/README.md) · [Independent task](diversity/question.md) · [Verification scope](diversity/README.md#contrast). The historical inventory below keeps its original scope.
+
 Begin with [the input](BLIND/base/CORE.md). Links point to the mathematical step and, where relevant, a separate review of an earlier physical interpretation. A step may supply only a prerequisite. [How to check a claim](CHECKING.md) · [Numerical example](RINGS.md) · [Joint tests](JOINT.md)
 
 <a id="Q01"></a>

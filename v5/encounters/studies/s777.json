@@ -1,0 +1,440 @@
+{
+  "history": [
+    {
+      "parts": [
+        {
+          "events": [],
+          "labels": {
+            "constant": 24
+          },
+          "mirror": {
+            "constant": 24
+          },
+          "q": 1,
+          "reads": 8
+        },
+        {
+          "events": [],
+          "labels": {
+            "constant": 24
+          },
+          "mirror": {
+            "constant": 24
+          },
+          "q": 1,
+          "reads": 8
+        },
+        {
+          "events": [],
+          "labels": {
+            "constant": 24
+          },
+          "mirror": {
+            "constant": 24
+          },
+          "q": 1,
+          "reads": 8
+        }
+      ],
+      "word": "ab.."
+    },
+    {
+      "parts": [
+        {
+          "events": [],
+          "labels": {
+            "constant": 24
+          },
+          "mirror": {
+            "constant": 24
+          },
+          "q": 1,
+          "reads": 8
+        },
+        {
+          "events": [
+            [
+              0,
+              false,
+              -1
+            ],
+            [
+              1,
+              true,
+              -1
+            ],
+            [
+              2,
+              false,
+              -1
+            ],
+            [
+              0,
+              true,
+              -1
+            ],
+            [
+              1,
+              false,
+              -1
+            ],
+            [
+              2,
+              true,
+              -1
+            ]
+          ],
+          "labels": {
+            "-1": 120,
+            "constant": 24
+          },
+          "mirror": {
+            "1": 120,
+            "constant": 24
+          },
+          "q": 2,
+          "reads": 48
+        }
+      ],
+      "word": ".b.."
+    },
+    {
+      "parts": [
+        {
+          "events": [],
+          "labels": {
+            "constant": 24
+          },
+          "mirror": {
+            "constant": 24
+          },
+          "q": 1,
+          "reads": 8
+        },
+        {
+          "events": [],
+          "labels": {
+            "constant": 24
+          },
+          "mirror": {
+            "constant": 24
+          },
+          "q": 1,
+          "reads": 8
+        },
+        {
+          "events": [],
+          "labels": {
+            "constant": 24
+          },
+          "mirror": {
+            "constant": 24
+          },
+          "q": 1,
+          "reads": 8
+        }
+      ],
+      "word": "...."
+    },
+    {
+      "parts": [
+        {
+          "events": [
+            [
+              0,
+              true,
+              1
+            ],
+            [
+              1,
+              false,
+              1
+            ],
+            [
+              2,
+              true,
+              1
+            ],
+            [
+              0,
+              false,
+              1
+            ],
+            [
+              1,
+              true,
+              1
+            ],
+            [
+              2,
+              false,
+              1
+            ]
+          ],
+          "labels": {
+            "1": 120,
+            "constant": 24
+          },
+          "mirror": {
+            "-1": 120,
+            "constant": 24
+          },
+          "q": 2,
+          "reads": 48
+        },
+        {
+          "events": [],
+          "labels": {
+            "constant": 24
+          },
+          "mirror": {
+            "constant": 24
+          },
+          "q": 1,
+          "reads": 8
+        }
+      ],
+      "word": "..a."
+    },
+    {
+      "parts": [
+        {
+          "events": [],
+          "labels": {
+            "constant": 24
+          },
+          "mirror": {
+            "constant": 24
+          },
+          "q": 1,
+          "reads": 8
+        },
+        {
+          "events": [],
+          "labels": {
+            "constant": 24
+          },
+          "mirror": {
+            "constant": 24
+          },
+          "q": 1,
+          "reads": 8
+        },
+        {
+          "events": [],
+          "labels": {
+            "constant": 24
+          },
+          "mirror": {
+            "constant": 24
+          },
+          "q": 1,
+          "reads": 8
+        }
+      ],
+      "word": "..ab"
+    }
+  ],
+  "matrices": 24,
+  "reflections": [
+    [
+      -3,
+      3,
+      9
+    ],
+    [
+      -3,
+      5,
+      5
+    ],
+    [
+      -3,
+      9,
+      81
+    ],
+    [
+      -1,
+      3,
+      9
+    ],
+    [
+      -1,
+      5,
+      5
+    ],
+    [
+      -1,
+      9,
+      27
+    ],
+    [
+      1,
+      3,
+      9
+    ],
+    [
+      1,
+      5,
+      5
+    ],
+    [
+      1,
+      9,
+      27
+    ],
+    [
+      3,
+      3,
+      9
+    ],
+    [
+      3,
+      5,
+      5
+    ],
+    [
+      3,
+      9,
+      81
+    ],
+    [
+      5,
+      3,
+      9
+    ],
+    [
+      5,
+      5,
+      25
+    ],
+    [
+      5,
+      9,
+      27
+    ]
+  ],
+  "signed": {
+    "-1": {
+      "-1": 120,
+      "constant": 24
+    },
+    "1": {
+      "1": 120,
+      "constant": 24
+    }
+  },
+  "tests": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      false
+    ],
+    [
+      1,
+      1,
+      4,
+      1,
+      1,
+      false
+    ],
+    [
+      2,
+      1,
+      1,
+      1,
+      2,
+      true
+    ],
+    [
+      2,
+      1,
+      4,
+      1,
+      1,
+      false
+    ],
+    [
+      2,
+      3,
+      1,
+      2,
+      2,
+      true
+    ],
+    [
+      2,
+      3,
+      4,
+      1,
+      1,
+      false
+    ],
+    [
+      4,
+      1,
+      1,
+      1,
+      2,
+      true
+    ],
+    [
+      4,
+      1,
+      4,
+      1,
+      1,
+      false
+    ],
+    [
+      5,
+      1,
+      1,
+      1,
+      1,
+      false
+    ],
+    [
+      5,
+      1,
+      4,
+      1,
+      2,
+      true
+    ],
+    [
+      7,
+      1,
+      1,
+      1,
+      1,
+      false
+    ],
+    [
+      7,
+      1,
+      4,
+      1,
+      1,
+      false
+    ],
+    [
+      10,
+      1,
+      1,
+      1,
+      2,
+      true
+    ],
+    [
+      10,
+      1,
+      4,
+      1,
+      2,
+      true
+    ]
+  ]
+}

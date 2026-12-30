@@ -6,6 +6,18 @@ Imagine a tiny arrow at every point in space. It can turn in any direction, but 
 
 This project asks how far that single rule can take us toward a common account of matter, interactions and cosmology. We specify the field, its rule and flat spacetime at the start. **Whether the resulting structures describe anything in nature remains open.**
 
+## 5.1 · Diversity and internal structure
+
+**Can the same field picture have two futures?** In two simulations the arrows start in the same directions, with matching work and axial charge densities. At the comparison time one history has four lines and the other has two. Both have total linking two. The difference is in the initial motion.
+
+[Open the interactive atlas](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/diversity/) · [Read the evidence](v5/diversity/README.md) · [Compare the two histories](v5/diversity/README.md#matched) · [Derive the missing variable](v5/diversity/DERIVATION.md) · [Check the numbers](v5/diversity/check.py)
+
+[![Field atlas grouped by composition. The five branches distinguish side-by-side, linked, knotted, nested and combined structures.](v5/diversity/atlas.png)](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/diversity/)
+
+For offline use, extract the release and open `v5/diversity/index.html` to rotate the recorded curves and explore the measurements. The atlas includes prepared forms, transient products and resolution limits. The number of entries does not measure the number of particle species.
+
+**[Release 5.1.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.1.0)** · [Follow four rings through two meetings](v5/encounters/README.md) · [Inspect both grids](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/encounters/viewer.html) · [Recompute 74 examples](v5/encounters/REPLAY.md)
+
 [Start with the arrows](guide/README.md) · [Open the interactive lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) · [Explore the physics questions](guide/map.md) · [Check a result](guide/verify.md) · [Explore with AI](guide/ai.md)
 
 ## What travels with a ring?
@@ -34,11 +46,11 @@ The drawing shows circles at the measured centres and mean radii, with all 21 sa
 | 4 · [Derive](v5/BLIND/README.md) | Can I recover the mathematics without a proposed physical identity? |
 | 5 · [Verify](guide/verify.md) | Can I reproduce the numbers or find the first discrepancy? |
 
-For a **blind reconstruction**, take only [the mathematical collection](v5/BLIND/README.md) into a fresh session. The illustrated guide contains interpretations.
+**Want to derive a result yourself?** [Pick one problem without its solution](v5/ASK.md). For a worked reconstruction use [the mathematical collection](v5/BLIND/README.md). Check [which calculations you can repeat](v5/REPRODUCIBILITY.md) before interpreting a pass.
 
 ## Where the research stands
 
-[**Fifth research edition**](v5/README.md) · v5.0.0 · Studies through 724 · [GitHub release](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.0.0) · [Release notes](v5/RELEASE_NOTES.md)
+[**Fifth research edition**](v5/README.md) · 5.1.0 based on v5.0.0 · Baseline through 724 plus numerical studies 725–798 · [Previous GitHub release](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.0.0) · [Release notes](v5/RELEASE_NOTES.md)
 
 - **Exact result.** A wave with a suitable planar profile can travel unchanged. Its total energy over the infinite plane diverges. [Derivation](v5/BLIND/02-waves.md#s2.1)
 - **Numerical observation.** Two tilted rings produce one bent loop for six shared samples in three runs. [Encounter and cutoff](v5/BLIND/survival/flight/README.md#varying-the-exterior-and-releasing-two-tilted-inputs)
@@ -58,7 +70,7 @@ python3 -IBS -O verify_all.py --self-test-tamper
 
 The first command checks the fifth edition. The second checks the repository and tries to detect deliberately damaged copies. A full 3D simulation is a separate calculation. [Start with one number](guide/verify.md) or [run the solver](v5/BLIND/survival/flight/README.md).
 
-For the interactive reader, [download the repository ZIP](https://github.com/zalivar71/determinantal-s2-sigma-model/archive/refs/heads/main.zip), extract it and open `v5/reader.html` in a browser. It works offline.
+[Open the interactive reader](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/reader.html) or [download the 5.1.0 ZIP](https://github.com/zalivar71/determinantal-s2-sigma-model/archive/refs/tags/v5.1.0.zip), extract it and open `v5/reader.html` in a browser. It works offline.
 
 <a id="erratum-for-the-frozen-prediction-of-6-december-2026"></a>
 <a id="fourth-edition--historical-index-and-published-sources"></a>
@@ -77,7 +89,9 @@ For the interactive reader, [download the repository ZIP](https://github.com/zal
 
 ## Cite and explore earlier work
 
-Vladimir Zuikov · [ORCID](https://orcid.org/0009-0006-5973-0085) · [Edition DOI](https://doi.org/10.5281/zenodo.25755031) · [Version family](https://doi.org/10.5281/zenodo.25755030) · [Publications](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest) · [License](LICENSE)
+For the atlas and studies 725–798 cite Vladimir Zuikov, *S² — The Determinantal S² Sigma Model*, [version 5.1.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.1.0), 30 December 2026. The Zenodo DOI for 5.0.0 identifies the preceding edition.
+
+Vladimir Zuikov · [ORCID](https://orcid.org/0009-0006-5973-0085) · [5.0.0 DOI](https://doi.org/10.5281/zenodo.25755031) · [Version family](https://doi.org/10.5281/zenodo.25755030) · [Publications](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest) · [License](LICENSE)
 
 The fifth edition starts at α = 0. Earlier investigations also considered different actions and backgrounds. Read the [current review of the ten historical topics](v5/HISTORY.md) before citing an older interpretation.
 

@@ -1,4 +1,20 @@
-# S² v5.0.0 · Fifth research edition
+# S² 5.1.0 · 30 December 2026
+
+## Diversity and internal structure
+
+[Composition tree and six comparisons](diversity/README.md) · [Local derivation](diversity/DERIVATION.md) · [Reader challenge](diversity/question.md)
+
+Version 5.1.0 adds studies 725–798. Investigate when a field picture and two densities leave different motions possible, how ring order affects a later count, and how a cut can change a pair at preparation. The tree groups configurations and links 23 measured frames to their own histories. All 27 entries include a status. The measurements do not identify a physical species.
+
+Open questions for the next studies include a reproducible fifth input, persistence of an added current after radiation leaves, and an interaction that survives changes of observation window.
+
+## Successive encounters
+
+[Repeated encounters](encounters/README.md) · [74 numerical examples](encounters/INDEX.md) · [Exercise](encounters/question.md)
+
+Two successive meetings and a change of environment are now measurable on paired grids. The fifth input yielded one valid single-line frame before the calculation exceeded its numerical limits. The long prepared link is a separate history. Seven physical identifications remain open. The 191 existing question routes retain their original scope. The chapter above adds a separate index and offline viewer.
+
+## Previous release · 5.0.0
 
 The starting point is the conditional zero-regulator field on flat spacetime. The ambition is a common derivation across physics. We have reached finite histories of organized structures, conditional estimates and tests of mechanical response. A self-sustaining body, universal interaction and independent physical calibration remain open.
 

@@ -1,8 +1,8 @@
-# Single-map calculations · local draft
+# Single-map calculations
 
 This is a small standalone mathematical extract. Its scope is the identities and estimates in CORE.md and the three examples in NUMERICS.md. It contains no claim of a complete theory. The mathematical answers are intentionally visible.
 
-Read CORE.md from A through C for the common input. D, E, F and G have their own hypotheses. J is a worked exercise in construction, linking and scaling. H and I are conditional arguments with additional measurement or scale assumptions. In NUMERICS.md the second calculation explicitly takes an envelope law and a window formula as inputs.
+Read CORE.md from A through C for the common input. D, E, F and G have their own hypotheses. J is a worked exercise in construction, linking and scaling. Section letters retain their original numbering. In NUMERICS.md the second calculation explicitly takes an envelope law and a window formula as inputs.
 
 Python 3.10+ and its standard library suffice. From this directory run
 

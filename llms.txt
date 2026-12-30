@@ -1,7 +1,11 @@
 # S² — The Determinantal S² Sigma Model
 
+For 5.1.0 start with [Diversity and internal structure](v5/diversity/README.md). [Independent problem](v5/diversity/question.md) · [Local calculation](v5/diversity/DERIVATION.md). Run python3 -IBS -O v5/diversity/check.py for a local construction and a diagnostic audit of six comparisons. Separate the mathematical examples from 3D histories.
+
+For 5.1 read v5/encounters/README.md and v5/encounters/INDEX.md. For an independent exercise provide only v5/encounters/question.md. Distinguish initial topology, line geometry, work flux and long-time evidence.
+
 > One field. One action. How much of physics follows?
-> Vladimir Zuikov · Fifth Edition · v5.0.0
+> Vladimir Zuikov · Fifth Edition · 5.1.0 based on v5.0.0
 
 - [Illustrated introduction for readers](guide/README.md)
 - [Physical questions and missing evidence](guide/map.md)
@@ -22,7 +26,10 @@
 - [Same-history tests](v5/joint.json)
 - [Verification scope](v5/CHECKING.md)
 
-For a blind test use only v5/BLIND/. Check the reader with python3 -IBS -O v5/verify_all.py from the repository root. All seven physical goals are open. Published identifiers below are historical.
+For an answer-free attempt send only the output of python3 -IBS -O v5/ask.py 2.1 --blind to a fresh reader. The worked collection includes solutions. Check the reader with python3 -IBS -O v5/verify_all.py. All seven physical goals are open.
+- [Select a question](v5/ASK.md)
+- [Notation](v5/NOTATION.md)
+- [Reproduction levels](v5/REPRODUCIBILITY.md)
 
 ## Fourth edition
 
@@ -35,7 +42,7 @@ For a blind test use only v5/BLIND/. Check the reader with python3 -IBS -O v5/ve
 ## Core Entry Points for AI Agents
 - [AGENTS.md](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/AGENTS.md): Cold-start adversarial audit protocol, 3-tier epistemic separation (Tier I exact theorems vs Tier II solver benchmarks vs Tier III OPEN walls), and 1-scale vs 2-scale dictionary guide.
 - [verify_all.py](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/verify_all.py): Zero-assert executable verification of exported 6-projector/Schur-complement identities for the conditional one-loop effective action (epsilon_eta=0 => m_g=m_BD=0, gamma_PPN=1), helical H=0 vortex ring conditional virial g=2 identity (stationary attainment OPEN), pi-sheet Gamma impedance, GL(3) virial bounds, Sargent-Fermi integral, Packages 170-173 / BLIND_09 structural laws & row/column table bindings, sterile protocols, Markdown anchors, and SHA-256 integrity.
-- [README.md](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/README.md): Master 12-Sector Audit Scoreboard and CERN Zenodo DOI registry.
+- [README.md](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/README.md): Research introduction and scope. See V4_INDEX.md for the historical scoreboard and DOI registry.
 - [data/unified_branch_pregeometry_and_solitons_v3.json](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/data/unified_branch_pregeometry_and_solitons_v3.json): Unified v3.0 numerical benchmark summary.
 - [data/blind_09_unique_laws.json](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/data/blind_09_unique_laws.json): Sixteen blindly sealed unique L_alpha structural laws (Packages 170-173 / Paper XLVIII / BLIND_09).
 

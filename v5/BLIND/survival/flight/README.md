@@ -142,7 +142,7 @@ In the axial test the same two extracted signals are superposed on freely evolvi
 
 The outward runs show four lines at 21.2 and then two again. The inward runs retain one on each side until the coarse velocity indicator exceeds its bound. The common inward interval ends at 33.6. No conclusion about a final state follows.
 
-The oblique test releases two rings centred at x = ±9, each with speed 0.56 in directions (∓0.6, 0, 0.8), on a uniform rotation of 0.60. Equal poles give two lines through 13.44 and one bent loop for six samples from 14.08 to 17.28 in all three unrestricted runs.
+The oblique test releases two rings centred at x = ±9, each with speed 0.56 in directions (∓0.6, 0, 0.8), on a uniform rotation of 0.60. For equal poles all three unrestricted runs resolve two lines through 12.80. At 13.44 only the 120³ run resolves two. The 96³ and 128³ counts are uncertain. All three resolve one bent loop for six samples from 14.08 to 17.28. See the [stage codes](geometry.json).
 
 |Mesh|Side|Spacing|Time step|First and last common loop lengths|Axial speed of curve centre|
 |---|---:|---:|---:|---|---:|

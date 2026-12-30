@@ -1,8 +1,10 @@
 # How to audit S²
 
+**5.1 · Diversity and internal structure.** [New evidence](diversity/README.md) · [Independent task](diversity/question.md) · [Verification scope](diversity/README.md#contrast). The historical inventory below keeps its original scope.
+
 Choose one question and record its assumptions before comparing numbers. A known answer can be a final check. Keep it out of the premises.
 
-1. For a blind derivation give a reader or a program only the mathematical archive. If they have already seen the interpretation, label their result as an informed reconstruction. Follow [the input](BLIND/base/CORE.md), [prerequisites](BLIND/DEPENDENCIES.md) and [derivation](BLIND/DERIVE.md). For a machine-readable route start at [paths.json](BLIND/paths.json). Recurse over the previous steps, then read the common results and the stated regime for each step.
+1. For a fresh attempt, send only one [standalone problem](ASK.md). For reconstruction, begin with a single section via `python3 -IBS -O ask.py 2.5`. The [worked input](BLIND/base/CORE.md), [graph](BLIND/paths.json) and [derivation](BLIND/DERIVE.md) contain answers. Use [the evidence register](REPRODUCIBILITY.md) to identify what the selected check can establish.
 2. Report the first implication that cannot be reconstructed. Name the missing premise, boundary term, estimate or data. Distinguish an algebraic identity, an existence theorem, a finite numerical test and a conjecture. Preserve sign, units, domain and clock. A winding, a count of turns and an action integral are different quantities.
 3. For a physical question use [routes.json](routes.json) after the derivation. Its scope is the boundary of the linked mathematical step. The physical answer may require more. Match the definition of the measured observable and check the same solution against all prerequisites in [joint.json](joint.json). An OPEN result is an acceptable answer.
 4. To challenge a result give the edition, section, inputs, a reproducible calculation, the earliest disagreement and an alternative explanation if one is available. Report negative controls and unresolved error separately.
@@ -15,7 +17,7 @@ The standard verifier includes [radial integration](BLIND/circulation/turn.py), 
 
 From the full reader root, run `python3 -IBS -O check_programme.py` to check the sixteen routes into the graph. Use `python3 -IBS -O BLIND/limits/check.py` to recompute the two degrees, sign conventions and boundary changes. Rebuild the examples in 628–643 with `python3 -IB -O BLIND/limits/repeat.py` and NumPy. For a fresh 64³ release run `python3 -IB -O BLIND/limits/evolve.py` with NumPy and C++17. See the [limits and larger grids](BLIND/limits/README.md). These optional runs operate locally. The standard verifier does not compile code.
 
-For a blind reading, isolate the mathematical archive before opening this reader. Begin at section 0.1. Write down any additional premises and predicted outputs before viewing the supplied records. The package permits reconstruction with known answers. Isolation does not establish that a previous investigator worked without access to the targets. A full theorem audit still requires checking the estimates and their domains separately.
+For an attempt without answers, isolate the chosen task before opening this reader. Write down any additional premises and predicted outputs before viewing the supplied records. The package permits reconstruction with known answers. Isolation does not establish that a previous investigator worked without access to the targets. A full theorem audit still requires checking the estimates and their domains separately.
 
 ## Check the returns and the resolution cutoff
 
