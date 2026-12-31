@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S² · Where does the response come from?</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1070px;padding:26px clamp(16px,4vw,48px) 55px;background:#07101e;color:#eef6ff;font:16px/1.53 system-ui,sans-serif}
+a{color:#8adcff}header,nav,.stats,.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}header{justify-content:space-between;border-bottom:1px solid #2b4157;padding-bottom:15px}h1{font-size:clamp(29px,4.2vw,46px);line-height:1.13;letter-spacing:-.035em;margin:28px 0 12px}p{max-width:80ch;color:#c5d6e5}h2{font-size:21px;margin:12px 0}button,select{cursor:pointer;background:#12243a;color:white;font:inherit;border:1px solid #43607f;border-radius:8px;padding:8px 13px}button[aria-pressed=true]{color:#031324;background:#88e1ff;border-color:#88e1ff}
+.stats>div{flex:1;min-width:130px}strong{font-variant-numeric:tabular-nums;color:#8ce5ff;display:block;font-size:23px}small,.key,footer{font-size:14px;color:#acc2da}section{border:1px solid #2a435f;border-radius:14px;background:#0d1c30;margin-top:18px;padding:clamp(12px,2.4vw,26px)}svg{width:100%;display:block;overflow:visible}input{width:100%;accent-color:#89dfff}label{display:block}.row{justify-content:space-between}.note{border-left:3px solid #ffbd7e;padding-left:14px;margin:18px 0}footer{margin-top:24px}table{width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse;font-size:clamp(12px,2vw,16px)}td,th{text-align:right;border-bottom:1px solid #2b4157;padding:9px 3px}td:first-child,th:first-child{text-align:left}nav button{flex:auto}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ffca84;outline-offset:3px}
+</style>
+<header><b>S² &nbsp; / &nbsp; 5.3.0</b><a href="../lineage/index.html">Family tree</a><a href="../environment/index.html">Environment</a></header>
+<h1>Where does the response come from?</h1>
+<p>Change the centre or its surroundings. Then send a second wave. These experiments test two different questions in the same field equation.</p>
+<nav><button id="s">01 · A prepared sign</button><button id="r">02 · A previous encounter</button></nav>
+<section id="prepared"><div class="row"><h2>Mirror a region of the ring</h2><label>Cut radius &nbsp;<select id="cut"><option>8</option><option>12</option></select></label></div>
+<p>SR · Full 3D, 160³, exterior rate 0.60. Each line shows the difference in local axial momentum between opposite probes. A positive value means the positive probe gave the larger reading.</p>
+<div class="stats"><div>Control<strong id="ref"></strong></div><div>Inside flipped<strong style="color:#ffb982" id="inv"></strong></div><div>Outside flipped<strong style="color:#bbacf9" id="ext"></strong></div></div>
+<svg id="plot" role="img" aria-label="Axial response across 25 samples. The inside flip reverses the curve. The outside flip nearly matches the control."></svg>
+<label for="time">Sample time <b id="when"></b></label><input id="time" type="range" min="24" max="48" value="48">
+<div class="key">The dashed violet line almost covers the blue control. The slider changes the three readings above.</div>
+<p class="note" id="fit"></p>
+<p>The transition spans two units. Inside and outside flips are mirror partners. The probe still contributes work at the final sample. The sign was supplied before the first encounter.</p></section>
+<section id="axial" hidden><h2>Transfer a change left by the first wave</h2>
+<p>R · Axial symmetry, exterior rate 0.25. At time 84, copy just the change inside a region or just the change outside it. Read the second encounter at times 134.4–148.8.</p>
+<table><thead><tr><th>Radius / edge</th><th>Both signs<br>mixed</th><th>First sign<br>alone</th></tr></thead><tbody id="counts"></tbody></table>
+<p class="note">At radius 14 with edge width 2, the mixed part passes all 12 comparisons. The first-sign part passes none. Widening the transition changes the answer.</p>
+<p>Each column counts two meshes × three observation radii × two measurements. These are correlated readings. A pass requires the signs of the means to agree and four relative errors to stay at or below one third. The last row also restricts the transfer by latitude.</p></section>
+<footer>Local archive · Five reductions · No live field evolution · <a href="README.md">Equations and controls</a></footer>
+<script type="application/json" id="records">{
+  "sr": {
+    "lines": {
+      "sham": [
+        -9.51e-05,
+        0.0001689,
+        0.000823,
+        0.0022325,
+        0.0049963,
+        0.0091592,
+        0.0120498,
+        0.007115,
+        -0.0131913,
+        -0.0490261,
+        -0.0815367,
+        -0.0715357,
+        0.0192881,
+        0.1760609,
+        0.2839937,
+        0.170667,
+        -0.2076871,
+        -0.5073126,
+        -0.357924,
+        0.3412388,
+        0.7522803,
+        0.5157622,
+        -0.3259469,
+        -1.0368132,
+        -1.1954495
+      ],
+      "inR8": [
+        -3.72e-05,
+        -0.0004628,
+        -0.0010618,
+        -0.0024432,
+        -0.0052236,
+        -0.0092449,
+        -0.0120142,
+        -0.0071605,
+        0.0130788,
+        0.0489296,
+        0.0812412,
+        0.0706151,
+        -0.0208991,
+        -0.1788517,
+        -0.2875628,
+        -0.1775393,
+        0.200165,
+        0.497272,
+        0.3268888,
+        -0.360617,
+        -0.7448152,
+        -0.4932819,
+        0.3803016,
+        1.0321708,
+        1.2128093
+      ],
+      "outR8": [
+        3.72e-05,
+        0.0004628,
+        0.0010618,
+        0.0024432,
+        0.0052236,
+        0.0092449,
+        0.0120142,
+        0.0071605,
+        -0.0130788,
+        -0.0489296,
+        -0.0812412,
+        -0.0706151,
+        0.0208991,
+        0.1788517,
+        0.2875628,
+        0.1775393,
+        -0.200165,
+        -0.497272,
+        -0.3268888,
+        0.360617,
+        0.7448152,
+        0.4932819,
+        -0.3803016,
+        -1.0321708,
+        -1.2128093
+      ],
+      "inR12": [
+        9.51e-05,
+        -0.0001689,
+        -0.0008257,
+        -0.0023943,
+        -0.005581,
+        -0.0098523,
+        -0.0125988,
+        -0.0076369,
+        0.0126614,
+        0.0485688,
+        0.0811457,
+        0.0711,
+        -0.0198375,
+        -0.1766265,
+        -0.2844831,
+        -0.1712422,
+        0.2068232,
+        0.5060988,
+        0.3573256,
+        -0.3420529,
+        -0.7526228,
+        -0.5164534,
+        0.3268931,
+        1.03628,
+        1.2089937
+      ],
+      "outR12": [
+        -9.51e-05,
+        0.0001689,
+        0.0008257,
+        0.0023943,
+        0.005581,
+        0.0098523,
+        0.0125988,
+        0.0076369,
+        -0.0126614,
+        -0.0485688,
+        -0.0811457,
+        -0.0711,
+        0.0198375,
+        0.1766265,
+        0.2844831,
+        0.1712422,
+        -0.2068232,
+        -0.5060988,
+        -0.3573256,
+        0.3420529,
+        0.7526228,
+        0.5164534,
+        -0.3268931,
+        -1.03628,
+        -1.2089937
+      ]
+    },
+    "error_pct": {
+      "8": 3.6123,
+      "12": 0.6806
+    },
+    "empty": [
+      5.360113215e-05,
+      0.0001854569925,
+      0.0004063775697,
+      0.0005964132619,
+      0.001034441646,
+      0.003238021861,
+      0.008266433561,
+      0.01372482264,
+      0.01923557617,
+      0.03403853949,
+      0.06333111809,
+      0.09453389113,
+      0.1219196894,
+      0.1639127783,
+      0.2286730977,
+      0.2951860904,
+      0.3497861185,
+      0.4060917253,
+      0.4747405155,
+      0.5433963373,
+      0.597619448,
+      0.6401441237,
+      0.6798721649,
+      0.7159600562,
+      0.7400171828
+    ]
+  },
+  "axial": {
+    "10": [
+      0,
+      0
+    ],
+    "14": [
+      12,
+      0
+    ],
+    "18": [
+      12,
+      9
+    ],
+    "14w": [
+      5,
+      0
+    ],
+    "14p": [
+      2,
+      0
+    ]
+  },
+  "pairs": {
+    "160_18": [
+      -1.2435865,
+      97.3429
+    ],
+    "160_20": [
+      -0.2797458,
+      92.1958
+    ],
+    "160_22": [
+      -0.0540994,
+      65.5496
+    ],
+    "192_18": [
+      -1.25917,
+      98.1084
+    ],
+    "192_20": [
+      -0.2880449,
+      94.7649
+    ],
+    "192_22": [
+      -0.0545884,
+      76.1005
+    ]
+  },
+  "turns": {
+    "3.8": [
+      10,
+      10.832
+    ],
+    "4.0": [
+      11,
+      12.698
+    ],
+    "4.2": [
+      15,
+      22.71
+    ],
+    "4.4": [
+      16,
+      22.121
+    ]
+  },
+  "reverse": [
+    49.77,
+    50.4
+  ]
+}
+</script>
+<script>
+const $=s=>document.getElementById(s),data=JSON.parse($('records').textContent),d=data.sr
+function view(){
+ const c=$('cut').value,i=+$('time').value-24,lines=[d.lines.sham,d.lines['inR'+c],d.lines['outR'+c]]
+ $('when').textContent=i+24
+ ;['ref','inv','ext'].forEach((id,j)=>$(id).textContent=lines[j][i].toFixed(5))
+ $('fit').textContent='Over all 25 samples the inside flip follows the negative of the control with '+d.error_pct[c].toFixed(4)+'% relative error. The outside flip follows the control with the same error.'
+ const w=Math.max(270,$('plot').clientWidth),h=w<450?225:270,x=j=>42+(w-60)*j/24,y=v=>h/2-9-v*(h-58)/2.6
+ let t=''
+ for(let a of [-1,0,1])t+='<path stroke="'+(a?'#31465c':'#768ca2')+'" d="M42 '+y(a)+'H'+(w-18)+'"/><text fill="#adc4df" x="8" y="'+(y(a)+5)+'">'+a+'</text>'
+ for(let j=0;j<=24;j+=4)t+='<text x="'+x(j)+'" y="'+(h-5)+'" text-anchor="middle" fill="#adc4df">'+(24+j)+'</text>'
+ t+='<path stroke="#bcd3ec" d="M'+x(i)+' 8V'+(h-29)+'"/>'
+ lines.forEach((v,j)=>{const color=['#84e1ff','#ffb982','#bbacf9'][j]
+ t+='<polyline stroke="'+color+'" stroke-width="'+(j?2:4)+'" stroke-dasharray="'+(j===2?'5 5':'none')+'" fill="none" points="'+v.map((a,b)=>x(b)+','+y(a)).join(' ')+'"/><circle fill="'+color+'" cx="'+x(i)+'" cy="'+y(v[i])+'" r="4"/>'})
+ $('plot').setAttribute('viewBox','0 0 '+w+' '+h);$('plot').innerHTML=t
+}
+$('counts').innerHTML=['10','14','18','14w','14p'].map((m,i)=>'<tr><td>'+['10 / 2','14 / 2','18 / 2','14 / 4','14 / 2 · positive'][i]+'</td>'+data.axial[m].map(v=>'<td>'+v+' / 12</td>').join('')+'</tr>').join('')
+function choose(){const ax=location.hash==='#R';$('prepared').hidden=ax;$('axial').hidden=!ax;$('s').setAttribute('aria-pressed',String(!ax));$('r').setAttribute('aria-pressed',String(ax));if(!ax)view()}
+$('s').onclick=()=>location.hash='SR';$('r').onclick=()=>location.hash='R';$('time').oninput=view;$('cut').onchange=view
+window.onhashchange=choose;window.onresize=choose;choose()
+</script>
+<script>
+if(location.hostname==='zalivar71.github.io' && location.pathname.startsWith('/determinantal-s2-sigma-model/')){
+ const root='/determinantal-s2-sigma-model/';
+ function sources(el){
+  for(const a of el.querySelectorAll('a[href]')){
+   const u=new URL(a.href,location.href);
+   if(u.origin===location.origin && u.pathname.startsWith(root) && /[.](md|py|json|cpp|txt|png)$/.test(u.pathname)){
+    a.href='https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.3.0/'+u.pathname.slice(root.length)+u.hash;
+   }
+  }
+ }
+ sources(document);
+ new MutationObserver(list=>{
+  for(const event of list){
+   if(event.type==='attributes')sources(event.target.parentElement||document);
+   else if(event.addedNodes.length)sources(event.target);
+  }
+ }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['href']});
+}
+</script>
+</html>
