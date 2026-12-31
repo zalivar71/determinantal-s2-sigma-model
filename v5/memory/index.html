@@ -1,0 +1,243 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S² · Where does the memory reside?</title>
+<style>
+*{box-sizing:border-box}body{background:#0b1521;color:#e9f2f6;margin:0;font:16px/1.53 system-ui,sans-serif}main{max-width:1070px;margin:auto;padding:2rem 5%}header,nav,.legend{display:flex;align-items:center;gap:18px;flex-wrap:wrap}header{border-bottom:1px solid #324154;padding-bottom:18px}header b{margin-right:auto}a{color:#89e5de;text-underline-offset:.2em}h1{font:normal clamp(38px,5.1vw,64px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:28px 0 14px}p{color:#bed0df;max-width:74ch;margin:12px 0 22px}button{color:#c6d9e8;padding:10px 15px;border:1px solid #45576e;border-radius:22px;background:transparent;font:inherit;cursor:pointer}button[aria-pressed=true]{background:#8ee9dc;border-color:#8ee9dc;color:#0b2132}button:focus-visible{outline:3px solid orange}nav{gap:8px}article{display:grid;grid-template-columns:30% auto;background:#101e2e;border-radius:14px;align-items:center;gap:20px;padding:22px;margin-top:18px}svg{max-width:260px;display:block;margin:auto}h2{font-size:21px;margin:0 0 12px}.bar{display:grid;grid-template-columns:9em 1fr 5em;gap:8px;align-items:center;margin:15px 0;font-size:15px}.bar b{text-align:right;font:15px ui-monospace,monospace}.track{background:#25384d;border-radius:4px;overflow:hidden}.track div{height:13px;border-radius:4px}.legend,small{font-size:14px;color:#b1c6dc}strong{color:#8ee9dc}footer{margin-top:24px;border-top:1px solid #324154;padding:20px 0}#note{margin-bottom:0}#detail{color:#ffcb88}#result{color:#eaf3ff}
+@media(max-width:700px){main{padding:18px}article{grid-template-columns:1fr;padding:14px;gap:8px}svg{width:164px}.bar{font-size:13px;grid-template-columns:7.7em 1fr 4.7em}.bar b{font-size:13px}header{gap:10px;font-size:14px}button{font-size:14px;padding:9px 11px}}
+</style>
+<main><header><b>S² &nbsp; / &nbsp; 5.4.0</b><a href="../lineage/index.html#R">Atlas</a><a href="../response/index.html">Earlier test</a><a href="README.md">Methods</a><a href="../STATUS.md">Status</a></header>
+<h1>Where does the memory reside?</h1>
+<p>Send the same smooth pulse through two bands in opposite orders. Later, replace selected regions with a reference preparation. Which regions reproduce the response to a second probe?</p>
+<nav aria-label="Choose a measurement"><button aria-pressed="true">Radius along the path</button><button>Current and work</button><button>Full 3D test</button></nav>
+<section aria-live="polite">
+<article>
+<svg viewBox="0 0 240 232" role="img" aria-label="Schematic cross section of three nested regions. Boundaries are smoothed.">
+<circle cx="120" cy="116" r="112" fill="#243751" stroke="#688db7" stroke-dasharray="3 4"/><circle cx="120" cy="116" r="84" fill="#22546a" stroke="#67b6da"/><circle cx="120" cy="116" r="52" fill="#175753" stroke="#8ee9dc" stroke-width="2"/>
+<g fill="white" text-anchor="middle" font-family="system-ui" font-size="15"><text x="120" y="24">Exterior</text><text x="120" y="53">Layer</text><text x="120" y="121">Core</text></g></svg>
+<div><h2 id="title"></h2><small id="scope"></small><div id="bars"></div><small>Relative error against the full signal. Lower is closer.</small></div>
+</article><p id="result"></p><p id="detail"></p></section>
+<footer><strong>Evidence before the intervention</strong><p id="note"></p>
+<p>The circles show the measurement regions schematically. They do not show the actual field. These measurements do not establish continuous identity, a conserved species or an isolated object.</p>
+<a href="summary.json">Numbers</a> &nbsp; · &nbsp; <a href="check.py">Recompute</a></footer>
+</main>
+<script type="application/json" id="records">{
+  "order": {
+    "g1": {
+      "minimum": 60,
+      "radius": 0.3099496216769577,
+      "shape": 0.04766216572275073
+    },
+    "g2": {
+      "minimum": 68,
+      "radius": 0.2887374140729517,
+      "shape": 0.04732366281342204
+    }
+  },
+  "probe": {
+    "U": {
+      "1": 0.6405793987484694,
+      "2": 1.1080785361092962,
+      "4": 0.7804615866285947,
+      "7": 0.0,
+      "1+2": 0.2562273983973636,
+      "sum": 0.048868573591438945
+    },
+    "R_loop": {
+      "1": 1.8255126801957484,
+      "2": 0.9503502280135031,
+      "4": 1.2175452142456835,
+      "7": 0.0,
+      "1+2": 1.6969090857011586,
+      "sum": 1.8722348560767499
+    },
+    "W10": {
+      "1": 0.5523326439692366,
+      "2": 1.5757812714215074,
+      "4": 0.973527815060529,
+      "7": 0.0,
+      "1+2": 0.16390294029988806,
+      "sum": 0.014245266610578943
+    },
+    "Pz10": {
+      "1": 0.2887144740697503,
+      "2": 0.8615546244573881,
+      "4": 1.2181030354982847,
+      "7": 0.0,
+      "1+2": 0.30344085380395036,
+      "sum": 0.028237270441877578
+    },
+    "Q3_noether10": {
+      "1": 0.5534271453082762,
+      "2": 1.062979245762695,
+      "4": 0.7978142084259738,
+      "7": 0.0,
+      "1+2": 0.2288579940533784,
+      "sum": 0.045279765882289526
+    }
+  },
+  "axial": {
+    "axis20": {
+      "R1": {
+        "1": 0.3225814669039727,
+        "2": 1.0149016240122262,
+        "3": 0.022624958681942604,
+        "4": 1.0268699972930055,
+        "5": 0.3116315033088114,
+        "6": 0.9988554157532112,
+        "7": 0.0,
+        "sum": 0.28237270363564815
+      },
+      "R2": {
+        "1": 0.20661106896102946,
+        "2": 1.0196607250559961,
+        "3": 0.024939558603465545,
+        "4": 1.0329182886762769,
+        "5": 0.2006373621599731,
+        "6": 0.9794756499953515,
+        "7": 0.0,
+        "sum": 0.18395955888531787
+      },
+      "U": {
+        "1": 1.0042132356641245,
+        "2": 1.4107209945608228,
+        "3": 0.2786068219659141,
+        "4": 0.7859767709293822,
+        "5": 0.9703414571306858,
+        "6": 1.272436296070273,
+        "7": 0.0,
+        "sum": 0.07996799079570188
+      },
+      "W": {
+        "1": 0.6896616656255105,
+        "2": 1.594828781284611,
+        "3": 0.22142397073355147,
+        "4": 1.0212948873544871,
+        "5": 0.7689714045495599,
+        "6": 1.5496791200144897,
+        "7": 0.0,
+        "sum": 0.019604680750504963
+      },
+      "Pz": {
+        "1": 0.5363215664247445,
+        "2": 0.8052560002974806,
+        "3": 0.2670317273245277,
+        "4": 1.1863301375454147,
+        "5": 0.5820922976211211,
+        "6": 0.9613000677101837,
+        "7": 0.0,
+        "sum": 0.036046028004454916
+      },
+      "Q3": {
+        "1": 0.8884712149549725,
+        "2": 1.3475004375625332,
+        "3": 0.2549827174503751,
+        "4": 0.7839232015371218,
+        "5": 0.8753142450590699,
+        "6": 1.1874273048124426,
+        "7": 0.0,
+        "sum": 0.07378010794267253
+      }
+    },
+    "axis15": {
+      "R1": {
+        "1": 0.18858073249208707,
+        "2": 1.1079172456004813,
+        "3": 0.024860181769656077,
+        "4": 0.9619669076054749,
+        "5": 0.1875386664577798,
+        "6": 1.1141960580791135,
+        "7": 0.0,
+        "sum": 0.15086115477066314
+      },
+      "R2": {
+        "1": 0.18554754301707693,
+        "2": 1.1147369469935156,
+        "3": 0.032534631269211606,
+        "4": 0.9555917504834073,
+        "5": 0.19887127650047304,
+        "6": 1.118194319541789,
+        "7": 0.0,
+        "sum": 0.13781862885641774
+      },
+      "U": {
+        "1": 1.0087973174656752,
+        "2": 1.4134061420883965,
+        "3": 0.27644182981238574,
+        "4": 0.788464305302652,
+        "5": 0.9723423813378408,
+        "6": 1.2804624196524885,
+        "7": 0.0,
+        "sum": 0.08166813126137878
+      },
+      "W": {
+        "1": 0.6905347028030002,
+        "2": 1.5960885400744125,
+        "3": 0.22434861111706209,
+        "4": 1.022316680181497,
+        "5": 0.7704465711674595,
+        "6": 1.550841859998922,
+        "7": 0.0,
+        "sum": 0.019500085940716706
+      },
+      "Pz": {
+        "1": 0.5385840784827461,
+        "2": 0.8051713604060381,
+        "3": 0.26751490457368915,
+        "4": 1.1882139270385046,
+        "5": 0.5849357519159918,
+        "6": 0.9624424106416218,
+        "7": 0.0,
+        "sum": 0.03718604931847825
+      },
+      "Q3": {
+        "1": 0.8931587371965599,
+        "2": 1.3501913566912727,
+        "3": 0.25295110856644487,
+        "4": 0.7856278240519533,
+        "5": 0.8780191786034962,
+        "6": 1.194581661328371,
+        "7": 0.0,
+        "sum": 0.07548718481484172
+      }
+    },
+    "mesh": 0.11156469664934478
+  }
+}
+</script>
+<script>
+const d=JSON.parse(document.getElementById('records').textContent), $=id=>document.getElementById(id), pct=x=>(100*x).toFixed(2)+'%', buttons=[...document.querySelectorAll('button')];
+function show(i){
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ let a=d.axial,v=i===2?d.probe.U:null;
+ let lines=i===2?[['Core',v[1]],['Layer',v[2]],['Exterior',v[4]],['Core + layer',v['1+2']],['Sum of three',v.sum]]:
+ ['axis20','axis15'].flatMap(h=>{let m=a[h][i?'U':'R1'],g=h==='axis20'?'0.20':'0.15';return [['Core · '+g,m[1]],['Both · '+g,m[3]],['Sum · '+g,m.sum]]});
+ $('title').textContent=['Radius at four shared positions','Mixed signal U at fixed times','Adding separate 3D responses'][i];
+ $('scope').textContent=['Axial · z = 37, 38, 39, 40 · two meshes','Axial · t = 44–56 · two meshes','Cartesian · t = 44–56 · one mesh'][i];
+ let max=Math.ceil(10*Math.max(...lines.map(l=>l[1])))/10;
+ $('bars').innerHTML=lines.map(([k,x])=>'<div class="bar"><span>'+k+'</span><div class="track"><div style="width:'+100*x/max+'%;background:'+(x<=.10?'#8ee9dc':'#89a5ef')+'"></div></div><b>'+pct(x)+'</b></div>').join('');
+ $('result').textContent=['Transplanting the core and layer together reproduces the radius contrast within 3% on each mesh. Adding three separate responses misses the 10% test.','For U = Q₃ − 4W/15 the same joint transplant misses by about 28%. Only the full transfer meets 10% among seven actual transfers. The sum of three separate responses also meets 10%.','Adding three independent responses reproduces U within 5%. The same operation misses the fixed-time radius contrast by '+pct(d.probe.R_loop.sum)+'. The origin of the response depends on what is measured.'][i];
+ $('detail').textContent=i===2?'No joint core and layer transfer was run in this 3D series. A sum cannot measure the interaction between regions.':'Both = core and layer moved together. Sum = three separate responses. The full radius signals differ by '+pct(a.mesh)+' across meshes. The 10% criterion applies within each mesh.';
+}
+buttons.forEach((b,i)=>b.onclick=()=>show(i));show(0);
+$('note').textContent='In a separate 3D test, all 11 pulse starts show crossings at 23 recorded times. At t = 52 one order gives a larger radius by '+pct(d.order.g1.radius)+' and '+pct(d.order.g2.radius)+' on the two grids. The timing and band positions matter.';
+</script>
+<script>
+if(location.hostname==='zalivar71.github.io' && location.pathname.startsWith('/determinantal-s2-sigma-model/')){
+ const root='/determinantal-s2-sigma-model/';
+ function sources(el){
+  for(const a of el.querySelectorAll('a[href]')){
+   const u=new URL(a.href,location.href);
+   if(u.origin===location.origin && u.pathname.startsWith(root) && /[.](md|py|json|cpp|txt|png)$/.test(u.pathname)){
+    a.href='https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.4.0/'+u.pathname.slice(root.length)+u.hash;
+   }
+  }
+ }
+ sources(document);
+ new MutationObserver(list=>{
+  for(const event of list){
+   if(event.type==='attributes')sources(event.target.parentElement||document);
+   else if(event.addedNodes.length)sources(event.target);
+  }
+ }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['href']});
+}
+</script>
+</html>

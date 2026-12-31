@@ -57,7 +57,7 @@ if(location.hostname==='zalivar71.github.io' && location.pathname.startsWith('/d
   for(const a of el.querySelectorAll('a[href]')){
    const u=new URL(a.href,location.href);
    if(u.origin===location.origin && u.pathname.startsWith(root) && /[.](md|py|json|cpp|txt|png)$/.test(u.pathname)){
-    a.href='https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.3.0/'+u.pathname.slice(root.length)+u.hash;
+    a.href='https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.4.0/'+u.pathname.slice(root.length)+u.hash;
    }
   }
  }
