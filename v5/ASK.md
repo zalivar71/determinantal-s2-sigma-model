@@ -1,8 +1,16 @@
 # Choose one question
 
+**Additional question with data.** Which part of the state has to change to reverse a later impulse? Keep the smooth and prepared starts separate. This worked comparison is outside the isolated question set. [Explore](response/index.html) · [Methods and controls](response/README.md)
+
+**Independent problem 19.** Run `python3 -IBS -O ask.py origin --blind` inside v5. Keep the output separate from the [worked test](BLIND/origin.md).
+
+**Independent problem 18.** Run `python3 -IBS -O ask.py transfer --blind` and give only the output to a fresh reader. After the attempt open [matched exteriors](BLIND/transfer/README.md).
+
+**Independent problem 17.** Run `python3 -IBS -O ask.py variation --blind` and give only its output to a new reader. Compare the [worked note](BLIND/variation/README.md) after the attempt.
+
 **5.1 · Diversity and internal structure.** [New evidence](diversity/README.md) · [Independent task](diversity/question.md) · [Verification scope](diversity/README.md#contrast). The historical inventory below keeps its original scope.
 
-For the new moving-line exercise send only [the standalone question](encounters/question.md) to a fresh reader. This file is separate from the sixteen command-line prompts.
+For the new moving-line exercise send only [the standalone question](encounters/question.md) to a fresh reader. This file is separate from the eighteen command-line prompts.
 
 Use Python 3.10 or later from the directory containing this file. No network or third-party packages are needed for the guide. Use the first pair of commands to select a question for another reader.
 
@@ -19,7 +27,7 @@ python3 -IBS -O ask.py 2.5 --blind
 
 Send only the printed text to a fresh reader with no access to the repository or prior discussion. Without Python, concatenate [the common problem](BLIND_START/README.md) and [one task](BLIND_START/2.5.md). Record the input, the attempted argument and the first missing step before revealing any comparison. A challenge specifies a mathematical family. It tests recovery of consequences within that family. It cannot certify that the reader would independently have selected the action, the family or the research question.
 
-There are sixteen reviewed prompts across eleven volumes. The special key `ring` asks for a moving-domain balance and a measurement design. It supplies no numerical map. The prompts can be narrower than the corresponding worked sections. An unsupported key fails explicitly in this mode. If an interpretation or worked answer was already visible, report an informed reconstruction.
+There are eighteen reviewed prompts across eleven volumes. The special key `ring` asks for a moving-domain balance and a measurement design. It supplies no numerical map. The prompts can be narrower than the corresponding worked sections. An unsupported key fails explicitly in this mode. If an interpretation or worked answer was already visible, report an informed reconstruction.
 
 ## Pick a task without a terminal
 

@@ -1,6 +1,8 @@
 # Ten current reviews and their published texts
 
-[5.2.0 · Edition status](STATUS.md) · All ten current reviews cover the working set through 871. Version links below identify historical publications only.
+**5.3.0 · Matter and its environment** · [Status through study 946](environment/EVIDENCE.md) · [Compare the records](environment/index.html) · [Independent question 19](ASK.md)
+
+[5.3.0 · Edition status](STATUS.md) · All ten current reviews cover the working set through 946. Version links below identify historical publications only.
 
 Each file opens with a review and retains a historical text. Older assertions, names, open problems and announcements belong to their dated versions. Use the review before quoting them as current results. Numbers in this series differ from the eleven mathematical volumes. The [original hashes](versions.json) and [section ledger](legacy-review.json) keep the published articles traceable.
 

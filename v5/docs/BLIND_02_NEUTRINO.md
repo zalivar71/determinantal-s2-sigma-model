@@ -3,10 +3,18 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.2.0**  
+**Working review · 31 December 2026 · 5.3.0 · through 946**
+
+An ordered pair of transitions can change a probe signal. Inferring a mass spectrum still requires independently calibrated splittings. [Response tests](../response/README.md)
+
+An internal current can reveal two inputs under controlled symmetry. A species-specific interaction rate is still missing. [Evidence and scope](../environment/EVIDENCE.md) · [Test](../BLIND/origin.md)  
 [Full published edition 4.0](https://doi.org/10.5281/zenodo.25009555) · [All editions](https://doi.org/10.5281/zenodo.24792304)
 
-**Current result · 5.2.0 · through 871.** An orientation-sensitive signal can remain after a passing front. A weak input can deflect an expanding receiver. The centre velocity alone does not establish localized transport.
+**[Earlier transfer comparison](../environment/COMPARISON.md)** · A nearly empty inner window can coexist with a positive outgoing signal. In the one-dimensional front test, less than 0.5% remains inside either central interval even though the ratio exceeds 54.
+
+**Environment supplement.** A smooth neutral pulse can empty a small aperture by linear dispersion. Measure its translation, growing width and flux before treating the loss as decay. No weak-interaction identity follows from neutrality. [Assumptions, measurements and checks](../environment/README.md).
+
+**Current result at the 5.2.0 baseline · through 871.** An orientation-sensitive signal can remain after a passing front. A weak input can deflect an expanding receiver. The centre velocity alone does not establish localized transport.
 
 **How to check it.** Compare the input alone, receiver alone, joint run and exterior. Match the energy and momentum of a control wave and change the background realization. The background sensitivity in S is a methodological control from another preparation.
 

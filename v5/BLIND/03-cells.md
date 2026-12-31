@@ -1,10 +1,18 @@
 # S2D-03 · Periodic cells and exchange
 
-### Reading through 871 · Does repetition in a periodic cell count as return?
+### Reading through 946 · Does repetition in a periodic cell count as return?
+
+At fixed geometry, degree d and minimum work 4πdL, the periodic cell retains 4d transverse zero modes. Only one additional real pair can approach zero frequency across the minimizing family. A bound uniform under enlargement needs a separate estimate.
 
 In a box of side L the first possible geometric path from a copy of an input at separation d to a receiver has length at least L − d − r_in − r_read along the separation axis when the nearest copy lies on that axis. Subtract the receiver radius, not the radius of another input. At speed bounded by one, L = 48, d = 20, r_in = 5 and r_read = 6 leave only 17 time units of guaranteed geometric separation on this path.
 
 The estimate requires compact support and bounds for every other path. It gives no size for a possible contamination. Refining a grid at the same L cannot test this effect. Compare an enlarged domain at the same mesh spacing and keep a separate step-size test. In a periodic volume the complementary cut contributes to a half-volume balance. Increase the period at fixed spacing before assigning the sign to either source.
+
+Mean stress and total work need separate controls. A periodic sample does not specify a unique exterior. [Joint-origin test](origin.md)
+
+**[Transfer test](transfer/README.md)** · Split the outgoing work into disjoint bands. Compare the number of bands with the number of initial maxima.
+
+**Environment supplement.** In a periodic volume the integrated axial density is conserved. A drifting mean in a fixed cell requires a balance check. Spatial cancellation of an oriented sum does not imply a small local squared magnitude. [Derivation and scope](variation/README.md).
 
 [Common input and balances](base/CORE.md) · [Calculations](base/NUMERICS.md) · [All studies](studies.md) · [Nine records](records.md)
 

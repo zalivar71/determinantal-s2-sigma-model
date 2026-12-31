@@ -1,6 +1,6 @@
 # 3 · Why the wave travels
 
-**5.2.0** · [Coverage through 871](../v5/STATUS.md) · [Ten topic reviews](../v5/HISTORY.md) · [Independent questions](../v5/ASK.md) · [Passports](../v5/lineage/README.md)
+**5.3.0 · release** · [Status](../v5/STATUS.md) · [Compare the observations](../v5/environment/index.html) · [Recompute](../v5/environment/EVIDENCE.md)
 
 [Home](../README.md) · [Previous · Experiments](experiments.md) · [Next · Mathematical collection](../v5/BLIND/README.md)
 

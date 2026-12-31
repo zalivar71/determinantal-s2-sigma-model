@@ -1,10 +1,12 @@
+> Portable reading copy for 5.3.0. Two machine-specific links now point to the local verifier. The statement, numerical certificate and calculation are unchanged. The [original text](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.2.0/predictions/2026-12-06-proton-electron-mass-ratio-drift/FROZEN_PREDICTION_PROTON_ELECTRON_DRIFT_2026_12_06.md) has SHA-256 `0214d3d43a695160ceae631e0fd76d7a130875832759e3c75706c273d6039b01`. The original manifest has SHA-256 `d770c68538e7d91e05d59ab16f854bbe74186fd6ba5deffce4de4ede4db62969`. The adjacent manifest covers this copy.
+
 # Preregistered & Frozen Falsifiable Prediction Record: Positive Present-Epoch Drift of the Proton-to-Electron Mass Ratio ($\dot\mu/\mu > 0$)
 
 **Author:** Zuikov, Vladimir (Independent Researcher; ORCID `0009-0006-5973-0085`)  
 **Frozen Timestamp:** `2026-12-06T20:31Z` (`2026-12-06 23:31 MSK`) · **Version:** `1.0-frozen` · **License:** `CC-BY-4.0`  
 **Model:** Potential-free determinantal $S^2$ sigma model $\mathcal{L}_\alpha(N, \partial N) = -[F_\alpha(D) - F_\alpha(b)]$, $F_\alpha(D) = (\sqrt{D} + \alpha D)/(1 + 2\alpha)$  
 **Canonical Repository:** [`https://github.com/zalivar71/determinantal-s2-sigma-model`](https://github.com/zalivar71/determinantal-s2-sigma-model)  
-**Verification Bundle:** [`scratch/frozen_prediction_mu_drift_2026_12_06/`](file:///Users/zalivar/.gemini/antigravity/brain/03b5d400-32c4-477a-99d3-bab496e84eac/scratch/frozen_prediction_mu_drift_2026_12_06) (`verify_frozen_prediction.py`, `prediction_certificate.json`, `SHA256SUMS_PREDICTION.txt`)
+**Verification Bundle:** [the local verification bundle](verify_frozen_prediction.py) (`verify_frozen_prediction.py`, `prediction_certificate.json`, `SHA256SUMS_PREDICTION.txt`)
 
 > **Epistemic Status Note:** This record is intentionally kept **separate** from the pure-PDE monograph *Paper XLIII* (which consolidates only sealed Experimenter 3 PDE packages `150–153`). It freezes—before next-generation experimental measurements—the signed numerical prediction and concrete falsification protocols arising from two distinct channels of the determinantal $S^2$ program: **Channel A** (space-memory instanton freeze-out, conditional on dynamical emergence of the non-Markovian Coulomb phase inside pure local $\mathcal{L}_\alpha$) and **Channel B** (exact classical Milne rotor spindown floor, already established in sealed PDE Package 153).
 
@@ -90,7 +92,7 @@ yielding the memory-relaxation timescale $\tau_{\mathrm{mem}} = \tau_{\mathrm{UV
 
 ## 4. Cryptographic Verification
 
-From [`scratch/frozen_prediction_mu_drift_2026_12_06/`](file:///Users/zalivar/.gemini/antigravity/brain/03b5d400-32c4-477a-99d3-bab496e84eac/scratch/frozen_prediction_mu_drift_2026_12_06):
+From [the local verification bundle](verify_frozen_prediction.py):
 ```sh
 shasum -a 256 -c SHA256SUMS_PREDICTION.txt
 PYTHONDONTWRITEBYTECODE=1 python3 -B -O verify_frozen_prediction.py

@@ -1,4 +1,4 @@
-# 147 numerical studies after 724
+# 222 numerical studies after 724
 
 [Diversity and internal structure](../diversity/README.md) · Follow the missing-motion question through 785, 794 and 795–798. Compare the weak wave histories in 787 and 790–792 separately.
 
@@ -167,3 +167,78 @@ These are guides to specific constructions. Each row opens the actual numerical 
 | 869 | Follow the circle of equal rates after an edge passes. | [Code](studies/s869.py) | [Data](studies/s869.json) |
 | 870 | Test orientation at nearly minimal cost with increasing size. | [Code](studies/s870.py) | [Data](studies/s870.json) |
 | 871 | Reverse the moment in one outgoing part. | [Code](studies/s871.py) | [Data](studies/s871.json) |
+| 872 | Opposite changes in two outputs on one wave. | [Code](studies/s872.py) | [Data](studies/s872.json) |
+| 873 | Separation cost with arbitrarily many parts. | [Code](studies/s873.py) | [Data](studies/s873.json) |
+| 874 | A free change of medium. | [Code](studies/s874.py) | [Data](studies/s874.json) |
+| 875 | Quantities left by phase averaging. | [Code](studies/s875.py) | [Data](studies/s875.json) |
+| 876 | Duration of a joint minimum in a bounded volume. | [Code](studies/s876.py) | [Data](studies/s876.json) |
+| 877 | Finite residual and complete transfer in a limit. | [Code](studies/s877.py) | [Data](studies/s877.json) |
+| 878 | Moving a distinction into a new region. | [Code](studies/s878.py) | [Data](studies/s878.json) |
+| 879 | When spreading lowers the cost of motion. | [Code](studies/s879.py) | [Data](studies/s879.json) |
+| 880 | What slow exterior rotations cannot identify. | [Code](studies/s880.py) | [Data](studies/s880.json) |
+| 881 | Transient rotation and internal motion. | [Code](studies/s881.py) | [Data](studies/s881.json) |
+| 882 | Different internal patterns with equal outgoing work. | [Code](studies/s882.py) | [Data](studies/s882.json) |
+| 883 | Leaving an inclined equator. | [Code](studies/s883.py) | [Data](studies/s883.json) |
+| 884 | Cost within a latitude band. | [Code](studies/s884.py) | [Data](studies/s884.json) |
+| 885 | Density, mean stress and internal motion. | [Code](studies/s885.py) | [Data](studies/s885.json) |
+| 886 | Which side an expanding configuration reaches. | [Code](studies/s886.py) | [Data](studies/s886.json) |
+| 887 | Late crossings under isotropic expansion. | [Code](studies/s887.py) | [Data](studies/s887.json) |
+| 888 | Two separate inputs after the edges pass. | [Code](studies/s888.py) | [Data](studies/s888.json) |
+| 889 | Equal mechanical data and different residence histories. | [Code](studies/s889.py) | [Data](studies/s889.json) |
+| 890 | Directional constraints on a finite residual. | [Code](studies/s890.py) | [Data](studies/s890.json) |
+| 891 | Distinguishable components in a dispersing volume. | [Code](studies/s891.py) | [Data](studies/s891.json) |
+| 892 | Two time scales in one outgoing distribution. | [Code](studies/s892.py) | [Data](studies/s892.json) |
+| 893 | Separate contributions from a single smooth bump. | [Code](studies/s893.py) | [Data](studies/s893.json) |
+| 894 | Resolving layers after one encounter. | [Code](studies/s894.py) | [Data](studies/s894.json) |
+| 895 | Order information through a planar strip. | [Code](studies/s895.py) | [Data](studies/s895.json) |
+| 896 | Passage through a rotating profile. | [Code](studies/s896.py) | [Data](studies/s896.json) |
+| 897 | Minimum cost as the available region grows. | [Code](studies/s897.py) | [Data](studies/s897.json) |
+| 898 | Comparison with a moving nonuniform reference. | [Code](studies/s898.py) | [Data](studies/s898.json) |
+| 899 | Two sections of a local return. | [Code](studies/s899.py) | [Data](studies/s899.json) |
+| 900 | Exterior requirements from two measurements. | [Code](studies/s900.py) | [Data](studies/s900.json) |
+| 901 | What travels with the internal moment. | [Code](studies/s901.py) | [Data](studies/s901.json) |
+| 902 | Axial excess after exchanging two inputs. | [Code](studies/s902.py) | [Data](studies/s902.json) |
+| 903 | Mean stress in a free periodic cell. | [Code](studies/s903.py) | [Data](studies/s903.json) |
+| 904 | Minimum work in a freely crossed layer. | [Code](studies/s904.py) | [Data](studies/s904.json) |
+| 905 | Cost of exporting three vectors with small field changes. | [Code](studies/s905.py) | [Data](studies/s905.json) |
+| 906 | Placing an outer portion of one output. | [Code](studies/s906.py) | [Data](studies/s906.json) |
+| 907 | Column permutations and mean stress. | [Code](studies/s907.py) | [Data](studies/s907.json) |
+| 908 | Equality for all times at zero momentum. | [Code](studies/s908.py) | [Data](studies/s908.json) |
+| 909 | Residual work after loss of a polar line. | [Code](studies/s909.py) | [Data](studies/s909.json) |
+| 910 | Axial readings during a gap. | [Code](studies/s910.py) | [Data](studies/s910.json) |
+| 911 | Comparing internal work and momentum. | [Code](studies/s911.py) | [Data](studies/s911.json) |
+| 912 | Duration of a signal and its changing support. | [Code](studies/s912.py) | [Data](studies/s912.json) |
+| 913 | Forced return to a convex ball. | [Code](studies/s913.py) | [Data](studies/s913.json) |
+| 914 | Residence and return from finite samples. | [Code](studies/s914.py) | [Data](studies/s914.json) |
+| 915 | Continuous participation in a signal. | [Code](studies/s915.py) | [Data](studies/s915.json) |
+| 916 | Two inputs in one late component. | [Code](studies/s916.py) | [Data](studies/s916.json) |
+| 917 | A two-input sign without background subtraction. | [Code](studies/s917.py) | [Data](studies/s917.json) |
+| 918 | Bound continuous residence with a moving observation ball. | [Code](studies/s918.py) | [Data](studies/s918.json) |
+| 919 | Current relative to a moving surface. | [Code](studies/s919.py) | [Data](studies/s919.json) |
+| 920 | A transverse test at a crossing. | [Code](studies/s920.py) | [Data](studies/s920.json) |
+| 921 | Order of changes in the exterior rate. | [Code](studies/s921.py) | [Data](studies/s921.json) |
+| 922 | A measurement from one side. | [Code](studies/s922.py) | [Data](studies/s922.json) |
+| 923 | Range of a transverse reading. | [Code](studies/s923.py) | [Data](studies/s923.json) |
+| 924 | Response in an expanding region. | [Code](studies/s924.py) | [Data](studies/s924.json) |
+| 925 | Radial ratios for a moving signal. | [Code](studies/s925.py) | [Data](studies/s925.json) |
+| 926 | Internal echo and a delayed return. | [Code](studies/s926.py) | [Data](studies/s926.json) |
+| 927 | Finite probe response. | [Code](studies/s927.py) | [Data](studies/s927.json) |
+| 928 | Poles and current readings. | [Code](studies/s928.py) | [Data](studies/s928.json) |
+| 929 | Information along a thread. | [Code](studies/s929.py) | [Data](studies/s929.json) |
+| 930 | Measurements in a thin tube. | [Code](studies/s930.py) | [Data](studies/s930.json) |
+| 931 | Excursions in a meridian. | [Code](studies/s931.py) | [Data](studies/s931.json) |
+| 932 | Motion shared by admissible decompositions. | [Code](studies/s932.py) | [Data](studies/s932.json) |
+| 933 | Separating late response from delay. | [Code](studies/s933.py) | [Data](studies/s933.json) |
+| 934 | Interior contributions in a rotating exterior. | [Code](studies/s934.py) | [Data](studies/s934.json) |
+| 935 | Exchanging interiors across a matching layer. | [Code](studies/s935.py) | [Data](studies/s935.json) |
+| 936 | Residence and sensitivity of a response. | [Code](studies/s936.py) | [Data](studies/s936.json) |
+| 937 | Transport of a response in a travelling profile. | [Code](studies/s937.py) | [Data](studies/s937.json) |
+| 938 | Single sites and ordered pairs of sites. | [Code](studies/s938.py) | [Data](studies/s938.json) |
+| 939 | Transmission through two profiles. | [Code](studies/s939.py) | [Data](studies/s939.json) |
+| 940 | Reading two finite budgets. | [Code](studies/s940.py) | [Data](studies/s940.json) |
+| 941 | Quadratures in a fixed window. | [Code](studies/s941.py) | [Data](studies/s941.json) |
+| 942 | When two media give identical readings. | [Code](studies/s942.py) | [Data](studies/s942.json) |
+| 943 | Limits on weak localized recurrence. | [Code](studies/s943.py) | [Data](studies/s943.json) |
+| 944 | Speed bounds for rigid translation. | [Code](studies/s944.py) | [Data](studies/s944.json) |
+| 945 | Resolving the order of two transitions. | [Code](studies/s945.py) | [Data](studies/s945.json) |
+| 946 | A spectral gap above cell zero modes. | [Code](studies/s946.py) | [Data](studies/s946.json) |

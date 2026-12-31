@@ -1,6 +1,6 @@
 # What changed after study 798?
 
-**5.2.0** · [Explore the family tree](../lineage/index.html) · [Read the 16 passports](../lineage/README.md) · [How the evidence was checked](../lineage/METHOD.md)
+**5.3.0** · [Explore the family tree](../lineage/index.html) · [Read the 17 passports](../lineage/README.md) · [How the evidence was checked](../lineage/METHOD.md)
 
 [Laboratory](README.md) · [Study programs](../encounters/INDEX.md) · [Field atlas](../diversity/README.md)
 

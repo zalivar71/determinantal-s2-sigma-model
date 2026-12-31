@@ -1,6 +1,8 @@
 # 5 · Check one claim, then the whole edition
 
-**5.2.0** · [Coverage through 871](../v5/STATUS.md) · [Ten topic reviews](../v5/HISTORY.md) · [Independent questions](../v5/ASK.md) · [Passports](../v5/lineage/README.md)
+From the repository root run `python3 -IBS -O v5/response/check.py` to recompute [five measurements](../v5/response/README.md) from saved traces. [Change the radius](../v5/response/index.html) and compare the signs. The numerical evolution that generated the traces is a separate task.
+
+**5.3.0 · release** · [Status](../v5/STATUS.md) · [Compare the observations](../v5/environment/index.html) · [Recompute](../v5/environment/EVIDENCE.md)
 
 **Field atlas** · [Explore five families](../v5/diversity/README.md) · [Try one question without the solution](../v5/diversity/question.md) · [Test the measurements](../v5/diversity/check.py)
 
@@ -84,3 +86,7 @@ python3 -IBS -O verify_all.py --self-test-tamper
 Require exit status zero. The first command checks the edition and selected calculations. The second verifies the repository inventory, earlier benchmarks, links and rejection of altered copies. Neither proves every theorem or reruns a long GPU trajectory.
 
 If a result differs, [report](../CONTRIBUTING.md) the commit, command, environment, case, first differing time and quantity, expected and actual readings, and the first failed tolerance. A changed stopping time is itself a discrepancy.
+
+## Release checks
+
+From the repository root, use `python3 -IBS -O v5/environment/measure.py` for the edges and window comparisons. Use `python3 -IBS -O v5/encounters/replay.py 916 917` to recompute two small examples. Neither command starts a 3D solve. The separate v5 verification includes the first command.

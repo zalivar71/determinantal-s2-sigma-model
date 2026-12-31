@@ -1,10 +1,18 @@
 # S2D-07 · A unit link and its internal states · extended reading
 
-### Reading through 871 · Can an exterior variation change a global moment?
+### Reading through 946 · Can an exterior variation change a global moment?
+
+Reflection of a target component reverses orientation of the target sphere. The linking invariant of a compact map is multiplied by the square of this degree. A reversed local reading therefore need not change the global index.
 
 At fixed N, use a tangent direction e with (N × e)₃ = 0, supported outside a specified core. Remove unwanted integrated linear variations by projection in the allowed subspace. If a direction u remains with nonzero derivative of integrated H, strict convexity of H(Π + λu) and growth as the absolute parameter increases give a second intersection with the initial level. For nonzero u, strict convexity follows from C > 0 and Cauchy–Schwarz in the S metric. A change of sign of any selected moment still needs a quantitative test.
 
 In one discrete reconstruction the core up to 13.4 and the exterior from 28 were held fixed. The third spatial angular moment changed from +2711.60 to −684.71. The two current moments stayed positive. The inner sign and the sign of the whole answer different questions. This is a fixed-map construction, without a proof of spontaneous preparation. The same integrated internal vector can accompany opposite current moments on one meridional map. The map in that construction has trivial linking.
+
+Count signed windings, area integrals and linking separately. The sign of a local area integral also depends on the chosen pole. [Joint-origin test](../origin.md)
+
+**[Transfer test](../transfer/README.md)** · A signed winding on a meridian supplies no spatial linking number by itself.
+
+**Environment supplement.** Ten attempted linked histories on a single grid all fail a monitor before the late comparison. A near-integer diagnostic beyond failure cannot measure retention. Compare at the earlier common cutoff and seek independent refinement. [Derivation and scope](../variation/README.md).
 
 A nonzero homotopy class is a strong constraint. This volume asks exactly how much of a localized structure it fixes. The construction below separates its orientation from its energy, size and initial currents.
 

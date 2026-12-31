@@ -1,10 +1,18 @@
 # S2D-05 · Regular fibres, tubes and columns · extended reading
 
-### Reading through 871 · Does a missing fibre determine the work?
+### Reading through 946 · Does a missing fibre determine the work?
+
+For a sampled trace add the principal changes of argument relative to a fixed centre. A unit net turn on a finite interval gives neither closure of the path nor a second turn.
 
 For a regular target value on a compact domain, local persistence of a transverse preimage follows from the implicit function theorem. It does not bound the integral of the derivative cost on a neighbourhood. Conversely, rotate the selected target slightly beyond the range of a smooth nonconstant map into a small cap. The preimage is empty but the static gradient cost is positive somewhere.
 
 In an axial reduction archive the axis, target, two transverse components, winding convention and threshold. Separate the last detected time from the first failure of regularity. Neither an empty detector nor a failed interpolation continues the topological history across a gap. Replace the centre line by a window of fixed width before comparing infima. Passing to zero width can remove the cost being measured.
+
+An input extended through a periodic direction samples the transverse image geometry. Compact inputs need a separate comparison. [Joint-origin test](../origin.md)
+
+**[Transfer test](../transfer/README.md)** · Positive mean retention without concentration requires all three integrated directions in a bounded neighbourhood under the stated assumptions.
+
+**Environment supplement.** A regular level line may leave a finite aperture. Test its continuation on a larger region before inferring loss. At a failed edge monitor report the last admitted interval, even if a later diagram looks smooth. [Derivation and scope](../variation/README.md).
 
 A regular level, a flow tube and a periodic column describe three different structures. We derive a local velocity formula, track two exact inequalities and then solve the inverse problem in the doubly saturated degree-two class. In this chapter $`J`$ acting on a vector denotes rotation in the tangent plane. The scalar spatial moment will be written $`J_z`$.
 

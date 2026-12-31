@@ -3,10 +3,18 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.2.0**  
+**Working review · 31 December 2026 · 5.3.0 · through 946**
+
+Fifteen of 256 sampled paths complete one turn for one reference centre. The number changes with the centre. Neither action quantization nor an intrinsic spin follows. [Response tests](../response/README.md)
+
+The sign of a projected current and an oriented area both require conventions. No common action increment or outcome rule is obtained. [Evidence and scope](../environment/EVIDENCE.md) · [Test](../BLIND/origin.md)  
 [Full published edition 4.0](https://doi.org/10.5281/zenodo.25009897) · [All editions](https://doi.org/10.5281/zenodo.24792696)
 
-**Current result · 5.2.0 · through 871.** At fixed map and fixed axial angular momentum a supported lower bound on reversing a current moment costs at least 34.68% of the initial work in one discrete example.
+**[Earlier transfer comparison](../environment/COMPARISON.md)** · A choice of sign on a covering space does not fix a unit of action. The superposition rule and ℏ remain inputs of the conditional calculation.
+
+**Environment supplement.** A shifted arrival time can reverse a transfer coefficient after a common phase has been averaged. Specify phase in turns, the clock and the canonical action separately. Neither a period nor its drift sets a quantum of action. [Assumptions, measurements and checks](../environment/README.md).
+
+**Current result at the 5.2.0 baseline · through 871.** At fixed map and fixed axial angular momentum a supported lower bound on reversing a current moment costs at least 34.68% of the initial work in one discrete example.
 
 **How to check it.** The exterior perturbation in W instead allows the total axial angular momentum to change. Reconcile the tests by listing which sums are fixed. A winding of a measured projection counts turns. The integral of the canonical form still uses the original normalization.
 

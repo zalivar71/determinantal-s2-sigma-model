@@ -1,10 +1,12 @@
 # S² — The Determinantal S² Sigma Model
 
+Current response test — [methods and limits](v5/response/README.md). Run python3 -IBS -O v5/response/check.py. The prepared ring and smooth start are different trajectories.
+
+**5.3.0 · release** · [Status](v5/STATUS.md) · [Compare the observations](v5/environment/index.html) · [Recompute](v5/environment/EVIDENCE.md)
+
 [Version DOIs](README.md#citation) · [Current reviews](v5/HISTORY.md) · [Earlier monographs](docs/README.md). Treat the older claims below as historical until checked against the current review. The family tree groups forms by composition. Only time-ordered records can show a transition.
 
-**5.2.0** · [Coverage through 871](v5/STATUS.md) · [Ten topic reviews](v5/HISTORY.md) · [Independent questions](v5/ASK.md) · [Passports](v5/lineage/README.md)
-
-**5.2.0** · [Explore the family tree](v5/lineage/index.html) · [Read the 16 passports](v5/lineage/README.md) · [How the evidence was checked](v5/lineage/METHOD.md)
+**5.3.0** · [Explore the family tree](v5/lineage/index.html) · [Read the 17 passports](v5/lineage/README.md) · [How the evidence was checked](v5/lineage/METHOD.md)
 
 New in 5.2.0. Run python3 -IB -O v5/lineage/prepare.py 64 to regenerate the initial current comparison. [Local experiments](v5/reproduction/README.md) and [limits](v5/reproduction/EVIDENCE.md) supplement the 5.1 material below.
 
@@ -13,7 +15,7 @@ For 5.1.0 start with [Diversity and internal structure](v5/diversity/README.md).
 For 5.1 read v5/encounters/README.md and v5/encounters/INDEX.md. For an independent exercise provide only v5/encounters/question.md. Distinguish initial topology, line geometry, work flux and long-time evidence.
 
 > One field. One action. How much of physics follows?
-> Vladimir Zuikov · Fifth Edition · 5.2.0 based on v5.0.0
+> Vladimir Zuikov · Fifth Edition · 5.3.0 based on v5.0.0
 
 - [Illustrated introduction for readers](guide/README.md)
 - [Physical questions and missing evidence](guide/map.md)

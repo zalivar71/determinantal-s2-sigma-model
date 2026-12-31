@@ -1,6 +1,8 @@
-# Reproduction laboratory · 5.2.0
+# Reproduction laboratory · 5.3.0
 
-**5.2.0** · [Explore the family tree](../lineage/index.html) · [Read the 16 passports](../lineage/README.md) · [How the evidence was checked](../lineage/METHOD.md)
+**5.3.0** · [Compare E and O5](../environment/index.html) · [Limits and replay](../environment/EVIDENCE.md) · [Current status](../STATUS.md)
+
+**5.3.0** · [Explore the family tree](../lineage/index.html) · [Read the 17 passports](../lineage/README.md) · [How the evidence was checked](../lineage/METHOD.md)
 
 [Edition](../README.md) · [Evidence and limits](EVIDENCE.md) · [Reproduction levels](../REPRODUCIBILITY.md) · [Executable](../reproduce.py)
 
@@ -86,3 +88,5 @@ The original matched and O4 records used single-precision evolution. The new lab
 Report signed differences in work, axial excess, D and angle, plus component and link agreement on common samples. O4 has no link comparator. Its historical length, assignment, period and proximity filters remain separate [archive tests](../encounters/REPLAY.md). A successful process exit has no implication of historical equivalence. **Neither long independent evolution has been validated in this release.** There is no new GPU result. The atlas retains its earlier status.
 
 [Source fingerprints](source-hashes.json) identify antecedents of the ports. The edition manifests cover the actual distributed code. No external research checkout is needed.
+
+The [residence test](../environment/EVIDENCE.md) concerns the original four-appearance history R. The later strip comparison E uses a different exterior history.

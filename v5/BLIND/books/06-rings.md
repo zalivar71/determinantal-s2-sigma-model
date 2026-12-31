@@ -1,10 +1,18 @@
 # S2D-06 · Rings and closed currents · extended reading
 
-### Reading through 871 · Four detections or one persistent curve?
+### Reading through 946 · Four detections or one persistent curve?
+
+The weak relative-period exclusion applies to finite work on open three-space at 0 < a < 1 with uniformly small field deviations in both components, momentum deviation and spatial gradients. A small far tail alone does not meet the hypotheses.
 
 Take a = 1/4, b = √(1 − a²), g = exp(−ρ²/72 − z²/2), θ = 0.95g and φ = zg. Use N = (cos θ cos φ, cos θ sin φ, sin θ) and V = a e₃ × N − b∂zN. The third component stays below one initially. No polar circle is supplied. The interval count uses the outer detected radius above 2h, sampled every 0.4. At h = 0.12 the first samples are 25.2, 103.2, 178.8 and 255.6. At h = 0.10 they are 25.2, 102.4, 177.2 and 253.2.
 
 A window of radius 14 following the work peak holds at least 0.7829 of initial work on these two sampled histories through 288. The fourth strip has a weak boundary signal. Do not join the four detections into a continuous curve. These are reduced axial observations, without a new full evolution in the volume. An integral of angular speed counts travel. An integral of angular momentum weights the lever arm differently. Nonzero late momentum can survive finite angular travel.
+
+A line can disappear while a local scalar remains positive. Continuous residence requires a bound on the paths that avoid the boundary. [Joint-origin test](../origin.md)
+
+**[Transfer test](../transfer/README.md)** · A gap of length ten changes the last detection by at least 9.6 on the two finer grids. A zero gap gives at most 0.8.
+
+**Environment supplement.** A radial linear control at the smaller rate leaves fractions 0.000680 and 0.859643 in two apertures at the same time. Each uses its own initial work. No linked input was required for this difference. [Derivation and scope](../variation/README.md).
 
 A circle seen on a slice can be a regular fibre, a locus of high work or a contour of a current. The following three constructions isolate these meanings. We then follow a work label instead of a moving maximum.
 

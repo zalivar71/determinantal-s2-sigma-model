@@ -1,8 +1,8 @@
 # Reproduce this chapter
 
-**5.2.0** · [Run the new laboratory](../reproduction/README.md). The short experiments and optional independent FP64 attempts are separate from the archive audit below.
+**5.3.0** · [Run the new laboratory](../reproduction/README.md). The short experiments and optional independent FP64 attempts are separate from the archive audit below.
 
-The [field atlas checks](../diversity/README.md) are included in the edition audit. Use the optional numerical replay below for all 147 studies from 725 to 871.
+The [field atlas checks](../diversity/README.md) are included in the edition audit. Use the optional numerical replay below for all 222 studies from 725 to 946.
 
 [Results](README.md) · [Reasoning](DERIVATION.md) · [Study index](INDEX.md)
 
@@ -37,3 +37,5 @@ The files `O2-*.json` through `O4-*.json`, `compact-*.json`, `medium-*.json` and
 5. `pulse29.json` contains signed-probe summaries. `placement.json` retains the smaller spot trials, including rotations, both grids, amplitudes and receiver radii. `release29.json` contains the two first-moment readings and line contrasts per condition. The audit checks signs and the grid veto, using these as measurements. `kick.json` supplies the separate short response series. `line-link.json` records direct linking estimates. `linked-*.json` contain the integral series. `limits.json` includes earlier starts and failed intervals. Neither tracking nor the Whitehead integral is recomputed from full maps here.
 
 The full initial profiles, 3D space-time maps, GPU implementations and all intermediate stage arrays for these new runs are outside this archive. There is no independent replication of these histories from initial data here. An earlier [single-ring evolution](../BLIND/survival/flight/README.md) has a different scope. The viewer connects recorded vertices and omits failed samples. It does not simulate between frames or identify a line by colour.
+
+The [digest index](studies/index.json) separates the original source hashes in source from the standalone scripts in portable. The historical source keys label their corresponding examples. The portable files omit original export routines. In 918 the two source modules are combined. Reference is the required output digest. The edition audit verifies portable files and reference bytes. Regenerating the numbers is a separate command.

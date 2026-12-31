@@ -1,8 +1,12 @@
 # S² · Candidate record 01 · A travelling ring
 
-**5.2.0** · [Coverage through 871](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+**Reading a sign.** Keep the initial sign, the part of the state that controls a later probe and the fraction of work that remains separate in each passport. [Explore](response/index.html) · [Methods and controls](response/README.md)
 
-**5.2.0** · [Explore the family tree](lineage/index.html) · [Read the 16 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md)
+**How much stayed?** For R, under the causal transport assumptions, at least 54.33% of the work stays inside a moving radius of 28 throughout times 24–144. At radius 48 the bound is 51.74% throughout 0–288. At radius 14 the full interval 0–288 remains uncertified. [Recompute the bound](environment/EVIDENCE.md).
+
+**5.3.0** · [Coverage through 946](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+
+**5.3.0** · [Explore the family tree](lineage/index.html) · [Read the 17 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md)
 
 **5.1 · Diversity and internal structure.** [New evidence](diversity/README.md) · [Independent task](diversity/question.md) · [Verification scope](diversity/README.md#contrast). The historical inventory below keeps its original scope.
 

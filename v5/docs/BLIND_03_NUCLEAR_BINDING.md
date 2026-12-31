@@ -3,10 +3,18 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.2.0**  
+**Working review · 31 December 2026 · 5.3.0 · through 946**
+
+The sign-dependent impulse persists across two spatial resolutions. This finite encounter gives no binding energy. [Response tests](../response/README.md)
+
+The grazing five-input run leaves a common contour on two grids. Binding energy, lifetimes and continuous ancestry remain unknown. [Evidence and scope](../environment/EVIDENCE.md) · [Test](../BLIND/origin.md)  
 [Full published edition 4.0](https://doi.org/10.5281/zenodo.25009619) · [All editions](https://doi.org/10.5281/zenodo.24792423)
 
-**Current result · 5.2.0 · through 871.** A resolved encounter concentrates 93.98% of the work near the centre before separation. At late samples at most 0.00638% remains there. Seven other paired histories stop at numerical limits.
+**[Earlier transfer comparison](../environment/COMPARISON.md)** · The two-input construction on a line separates retention and complete departure at matched integrated work. Transverse localization and a binding energy in three dimensions remain open.
+
+**Environment supplement.** A positive difference of relative work can enter a growing region while the ordinary energy difference vanishes. Compare a composite with its separated controls using one far subtraction and matched exterior transport before quoting binding. [Assumptions, measurements and checks](../environment/README.md).
+
+**Current result at the 5.2.0 baseline · through 871.** A resolved encounter concentrates 93.98% of the work near the centre before separation. At late samples at most 0.00638% remains there. Seven other paired histories stop at numerical limits.
 
 **How to check it.** Compare the cost of the assembly to the separated infimum at fixed totals. The late lines in this example also occur in isolated controls. Their timing cannot serve as a binding energy.
 

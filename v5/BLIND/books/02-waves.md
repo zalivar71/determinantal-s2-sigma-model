@@ -1,10 +1,18 @@
 # S2D-02 · Waves, fronts and packets · extended reading
 
-### Reading through 871 · What survives a common front?
+### Reading through 946 · What survives a common front?
+
+For successive linear transfers A and B the difference between the two orders on a probe u is (BA−AB)u. A readout can annihilate this vector even when the maps fail to commute.
 
 For two disjoint inputs A and B on one exterior evaluate ΔY = Y(A,B) − Y(A,0) − Y(0,B) + Y(0,0). At leading order a small time displacement δ of a passing signal produces −δY′. Its integral over a complete front vanishes if the endpoint values agree. Its first time moment can remain nonzero by integration by parts. A peak in a restricted time window therefore needs a delayed single-input control.
 
 In the weak rotating construction with two transverse inputs, a generated common phase contributes to the slower output even without a supplied initial phase perturbation. An output that spreads can change its centre velocity. This is insufficient to identify a localized receiver. Check residence in balls of fixed size separately. The number of measured amplitudes need not equal the dimension of a propagating sector. Change the direction of observation and test the rank again.
+
+An arrival delay can change an instantaneous difference. Test a symmetry-forbidden component separately from the travel time. [Joint-origin test](../origin.md)
+
+**[Transfer test](../transfer/README.md)** · Identical angular rates along one measured direction do not settle the limit of vanishing wave number.
+
+**Environment supplement.** For two tangent modes measured at the same positive k, k times the square root of the squared frequency ratio minus one gives the magnitude of the axial density. The sign needs a separate orientation measurement. A common time conversion cancels. [Derivation and scope](../variation/README.md).
 
 The elementary exact front makes a useful control. It lets us calculate transport without scattering, demonstrate how cancellation can conceal structure and determine precisely what must change before a confined wave could be inferred.
 

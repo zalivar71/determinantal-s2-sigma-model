@@ -1,8 +1,18 @@
-# S² 5.2.0 · 31 December 2026
+# S² 5.3.0 · Matter and Its Environment
+
+**Where does a response come from?** Five new checks use saved records. A sign reversal, a smooth restart, two moving inputs, one turn of transported work and a failed reversal each have their own validity interval. There are still 17 histories and 27 forms. [Explore](response/index.html) · [Methods and controls](response/README.md)
+
+**How much stayed?** For R, under the causal transport assumptions, at least 54.33% of the work stays inside a moving radius of 28 throughout times 24–144. At radius 48 the bound is 51.74% throughout 0–288. At radius 14 the full interval 0–288 remains uncertified. [Recompute the bound](environment/EVIDENCE.md).
+
+[Status](STATUS.md) · [Atlas](environment/index.html) · [Methods](environment/EVIDENCE.md) · [Independent test](ASK.md)
+
+This release adds 75 numerical examples, three more isolated problems and a comparison across 17 passports. It includes a controlled change of the surrounding field, a grazing five-ring encounter, and two ways of preparing signs. The numerical index is continuous through 946. The analytical commentary is selective. No long 3D solve is included in the verification command. The ten historical texts and prior version identifiers are preserved. Cite the tagged GitHub release.
+
+## S² 5.2.0 · 31 December 2026
 
 [Reproduction laboratory](reproduction/README.md) · [Limits and results](reproduction/EVIDENCE.md) · [147 examples](encounters/INDEX.md)
 
-The new commands separate fresh solutions, reconstruction of initial arrays and reduction of recorded data. On both reference meshes the matched preparation reproduces the field and the two momenta byte for byte in the tested environment. The long FP64 cross-checks remain open. Studies 799–871 add 73 numerical examples to the 5.1 set. The final 19 cover current moments, repeated passages, selection effects and the dependence of a comparison on its preparation. [Explore the family tree](lineage/index.html) · [Read the 16 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md). The new audit reads reduced trajectories and tests guard times. The fourth phase turn, a five-input assembly and the independent long replay remain open. The single-field action and the seven open physical goals remain unchanged.
+The new commands separate fresh solutions, reconstruction of initial arrays and reduction of recorded data. On both reference meshes the matched preparation reproduces the field and the two momenta byte for byte in the tested environment. The long FP64 cross-checks remain open. Studies 799–871 add 73 numerical examples to the 5.1 set. The final 19 cover current moments, repeated passages, selection effects and the dependence of a comparison on its preparation. [Explore the family tree](lineage/index.html) · [Read the 17 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md). The new audit reads reduced trajectories and tests guard times. The fourth phase turn, a five-input assembly and the independent long replay remain open. The single-field action and the seven open physical goals remain unchanged.
 
 ### What can the same picture hide?
 

@@ -3,10 +3,18 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.2.0**  
+**Working review · 31 December 2026 · 5.3.0 · through 946**
+
+Reflecting a local part of both canonical variables reverses a later differential impulse in a prepared history. The complementary experiment is a symmetry partner. [Response tests](../response/README.md)
+
+The 17 passports now separate appearance, retention, passage, return and calibration. None supplies the present exterior. [Evidence and scope](../environment/EVIDENCE.md) · [Test](../BLIND/origin.md)  
 [Full published edition 4.0.1](https://doi.org/10.5281/zenodo.25010325) · [All editions](https://doi.org/10.5281/zenodo.24793340)
 
-**Current result · 5.2.0 · through 871.** A moving concentration, a detected line and a conserved integral need separate records. The same pulse produces four ring episodes on each of two grids. The moving ball keeps at least 78.29% of the initial work on sampled slices through 288.
+**[Earlier transfer comparison](../environment/COMPARISON.md)** · The endpoint of an exterior change does not specify the local state. Compare the same preparation along different histories, then change the size of the measuring region.
+
+**Environment supplement.** Track how a structure forms, crosses a changing exterior and persists after the transient. Keep its local laboratory, its distant boundary and a cosmic average distinct. The mathematical rate has no assigned epoch. [Assumptions, measurements and checks](../environment/README.md).
+
+**Current result at the 5.2.0 baseline · through 871.** A moving concentration, a detected line and a conserved integral need separate records. The same pulse produces four ring episodes on each of two grids. The moving ball keeps at least 78.29% of the initial work on sampled slices through 288.
 
 **How to check it.** Derive the canonical velocity from the Hamiltonian. Track the work peak independently of the polar set. A return of the detected radius can occur without a return of the full map.
 

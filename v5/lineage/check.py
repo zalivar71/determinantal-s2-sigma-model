@@ -142,13 +142,16 @@ def main():
     html=(root/'index.html').read_text()
     db=json.loads(html.split('id="db">')[1].split('</script>')[0])
     cards=json.loads((root/'passports.json').read_text())
-    need(cards==db['cards'] and len(cards)==len({x['code'] for x in cards})==16,'cards')
+    need(cards==db['cards'] and len(cards)==len({x['code'] for x in cards})==17,'cards')
     need(db['series']==[[round(x[0],3) for x in d['returns'][k]['rows']] for k in ('long12','long10')],'plot')
     catalog=json.loads((root/'forms.json').read_text())
     need(db['forms']==catalog and len(catalog['rows'])==27 and
          sorted(set(q['group'] for q in catalog['rows']))==list(range(6)),'families')
     for card in cards:
         need(card['answer'] in (root/'README.md').read_text() and card['limit'] in (root/'README.md').read_text(),'passport text')
+    rows=json.loads((root.parent/'BLIND/transfer/runs.json').read_text())
+    need(db['late']==[[r[2:6] for r in rows[f'r{n}_{s}_10']['rows'][-17:]] for s in ('down','up') for n in ('12','15')],'late graph')
+    need(all(len(x['medium'])==5 and x['medium'][-1].startswith('Open') for x in cards),'environment fields')
     print(json.dumps(res,indent=1))
     print('PASS reduced observations. No new time evolution.')
 if __name__=='__main__':main()

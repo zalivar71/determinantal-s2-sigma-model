@@ -1,10 +1,18 @@
 # S2D-09 · Encounters, release and memory · extended reading
 
-### Reading through 871 · Can a sign pass without net work transfer?
+### Reading through 946 · Can a sign pass without net work transfer?
+
+For signs ordered (++ , −+ , +− , −−), the weights (1,−1,−1,1)/4 remove both single-input terms and the constant. The weights (1,−1,1,−1)/4 isolate the first input averaged over the second.
 
 For a mirror preparation the normal work current can be odd under the reflection and hence vanish on its fixed plane. A target reflection of height has determinant −1. The internal cross product transforms as an axial vector in target coordinates. Its transverse sign can compensate the spatial normal reversal. A transverse flux is therefore allowed by symmetry even when the work current is zero. This argument permits the flux and does not by itself prove it is nonzero.
 
 In a separate axial trial, equal-height inputs at ±64 on h = 0.10 again show two lines at 102.4. Each isolated run shows a line at the same sample. From 108 to 124 the share inside central radius 14 is below 0.000064. Only one of eight paired runs reaches the late interval. The symmetry argument and this trial are distinct witnesses. Two separated inputs can leave a mixed fourth harmonic in an evolving receiver. Check both single-input controls and translations of the measuring frame.
+
+With the specified reflection and target restrictions a nonzero transverse current can require both inputs. The sign alone carries no fraction of the work. [Joint-origin test](../origin.md)
+
+**[Transfer test](../transfer/README.md)** · A pair can have a local transfer root when neither isolated input has one in the stated one-dimensional construction.
+
+**Environment supplement.** Changing the approach time alone can reverse an oscillatory contribution to transferred work even when a common phase drops out. A relative sign at a single delay is insufficient evidence for a persistent interaction. [Derivation and scope](../variation/README.md).
 
 A passage can change the set of regular fibres, release a component already in the incident spectrum, or leave a measurable difference in later probes. We separate these mechanisms by inspecting the initial data and comparing fluxes on a complete time interval.
 

@@ -1,10 +1,18 @@
 # S2D-01 · Reference states and changes of frame · extended reading
 
-### Reading through 871 · Which frame carries a sign?
+### Reading through 946 · Which frame carries a sign?
+
+For a nonconstant rigid translator of finite work with rotating limit 0 < a < 1 and uniform far-field falloff of the map and first derivatives, the moving branch requires 0 < v < √(1−a²). This bound supplies no preferred speed.
 
 Use a rotating exterior of rate a about the third axis. Write U = R₃(−at)N and p = R₃(−at)Π. The cross product transforms by the same rotation. The first two components of U × p, combined as a complex number, must be multiplied by exp(iat) before summing in the fixed frame. For integrable transverse current with no boundary flux the full fixed-frame sum is constant.
 
 An exact global return after T, up to spatial translation and a height reflection of sign σ, then requires (1 − σ exp(iaT)) C₀ = 0 for initial transverse sum C₀. This condition is empty at C₀ = 0. A moving aperture needs its own flux balance. A sign measured on an aperture cannot be promoted to a new conserved integral by changing frames. At one instant two currents can have matching centre speeds and opposite intrinsic moments. Fix a common origin before comparing their first moments.
+
+An exterior rate labels the prepared data. Signed excess inside a moving region can change even after the uniform reference has returned. [Joint-origin test](../origin.md)
+
+**[Transfer test](../transfer/README.md)** · Exchange two remote profiles. Check the local return of both rate and gradient in a separate reference history.
+
+**Environment supplement.** The divergence of q(t,x)(t,x)/τ on a proper-time profile is q′ + 3q/τ. A constant laboratory rate and a conserved τ³q thus refer to different data and slicings. Identify the slice before transporting a scale. [Derivation and scope](../variation/README.md).
 
 A constant exterior, a revolving exterior and a travelling exterior give different answers to the question of what is at rest. We first calculate their local spectra, then construct a stationary modulation in one moving frame and finish with the subtraction needed for two-region measurements.
 

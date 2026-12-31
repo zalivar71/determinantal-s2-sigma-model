@@ -3,10 +3,18 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.2.0**  
+**Working review · 31 December 2026 · 5.3.0 · through 946**
+
+A prepared sign affects a later probe. The probe still contributes work in the measured window, so a long-range static law remains open. [Response tests](../response/README.md)
+
+Early transverse momentum changes sort by winding sign for extended columns. The periodic comparison uses one fitted scale. Compact shells behave differently. [Evidence and scope](../environment/EVIDENCE.md) · [Test](../BLIND/origin.md)  
 [Full published edition 4.0](https://doi.org/10.5281/zenodo.25009768) · [All editions](https://doi.org/10.5281/zenodo.24792542)
 
-**Current result · 5.2.0 · through 871.** The sign of a local excess can change through its boundary while most work stays inside. In a separate symmetric construction an internal sign crosses the dividing plane at zero net work flux.
+**[Earlier transfer comparison](../environment/COMPARISON.md)** · The alternating preparation gives opposite signs for equal and mixed inputs in two observables at time 8. The mixed work reading changes sign by time 10. Only one distance was tested.
+
+**Environment supplement.** At equal k the gapless and gapped tangent branches can measure the magnitude of the local rotation in model units. Their split decreases at high k. This does not identify two observed light polarizations or a source of long-range charge. [Assumptions, measurements and checks](../environment/README.md).
+
+**Current result at the 5.2.0 baseline · through 871.** The sign of a local excess can change through its boundary while most work stays inside. In a separate symmetric construction an internal sign crosses the dividing plane at zero net work flux.
 
 **How to check it.** Integrate the current on the moving boundary and measure the mask translation separately. Compare the opposite projections in rotating and fixed coordinates. A sign-dependent outgoing impulse is distinct from a persistent force.
 

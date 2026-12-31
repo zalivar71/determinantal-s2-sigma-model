@@ -59,3 +59,7 @@ The [reader record](PASSPORT.md) separates axial and unrestricted calculations. 
 ## Starting the field instead of replaying the measurements
 
 For the three-dimensional ring, the [driver](BLIND/survival/flight/README.md) builds the data from a supplied profile and evolves the field. The short smoke run checks the numerical path on a smaller grid. Full integrations are optional and expensive. The standard verification command checks stored trajectories and the arithmetic of the comparison. The profile optimization and the choice of exterior remain inputs.
+
+## Release checks
+
+From the repository root, use `python3 -IBS -O v5/environment/measure.py` for the edges and window comparisons. Use `python3 -IBS -O v5/encounters/replay.py 916 917` to recompute two small examples. Neither command starts a 3D solve. The separate v5 verification includes the first command.

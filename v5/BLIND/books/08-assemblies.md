@@ -1,10 +1,18 @@
 # S2D-08 · Composite maps and binding tests · extended reading
 
-### Reading through 871 · What would establish binding of two unequal parts?
+### Reading through 946 · What would establish binding of two unequal parts?
+
+For the fifth input both reversed histories at fixed mesh exceed the angular cutoff at 50.40. Their last admissible sample is 49.77. A count after that time would require further data.
 
 Fix the exterior, conserved totals, allowed variations and normalization. Compare the candidate cost with the infimum over admissible separated states at those totals, including any permitted loss channels. A sum of two chosen isolated costs bounds that threshold from above. Being below this sum alone does not establish a positive gap to the infimum. Even a gap against one partition leaves other partitions open.
 
 Test a free release under independent perturbations. Track separation, losses through an expanding set of observation surfaces and stability after first passage. To claim discrete levels, linearize about the established state, impose the stated regularity and radiation conditions and separate discrete modes from finite-box frequencies. Do not infer a spectrum from a single orbit. For every finite turn count a preparation can exist that later spreads. A single preparation with unbounded turn count is a different quantifier order.
+
+For a reconnection, sum the directed areas of the incoming polygons before comparison with the outgoing polygon. Proximity does not determine a partition of work. [Joint-origin test](../origin.md)
+
+**[Transfer test](../transfer/README.md)** · An upper bound on the number of disjoint regions requires both contrast and volume thresholds.
+
+**Environment supplement.** Two forms can have different stationary rate intervals. Following extrema while changing the prescribed exterior does not transport one state between the extrema. Record preparation, passage and retention separately. [Derivation and scope](../variation/README.md).
 
 For multiple components there are three distinct operations. One adds disjoint initial maps, a second compares constrained infima, and a third evolves the data across a possible merger. They have different conclusions even when the displayed integer is identical.
 

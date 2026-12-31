@@ -1,5 +1,9 @@
 # What can be checked from the small archive?
 
+**How much stayed?** For R, under the causal transport assumptions, at least 54.33% of the work stays inside a moving radius of 28 throughout times 24–144. At radius 48 the bound is 51.74% throughout 0–288. At radius 14 the full interval 0–288 remains uncertified. [Recompute the bound](../environment/EVIDENCE.md).
+
+**5.3.0** · [Compare E and O5](../environment/index.html) · [Limits and replay](../environment/EVIDENCE.md) · [Current status](../STATUS.md)
+
 [Passports](README.md) · [Tree](index.html) · [Rows](observations.json) · [Audit](check.py)
 
 Run `python3 -IBS -O check.py` from this directory. The calculation uses the Python standard library. The time series are reduced observations. Their inputs are identified by SHA-256 in the data. This archive can regenerate thresholds, intervals, shares, ratios and several falsification tests. It cannot regenerate a long trajectory from these rows. The supplied 3D short-run laboratory exercises different initial data.
@@ -85,3 +89,7 @@ At a = 0.6, L = 48, h = 0.75, dt = 0.125, initial spacing 11, use transverse lau
 ### L · Change the size of the periodic cell
 
 At a = 0.6, h = 0.75 and dt = 0.125 the separation is 20 and the magnitudes of both axial integrals are 20. Rows give time and the mixed half-volume impulse from the four sign choices. Compare the records with polar cores and with only the axial inputs. The wave-only controls are not energy matched across signs. At time 18 the two core runs give +0.008893 and −0.011211. The controls give +0.008860 and −0.011173. A change of sign with the box persists even when both polar cores are removed.
+
+## E · Two orders of the same exterior
+
+Use [the transfer calculation](../BLIND/transfer/README.md) and its [window table](../BLIND/transfer/windows.json). At gap 10 on h = 0.15 and 0.12, the last radius above 2h is seen at 44.8 and 45.2 for the lower rate ahead, 54.8 for the higher rate ahead. With no radius cutoff, the first empty frame after the last detection is 45.6 and 55.2 respectively on both grids. The sample interval is 0.4. No time of topological change is assigned to either statistic. The late axial integral and its radius dependence are separate measurements. For the other three-dimensional inputs see [the comparison and its resolution limits](../environment/COMPARISON.md).

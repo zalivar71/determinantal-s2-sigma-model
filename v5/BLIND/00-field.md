@@ -1,10 +1,18 @@
 # S2D-00 · The map and its equation
 
-### Reading through 871 · What does a single image determine?
+### Reading through 946 · What does a single image determine?
+
+A local reflection must act on the map and tangent momentum. For a smooth blend M, use M/‖M‖ wherever M is nonzero and remove the normal component of the blended momentum.
 
 Let G have the three spatial derivative columns and S = Id + GGᵀ. Write C = det S. In tangent coordinates the Hamiltonian before constant subtraction is H = √(C + ΠᵀSΠ), so V = SΠ/H. Substitution gives 1 − VᵀS⁻¹V = C/H². Thus the image and a regular time derivative determine Π uniquely. The image alone leaves an entire tangent plane at each point. Even a prescribed H leaves an ellipse for H² > C. A second linear constraint can cut that ellipse twice. At tangency or H² = C the ambiguity can disappear.
 
 To test a claim of uniqueness specify the time derivative, or prove that every remaining momentum produces the same requested output. A later observation may distinguish the two starts. At rank two the spatial derivative spans the target tangent plane. The transpose is injective there, so spatial momentum determines the tangent momentum. A fixed map alone does not.
+
+Reflection and target symmetry give two separate null tests for one internal current. Cauchy uniqueness is required on a common smooth interval. [Joint-origin test](origin.md)
+
+**[Transfer test](transfer/README.md)** · Eliminate the spatial gradient and recover the two signed momenta of equal relative work.
+
+**Environment supplement.** At a spatially uniform rate a the axial density is q = a/√(1−a²). Insert an imposed time law into the homogeneous field equation. The residual is a′/(1−a²)^(3/2). Give its source or change the initial and boundary problem. [Derivation and scope](variation/README.md).
 
 [Common input and balances](base/CORE.md) · [Calculations](base/NUMERICS.md) · [All studies](studies.md) · [Nine records](records.md)
 

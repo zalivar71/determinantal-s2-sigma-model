@@ -1,6 +1,8 @@
 # Asking a verifiable question about S²
 
-**5.2.0** · [Coverage through 871](../v5/STATUS.md) · [Ten topic reviews](../v5/HISTORY.md) · [Independent questions](../v5/ASK.md) · [Passports](../v5/lineage/README.md)
+[5.3.0-rc.2 current guide](../v5/STATUS.md). The following guide also covers earlier editions.
+
+**5.2.0** · [Earlier coverage through 871](../v5/STATUS.md) · [Ten topic reviews](../v5/HISTORY.md) · [Independent questions](../v5/ASK.md) · [Passports](../v5/lineage/README.md)
 
 Use the [fifth edition](../v5/README.md) for current claims. For a blind exercise send only the output of `python3 -IBS -O v5/ask.py pair --blind` to a fresh reader. The worked mathematical folder includes answers. Ask for the hypotheses, an independent route and the first missing step. Then compare with the [question index](../v5/QUESTIONS.md).
 

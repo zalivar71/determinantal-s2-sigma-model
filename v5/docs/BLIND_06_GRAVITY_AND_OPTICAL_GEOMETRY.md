@@ -3,10 +3,18 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.2.0**  
+**Working review · 31 December 2026 · 5.3.0 · through 946**
+
+Two-plane stress transport accounts for only part of the impulse contrast. Coupling to an arbitrary test body remains undetermined. [Response tests](../response/README.md)
+
+The periodic transverse response depends on compensating images. It cannot supply a universal interaction between compact sources. [Evidence and scope](../environment/EVIDENCE.md) · [Test](../BLIND/origin.md)  
 [Full published edition 4.0](https://doi.org/10.5281/zenodo.25009958) · [All editions](https://doi.org/10.5281/zenodo.24790699)
 
-**Current result · 5.2.0 · through 871.** The mean excess impulse at one separation keeps its sign on two meshes for one input background. A second background gives the opposite sign. Its amplitude also differs.
+**[Earlier transfer comparison](../environment/COMPARISON.md)** · Subtracting the quiet reference gives different signed displacement changes across three receivers. A universal response remains open.
+
+**Environment supplement.** An optical frequency ratio also involves the emitter and receiver standards. A supplied expansion or relaxation law needs its own derivation. A change of the propagation cone alone cannot establish metric gravity or universal free fall. [Assumptions, measurements and checks](../environment/README.md).
+
+**Current result at the 5.2.0 baseline · through 871.** The mean excess impulse at one separation keeps its sign on two meshes for one input background. A second background gives the opposite sign. Its amplitude also differs.
 
 **How to check it.** A prescribed oscillatory source can give an approximate inverse-square fit. A time delay of one outgoing wave can also create a mixed signal. Measure the receiver after passage, subtract isolated controls and test the source without driving.
 

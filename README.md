@@ -2,11 +2,17 @@
 
 **One field. One action. How much of physics follows?**
 
-**[Current release · 5.2.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.2.0)** · [Results through study 871](v5/STATUS.md) · [Interactive lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) · [Cite this version](#citation)
+**[Release 5.3.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.3.0) · Matter and Its Environment** · [Evidence through study 946](v5/STATUS.md) · [Results and limits](v5/response/README.md)
+
+[Run the response test](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/response/) · [Compare environments](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/environment/) · [Interactive lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) · [Cite this version](#citation)
 
 Imagine a unit arrow at every point in space. One equation governs how the arrows move together. Can a pulse form a ring? If the ring disappears and returns, what would tell us it is the same object?
 
 We start with a single field taking values on the unit sphere S², the determinantal action at α = 0 and flat spacetime. We specify the initial disturbance and the surrounding field. **No observed particle has been identified.** [All seven physics goals remain open.](v5/JOINT.md)
+
+**What travels with a ring?** Change the inside of a moving ring and its response can reverse. Change only the surroundings and it can keep its sign. A second experiment starts with a smooth pulse and shows how much the result depends on where we draw the boundary. [Try both tests](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/response/) · [See the numbers and limits](v5/response/README.md).
+
+[Download the full edition, pocket kit, 5.2 update or 19 independent questions](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.3.0)
 
 ## Choose a route
 
@@ -15,6 +21,14 @@ We start with a single field taking values on the unit sphere S², the determina
 | See how the field moves | [The arrows in pictures](guide/README.md) | [Try an experiment](guide/experiments.md) or [explore 27 forms](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/lineage/) |
 | Check the physics | [Field equation](guide/equation.md) and [assumptions](v5/ASSUMPTIONS.md) | [Compare the claims](guide/map.md) with [measurements](v5/BENCHMARKS.md) |
 | Repeat a calculation | [Check one number](guide/verify.md) | [Run a field experiment](v5/reproduction/README.md) or [attempt a derivation independently](v5/ASK.md) |
+
+## What changed in 5.3?
+
+**How much stayed?** For R, under the causal transport assumptions, at least 54.33% of the work stays inside a moving radius of 28 throughout times 24–144. At radius 48 the bound is 51.74% throughout 0–288. At radius 14 the full interval 0–288 remains uncertified. [Recompute the bound](v5/environment/EVIDENCE.md).
+
+Two equally costly preparations leave different return histories. The order of the second appearances was predicted on a finer grid. In a separate experiment five prepared rings leave one contour on two grids. The reversal control fails right at that transition. [Compare the evidence](v5/environment/EVIDENCE.md) or recompute it with `python3 -IBS -O v5/environment/measure.py`.
+
+[Return](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/environment/#E) · [Five rings](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/environment/#O5) · [Two sign tests](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/environment/#sign) · [91 histories](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/environment/#survey)
 
 ## What survives when a ring disappears?
 
@@ -35,7 +49,7 @@ Look for `PASS reduced observations. No new time evolution.` This checks the rec
 ## Where to look
 
 - **Introduction** · [Guide](guide/README.md) · [Lab](lab/README.md) · [Flight of a prepared ring](guide/flight.svg) · [Using AI](guide/ai.md)
-- **Results** · [16 experiment records](v5/lineage/README.md) · [Reproduction](v5/reproduction/README.md) · [Interactive reader](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/reader.html). The tree groups forms by composition. Adjacent branches imply no ancestry.
+- **Results** · [17 experiment records](v5/lineage/README.md) · [Reproduction](v5/reproduction/README.md) · [Interactive reader](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/reader.html). The tree groups forms by composition. Adjacent branches imply no ancestry.
 - **Mathematics** · [Worked derivations](v5/BLIND/README.md) include answers. For a blind attempt, start with [a question alone](v5/ASK.md).
 - **Physical interpretations** · [Current reviews of ten topics](v5/HISTORY.md) in `v5/docs/`. [Earlier monographs](docs/README.md) in `docs/` retain their historical claims.
 
@@ -64,10 +78,13 @@ Look for `PASS reduced observations. No new time evolution.` This checks the rec
 
 ## Citation
 
+For 5.3.0 cite the tagged GitHub release. Earlier DOIs refer to their respective versions.
+
 Vladimir Zuikov, *S² — The Determinantal S² Sigma Model*. Cite the version you used. [Citation metadata](CITATION.cff) · [All fifth-edition versions](https://doi.org/10.5281/zenodo.25755030)
 
 | Release | Date | Coverage | Version DOI |
 |---|---|---|---|
+| [5.3.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.3.0) | 2026-12-31 | Through 946 | GitHub tag |
 | [5.2.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.2.0) | 2026-12-31 | Through 871 | [10.5281/zenodo.25825886](https://doi.org/10.5281/zenodo.25825886) |
 | [5.1.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.1.0) | 2026-12-30 | Through 798 | [10.5281/zenodo.25807327](https://doi.org/10.5281/zenodo.25807327) |
 | [5.0.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.0.0) | 2026-12-29 | Through 724 | [10.5281/zenodo.25755031](https://doi.org/10.5281/zenodo.25755031) |

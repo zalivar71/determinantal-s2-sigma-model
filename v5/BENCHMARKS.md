@@ -1,6 +1,8 @@
 # Measurements kept outside the derivation
 
-**5.2.0** · [Coverage through 871](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+**Independence rule.** A measured atmospheric splitting used to set a scale cannot be counted again as a successful prediction. Distinct high-energy normalizations need a common calibration before comparison. A bound on cycle action does not give a quantum of action. [Explore](response/index.html) · [Methods and controls](response/README.md)
+
+**5.3.0** · [Coverage through 946](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
 
 Frozen 2026-12-03. Reported errors, intervals, limits and derived ratios have different meanings. [Full metadata](benchmarks.json) include correlations and scope. No fit is performed here.
 
@@ -39,3 +41,7 @@ Frozen 2026-12-03. Reported errors, intervals, limits and derived ratios have di
 |bell_Giustina_J|`{"value": 7.27e-06, "unit": "1", "uncertainty": {"type": "published null-tail probability bound", "p_upper": 3.74e-31}, "null_bound": 0}`|[Giustina et al. 2015](https://doi.org/10.1103/PhysRevLett.115.250401)|
 |bell_Shalm_p|`{"value": 5.9e-09, "unit": "1", "uncertainty": {"type": "null-tail p value"}, "with_setting_predictability_adjustment": 2.3e-07, "note": "smallest reported p values"}`|[Shalm et al. 2015](https://doi.org/10.1103/PhysRevLett.115.250402)|
 |bell_Storz_S|`{"value": 2.0747, "unit": "1", "uncertainty": {"type": "standard uncertainty", "sigma": 0.0033}, "null_bound": 2, "p_upper": 1e-108}`|[Storz et al. 2023](https://doi.org/10.1038/s41586-023-05885-0)|
+
+## Limits on new comparisons
+
+The periodic winding comparison uses three distances, a fitted scale and an extended source. It supplies no three-dimensional coupling for compact sources. Rotating the phase of a three-term family can preserve an algebraic ratio without selecting a spectrum. For example, take xᵢ = 1 + √2 cos(θ + 2πi/3), i = 0,1,2. Summing roots of unity gives Σxᵢ = 3 and Σxᵢ² = 6. The ratio Σxᵢ²/(Σxᵢ)² equals 2/3 for every θ. Interpreting xᵢ as nonnegative square roots restricts the allowed phases. The angle, the three states and their common scale still need an independent derivation. No new empirical benchmark is counted here.

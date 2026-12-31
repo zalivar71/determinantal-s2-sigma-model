@@ -50,5 +50,10 @@ def check(root=here):
     for i in ids:
         need(all(f'studies/s{i}.{x}' in listing and (root/f'encounters/studies/s{i}.{x}').is_file()for x in ('py','json')),('study links',i))
     need(str(last+1) in read('encounters/replay.py') and str(len(ids))+' studies' in read('encounters/REPLAY.md'),'replay')
+    db=data("encounters/studies/index.json")
+    for i in ids:
+        r=db[str(i)]
+        for name,digest in {**r["portable"],f"s{i}.json":r["reference"]}.items():
+            need(hashlib.sha256((root/"encounters/studies"/name).read_bytes()).hexdigest()==digest,("replay",i,name))
     print('PASS',tag,'10 reviews and preserved texts, 11 paired volumes, 16 open problems,',len(ids),'examples,',len(entries),'entries and',len(d['views']),'views')
 if __name__=='__main__':check()

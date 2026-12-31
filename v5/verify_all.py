@@ -133,6 +133,8 @@ def check_markup(base):
  print('PASS source markup',n,'table lines and four rejected mutations')
 
 if __name__=='__main__':
+ subprocess.run([sys.executable,'-IBS','-O',str(d/'environment/audit.py')],check=True)
+ subprocess.run([sys.executable,'-IBS','-O',str(d/'environment/check.py')],check=True)
  files()
  check_markup(Path(__file__).parent)
  if len(sys.argv)==4 and sys.argv[1] in ('--legacy','--source'):
@@ -152,4 +154,6 @@ if __name__=='__main__':
   subprocess.run([sys.executable,'-IBS','-O',str(d/'reproduce.py'),'audit'],check=True)
   req(get('lineage/forms.json')==get('diversity/catalog.json'),'family source')
   subprocess.run([sys.executable,'-IBS','-O','check.py'],cwd=d/'lineage',check=True)
-  print('PASS 5.2.0 | integrity and scoped checks only')
+  subprocess.run([sys.executable,'-IBS','-O','measure.py'],cwd=d/'environment',check=True)
+  subprocess.run([sys.executable,'-IBS','-O','check.py'],cwd=d/'response',check=True)
+  print('PASS 5.3.0 | integrity and scoped checks only')

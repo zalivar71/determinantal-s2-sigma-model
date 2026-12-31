@@ -1,6 +1,14 @@
 # S² · What changed and where to test it
 
-**5.2.0 · 31 December 2026 · through study 871.** One unit field, zero regulator, specified flat spacetime. The exterior and preparation are inputs. A named topic is a question about a candidate. No physical species has been identified.
+**New test.** At radius 12 the reflected interior reverses the prepared differential response with 0.6806% relative trace error. In the separate smooth start a cut at 14 passes 12/12 mixed tests and 0/12 direct tests. Doubling the transition width reduces the first count to 5/12. [Explore](response/index.html) · [Methods and controls](response/README.md)
+
+**Three open tests.** The fifth input joins in two resolved histories, but reversing it loses numerical validity at the transition. A second ring appearance depends on the earlier surroundings. The same work has yet to be tracked continuously. An early sign effect in extended columns still requires a matched test with two surviving compact outputs. [See the numerical comparison](environment/EVIDENCE.md) · [Recompute studies 725–946](encounters/INDEX.md).
+
+**5.3.0 · Matter and its environment** · [Status through study 946](environment/EVIDENCE.md) · [Compare the records](environment/index.html) · [Independent question 19](ASK.md)
+
+**How much stayed?** For R, under the causal transport assumptions, at least 54.33% of the work stays inside a moving radius of 28 throughout times 24–144. At radius 48 the bound is 51.74% throughout 0–288. At radius 14 the full interval 0–288 remains uncertified. [Recompute the bound](environment/EVIDENCE.md).
+
+**5.3.0 · 31 December 2026 · through study 946.** One unit field, zero regulator, specified flat spacetime. The exterior and preparation are inputs. A named topic is a question about a candidate. No physical species has been identified.
 
 [Start simply](README.md) · [Family tree](lineage/index.html) · [Passport audit](lineage/METHOD.md) · [Field experiments](reproduction/README.md) · [Independent attempts](ASK.md)
 
@@ -25,7 +33,7 @@ Read the review for the physical question. For the mathematics alone start with 
 
 The [atomic-scale question](OPEN_PROBLEMS.md#P09) depends on the [two-carrier test](BLIND/08-assemblies.md), the [source law](OPEN_PROBLEMS.md#P08) and the [action scale](OPEN_PROBLEMS.md#P11). No bound-state spectrum is supplied. Compute the threshold before looking up a target line. Use the same exterior, normalization and preparation throughout.
 
-### New checks through 871
+### Previous checks through 871
 
 [The four new records](lineage/METHOD.md) separate an initial sign, exchange across a sphere, a change of viewing window and an effect of periodic boundaries. Begin with [the sign test](lineage/prepare.py). It has a constructive answer. Whether the sign persists after free release is a separate open problem.
 
@@ -49,3 +57,5 @@ python3 -IB -O encounters/replay.py --all
 ~~~
 
 [Edition register](edition.json) · [Coverage checks](check_edition.py) · [Source examples](encounters/INDEX.md) · [Earlier versions](HISTORY.md)
+
+**Additional controls.** In 16 extended-source histories with alternating background momentum, the early signs persist with zero initial offset. A shared-position endpoint weakens the outermost E comparison. [Follow-up and cutoffs](environment/EVIDENCE.md).

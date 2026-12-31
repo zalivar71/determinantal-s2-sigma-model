@@ -1,5 +1,11 @@
 # S² · What survives?
 
+**On the map.** R denotes the smooth preparation. SR denotes a supplied ring. A localized response in one history cannot establish continuity in the other. [Explore](../response/index.html) · [Methods and controls](../response/README.md)
+
+**5.3.0** · [Compare E and O5](../environment/index.html) · [Limits and replay](../environment/EVIDENCE.md) · [Current status](../STATUS.md)
+
+**Earlier coverage.** [Changing environments](../environment/README.md) · [Worked mathematics](../BLIND/variation/README.md) · [Independent problem](../ASK.md). The published survey ends at 871. The 16 original records retain their observations. [E](index.html#E) adds an exterior exchange. Five environment questions accompany each record.
+
 [Open the offline tree](index.html) · [Measurements and assumptions](METHOD.md) · [Machine-readable passports](passports.json) · [Observations](observations.json) · [Audit](check.py)
 
 **A returning shape, a conserved total and a persistent object are three different claims.** In this edition one smooth input develops a ring four times. In a separate encounter the central concentration disperses. Both outcomes occur in a model with a rotating exterior.
@@ -14,11 +20,12 @@
 
 | Test | Preparation | Evidence | Source key |
 |---|---|---|---|
+| [E](index.html#E) | After the exterior returns | Return order | transfer |
 | [R](index.html#R) | A ring returns | Two grids | returns |
 | [M](index.html#M) | Core and surroundings | Same trajectory as R | shells |
 | [F](index.html#F) | Two return times | One grid | twins |
 | [J](index.html#J) | A meeting ends in separation | One resolved case | late |
-| [O5](index.html#O5) | A fifth input | Cutoff | five.json |
+| [O5](index.html#O5) | A fifth input | Two approaches | five.json |
 | [T3](index.html#T3) | Three lines, a knot, three lines | Recorded | paths.json |
 | [X](index.html#X) | One map, two outcomes | Two grids | matched.json |
 | [A](index.html#A) | A core with a current layer | Partial | coats.json |
@@ -31,7 +38,7 @@
 
 One smooth pulse, a = 0.25, axial symmetry. No line supplied. Step 0.12 or 0.10, time up to 288.
 
-Four separate intervals with radius above two cells. The fourth peak radius is 0.818 or 0.899, down from 2.140 or 2.226. The moving window of radius 14 retains at least 78.29% of initial work.
+Four separate intervals with radius above two cells. The fourth peak radius is 0.818 or 0.899, down from 2.140 or 2.226. The moving window of radius 14 retains at least 78.29% of initial work. Under causal transport the continuous work fraction is at least 54.33% inside radius 28 over times 24–144 and 51.74% inside radius 48 over 0–288. In a separate restart at steps 0.12 and 0.15, a cut at 14 with width 2 passes all twelve mixed tests and no direct tests.
 
 **Limit.** The central phase test resolves the first three turns only. No continuous ring identity through the gaps. A finite record cannot establish periodic motion.
 
@@ -41,7 +48,7 @@ The same moving centre, radii 10, 14 and 18. Thirteen samples after launch on ea
 
 The local transverse moment projects positively in the rotating frame. In fixed axes its projection is negative at all samples from 144 to 288. At 264 the fine grid gives −0.943 inside radius 14 and +1.943 outside, relative to the initial total.
 
-**Limit.** The sum is conserved within numerical drift. The part is not isolated. A sampling step of 24 is close to one background period. No precession frequency follows.
+**Limit.** The sum is conserved within numerical drift. The part is not isolated. A sampling step of 24 is close to one background period. No precession frequency follows. A later response alone cannot certify that the same work remained.
 
 ## F · Two return times
 
@@ -61,11 +68,11 @@ Work in the central window reaches 93.98%. On 41 samples from 108 to 124 at most
 
 ## O5 · A fifth input
 
-Two pairs and a fifth ring in a 280³ box. Prepared comparison with one orientation reversed.
+Two prepared pairs and a fifth ring. Compare the earlier direct approach with separate grazing runs at rate 0.60.
 
-One history has two lines at 40.96 and one at 41.60. Its determinant guard fails at 42.24. The reversed history fails the angle guard at 41.60.
+Direct comparison ends at 40.96. In grazing runs on 256³ and 272³ the count changes from five to three to two to one. The final contour is closer in oriented area to both predecessors together than to either alone.
 
-**Limit.** Compare only through 40.96. A reproducible five-input assembly remains open.
+**Limit.** The reversal control fails at the transition. Geometry alone does not establish a stable assembly or a share of the work from each input. With the reversed fifth input both boxes pass through 49.77 and fail the angular test at 50.40. [Inspect the new measurements](../environment/index.html#O5).
 
 ## T3 · Three lines, a knot, three lines
 
@@ -156,3 +163,19 @@ At separation 20 remove both polar cores while retaining the signed axial integr
 At time 18 removing the cores changes the reading by less than 0.4% in each box. Changing the side from 48 to 60 reverses the sign in both preparations.
 
 **Limit.** A wave crossing a cut can account for the signal. The separate input works differ. The result cannot identify a force between persistent cores.
+
+## E · After the exterior returns
+
+At rate 0.25, two distant strips exchange positions at equal initial work. Compare long and short preparations separately. The short series reaches 148 under axial symmetry.
+
+In the short series UP gives a larger first peak and a smaller second peak on both grids. At step 0.12 the second appearance starts at 110.4 versus 103.6 for DOWN. The earlier order test below covers a different interval.
+
+A second episode also occurs without strips. In seven nested windows the DOWN minus UP reading reverses by 148. Continuous identity remains open. [Inspect the new measurements](../environment/index.html#E).
+
+[Sample definitions](../BLIND/transfer/README.md) · [Scope and controls](../environment/COMPARISON.md)
+
+## Earlier measurements retained for comparison
+
+The original direct O5 comparison recorded two lines at 40.96 and one at 41.60. Its determinant guard failed at 42.24 and the reversed angle guard at 41.60. For E on the original longer plateau the radius-8 axial reading distinguished the orders at the 17 shared times from 57.6 to 64. Both final readings were positive at radius 16. [Earlier comparison](../environment/COMPARISON.md).
+
+The [residence test](../environment/EVIDENCE.md) concerns the original four-appearance history R. The later strip comparison E uses a different exterior history.

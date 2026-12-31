@@ -1,20 +1,26 @@
 # S² — The Determinantal S² Sigma Model
 
+Which part of a moving ring determines its next response? In one preparation a local reflection reverses a signal. In a separate smooth start the transfer width matters. [Explore](response/index.html) · [Methods and controls](response/README.md)
+
+**5.3.0 · Matter and its environment** · [Status through study 946](environment/EVIDENCE.md) · [Compare the records](environment/index.html) · [Independent question 19](ASK.md)
+
 **One field. One action. How much of physics follows?**
 
 *Vladimir Zuikov · Fifth Edition*
 
-**5.2.0** · [Coverage through 871](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+**5.3.0** · [Coverage through 946](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+
+**How much stayed?** For R, under the causal transport assumptions, at least 54.33% of the work stays inside a moving radius of 28 throughout times 24–144. At radius 48 the bound is 51.74% throughout 0–288. At radius 14 the full interval 0–288 remains uncertified. [Recompute the bound](environment/EVIDENCE.md).
 
 [Reproduce a field experiment](reproduction/README.md) · [First five studies and two tests](reproduction/EVIDENCE.md)
 
-[Explore the family tree](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/lineage/) · [Read the 16 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md)
+[Explore the local family tree](lineage/index.html) · [Read the 17 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md)
 
-**5.2.0** · [Release](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.2.0) · [Online reader](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/reader.html) · [Interactive atlas](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/diversity/)
+**5.3.0** · [Release](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.3.0) · [Online reader](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/reader.html) · [Interactive atlas](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/diversity/)
 
 **Diversity and internal structure** · [Field atlas](diversity/README.md) · [Offline tree](diversity/index.html) · [What the densities miss](diversity/DERIVATION.md) · [Independent question](diversity/question.md)
 
-**What can one encounter pass to another?** [Start with the evidence](encounters/README.md) · [Compare line histories](encounters/viewer.html) · [Derive the tests](encounters/DERIVATION.md) · [Studies 725–871](encounters/INDEX.md) · [Run the checks](encounters/REPLAY.md)
+**What can one encounter pass to another?** [Start with the evidence](encounters/README.md) · [Compare line histories](encounters/viewer.html) · [Derive the tests](encounters/DERIVATION.md) · [Studies 725–946](encounters/INDEX.md) · [Run the checks](encounters/REPLAY.md)
 
 [Choose one unanswered problem](ASK.md) · [Notation](NOTATION.md) · [Reproduction levels](REPRODUCIBILITY.md) · [Separate assumptions](ADDITIONAL_ASSUMPTIONS.md)
 
@@ -104,3 +110,5 @@ Unpack the complete archive. With Python 3.10 or later, from its root run
 The standard check reads local files only. It tests integrity, selected calculations, counterexamples and the consistency of the index. Independent derivations and large solver runs have their own [instructions](CHECKING.md). The interactive page runs from disk without a server. On a code hosting site use the Markdown links above.
 
 [Author and provenance](CREDITS.md) · [License](LICENSE) · [File hashes](SHA256SUMS)
+
+**Additional controls.** In 16 extended-source histories with alternating background momentum, the early signs persist with zero initial offset. A shared-position endpoint weakens the outermost E comparison. [Follow-up and cutoffs](environment/EVIDENCE.md).

@@ -1,6 +1,6 @@
 # S² field laboratory
 
-**5.2.0** · [Coverage through 871](../v5/STATUS.md) · [Ten topic reviews](../v5/HISTORY.md) · [Independent questions](../v5/ASK.md) · [Passports](../v5/lineage/README.md)
+**5.3.0 · release** · [Status](../v5/STATUS.md) · [Compare the observations](../v5/environment/index.html) · [Recompute](../v5/environment/EVIDENCE.md)
 
 [Explore the atlas](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/diversity/) · [Open the lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) · [Download the standalone HTML](https://github.com/zalivar71/determinantal-s2-sigma-model/raw/refs/heads/main/lab/index.html) · [Introduction](../guide/README.md) · [Research edition](../v5/README.md)
 

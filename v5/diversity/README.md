@@ -1,8 +1,10 @@
 # Diversity and internal structure
 
-**5.2.0** · [Rebuild the two starts](../reproduction/README.md) · [Compare the response in two regions](../reproduction/EVIDENCE.md). The original tree retains its 5.1 evidence labels.
+**5.3.0** · [Compare E and O5](../environment/index.html) · [Limits and replay](../environment/EVIDENCE.md) · [Current status](../STATUS.md)
 
-[Explore the family tree](../lineage/index.html) · [Read the 16 passports](../lineage/README.md) · [How the evidence was checked](../lineage/METHOD.md)
+**5.3.0** · [Rebuild the two starts](../reproduction/README.md) · [Compare the response in two regions](../reproduction/EVIDENCE.md). The original tree retains its 5.1 evidence labels.
+
+[Explore the family tree](../lineage/index.html) · [Read the 17 passports](../lineage/README.md) · [How the evidence was checked](../lineage/METHOD.md)
 
 [Open the field atlas](index.html) · [One question to give a fresh reader](question.md) · [Derivation](DERIVATION.md) · [Numerical studies](../encounters/INDEX.md) · [Edition](../README.md)
 
@@ -84,3 +86,5 @@ Run `python3 -IBS -O v5/diversity/check.py` from the repository root. [The progr
 This section does not regenerate the 3D fields, the knot assignments, the original detector or the full analytical proofs. The earlier [field replay](../BLIND/survival/flight/README.md) covers a separate single-ring problem. See [computational studies](../encounters/REPLAY.md) for what can be regenerated independently.
 
 Three research questions remain open. Can a five-input product be reproduced and followed for long enough? Does a current shift survive after radiation leaves? Can an interaction distinguish internal states robustly under changes of resolution and measurement boundary?
+
+The [residence test](../environment/EVIDENCE.md) concerns the original four-appearance history R. The later strip comparison E uses a different exterior history.

@@ -4,7 +4,7 @@
     "name": "A ring returns",
     "status": "Two grids",
     "setup": "One smooth pulse, a = 0.25, axial symmetry. No line supplied. Step 0.12 or 0.10, time up to 288.",
-    "answer": "Four separate intervals with radius above two cells. The fourth peak radius is 0.818 or 0.899, down from 2.140 or 2.226. The moving window of radius 14 retains at least 78.29% of initial work.",
+    "answer": "Four separate intervals with radius above two cells. The fourth peak radius is 0.818 or 0.899, down from 2.140 or 2.226. The moving window of radius 14 retains at least 78.29% of initial work. Under causal transport the continuous work fraction is at least 54.33% inside radius 28 over times 24–144 and 51.74% inside radius 48 over 0–288. In a separate restart at steps 0.12 and 0.15, a cut at 14 with width 2 passes all twelve mixed tests and no direct tests.",
     "limit": "The central phase test resolves the first three turns only. No continuous ring identity through the gaps. A finite record cannot establish periodic motion.",
     "marks": [
       "pulse",
@@ -13,7 +13,14 @@
       "ring",
       "ring"
     ],
-    "source": "returns"
+    "source": "returns",
+    "medium": [
+      "No line supplied.",
+      "Four visibility intervals through t = 288.",
+      "No matched passage here.",
+      "Open.",
+      "Open."
+    ]
   },
   {
     "code": "M",
@@ -21,12 +28,19 @@
     "status": "Same trajectory as R",
     "setup": "The same moving centre, radii 10, 14 and 18. Thirteen samples after launch on each grid.",
     "answer": "The local transverse moment projects positively in the rotating frame. In fixed axes its projection is negative at all samples from 144 to 288. At 264 the fine grid gives −0.943 inside radius 14 and +1.943 outside, relative to the initial total.",
-    "limit": "The sum is conserved within numerical drift. The part is not isolated. A sampling step of 24 is close to one background period. No precession frequency follows.",
+    "limit": "The sum is conserved within numerical drift. The part is not isolated. A sampling step of 24 is close to one background period. No precession frequency follows. A later response alone cannot certify that the same work remained.",
     "marks": [
       "ring",
       "coat"
     ],
-    "source": "shells"
+    "source": "shells",
+    "medium": [
+      "Same input as R.",
+      "Local and total moments differ.",
+      "No matched passage here.",
+      "Open.",
+      "Open."
+    ]
   },
   {
     "code": "F",
@@ -39,7 +53,14 @@
       "pulse",
       "split"
     ],
-    "source": "twins"
+    "source": "twins",
+    "medium": [
+      "Matched maps with hidden motion.",
+      "Timing contrast on one grid.",
+      "No matched passage here.",
+      "Open.",
+      "Open."
+    ]
   },
   {
     "code": "J",
@@ -53,21 +74,36 @@
       "pulse",
       "two"
     ],
-    "source": "late"
+    "source": "late",
+    "medium": [
+      "Two pulses.",
+      "Late central depletion in one trial.",
+      "No matched passage here.",
+      "Open.",
+      "Open."
+    ]
   },
   {
     "code": "O5",
     "name": "A fifth input",
-    "status": "Cutoff",
-    "setup": "Two pairs and a fifth ring in a 280³ box. Prepared comparison with one orientation reversed.",
-    "answer": "One history has two lines at 40.96 and one at 41.60. Its determinant guard fails at 42.24. The reversed history fails the angle guard at 41.60.",
-    "limit": "Compare only through 40.96. A reproducible five-input assembly remains open.",
+    "status": "Two approaches",
+    "setup": "Two prepared pairs and a fifth ring. Compare the earlier direct approach with separate grazing runs at rate 0.60.",
+    "answer": "Direct comparison ends at 40.96. In grazing runs on 256³ and 272³ the count changes from five to three to two to one. The final contour is closer in oriented area to both predecessors together than to either alone.",
+    "limit": "The reversal control fails at the transition. Geometry alone does not establish a stable assembly or a share of the work from each input. With the reversed fifth input both boxes pass through 49.77 and fail the angular test at 50.40.",
     "marks": [
       "five",
+      "three",
       "two",
-      "stop"
+      "ring"
     ],
-    "source": "five.json"
+    "source": "five.json and grazing edge records",
+    "medium": [
+      "Five supplied rings.",
+      "Grazing geometry through 60.48 and 60.45 in summaries. The direct comparison stops at 40.96.",
+      "No matched passage here.",
+      "Open.",
+      "Open."
+    ]
   },
   {
     "code": "T3",
@@ -81,7 +117,14 @@
       "knot",
       "three"
     ],
-    "source": "paths.json"
+    "source": "paths.json",
+    "medium": [
+      "Triple supplied.",
+      "Count recovered at 48. Identity open.",
+      "No matched passage here.",
+      "Open.",
+      "Open."
+    ]
   },
   {
     "code": "X",
@@ -94,7 +137,14 @@
       "four",
       "split"
     ],
-    "source": "matched.json"
+    "source": "matched.json",
+    "medium": [
+      "Linked lines supplied.",
+      "Two and four lines at 3.024.",
+      "No matched passage here.",
+      "Open.",
+      "Open."
+    ]
   },
   {
     "code": "A",
@@ -107,7 +157,14 @@
       "ring",
       "coat"
     ],
-    "source": "coats.json"
+    "source": "coats.json",
+    "medium": [
+      "Prepared core and layer.",
+      "Core changes too. Late matched comparison open.",
+      "No matched passage here.",
+      "Open.",
+      "Open."
+    ]
   },
   {
     "code": "W",
@@ -120,7 +177,14 @@
       "coat",
       "stop"
     ],
-    "source": "wide, layer, flights, transport"
+    "source": "wide, layer, flights, transport",
+    "medium": [
+      "Prepared windings.",
+      "Common sample at 30. Inputs differ.",
+      "No matched passage here.",
+      "Open.",
+      "Open."
+    ]
   },
   {
     "code": "D",
@@ -133,7 +197,14 @@
       "ring",
       "pulse"
     ],
-    "source": "spread"
+    "source": "spread",
+    "medium": [
+      "Two supplied inputs.",
+      "Spreading bound at 96.",
+      "No matched passage here.",
+      "Open.",
+      "Open."
+    ]
   },
   {
     "code": "S",
@@ -146,7 +217,14 @@
       "twowaves",
       "split"
     ],
-    "source": "sea"
+    "source": "sea",
+    "medium": [
+      "Separate trials with different surroundings.",
+      "Small local momentum signal.",
+      "Separate controls only.",
+      "Open.",
+      "Open."
+    ]
   },
   {
     "code": "B",
@@ -158,7 +236,14 @@
     "marks": [
       "coat"
     ],
-    "source": "fixed"
+    "source": "fixed",
+    "medium": [
+      "Prepared map.",
+      "A bound on initial cost only.",
+      "No matched passage here.",
+      "Open.",
+      "Open."
+    ]
   },
   {
     "code": "I",
@@ -170,7 +255,14 @@
     "marks": [
       "coat"
     ],
-    "source": "comparisons / belt"
+    "source": "comparisons / belt",
+    "medium": [
+      "Two prepared momenta.",
+      "Initial sign only, on five grids.",
+      "No matched passage here.",
+      "Open.",
+      "Open."
+    ]
   },
   {
     "code": "N",
@@ -183,7 +275,14 @@
       "coat",
       "coat"
     ],
-    "source": "comparisons / neutral"
+    "source": "comparisons / neutral",
+    "medium": [
+      "Compensation supplied.",
+      "Local reversal by 40. Outer excess compensates.",
+      "No matched passage here.",
+      "Open.",
+      "Open."
+    ]
   },
   {
     "code": "V",
@@ -195,7 +294,14 @@
     "marks": [
       "twowaves"
     ],
-    "source": "comparisons / aperture"
+    "source": "comparisons / aperture",
+    "medium": [
+      "Prepared pair.",
+      "Aperture-dependent contrast at 22.",
+      "No matched passage here.",
+      "Open.",
+      "Open."
+    ]
   },
   {
     "code": "L",
@@ -207,6 +313,34 @@
     "marks": [
       "twowaves"
     ],
-    "source": "comparisons / boundary"
+    "source": "comparisons / boundary",
+    "medium": [
+      "Probe with and without cores.",
+      "Half-box signal sensitive to box size.",
+      "No matched passage here.",
+      "Open.",
+      "Open."
+    ]
+  },
+  {
+    "code": "E",
+    "name": "After the exterior returns",
+    "status": "Return order",
+    "source": "transfer and short return records",
+    "setup": "At rate 0.25, two distant strips exchange positions at equal initial work. Compare long and short preparations separately. The short series reaches 148 under axial symmetry.",
+    "answer": "In the short series UP gives a larger first peak and a smaller second peak on both grids. At step 0.12 the second appearance starts at 110.4 versus 103.6 for DOWN. The earlier order test below covers a different interval.",
+    "limit": "A second episode also occurs without strips. In seven nested windows the DOWN minus UP reading reverses by 148. Continuous identity remains open.",
+    "marks": [
+      "pulse",
+      "ring",
+      "coat"
+    ],
+    "medium": [
+      "No line supplied.",
+      "A line appears before the strips arrive.",
+      "Last sighting shifts by 9.6 to 10 time units.",
+      "Second appearance later and smaller for UP on both grids.",
+      "Open. No independent calibration."
+    ]
   }
 ]

@@ -3,10 +3,18 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.2.0**  
+**Working review · 31 December 2026 · 5.3.0 · through 946**
+
+The two backgrounds are inputs to separate calculations. A common selection rule and a single clock calibration remain open. [Response tests](../response/README.md)
+
+The two strip orders predict different return histories at the same distant rate. Neither sets a cosmic epoch or calibrates a laboratory clock. [Evidence and scope](../environment/EVIDENCE.md) · [Test](../BLIND/origin.md)  
 [Full published edition 4.0](https://doi.org/10.5281/zenodo.25010017) · [All editions](https://doi.org/10.5281/zenodo.24792812)
 
-**Current result · 5.2.0 · through 871.** The rates 0.25 and 0.60 used in local runs label imposed rotating exteriors. Neither rate has been derived as the present cosmic state.
+**[Earlier transfer comparison](../environment/COMPARISON.md)** · At the tested common length and work scale the homogeneous rotor exceeds the density plus pressure budget by a factor of about 7.89 × 10⁴² under direct gravitational coupling. This test is conditional.
+
+**Environment supplement.** The homogeneous flat rotor conserves q. A diluting q needs a different slicing or a prescribed volume history. With one diluting q, the tested M3a closure has a uniform bound below the required density. The separate M3b distance comparison is sensitive to the reference and the retained redshifts. [Assumptions, measurements and checks](../environment/README.md).
+
+**Current result at the 5.2.0 baseline · through 871.** The rates 0.25 and 0.60 used in local runs label imposed rotating exteriors. Neither rate has been derived as the present cosmic state.
 
 **How to check it.** A local transverse projection can retain its orientation relative to the background while reversing in fixed axes. Undo the frame rotation before treating a rate as an observed clock. This is a local check only.
 

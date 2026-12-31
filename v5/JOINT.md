@@ -1,8 +1,10 @@
 # What one history must explain
 
-**5.2.0** · [Coverage through 871](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+**Joint test.** Sign sensitivity, transport of work and survival of two compact outputs must occur for the same preparation in one medium. The separate measurements below do not establish this conjunction. [Explore](response/index.html) · [Methods and controls](response/README.md)
 
-**5.2.0** · [Explore the family tree](lineage/index.html) · [Read the 16 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md)
+**5.3.0** · [Coverage through 946](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+
+**5.3.0** · [Explore the family tree](lineage/index.html) · [Read the 17 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md)
 
 **5.1 · Diversity and internal structure.** [New evidence](diversity/README.md) · [Independent task](diversity/question.md) · [Verification scope](diversity/README.md#contrast). The historical inventory below keeps its original scope.
 

@@ -1,10 +1,18 @@
 # S2D-04 · Transitions, layers and local returns
 
-### Reading through 871 · What crosses a moving boundary?
+### Reading through 946 · What crosses a moving boundary?
+
+A smooth cut at 14 with width 2 retains the mixed signal in twelve comparisons. At width 4 only five survive. Both the radius and the interpolation enter the test.
 
 For ∂t q + div j = 0 and a smooth compact mask χ(x − X(t)), integrate by parts to get d∫χq/dt = ∫∇χ·j − X′·∫q∇χ. The two terms distinguish current through the mask from the effect of translation. Subtract a constant exterior from q before integrating and keep the sign convention fixed. For a changing radius include its explicit mask derivative.
 
 For two conserved densities a surface comoving with both must satisfy j₁·ν = vₙq₁ and j₂·ν = vₙq₂ pointwise. Elimination gives q₂ j₁·ν = q₁ j₂·ν. At a zero of one density check the original normal current directly. Instantaneous compatibility does not produce a closed surface for a whole time interval. If the two angular rates match on a circle but only one radial flux vanishes, no common motion of both densities follows from the angular condition alone.
+
+Order of incidence can change the next recorded onset at fixed total initial work. A local reading need not remain on the same side of zero. [Joint-origin test](origin.md)
+
+**[Transfer test](transfer/README.md)** · At time 64 the sign at radius 8 distinguishes histories. At 16 both signs agree.
+
+**Environment supplement.** Keep the far subtraction fixed through a transition. A reference with identical energy density and different axial density gives a work difference of −cΔq at reference rate c. A growing region can collect work without trapping it in a bounded part. [Derivation and scope](variation/README.md).
 
 [Common input and balances](base/CORE.md) · [Calculations](base/NUMERICS.md) · [All studies](studies.md) · [Nine records](records.md)
 

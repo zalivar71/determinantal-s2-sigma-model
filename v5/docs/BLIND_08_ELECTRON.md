@@ -3,10 +3,18 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.2.0**  
+**Working review · 31 December 2026 · 5.3.0 · through 946**
+
+The prepared sign can be read locally. The smooth experiment still lacks a link from the creation of a sign to a persistent isolated carrier. [Response tests](../response/README.md)
+
+The axial reading in an isolated moving window can reverse. Column winding and the local area integral can also have different signs. No persistent isolated unit is established. [Evidence and scope](../environment/EVIDENCE.md) · [Test](../BLIND/origin.md)  
 [Full published edition 4.0](https://doi.org/10.5281/zenodo.25010065) · [All editions](https://doi.org/10.5281/zenodo.24793087)
 
-**Current result · 5.2.0 · through 871.** Changing only an exterior layer can reverse the total angular momentum at identical inner initial data. At radius 14 the local angular momentum and current moment keep their positive signs in both trajectories through the last common accepted sample.
+**[Earlier transfer comparison](../environment/COMPARISON.md)** · The symmetric augmented template calculation gives 3.368 or 1.490 under two scale choices. Neither value establishes a measured rest-mass ratio.
+
+**Environment supplement.** Choosing a to reproduce a reciprocal length of 1836 fixes an input. An unequal response of two masses to that length would also produce a spectroscopic drift. Under the explicit shared-history assumptions, a linear ratio fails that test. Common scaling leaves the mass ratio undetermined. [Assumptions, measurements and checks](../environment/README.md).
+
+**Current result at the 5.2.0 baseline · through 871.** Changing only an exterior layer can reverse the total angular momentum at identical inner initial data. At radius 14 the local angular momentum and current moment keep their positive signs in both trajectories through the last common accepted sample.
 
 **How to check it.** A separate moving-mask balance finds the axial excess crosses zero between 14.6 and 14.8 on both box sizes. A normalized ratio with that local excess in its denominator cannot identify an intrinsic moment there. The whole-box ratios also drift.
 

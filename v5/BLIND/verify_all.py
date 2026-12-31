@@ -237,5 +237,7 @@ def check_markup(base):
  print('PASS source markup',n,'table lines and four rejected mutations')
 
 if __name__=='__main__':
+ subprocess.run([sys.executable,'-IBS','-O',str(root/'transfer/check.py')],check=True)
+ subprocess.run([sys.executable,'-IBS','-O',str(root/'variation/check.py')],check=True)
  verify()
  check_markup(Path(__file__).parent)

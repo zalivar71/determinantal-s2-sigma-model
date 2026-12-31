@@ -3,10 +3,18 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.2.0**  
+**Working review · 31 December 2026 · 5.3.0 · through 946**
+
+The weak localized recurrence exclusion requires uniform smallness of the field deviation, momentum deviation and derivatives in its stated regime. Strong cores remain open. [Response tests](../response/README.md)
+
+With specified symmetry one local observation can require two inputs. A separate path bound is needed to establish continuous participation. [Evidence and scope](../environment/EVIDENCE.md) · [Test](../BLIND/origin.md)  
 [Full published edition 1.0](https://doi.org/10.5281/zenodo.25009137) · [All editions](https://doi.org/10.5281/zenodo.25009136)
 
-**Current result · 5.2.0 · through 871.** Four suitably oriented exterior observations suffice in a restricted equatorial reconstruction. For a moving surface, joint transport of work and the full internal vector imposes stronger constraints than a single integrated balance.
+**[Earlier transfer comparison](../environment/COMPARISON.md)** · In the homogeneous reduction the density plus mean pressure is invariant under additive shifts of the action. Subtracting a state-dependent stress requires separate dynamics.
+
+**Environment supplement.** The quotient q = a/√(1−a²) describes an exterior state. It is distinct from the regulator α, fixed at zero, and from any measured coupling. Keep conservation of q, dilution on other slices and externally prescribed relaxation in separate branches. [Assumptions, measurements and checks](../environment/README.md).
+
+**Current result at the 5.2.0 baseline · through 871.** Four suitably oriented exterior observations suffice in a restricted equatorial reconstruction. For a moving surface, joint transport of work and the full internal vector imposes stronger constraints than a single integrated balance.
 
 **How to check it.** Test compatible normal fluxes over an interval. A successful instantaneous cut may not extend. In weak crossed inputs a generated phase can contribute to the slower outgoing response even without a prescribed phase perturbation.
 

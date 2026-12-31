@@ -3,10 +3,18 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.2.0**  
+**Working review · 31 December 2026 · 5.3.0 · through 946**
+
+A signed response in a supplied ring does not establish a conserved charge or a mass for a compact remnant. [Response tests](../response/README.md)
+
+A prepared assembly can preserve directed area across reconnection. No mass splitting or pair of calibrated magnetic moments follows. [Evidence and scope](../environment/EVIDENCE.md) · [Test](../BLIND/origin.md)  
 [Published monograph](https://doi.org/10.5281/zenodo.25009507) · [All editions](https://doi.org/10.5281/zenodo.24791651) · [Full previous text](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/8c70e9d401a8510c82042d67ee41af0e6404dc22/docs/BLIND_01_PROTON.md)
 
-**Current result · 5.2.0 · through 871.** The linked 128³ preparation and a second preparation with a different surrounding current have a common accepted sample at 30. One passes to 40. The other violates its angle guard at 39.28. Their initial excesses differ.
+**[Earlier transfer comparison](../environment/COMPARISON.md)** · In the four-background comparison both linked preparations fail the angular test in every environment. The +3 template exceeds 45° at launch. Neither destruction nor persistence is established.
+
+**Environment supplement.** A threefold component in a prepared shape is not a constituent count. Even opposite linking signs can have equal static work by spatial reflection. Compare mass, internal current and form factors on one surviving state across independently admissible backgrounds. [Assumptions, measurements and checks](../environment/README.md).
+
+**Current result at the 5.2.0 baseline · through 871.** The linked 128³ preparation and a second preparation with a different surrounding current have a common accepted sample at 30. One passes to 40. The other violates its angle guard at 39.28. Their initial excesses differ.
 
 **How to check it.** In a separate test keep the core and the whole map fixed. Vary only the momentum in a layer. Total angular momentum reverses while the local angular momentum stays positive on accepted samples through 39. This isolates a sensitivity of the whole to its surroundings.
 
