@@ -2,89 +2,42 @@
 
 **One field. One action. How much of physics follows?**
 
-Imagine a tiny arrow at every point in space. It can turn in any direction, but its length stays fixed. Give the arrows one rule for how they change together. Can a disturbance travel, keep its shape, collide with another and form something that lasts?
+**[Current release · 5.2.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.2.0)** · [Results through study 871](v5/STATUS.md) · [Interactive lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) · [Cite this version](#citation)
 
-This project asks how far that single rule can take us toward a common account of matter, interactions and cosmology. We specify the field, its rule and flat spacetime at the start. **Whether the resulting structures describe anything in nature remains open.**
+Imagine a unit arrow at every point in space. One equation governs how the arrows move together. Can a pulse form a ring? If the ring disappears and returns, what would tell us it is the same object?
 
-**[Release 5.2.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.2.0)** · [Coverage through 871](v5/STATUS.md) · [Ten topic reviews](v5/HISTORY.md) · [Independent questions](v5/ASK.md) · [Passports](v5/lineage/README.md)
+We start with a single field taking values on the unit sphere S², the determinantal action at α = 0 and flat spacetime. We specify the initial disturbance and the surrounding field. **No observed particle has been identified.** [All seven physics goals remain open.](v5/JOINT.md)
 
-## 5.2.0 · What stays with a ring?
+## Choose a route
 
-[Explore the family tree](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/lineage/) · [Read the 16 passports](v5/lineage/README.md) · [How the evidence was checked](v5/lineage/METHOD.md)
+| I want to… | Start here | Then try |
+|---|---|---|
+| See how the field moves | [The arrows in pictures](guide/README.md) | [Try an experiment](guide/experiments.md) or [explore 27 forms](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/lineage/) |
+| Check the physics | [Field equation](guide/equation.md) and [assumptions](v5/ASSUMPTIONS.md) | [Compare the claims](guide/map.md) with [measurements](v5/BENCHMARKS.md) |
+| Repeat a calculation | [Check one number](guide/verify.md) | [Run a field experiment](v5/reproduction/README.md) or [attempt a derivation independently](v5/ASK.md) |
 
-A smooth pulse develops a visible ring four times on two grids. Most of the work keeps moving even between sightings. Does the same ring survive? The measurements leave that open. The tree groups **27 forms** by composition. The passports follow particular trials, including unresolved ones.
+## What survives when a ring disappears?
 
-### Reproduce an experiment
+**Exact result.** A planar wave can propagate unchanged. The example extends across an infinite plane, so it has infinite total energy. [Derivation](v5/BLIND/02-waves.md#s2.1)
 
-**Can you get the result from the field equation?** [Start with the laboratory](v5/reproduction/README.md). Try a wave with a known answer, then build two states whose arrows and local densities match. Change only the part of the momentum the picture misses. [Which conclusions survive?](v5/reproduction/EVIDENCE.md)
+**Numerical result.** A smooth pulse starts without a ring in a rotating field. On each of two grids a ring is visible in four separate intervals. A moving ball of radius 14 contains at least **78%** of the initial total work at every recorded time, including the gaps. Work here is measured relative to the rotating surroundings.
 
-[Rebuild two opposite currents](v5/lineage/METHOD.md) on the same initial map. Compare the result on five meshes. [See how a moving aperture can change a conclusion](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/lineage/#V). The new short runs include actual field evolution. Long collision histories remain archived evidence.
+**Limit.** Work can cross the moving boundary. Four sightings do not establish that one object survived continuously. The calculation imposed axial symmetry. [Read the measurement protocol](v5/lineage/METHOD.md) · [Inspect the samples](v5/lineage/observations.json)
 
-## 5.1 · Diversity and internal structure
-
-**Can the same field picture have two futures?** In two simulations the arrows start in the same directions, with matching work and axial charge densities. At the comparison time one history has four lines and the other has two. Both have total linking two. The difference is in the initial motion.
-
-[Open the interactive atlas](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/diversity/) · [Read the evidence](v5/diversity/README.md) · [Compare the two histories](v5/diversity/README.md#matched) · [Derive the missing variable](v5/diversity/DERIVATION.md) · [Check the numbers](v5/diversity/check.py)
-
-[![Field atlas grouped by composition. The five branches distinguish side-by-side, linked, knotted, nested and combined structures.](v5/diversity/atlas.png)](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/diversity/)
-
-For offline use, extract the release and open `v5/diversity/index.html` to rotate the recorded curves and explore the measurements. The atlas includes prepared forms, transient products and resolution limits. The number of entries does not measure the number of particle species.
-
-**[Release 5.1.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.1.0)** · [Follow four rings through two meetings](v5/encounters/README.md) · [Inspect both grids](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/encounters/viewer.html) · [Recompute 147 examples](v5/encounters/REPLAY.md)
-
-[Start with the arrows](guide/README.md) · [Open the interactive lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) · [Explore the physics questions](guide/map.md) · [Check a result](guide/verify.md) · [Explore with AI](guide/ai.md)
-
-## What travels with a ring?
-
-![Twenty-one recorded positions of a prepared ring moving right. Work in a moving window rises by 0.525 percent while the mean radius falls by 3.73 percent.](guide/flight.svg)
-
-We prepared a ring in a rotating field and let it move freely. Think of following it with a measuring window. Inside, we track **work**, a quantity measured relative to the rotating surroundings. We also measure how far the ring spreads from its axis.
-
-In this 128³ simulation the window held almost the same amount of work at the end as at the start. **The ring got narrower.** A pattern can carry work while its shape changes.
-
-The drawing shows circles at the measured centres and mean radii, with all 21 samples through model time 39.99. Each plot uses its own vertical scale. The simulation starts with the ring already present. How it forms, whether it recovers after a disturbance and how long it lasts are separate questions.
-
-**Try it yourself.** [Open the lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) and select **Pair**. Move the time slider to 80. Change the window radius from 8 to 14. How much work do you see now? Did the ring move when you changed the radius?
-
-[Guide to the four experiments](lab/README.md) · [Download the lab for offline use](https://github.com/zalivar71/determinantal-s2-sigma-model/raw/refs/heads/main/lab/index.html)
-
-[Read the experiment](guide/experiments.md) · [Inspect the measurements](v5/BLIND/survival/ring.md) · [See the limits](v5/PASSPORT.md)
-
-## Choose your starting point
-
-| Depth | Try one question |
-|---|---|
-| 1 · [Imagine](guide/README.md) | How can a wave travel if each arrow stays put? |
-| 2 · [Explore](guide/experiments.md) | When two rings become one loop, what survives? |
-| 3 · [Understand](guide/equation.md) | Why does an exact travelling wave satisfy the rule? |
-| 4 · [Derive](v5/BLIND/README.md) | Can I recover the mathematics without a proposed physical identity? |
-| 5 · [Verify](guide/verify.md) | Can I reproduce the numbers or find the first discrepancy? |
-
-**Want to derive a result yourself?** [Pick one problem without its solution](v5/ASK.md). For a worked reconstruction use [the mathematical collection](v5/BLIND/README.md). Check [which calculations you can repeat](v5/REPRODUCIBILITY.md) before interpreting a pass.
-
-## Where the research stands
-
-[**Fifth research edition**](v5/README.md) · 5.2.0 · Baseline through 724 plus numerical studies 725–871 · [Previous GitHub release](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.1.0) · [Release notes](v5/RELEASE_NOTES.md)
-
-- **Exact result.** A wave with a suitable planar profile can travel unchanged. Its total energy over the infinite plane diverges. [Derivation](v5/BLIND/02-waves.md#s2.1)
-- **Numerical observation.** Two tilted rings produce one bent loop for six shared samples in three runs. [Encounter and cutoff](v5/BLIND/survival/flight/README.md#varying-the-exterior-and-releasing-two-tilted-inputs)
-- **Hypothesis.** A persistent field structure could behave like a body. [Tests of persistence](v5/QUESTIONS.md#Q03)
-- **Open question.** Can the same solution explain multiple measured properties? [All seven joint goals remain open](v5/JOINT.md).
-
-Explore [16 areas of physics](guide/map.md), [the assumptions behind each claim](v5/ASSUMPTIONS.md) and [external measurements](v5/BENCHMARKS.md). To challenge a result, [report the earliest disagreement](CONTRIBUTING.md).
-
-## Run the checks
-
-From a local copy, with Python 3.10 or later and the standard library, run
+From the repository root with Python 3.10+ and the standard library, run
 
 ```sh
-python3 -IBS -O v5/verify_all.py
-python3 -IBS -O verify_all.py --self-test-tamper
+python3 -IBS -O v5/lineage/check.py
 ```
 
-The first command checks the fifth edition. The second checks the repository and tries to detect deliberately damaged copies. A full 3D simulation is a separate calculation. [Start with one number](guide/verify.md) or [run the solver](v5/BLIND/survival/flight/README.md).
+Look for `PASS reduced observations. No new time evolution.` This checks the recorded samples. [See which runs you can regenerate](v5/reproduction/EVIDENCE.md) and [how to verify the whole release](guide/verify.md).
 
-[Open the interactive reader](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/reader.html) or [download the 5.2.0 ZIP](https://github.com/zalivar71/determinantal-s2-sigma-model/archive/refs/tags/v5.2.0.zip), extract it and open `v5/reader.html` in a browser. It works offline.
+## Where to look
+
+- **Introduction** · [Guide](guide/README.md) · [Lab](lab/README.md) · [Flight of a prepared ring](guide/flight.svg) · [Using AI](guide/ai.md)
+- **Results** · [16 experiment records](v5/lineage/README.md) · [Reproduction](v5/reproduction/README.md) · [Interactive reader](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/reader.html). The tree groups forms by composition. Adjacent branches imply no ancestry.
+- **Mathematics** · [Worked derivations](v5/BLIND/README.md) include answers. For a blind attempt, start with [a question alone](v5/ASK.md).
+- **Physical interpretations** · [Current reviews of ten topics](v5/HISTORY.md) in `v5/docs/`. [Earlier monographs](docs/README.md) in `docs/` retain their historical claims.
 
 <a id="erratum-for-the-frozen-prediction-of-6-december-2026"></a>
 <a id="fourth-edition--historical-index-and-published-sources"></a>
@@ -100,15 +53,23 @@ The first command checks the fifth edition. The second checks the repository and
 <a id="falsified--excluded-ruled-out-by-proof-or-controlled-pde-runs"></a>
 <a id="open-unresolved-mathematical--physical-walls-in-v30"></a>
 <a id="7-contributing-attribution--licensing"></a>
+<a id="choose-your-starting-point"></a>
+<a id="where-the-research-stands"></a>
+<a id="run-the-checks"></a>
+<a id="cite-and-explore-earlier-work"></a>
+<a id="what-travels-with-a-ring"></a>
+<a id="reproduce-an-experiment"></a>
+<a id="51--diversity-and-internal-structure"></a>
+<a id="520--what-stays-with-a-ring"></a>
 
-## Cite and explore earlier work
+## Citation
 
-For the current release cite Vladimir Zuikov, *S² — The Determinantal S² Sigma Model*, [version 5.2.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.2.0), 31 December 2026.
+Vladimir Zuikov, *S² — The Determinantal S² Sigma Model*. Cite the version you used. [Citation metadata](CITATION.cff) · [All fifth-edition versions](https://doi.org/10.5281/zenodo.25755030)
 
-For the atlas and studies 725–798 cite Vladimir Zuikov, *S² — The Determinantal S² Sigma Model*, [version 5.1.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.1.0), 30 December 2026. The Zenodo DOI for 5.0.0 identifies the preceding edition.
+| Release | Date | Coverage | Version DOI |
+|---|---|---|---|
+| [5.2.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.2.0) | 2026-12-31 | Through 871 | [10.5281/zenodo.25825886](https://doi.org/10.5281/zenodo.25825886) |
+| [5.1.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.1.0) | 2026-12-30 | Through 798 | [10.5281/zenodo.25807327](https://doi.org/10.5281/zenodo.25807327) |
+| [5.0.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.0.0) | 2026-12-29 | Through 724 | [10.5281/zenodo.25755031](https://doi.org/10.5281/zenodo.25755031) |
 
-Vladimir Zuikov · [ORCID](https://orcid.org/0009-0006-5973-0085) · [5.0.0 DOI](https://doi.org/10.5281/zenodo.25755031) · [Version family](https://doi.org/10.5281/zenodo.25755030) · [Publications](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest) · [License](LICENSE)
-
-The fifth edition starts at α = 0. Earlier investigations also considered different actions and backgrounds. Read the [current review of the ten historical topics](v5/HISTORY.md) before citing an older interpretation.
-
-[Fourth edition and earlier sources](V4_INDEX.md#1-scientific-overview) · [Archived predictions](predictions/README.md) · [Correction to the mass-ratio links](V4_INDEX.md#erratum-for-the-frozen-prediction-of-6-december-2026) · [Credits](CREDITS.md)
+[Fourth edition and earlier sources](archive/v4/V4_INDEX.md#1-scientific-overview) · [Archived predictions](predictions/README.md) · [ORCID](https://orcid.org/0009-0006-5973-0085) · [Publications](https://zenodo.org/search?q=creators.orcid:0009-0006-5973-0085&sort=newest) · [Report a discrepancy](CONTRIBUTING.md) · [Credits](CREDITS.md) · [License](LICENSE)

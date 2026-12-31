@@ -1,12 +1,14 @@
 # AI Agent & Adversarial Referee Guide (`AGENTS.md`)
 
+[Version DOIs](README.md#citation) · [Current reviews](v5/HISTORY.md) · [Earlier monographs](docs/README.md). Treat the older claims below as historical until checked against the current review. The family tree groups forms by composition. Only time-ordered records can show a transition.
+
 **5.2.0** · [Coverage through 871](v5/STATUS.md) · [Ten topic reviews](v5/HISTORY.md) · [Independent questions](v5/ASK.md) · [Passports](v5/lineage/README.md)
 
 For the 5.2.0 release, distinguish fresh field steps, regenerated starts and audits of existing traces. Begin with [the command guide](v5/reproduction/README.md). No long replay is implied by a successful audit.
 
 For the new internal-motion test give a fresh reader [one question](v5/diversity/question.md) alone. For an audit, run `python3 -IBS -O v5/diversity/check.py`. The curve viewer and reductions do not replay high-resolution evolution.
 
-For this release check [the new replay scopes](v5/encounters/REPLAY.md). Keep the 3D histories distinct. The 5.0.0 DOI identifies the previous edition.
+For this release check [the new replay scopes](v5/encounters/REPLAY.md). Keep the 3D histories distinct. The release table distinguishes each archived version.
 
 This public guide covers the Fifth Edition and the earlier benchmark suite.
 

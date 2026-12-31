@@ -1,3 +1,5 @@
+> **Historical monograph** · [Read the 5.2 review first](../v5/docs/BLIND_08_ELECTRON.md#current) · [Archive index](README.md)
+
 # The Electron and Light $`H=0`$ Sector: A Blind Derivation in the Determinantal $`S^2`$ Sigma Model
 
 **Author:** Vladimir Zuikov (Independent Researcher, ORCID: `0009-0006-5973-0085`)  

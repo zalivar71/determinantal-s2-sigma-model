@@ -1,3 +1,5 @@
+> **Historical monograph** · [Read the 5.2 review first](../v5/docs/BLIND_04_LIGHT_AND_CHARGE.md#current) · [Archive index](README.md)
+
 # Light, Electromagnetism, and Charge: A Blind Derivation in the Determinantal $`S^2`$ Sigma Model
 
 **Author:** Vladimir Zuikov (Independent Researcher, ORCID: `0009-0006-5973-0085`)  

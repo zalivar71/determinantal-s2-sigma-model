@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "S² — The Determinantal S² Sigma Model"
-message: "Cite the 5.2.0 software release at its version URL. Earlier DOIs refer to their respective editions."
+message: "Cite the version used. The DOI below identifies the 5.2.0 deposit."
 type: software
 authors:
   - family-names: "Zuikov"
@@ -10,6 +10,7 @@ authors:
 license: "MIT"
 repository-code: "https://github.com/zalivar71/determinantal-s2-sigma-model"
 url: "https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.2.0"
+doi: "10.5281/zenodo.25825886"
 version: "5.2.0"
 date-released: "2026-12-31"
 keywords:

@@ -1,5 +1,7 @@
 # S² — The Determinantal S² Sigma Model
 
+[Version DOIs](README.md#citation) · [Current reviews](v5/HISTORY.md) · [Earlier monographs](docs/README.md). Treat the older claims below as historical until checked against the current review. The family tree groups forms by composition. Only time-ordered records can show a transition.
+
 **5.2.0** · [Coverage through 871](v5/STATUS.md) · [Ten topic reviews](v5/HISTORY.md) · [Independent questions](v5/ASK.md) · [Passports](v5/lineage/README.md)
 
 **5.2.0** · [Explore the family tree](v5/lineage/index.html) · [Read the 16 passports](v5/lineage/README.md) · [How the evidence was checked](v5/lineage/METHOD.md)
@@ -48,7 +50,7 @@ For an answer-free attempt send only the output of python3 -IBS -O v5/ask.py 2.1
 ## Core Entry Points for AI Agents
 - [AGENTS.md](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/AGENTS.md): Cold-start adversarial audit protocol, 3-tier epistemic separation (Tier I exact theorems vs Tier II solver benchmarks vs Tier III OPEN walls), and 1-scale vs 2-scale dictionary guide.
 - [verify_all.py](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/verify_all.py): Zero-assert executable verification of exported 6-projector/Schur-complement identities for the conditional one-loop effective action (epsilon_eta=0 => m_g=m_BD=0, gamma_PPN=1), helical H=0 vortex ring conditional virial g=2 identity (stationary attainment OPEN), pi-sheet Gamma impedance, GL(3) virial bounds, Sargent-Fermi integral, Packages 170-173 / BLIND_09 structural laws & row/column table bindings, sterile protocols, Markdown anchors, and SHA-256 integrity.
-- [README.md](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/README.md): Research introduction and scope. See V4_INDEX.md for the historical scoreboard and DOI registry.
+- [README.md](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/README.md): Research introduction and scope. See archive/v4/V4_INDEX.md for the historical scoreboard and DOI registry.
 - [data/unified_branch_pregeometry_and_solitons_v3.json](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/data/unified_branch_pregeometry_and_solitons_v3.json): Unified v3.0 numerical benchmark summary.
 - [data/blind_09_unique_laws.json](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/main/data/blind_09_unique_laws.json): Sixteen blindly sealed unique L_alpha structural laws (Packages 170-173 / Paper XLVIII / BLIND_09).
 

@@ -1,3 +1,5 @@
+> **Fourth-edition archive** · [Historical index](V4_INDEX.md) · [Current assessment](../../v5/STATUS.md)
+
 # `v4.0.0` Final Release Readiness & CERN Zenodo Hard-Freeze Record
 
 **Author:** Vladimir Zuikov (Independent Researcher, ORCID `0009-0006-5973-0085`)  

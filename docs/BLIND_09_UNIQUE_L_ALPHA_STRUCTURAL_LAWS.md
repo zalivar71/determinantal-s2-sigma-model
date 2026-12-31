@@ -1,3 +1,5 @@
+> **Historical monograph** · [Read the 5.2 review first](../v5/docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md#current) · [Archive index](README.md)
+
 # Unique Structural Laws of the Determinantal $`S^2`$ Action $`\mathcal{L}_\alpha`$: Sixteen Blindly Sealed Pure-PDE and Variational Benchmarks
 
 **Author:** Vladimir Zuikov (Independent Researcher, ORCID: `0009-0006-5973-0085`)  

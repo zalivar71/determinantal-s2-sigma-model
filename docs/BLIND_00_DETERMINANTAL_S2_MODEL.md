@@ -1,3 +1,5 @@
+> **Historical monograph** · [Read the 5.2 review first](../v5/docs/BLIND_00_DETERMINANTAL_S2_MODEL.md#current) · [Archive index](README.md)
+
 # The Determinantal $`S^2`$ Sigma Model: Definition, First Principles, and Living Roadmap
 
 **Author:** Vladimir Zuikov (Independent Researcher, ORCID: [0009-0006-5973-0085](https://orcid.org/0009-0006-5973-0085))  

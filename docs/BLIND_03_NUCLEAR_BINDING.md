@@ -1,3 +1,5 @@
+> **Historical monograph** · [Read the 5.2 review first](../v5/docs/BLIND_03_NUCLEAR_BINDING.md#current) · [Archive index](README.md)
+
 # Nuclear Binding ($`H = 1+1 \to H = 2, 3`$): A Blind Derivation in the Determinantal $`S^2`$ Sigma Model
 
 **Author:** Vladimir Zuikov (Independent Researcher, ORCID: [0009-0006-5973-0085](https://orcid.org/0009-0006-5973-0085))  
