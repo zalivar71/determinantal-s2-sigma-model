@@ -1,6 +1,8 @@
 # S² field laboratory
 
-**5.3.0 · release** · [Status](../v5/STATUS.md) · [Compare the observations](../v5/environment/index.html) · [Recompute](../v5/environment/EVIDENCE.md)
+**5.4 · [Which part remembers?](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/memory/)** The contrast depends on the observable. Run `python3 -IBS -O v5/memory/check.py` at the repository root to audit saved trajectories. For an independent derivation use only the output of `python3 -IBS -O v5/ask.py memory --blind`.
+
+**5.4.0 · release** · [Status](../v5/STATUS.md) · [Compare the observations](../v5/environment/index.html) · [Recompute](../v5/environment/EVIDENCE.md)
 
 [Explore the atlas](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/diversity/) · [Open the lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) · [Download the standalone HTML](https://github.com/zalivar71/determinantal-s2-sigma-model/raw/refs/heads/main/lab/index.html) · [Introduction](../guide/README.md) · [Research edition](../v5/README.md)
 

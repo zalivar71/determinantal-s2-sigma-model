@@ -1,6 +1,8 @@
 # S2D-06 · Rings and closed currents
 
-### Reading through 946 · Four detections or one persistent curve?
+### Reading through 975 · Four detections or one persistent curve?
+
+At equal axial positions the joint transfer of two regions recovers a radius contrast on two meshes. The absolute contrasts still differ by 11.16%. See the three-region decomposition in this volume set.
 
 The weak relative-period exclusion applies to finite work on open three-space at 0 < a < 1 with uniformly small field deviations in both components, momentum deviation and spatial gradients. A small far tail alone does not meet the hypotheses.
 

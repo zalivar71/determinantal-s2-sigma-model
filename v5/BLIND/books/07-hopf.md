@@ -1,6 +1,8 @@
 # S2D-07 · A unit link and its internal states · extended reading
 
-### Reading through 946 · Can an exterior variation change a global moment?
+### Reading through 975 · Can an exterior variation change a global moment?
+
+A north-pole face count gives no linking number without an oriented reconstruction and the required boundary control.
 
 Reflection of a target component reverses orientation of the target sphere. The linking invariant of a compact map is multiplied by the square of this degree. A reversed local reading therefore need not change the global index.
 

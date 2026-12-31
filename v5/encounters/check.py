@@ -120,10 +120,10 @@ def composition():
         for (u,v),ref in zip([(A,B),(B,A)],row['main']):
             z=apply(v,apply(u,C,8),12)
             need(close(hypot(*z)**2,ref['out']),('composition',hypot(*z)**2,ref['out']))
-    for i in range(725,947):
+    for i in range(725,976):
         h=read('studies/index')[str(i)]['reference']
         need(hashlib.sha256((D/f'studies/s{i}.json').read_bytes()).hexdigest()==h,i)
-    print('Independent composition and 222 archived numeric digests')
+    print('Independent composition and 251 archived numeric digests')
 def controls():
     d=read('line-link')
     f=d['frames']

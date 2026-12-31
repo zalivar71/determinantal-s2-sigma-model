@@ -156,4 +156,5 @@ if __name__=='__main__':
   subprocess.run([sys.executable,'-IBS','-O','check.py'],cwd=d/'lineage',check=True)
   subprocess.run([sys.executable,'-IBS','-O','measure.py'],cwd=d/'environment',check=True)
   subprocess.run([sys.executable,'-IBS','-O','check.py'],cwd=d/'response',check=True)
-  print('PASS 5.3.0 | integrity and scoped checks only')
+  subprocess.run([sys.executable,'-IBS','-O','check.py'],cwd=d/'memory',check=True)
+  print('PASS 5.4.0 | integrity and scoped checks only')

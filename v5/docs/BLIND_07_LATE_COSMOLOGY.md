@@ -3,7 +3,9 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.3.0 · through 946**
+**Working review · 1 January 2027 · 5.4.0 · through 975**
+
+Study 963 distinguishes arbitrarily long finite transverse preparations from one unforced history of unlimited duration. A cosmological history is still an input. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 
 The two backgrounds are inputs to separate calculations. A common selection rule and a single clock calibration remain open. [Response tests](../response/README.md)
 

@@ -1,10 +1,10 @@
 # Eleven continuous readings
 
-**5.3.0** · [Joint origin and continuous residence](../origin.md). The new test is conditional on the specified initial data.
+**5.4.0** · [Joint origin and continuous residence](../origin.md). The new test is conditional on the specified initial data.
 
 **Local supplement.** [How does an exterior change?](../variation/README.md) The additional notes are separate from the numbered survey.
 
-**Reading through 946.** The opening notes update the eleven volumes. The original numbered sections and extracts retain their earlier scope. These are worked texts. A first independent attempt requires a question alone.
+**Reading through 975.** The opening notes update the eleven volumes. The original numbered sections and extracts retain their earlier scope. These are worked texts. A first independent attempt requires a question alone.
 
 Independent volumes assembled from the short lessons and the local mathematical extracts. Start with one question and follow its assumptions. Repeated pages are supplied for convenience and count once as evidence.
 

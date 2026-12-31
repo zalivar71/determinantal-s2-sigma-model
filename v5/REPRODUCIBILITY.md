@@ -1,12 +1,14 @@
 # What did the reader actually repeat?
 
+**5.4 · [Where does the memory reside?](memory/README.md)** Change the core, layer and exterior separately. [Compare the errors](memory/index.html) · [Derive the test](BLIND/memory.md). The new measurements extend R. No species or external calibration has been added.
+
 **From the repository root** run `python3 -IBS -O v5/response/check.py` to check five reductions on archived traces. No new long field evolution runs. [Explore](response/index.html) · [Methods and controls](response/README.md)
 
-**5.3.0 · Matter and its environment** · [Status through study 946](environment/EVIDENCE.md) · [Compare the records](environment/index.html) · [Independent question 19](ASK.md)
+**5.4.0 · Where memory resides** · [Status through study 975](memory/README.md) · [Compare the records](environment/index.html) · [Independent question 20](ASK.md)
 
-**5.3.0** · [Coverage through 946](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+**5.4.0** · [Coverage through 975](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
 
-**5.3.0** · [Explore the family tree](lineage/index.html) · [Read the 17 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md)
+**5.4.0** · [Explore the family tree](lineage/index.html) · [Read the 17 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md)
 
 **5.2.0.** [New laboratory](reproduction/README.md). R2 covers regenerated matched inputs on both historical meshes, the trial integral and the eight-trace comparison. R3 covers only the short fields actually advanced here. Long O4 and matched histories remain R2 as archived measurements. The table below describes evidence levels, not a score for the whole edition.
 

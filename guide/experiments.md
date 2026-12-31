@@ -1,6 +1,8 @@
 # 2 · What travels, and what lasts?
 
-**5.3.0 · release** · [Status](../v5/STATUS.md) · [Compare the observations](../v5/environment/index.html) · [Recompute](../v5/environment/EVIDENCE.md)
+**5.4 · [Which part remembers?](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/memory/)** The contrast depends on the observable. Run `python3 -IBS -O v5/memory/check.py` at the repository root to audit saved trajectories. For an independent derivation use only the output of `python3 -IBS -O v5/ask.py memory --blind`.
+
+**5.4.0 · release** · [Status](../v5/STATUS.md) · [Compare the observations](../v5/environment/index.html) · [Recompute](../v5/environment/EVIDENCE.md)
 
 **Field atlas** · [Explore five families](../v5/diversity/README.md) · [Try one question without the solution](../v5/diversity/question.md) · [Test the measurements](../v5/diversity/check.py)
 

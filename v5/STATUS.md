@@ -1,14 +1,34 @@
 # S² · What changed and where to test it
 
+**5.4 · [Where does the memory reside?](memory/README.md)** Change the core, layer and exterior separately. [Compare the errors](memory/index.html) · [Derive the test](BLIND/memory.md). The new measurements extend R. No species or external calibration has been added.
+
+## Progress through study 975
+
+| Question | Strongest new evidence | Remaining gap |
+|---|---|---|
+| Can an ordered environment persist? | 962–963 distinguish finite support over any prescribed finite horizon from unlimited persistence. | The preparation cost can grow with the horizon. |
+| Does a smooth launch develop a loop signature? | 11 pulse starts, two Cartesian grids, late detections at every saved sample. | Connectivity and continuity between samples. |
+| Can a later probe read the history? | A mixed response depends on which regions were transferred. | Actual joint transfers on two unrestricted 3D grids. |
+| Do local readings determine interactions? | 949–956 distinguish transmission, reuse and local return. | No preparation-independent force law. |
+| Can pressure and shape identify a composite? | Study 960 constrains work and principal pressures together. | Instantaneous balance cannot establish binding or a lifetime. |
+| Is the response quantized? | A signed order contrast can occur in classical evolution. | No universal action unit follows. A prescribed fluctuation scale is an input. |
+| What can an outside observer infer? | 974–975 give conditional reconstruction tests. | Ideal sphere data are much stronger than a single detector. |
+| Are the forms identified? | The same 27 forms and 17 records now have a stronger test for R. | No new identification or common external scale. |
+| What can be falsified next? | The radius and current respond differently to the transfer. | Check joint transfers, seam dependence and timing in 3D. |
+
+**Two scope checks.** All seven physical goals remain open. The field law stays fixed. The preparations and observation windows vary. Recomputing [251 examples](encounters/INDEX.md) and remeasuring [saved trajectories](memory/README.md) answer different reproducibility questions.
+
+For study [975](encounters/studies/s975.py), consider sufficiently small smooth histories near a constant exterior. With initial exterior data known beyond radius r₀, values on the entire sphere of radius R ≥ r₀ suffice for T > R + r₀ under the stated smallness conditions. With unknown exterior data, add the exterior normal derivative and take T > 2R. Values alone can conceal motion for any prescribed finite time in the latter class. No threshold equality is asserted here. The included numerical examples illustrate the argument. They do not prove the general result.
+
 **New test.** At radius 12 the reflected interior reverses the prepared differential response with 0.6806% relative trace error. In the separate smooth start a cut at 14 passes 12/12 mixed tests and 0/12 direct tests. Doubling the transition width reduces the first count to 5/12. [Explore](response/index.html) · [Methods and controls](response/README.md)
 
-**Three open tests.** The fifth input joins in two resolved histories, but reversing it loses numerical validity at the transition. A second ring appearance depends on the earlier surroundings. The same work has yet to be tracked continuously. An early sign effect in extended columns still requires a matched test with two surviving compact outputs. [See the numerical comparison](environment/EVIDENCE.md) · [Recompute studies 725–946](encounters/INDEX.md).
+**Three open tests.** The fifth input joins in two resolved histories, but reversing it loses numerical validity at the transition. A second ring appearance depends on the earlier surroundings. The same work has yet to be tracked continuously. An early sign effect in extended columns still requires a matched test with two surviving compact outputs. [See the numerical comparison](environment/EVIDENCE.md) · [Recompute studies 725–975](encounters/INDEX.md).
 
-**5.3.0 · Matter and its environment** · [Status through study 946](environment/EVIDENCE.md) · [Compare the records](environment/index.html) · [Independent question 19](ASK.md)
+**5.4.0 · Where memory resides** · [Status through study 975](memory/README.md) · [Compare the records](environment/index.html) · [Independent question 20](ASK.md)
 
 **How much stayed?** For R, under the causal transport assumptions, at least 54.33% of the work stays inside a moving radius of 28 throughout times 24–144. At radius 48 the bound is 51.74% throughout 0–288. At radius 14 the full interval 0–288 remains uncertified. [Recompute the bound](environment/EVIDENCE.md).
 
-**5.3.0 · 31 December 2026 · through study 946.** One unit field, zero regulator, specified flat spacetime. The exterior and preparation are inputs. A named topic is a question about a candidate. No physical species has been identified.
+**5.4.0 · 1 January 2027 · through study 975.** One unit field, zero regulator, specified flat spacetime. The exterior and preparation are inputs. A named topic is a question about a candidate. No physical species has been identified.
 
 [Start simply](README.md) · [Family tree](lineage/index.html) · [Passport audit](lineage/METHOD.md) · [Field experiments](reproduction/README.md) · [Independent attempts](ASK.md)
 

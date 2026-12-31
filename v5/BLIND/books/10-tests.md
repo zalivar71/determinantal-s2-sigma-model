@@ -1,6 +1,8 @@
 # S2D-10 · Tests of sign, transport and persistence · extended reading
 
-### Reading through 946 · What can an exterior measurement distinguish?
+### Reading through 975 · What can an exterior measurement distinguish?
+
+Studies 974–975 separate repeated measurements on chords from a complete spherical observation. Finite tests of a formula do not certify its full inverse problem.
 
 If interior and exterior reflections are related by a full reflection, the two readings may differ exactly by sign. Count a single independent comparison. Vary the width of the transition as well as the radius.
 

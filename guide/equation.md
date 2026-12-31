@@ -1,6 +1,6 @@
 # 3 · Why the wave travels
 
-**5.3.0 · release** · [Status](../v5/STATUS.md) · [Compare the observations](../v5/environment/index.html) · [Recompute](../v5/environment/EVIDENCE.md)
+**5.4.0 · release** · [Status](../v5/STATUS.md) · [Compare the observations](../v5/environment/index.html) · [Recompute](../v5/environment/EVIDENCE.md)
 
 [Home](../README.md) · [Previous · Experiments](experiments.md) · [Next · Mathematical collection](../v5/BLIND/README.md)
 

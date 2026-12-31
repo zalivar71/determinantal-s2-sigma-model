@@ -4,7 +4,7 @@
     "name": "A ring returns",
     "status": "Two grids",
     "setup": "One smooth pulse, a = 0.25, axial symmetry. No line supplied. Step 0.12 or 0.10, time up to 288.",
-    "answer": "Four separate intervals with radius above two cells. The fourth peak radius is 0.818 or 0.899, down from 2.140 or 2.226. The moving window of radius 14 retains at least 78.29% of initial work. Under causal transport the continuous work fraction is at least 54.33% inside radius 28 over times 24–144 and 51.74% inside radius 48 over 0–288. In a separate restart at steps 0.12 and 0.15, a cut at 14 with width 2 passes all twelve mixed tests and no direct tests.",
+    "answer": "Four separate intervals with radius above two cells. The fourth peak radius is 0.818 or 0.899, down from 2.140 or 2.226. The moving window of radius 14 retains at least 78.29% of initial work. Under causal transport the continuous work fraction is at least 54.33% inside radius 28 over times 24–144 and 51.74% inside radius 48 over 0–288. In a separate restart at steps 0.12 and 0.15, a cut at 14 with width 2 passes all twelve mixed tests and no direct tests. Separate 3D order tests with closer bands than the long axial comparison give 31% and 29% larger final radii for DU than UD. These are different preparations.",
     "limit": "The central phase test resolves the first three turns only. No continuous ring identity through the gaps. A finite record cannot establish periodic motion.",
     "marks": [
       "pulse",

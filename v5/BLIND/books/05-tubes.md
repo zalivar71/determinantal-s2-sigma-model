@@ -1,6 +1,8 @@
 # S2D-05 · Regular fibres, tubes and columns · extended reading
 
-### Reading through 946 · Does a missing fibre determine the work?
+### Reading through 975 · Does a missing fibre determine the work?
+
+Studies 970–972 ask what information travels with a measured ordering. Carrying a label and carrying the surrounding field are separate conditions.
 
 For a sampled trace add the principal changes of argument relative to a fixed centre. A unit net turn on a finite interval gives neither closure of the path nor a second turn.
 

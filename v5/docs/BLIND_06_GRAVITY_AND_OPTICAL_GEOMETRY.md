@@ -3,7 +3,9 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.3.0 · through 946**
+**Working review · 1 January 2027 · 5.4.0 · through 975**
+
+Inferring the interior from ideal boundary observations in study 975 requires hypotheses on exterior data. This does not identify a universal gravitational source. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 
 Two-plane stress transport accounts for only part of the impulse contrast. Coupling to an arbitrary test body remains undetermined. [Response tests](../response/README.md)
 

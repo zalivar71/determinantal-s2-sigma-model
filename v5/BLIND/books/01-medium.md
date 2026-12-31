@@ -1,6 +1,8 @@
 # S2D-01 · Reference states and changes of frame · extended reading
 
-### Reading through 946 · Which frame carries a sign?
+### Reading through 975 · Which frame carries a sign?
+
+Studies 962–963 distinguish an arbitrarily long finite preparation from a single history that persists for all times. A larger transverse support can carry a larger cost.
 
 For a nonconstant rigid translator of finite work with rotating limit 0 < a < 1 and uniform far-field falloff of the map and first derivatives, the moving branch requires 0 < v < √(1−a²). This bound supplies no preferred speed.
 

@@ -1,4 +1,18 @@
-# S² 5.3.0 · Matter and Its Environment
+# S² 5.4.0 · Where Memory Resides
+
+A smooth pulse encounters the same two bands in opposite orders. In unrestricted 3D the final measured loop radius differs by 31.0% and 28.9% across the two orders on the respective grids. The sign is conditional on preparation and observation time.
+
+In a separate axial experiment the core and layer together recover a shape contrast within 3% at four shared positions on each mesh. The full contrasts differ by 11.16% between meshes. The same transfer misses a current and work contrast by about 28%. In the separate 3D probe experiment the sum of three individual responses misses this last contrast by 4.89%. Joint regional transfers in unrestricted 3D remain open.
+
+[Explore the experiment](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/memory/) · [Methods](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.4.0/v5/memory/README.md) · [Status](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.4.0/v5/STATUS.md)
+
+Studies 947–975 extend the numerical index to 251 examples. The 27 forms and 17 records retain their scope. No new particle identification is claimed. The 20 independent prompts contain no worked answers. Use Python 3.10+ and run `python3 -IBS -O v5/verify_all.py` from the full edition. The trajectory audit uses saved records. It does not rerun the long volume simulations.
+
+Choose the full ZIP, the pocket set, the update for the exact 5.3.0 release archive or the independent questions. SHA256SUMS.txt covers all four downloads.
+
+## Previous release
+
+### S² 5.3.0 · Matter and Its Environment
 
 **Where does a response come from?** Five new checks use saved records. A sign reversal, a smooth restart, two moving inputs, one turn of transported work and a failed reversal each have their own validity interval. There are still 17 histories and 27 forms. [Explore](response/index.html) · [Methods and controls](response/README.md)
 

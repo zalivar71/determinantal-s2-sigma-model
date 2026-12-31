@@ -3,7 +3,9 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.3.0 · through 946**
+**Working review · 1 January 2027 · 5.4.0 · through 975**
+
+A joint transfer can differ from a sum of transfers. That observation supplies no binding energy or stable constituent count. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 
 The sign-dependent impulse persists across two spatial resolutions. This finite encounter gives no binding energy. [Response tests](../response/README.md)
 

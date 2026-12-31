@@ -1,6 +1,8 @@
 # S2D-08 · Composite maps and binding tests
 
-### Reading through 946 · What would establish binding of two unequal parts?
+### Reading through 975 · What would establish binding of two unequal parts?
+
+Studies 954–956 compare return of the carrier and change of the transmitted probe. Local recurrence alone need not reset all outputs.
 
 For the fifth input both reversed histories at fixed mesh exceed the angular cutoff at 50.40. Their last admissible sample is 49.77. A count after that time would require further data.
 

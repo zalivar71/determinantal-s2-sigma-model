@@ -1,4 +1,4 @@
-# 222 numerical studies after 724
+# 251 numerical studies after 724
 
 [Diversity and internal structure](../diversity/README.md) · Follow the missing-motion question through 785, 794 and 795–798. Compare the weak wave histories in 787 and 790–792 separately.
 
@@ -242,3 +242,32 @@ These are guides to specific constructions. Each row opens the actual numerical 
 | 944 | Speed bounds for rigid translation. | [Code](studies/s944.py) | [Data](studies/s944.json) |
 | 945 | Resolving the order of two transitions. | [Code](studies/s945.py) | [Data](studies/s945.json) |
 | 946 | A spectral gap above cell zero modes. | [Code](studies/s946.py) | [Data](studies/s946.json) |
+| 947 | Outgoing signal and suppression at equal cost. | [Code](studies/s947.py) | [Data](studies/s947.json) |
+| 948 | Several directions and incomplete cancellation. | [Code](studies/s948.py) | [Data](studies/s948.json) |
+| 949 | Equal single-point data and different transmission. | [Code](studies/s949.py) | [Data](studies/s949.json) |
+| 950 | Testing the source of a later response. | [Code](studies/s950.py) | [Data](studies/s950.json) |
+| 951 | Information for reuse of a whole preparation. | [Code](studies/s951.py) | [Data](studies/s951.json) |
+| 952 | Realizing an interaction by a free source. | [Code](studies/s952.py) | [Data](studies/s952.json) |
+| 953 | A second reading after changing the carrier. | [Code](studies/s953.py) | [Data](studies/s953.json) |
+| 954 | Repeating readings without a reverse probe. | [Code](studies/s954.py) | [Data](studies/s954.json) |
+| 955 | Exact carrier return with a changed probe. | [Code](studies/s955.py) | [Data](studies/s955.json) |
+| 956 | Cost of carrying away a local distinction. | [Code](studies/s956.py) | [Data](studies/s956.json) |
+| 957 | Information in a complete central trace. | [Code](studies/s957.py) | [Data](studies/s957.json) |
+| 958 | Vanishing contraction and full curvature. | [Code](studies/s958.py) | [Data](studies/s958.json) |
+| 959 | Two preparation components and a path of responses. | [Code](studies/s959.py) | [Data](studies/s959.json) |
+| 960 | Joint range of principal pressures and work. | [Code](studies/s960.py) | [Data](studies/s960.json) |
+| 961 | Two sign changes under continuous transfer. | [Code](studies/s961.py) | [Data](studies/s961.json) |
+| 962 | Residual work on a moving equatorial background. | [Code](studies/s962.py) | [Data](studies/s962.json) |
+| 963 | Finite transverse extent and a stalled strip. | [Code](studies/s963.py) | [Data](studies/s963.json) |
+| 964 | Identifying a measure by changing the medium. | [Code](studies/s964.py) | [Data](studies/s964.json) |
+| 965 | A finite probe of transverse measure. | [Code](studies/s965.py) | [Data](studies/s965.json) |
+| 966 | Distinguishing arrangements behind a strip. | [Code](studies/s966.py) | [Data](studies/s966.json) |
+| 967 | Transfer between equidistant map values. | [Code](studies/s967.py) | [Data](studies/s967.json) |
+| 968 | Reading an unmarked traversal. | [Code](studies/s968.py) | [Data](studies/s968.json) |
+| 969 | Cost and width of a return. | [Code](studies/s969.py) | [Data](studies/s969.json) |
+| 970 | Cost of distinguishing order outside a disk. | [Code](studies/s970.py) | [Data](studies/s970.json) |
+| 971 | What travels with order. | [Code](studies/s971.py) | [Data](studies/s971.json) |
+| 972 | Two directions from a composite reading. | [Code](studies/s972.py) | [Data](studies/s972.json) |
+| 973 | Two interval operations and arrival counts. | [Code](studies/s973.py) | [Data](studies/s973.json) |
+| 974 | Repeating a composite observation in a ball. | [Code](studies/s974.py) | [Data](studies/s974.json) |
+| 975 | Observation on a single exterior sphere. | [Code](studies/s975.py) | [Data](studies/s975.json) |

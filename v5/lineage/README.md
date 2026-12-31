@@ -1,8 +1,10 @@
 # S² · What survives?
 
+**5.4 · [Region transfers](../memory/README.md)** · [Viewer](../memory/index.html). Use `python3 -IBS -O v5/memory/check.py` from the repository root to reproduce the measurements from saved records. This does not repeat the field evolution.
+
 **On the map.** R denotes the smooth preparation. SR denotes a supplied ring. A localized response in one history cannot establish continuity in the other. [Explore](../response/index.html) · [Methods and controls](../response/README.md)
 
-**5.3.0** · [Compare E and O5](../environment/index.html) · [Limits and replay](../environment/EVIDENCE.md) · [Current status](../STATUS.md)
+**5.4.0** · [Compare E and O5](../environment/index.html) · [Limits and replay](../environment/EVIDENCE.md) · [Current status](../STATUS.md)
 
 **Earlier coverage.** [Changing environments](../environment/README.md) · [Worked mathematics](../BLIND/variation/README.md) · [Independent problem](../ASK.md). The published survey ends at 871. The 16 original records retain their observations. [E](index.html#E) adds an exterior exchange. Five environment questions accompany each record.
 
@@ -38,7 +40,7 @@
 
 One smooth pulse, a = 0.25, axial symmetry. No line supplied. Step 0.12 or 0.10, time up to 288.
 
-Four separate intervals with radius above two cells. The fourth peak radius is 0.818 or 0.899, down from 2.140 or 2.226. The moving window of radius 14 retains at least 78.29% of initial work. Under causal transport the continuous work fraction is at least 54.33% inside radius 28 over times 24–144 and 51.74% inside radius 48 over 0–288. In a separate restart at steps 0.12 and 0.15, a cut at 14 with width 2 passes all twelve mixed tests and no direct tests.
+Four separate intervals with radius above two cells. The fourth peak radius is 0.818 or 0.899, down from 2.140 or 2.226. The moving window of radius 14 retains at least 78.29% of initial work. Under causal transport the continuous work fraction is at least 54.33% inside radius 28 over times 24–144 and 51.74% inside radius 48 over 0–288. In a separate restart at steps 0.12 and 0.15, a cut at 14 with width 2 passes all twelve mixed tests and no direct tests. Separate 3D order tests with closer bands than the long axial comparison give 31% and 29% larger final radii for DU than UD. These are different preparations.
 
 **Limit.** The central phase test resolves the first three turns only. No continuous ring identity through the gaps. A finite record cannot establish periodic motion.
 

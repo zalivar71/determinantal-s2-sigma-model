@@ -3,7 +3,9 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.3.0 · through 946**
+**Working review · 1 January 2027 · 5.4.0 · through 975**
+
+The moving window can distinguish histories without a conserved species label. The axial shape test has no independent mass or electric charge calibration. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 
 The prepared sign can be read locally. The smooth experiment still lacks a link from the creation of a sign to a persistent isolated carrier. [Response tests](../response/README.md)
 

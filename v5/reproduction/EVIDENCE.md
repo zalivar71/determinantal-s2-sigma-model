@@ -1,6 +1,8 @@
 # What changed after study 798?
 
-**5.3.0** · [Explore the family tree](../lineage/index.html) · [Read the 17 passports](../lineage/README.md) · [How the evidence was checked](../lineage/METHOD.md)
+**5.4 · [Region transfers](../memory/README.md)** · [Viewer](../memory/index.html). Use `python3 -IBS -O v5/memory/check.py` from the repository root to reproduce the measurements from saved records. This does not repeat the field evolution.
+
+**5.4.0** · [Explore the family tree](../lineage/index.html) · [Read the 17 passports](../lineage/README.md) · [How the evidence was checked](../lineage/METHOD.md)
 
 [Laboratory](README.md) · [Study programs](../encounters/INDEX.md) · [Field atlas](../diversity/README.md)
 

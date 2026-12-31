@@ -1,6 +1,8 @@
 # S2D-00 · The map and its equation
 
-### Reading through 946 · What does a single image determine?
+### Reading through 975 · What does a single image determine?
+
+Study 975 separates recovery from sphere values with known exterior data from recovery with both values and normal derivative when those data are unknown. This is a small smooth regime.
 
 A local reflection must act on the map and tangent momentum. For a smooth blend M, use M/‖M‖ wherever M is nonzero and remove the normal component of the blended momentum.
 

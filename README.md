@@ -2,17 +2,17 @@
 
 **One field. One action. How much of physics follows?**
 
-**[Release 5.3.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.3.0) · Matter and Its Environment** · [Evidence through study 946](v5/STATUS.md) · [Results and limits](v5/response/README.md)
+**[Release 5.4.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.4.0) · Where Memory Resides** · [Evidence through study 975](v5/STATUS.md) · [Results and limits](v5/memory/README.md)
 
-[Run the response test](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/response/) · [Compare environments](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/environment/) · [Interactive lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) · [Cite this version](#citation)
+[Explore the memory test](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/memory/) · [Run the response test](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/response/) · [Compare environments](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/environment/) · [Interactive lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) · [Cite this version](#citation)
 
 Imagine a unit arrow at every point in space. One equation governs how the arrows move together. Can a pulse form a ring? If the ring disappears and returns, what would tell us it is the same object?
 
 We start with a single field taking values on the unit sphere S², the determinantal action at α = 0 and flat spacetime. We specify the initial disturbance and the surrounding field. **No observed particle has been identified.** [All seven physics goals remain open.](v5/JOINT.md)
 
-**What travels with a ring?** Change the inside of a moving ring and its response can reverse. Change only the surroundings and it can keep its sign. A second experiment starts with a smooth pulse and shows how much the result depends on where we draw the boundary. [Try both tests](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/response/) · [See the numbers and limits](v5/response/README.md).
+**What travels with a ring?** Change the inside of a moving ring and its response can reverse. Change only the surroundings and it can keep its sign. A second experiment starts with a smooth pulse and shows how much the result depends on where we draw the boundary. [Try both tests](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/response/) · [See the numbers and limits](v5/memory/README.md).
 
-[Download the full edition, pocket kit, 5.2 update or 19 independent questions](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.3.0)
+[Download the full edition, pocket kit, update from 5.3 or 20 independent questions](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.4.0)
 
 ## Choose a route
 
@@ -22,7 +22,15 @@ We start with a single field taking values on the unit sphere S², the determina
 | Check the physics | [Field equation](guide/equation.md) and [assumptions](v5/ASSUMPTIONS.md) | [Compare the claims](guide/map.md) with [measurements](v5/BENCHMARKS.md) |
 | Repeat a calculation | [Check one number](guide/verify.md) | [Run a field experiment](v5/reproduction/README.md) or [attempt a derivation independently](v5/ASK.md) |
 
-## What changed in 5.3?
+## What changed in 5.4?
+
+**A shape can be easier to recover than a current.** Send a pulse through two bands. Reverse their order. In three dimensions the measured radius at the last observation changes by 31% and 29% on two grids. Which part carries the difference?
+
+In a separate test with axial symmetry, transferring the core and its surrounding layer together reproduces the radius contrast at four positions within 3% on each mesh. The same transfer misses a current and work contrast by about 28%. The full radius signals themselves differ by 11.16% across meshes. [Try the comparison](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/memory/) or [check the numbers](v5/memory/README.md).
+
+The atlas still has **27 forms and 17 experiment records**. We have stronger tests for distinguishing histories. A continuously surviving, independently identified particle remains open.
+
+## Earlier results from 5.3
 
 **How much stayed?** For R, under the causal transport assumptions, at least 54.33% of the work stays inside a moving radius of 28 throughout times 24–144. At radius 48 the bound is 51.74% throughout 0–288. At radius 14 the full interval 0–288 remains uncertified. [Recompute the bound](v5/environment/EVIDENCE.md).
 
@@ -78,12 +86,13 @@ Look for `PASS reduced observations. No new time evolution.` This checks the rec
 
 ## Citation
 
-For 5.3.0 cite the tagged GitHub release. Earlier DOIs refer to their respective versions.
+For 5.4.0 cite the tagged GitHub release. Earlier DOIs refer to their respective versions.
 
 Vladimir Zuikov, *S² — The Determinantal S² Sigma Model*. Cite the version you used. [Citation metadata](CITATION.cff) · [All fifth-edition versions](https://doi.org/10.5281/zenodo.25755030)
 
 | Release | Date | Coverage | Version DOI |
 |---|---|---|---|
+| [5.4.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.4.0) | 2027-01-01 | Through 975 | GitHub tag |
 | [5.3.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.3.0) | 2026-12-31 | Through 946 | GitHub tag |
 | [5.2.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.2.0) | 2026-12-31 | Through 871 | [10.5281/zenodo.25825886](https://doi.org/10.5281/zenodo.25825886) |
 | [5.1.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.1.0) | 2026-12-30 | Through 798 | [10.5281/zenodo.25807327](https://doi.org/10.5281/zenodo.25807327) |

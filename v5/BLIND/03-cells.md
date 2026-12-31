@@ -1,6 +1,8 @@
 # S2D-03 · Periodic cells and exchange
 
-### Reading through 946 · Does repetition in a periodic cell count as return?
+### Reading through 975 · Does repetition in a periodic cell count as return?
+
+Studies 964–966 vary the medium or the probe to distinguish transverse measures. One successful inversion does not establish uniqueness for every preparation.
 
 At fixed geometry, degree d and minimum work 4πdL, the periodic cell retains 4d transverse zero modes. Only one additional real pair can approach zero frequency across the minimizing family. A bound uniform under enlargement needs a separate estimate.
 

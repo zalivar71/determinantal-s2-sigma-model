@@ -1,6 +1,8 @@
 # S2D-09 · Encounters, release and memory
 
-### Reading through 946 · Can a sign pass without net work transfer?
+### Reading through 975 · Can a sign pass without net work transfer?
+
+Study 973 treats arrival counts. For a signed second input, use the mixed difference of four histories to separate order sensitivity from either label alone.
 
 For signs ordered (++ , −+ , +− , −−), the weights (1,−1,−1,1)/4 remove both single-input terms and the constant. The weights (1,−1,1,−1)/4 isolate the first input averaged over the second.
 

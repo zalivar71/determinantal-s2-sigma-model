@@ -3,7 +3,9 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.3.0 · through 946**
+**Working review · 1 January 2027 · 5.4.0 · through 975**
+
+The current and work combination depends on the outer region. No universal inverse-square interaction follows from its mixed contrast. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 
 A prepared sign affects a later probe. The probe still contributes work in the measured window, so a long-range static law remains open. [Response tests](../response/README.md)
 

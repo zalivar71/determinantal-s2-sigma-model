@@ -1,6 +1,8 @@
 # S2D-04 · Transitions, layers and local returns
 
-### Reading through 946 · What crosses a moving boundary?
+### Reading through 975 · What crosses a moving boundary?
+
+Studies 950–953 separate an observed response from its cause. Compare joint and separate transfers before treating two layers as additive.
 
 A smooth cut at 14 with width 2 retains the mixed signal in twelve comparisons. At width 4 only five survive. Both the radius and the interpolation enter the test.
 

@@ -1,5 +1,7 @@
 # Choose one question
 
+**Independent problem 20.** Run `python3 -IBS -O ask.py memory --blind` inside v5. Compare the [decomposition](BLIND/memory.md) and [observations](memory/README.md) only after recording the attempt.
+
 **Additional question with data.** Which part of the state has to change to reverse a later impulse? Keep the smooth and prepared starts separate. This worked comparison is outside the isolated question set. [Explore](response/index.html) · [Methods and controls](response/README.md)
 
 **Independent problem 19.** Run `python3 -IBS -O ask.py origin --blind` inside v5. Keep the output separate from the [worked test](BLIND/origin.md).

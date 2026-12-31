@@ -3,7 +3,9 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.3.0 · through 946**
+**Working review · 1 January 2027 · 5.4.0 · through 975**
+
+All region comparisons hold the action fixed. Study 960 restricts joint pressure and work readings without selecting a new regulator. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 
 The weak localized recurrence exclusion requires uniform smallness of the field deviation, momentum deviation and derivatives in its stated regime. Strong cores remain open. [Response tests](../response/README.md)
 

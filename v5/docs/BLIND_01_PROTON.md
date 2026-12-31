@@ -3,7 +3,9 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.3.0 · through 946**
+**Working review · 1 January 2027 · 5.4.0 · through 975**
+
+The two-order contrast changes transverse shape. Neither a rest mass nor a magnetic moment is measured. The linked preparation and the smooth pulse remain distinct. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 
 A signed response in a supplied ring does not establish a conserved charge or a mass for a compact remnant. [Response tests](../response/README.md)
 

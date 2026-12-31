@@ -1,6 +1,8 @@
 # S2D-02 · Waves, fronts and packets · extended reading
 
-### Reading through 946 · What survives a common front?
+### Reading through 975 · What survives a common front?
+
+Studies 947–949 test outgoing signals and the limits of matching one-point data. Equal local statistics need not give the same transmitted probe.
 
 For successive linear transfers A and B the difference between the two orders on a probe u is (BA−AB)u. A readout can annihilate this vector even when the maps fail to commute.
 

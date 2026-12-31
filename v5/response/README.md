@@ -1,5 +1,7 @@
 # What travels with a ring?
 
+**5.4 · [Region transfers](../memory/README.md)** · [Viewer](../memory/index.html). Use `python3 -IBS -O v5/memory/check.py` from the repository root to reproduce the measurements from saved records. This does not repeat the field evolution.
+
 [Explore the records offline](index.html) · [Results](result.json) · [Code](check.py) · [Passports](../lineage/README.md) · [Earlier controls](../environment/EVIDENCE.md)
 
 Two tests exchange part of the state at a fixed time. One starts with an oriented ring, the other with a smooth pulse. They use different backgrounds, interventions and observables. Keep their answers separate.

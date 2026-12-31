@@ -1,6 +1,6 @@
 # Contributing & Scientific Governance
 
-**5.3.0 · release** · [Status](v5/STATUS.md) · [Compare the observations](v5/environment/index.html) · [Recompute](v5/environment/EVIDENCE.md)
+**5.4.0 · release** · [Status](v5/STATUS.md) · [Compare the observations](v5/environment/index.html) · [Recompute](v5/environment/EVIDENCE.md)
 
 This repository is an open, falsifiable mathematical-physics research program built on the **potential-free determinantal $`S^2`$ sigma model**. Contributions — new exact theorems, sharper analytical bounds, independent numerical benchmarks, and rigorous falsifications — are warmly welcomed under the four non-negotiable governance rules below.
 

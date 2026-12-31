@@ -3,7 +3,9 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.3.0 · through 946**
+**Working review · 1 January 2027 · 5.4.0 · through 975**
+
+A second probe distinguishes histories in a rotating exterior. The measured contrast is conditional on the incident probe and does not give a new freely propagating species. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 
 An ordered pair of transitions can change a probe signal. Inferring a mass spectrum still requires independently calibrated splittings. [Response tests](../response/README.md)
 

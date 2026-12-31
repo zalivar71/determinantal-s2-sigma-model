@@ -1,14 +1,16 @@
 # S² — The Determinantal S² Sigma Model
 
+**5.4 · [Where does the memory reside?](memory/README.md)** Change the core, layer and exterior separately. [Compare the errors](memory/index.html) · [Derive the test](BLIND/memory.md). The new measurements extend R. No species or external calibration has been added.
+
 Which part of a moving ring determines its next response? In one preparation a local reflection reverses a signal. In a separate smooth start the transfer width matters. [Explore](response/index.html) · [Methods and controls](response/README.md)
 
-**5.3.0 · Matter and its environment** · [Status through study 946](environment/EVIDENCE.md) · [Compare the records](environment/index.html) · [Independent question 19](ASK.md)
+**5.4.0 · Where memory resides** · [Status through study 975](memory/README.md) · [Compare the records](environment/index.html) · [Independent question 20](ASK.md)
 
 **One field. One action. How much of physics follows?**
 
 *Vladimir Zuikov · Fifth Edition*
 
-**5.3.0** · [Coverage through 946](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+**5.4.0** · [Coverage through 975](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
 
 **How much stayed?** For R, under the causal transport assumptions, at least 54.33% of the work stays inside a moving radius of 28 throughout times 24–144. At radius 48 the bound is 51.74% throughout 0–288. At radius 14 the full interval 0–288 remains uncertified. [Recompute the bound](environment/EVIDENCE.md).
 
@@ -16,11 +18,11 @@ Which part of a moving ring determines its next response? In one preparation a l
 
 [Explore the local family tree](lineage/index.html) · [Read the 17 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md)
 
-**5.3.0** · [Release](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.3.0) · [Online reader](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/reader.html) · [Interactive atlas](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/diversity/)
+**5.4.0** · [Release](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.4.0) · [Online reader](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/reader.html) · [Interactive atlas](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/diversity/)
 
 **Diversity and internal structure** · [Field atlas](diversity/README.md) · [Offline tree](diversity/index.html) · [What the densities miss](diversity/DERIVATION.md) · [Independent question](diversity/question.md)
 
-**What can one encounter pass to another?** [Start with the evidence](encounters/README.md) · [Compare line histories](encounters/viewer.html) · [Derive the tests](encounters/DERIVATION.md) · [Studies 725–946](encounters/INDEX.md) · [Run the checks](encounters/REPLAY.md)
+**What can one encounter pass to another?** [Start with the evidence](encounters/README.md) · [Compare line histories](encounters/viewer.html) · [Derive the tests](encounters/DERIVATION.md) · [Studies 725–975](encounters/INDEX.md) · [Run the checks](encounters/REPLAY.md)
 
 [Choose one unanswered problem](ASK.md) · [Notation](NOTATION.md) · [Reproduction levels](REPRODUCIBILITY.md) · [Separate assumptions](ADDITIONAL_ASSUMPTIONS.md)
 

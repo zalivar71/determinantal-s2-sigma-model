@@ -3,7 +3,9 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 31 December 2026 · 5.3.0 · through 946**
+**Working review · 1 January 2027 · 5.4.0 · through 975**
+
+Order sensitivity can occur with continuous classical data. A sign-dependent response alone cannot establish a numerical unit of action or an independent spin. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 
 Fifteen of 256 sampled paths complete one turn for one reference centre. The number changes with the centre. Neither action quantization nor an intrinsic spin follows. [Response tests](../response/README.md)
 

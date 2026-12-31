@@ -1,8 +1,8 @@
 # Reproduce this chapter
 
-**5.3.0** · [Run the new laboratory](../reproduction/README.md). The short experiments and optional independent FP64 attempts are separate from the archive audit below.
+**5.4.0** · [Run the new laboratory](../reproduction/README.md). The short experiments and optional independent FP64 attempts are separate from the archive audit below.
 
-The [field atlas checks](../diversity/README.md) are included in the edition audit. Use the optional numerical replay below for all 222 studies from 725 to 946.
+The [field atlas checks](../diversity/README.md) are included in the edition audit. Use the optional numerical replay below for all 251 studies from 725 to 975.
 
 [Results](README.md) · [Reasoning](DERIVATION.md) · [Study index](INDEX.md)
 
