@@ -6,8 +6,8 @@
 @media(max-width:1060px){.grid{gap:10px}.tile{grid-template-columns:1fr;text-align:center}.tile canvas{height:74px}.tile span{padding:0}.group h3{font-size:14px}}
 @media(max-width:740px){.grid{grid-template-columns:1fr;gap:20px}.group{display:grid;grid-template-columns:1fr 1fr;gap:8px}.group h3{grid-column:span 2;text-align:left;padding:0;font-size:17px}.tile{margin:0}.tile+.tile:before,.fork{display:none}.lead{padding:24px 0 12px}main,header{width:91%}#base{margin:0 0 20px}nav{font-size:14px;gap:12px}dialog,.panel{padding:14px}#matrix canvas{height:92px}#matrix{gap:7px}.tools{gap:5px}button{padding:7px 10px}th,td{font-size:13px;padding:8px}#matrix div{font-size:13px;padding:8px}}
 </style>
-<header><b><strong>S²</strong> &nbsp; Field atlas</b><nav><a href="#tree">Composition</a><a href="#matched">Evidence</a><a href="../encounters/viewer.html">Meetings ↗</a><a href="../reader.html">Edition ↗</a></nav></header>
-<main><div class="lead"><div><div class="eyebrow">5.1.0 &nbsp; / &nbsp; Diversity and internal structure</div><h1>What can one field form?</h1><p>Each line traces where a field of unit arrows points in a chosen direction. Explore the shapes by composition, then see what changed during a single evolution.</p></div><div class="tools"><button id="browse">Family tree</button><button id="inspect">Compare evidence</button></div></div>
+<header><b><strong>S²</strong> &nbsp; Field atlas</b><nav><a href="../lineage/index.html">Passports ↗</a><a href="#tree">Composition</a><a href="#matched">Evidence</a><a href="../encounters/viewer.html">Meetings ↗</a><a href="../reader.html">Edition ↗</a></nav><a href="../STATUS.md">5.2 status</a></header>
+<main><div class="lead"><div><div class="eyebrow">5.2.0 &nbsp; / &nbsp; Diversity and internal structure</div><h1>What can one field form?</h1><p>Each line traces where a field of unit arrows points in a chosen direction. Explore the shapes by composition, then see what changed during a single evolution.</p></div><div class="tools"><button id="browse">Family tree</button><button id="inspect">Compare evidence</button></div></div>
 <section id="tree"><div class="meta"><small id="legend"><span>Recorded</span> uses coordinates. All other drawings are diagrams. Branches group forms by composition, without implying descent.</small><div class="tools"><label for="number">Lines</label><select id="number"><option value="">All counts</option></select><button id="only" aria-pressed="false">Recorded only</button></div></div>
 <div id="base"></div><svg class="fork" viewBox="0 0 1000 50" preserveAspectRatio="none" aria-hidden="true"></svg><div class="grid"></div><p id="method"></p></section>
 <section id="tests" hidden><div class="tools" id="tabs"></div><div class="panel"></div></section>
@@ -170,13 +170,15 @@ window.onhashchange=route;let wait;window.onresize=()=>{clearTimeout(wait);wait=
 route();
 </script>
 <script>
+</script>
+<script>
 if(location.hostname==='zalivar71.github.io' && location.pathname.startsWith('/determinantal-s2-sigma-model/')){
  const root='/determinantal-s2-sigma-model/';
  function sources(el){
   for(const a of el.querySelectorAll('a[href]')){
    const u=new URL(a.href,location.href);
    if(u.origin===location.origin && u.pathname.startsWith(root) && /[.](md|py|json|cpp|txt|png)$/.test(u.pathname)){
-    a.href='https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.1.0/'+u.pathname.slice(root.length)+u.hash;
+    a.href='https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.2.0/'+u.pathname.slice(root.length)+u.hash;
    }
   }
  }
@@ -189,4 +191,5 @@ if(location.hostname==='zalivar71.github.io' && location.pathname.startsWith('/d
  }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['href']});
 }
 </script>
+
 </html>
