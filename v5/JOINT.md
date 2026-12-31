@@ -1,5 +1,9 @@
 # What one history must explain
 
+**5.2.0** · [Coverage through 871](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+
+**5.2.0** · [Explore the family tree](lineage/index.html) · [Read the 16 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md)
+
 **5.1 · Diversity and internal structure.** [New evidence](diversity/README.md) · [Independent task](diversity/question.md) · [Verification scope](diversity/README.md#contrast). The historical inventory below keeps its original scope.
 
 **5.1 compatibility boundary.** [Meeting histories](encounters/README.md), prepared translating links and initial momentum compensation belong to different runs. There is no new intersection in the baseline matrix.

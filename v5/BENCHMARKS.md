@@ -1,5 +1,7 @@
 # Measurements kept outside the derivation
 
+**5.2.0** · [Coverage through 871](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+
 Frozen 2026-12-03. Reported errors, intervals, limits and derived ratios have different meanings. [Full metadata](benchmarks.json) include correlations and scope. No fit is performed here.
 
 |Record|Value and conditions|Source|

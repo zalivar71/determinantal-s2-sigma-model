@@ -120,10 +120,10 @@ def composition():
         for (u,v),ref in zip([(A,B),(B,A)],row['main']):
             z=apply(v,apply(u,C,8),12)
             need(close(hypot(*z)**2,ref['out']),('composition',hypot(*z)**2,ref['out']))
-    for i in range(725,799):
+    for i in range(725,872):
         h=read('studies/index')[str(i)]['reference']
         need(hashlib.sha256((D/f'studies/s{i}.json').read_bytes()).hexdigest()==h,i)
-    print('Independent composition and 74 archived numeric digests')
+    print('Independent composition and 147 archived numeric digests')
 def controls():
     d=read('line-link')
     f=d['frames']
@@ -185,4 +185,4 @@ def negatives():
 
 if __name__=='__main__':
     ladder();responses();linked();composition();controls();viewer();negatives()
-    print('PASS 5.1 diagnostic rows. No 3D time stepping.')
+    print('PASS encounter diagnostic rows. No 3D time stepping.')

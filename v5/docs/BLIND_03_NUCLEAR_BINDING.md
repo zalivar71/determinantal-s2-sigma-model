@@ -1,11 +1,24 @@
 # Nuclear binding
 
-[Topic index](../HISTORY.md) · [Current review](#review) · Earlier text below retains its original scope.
+[Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
-**Fifth Edition supplement · 29 December 2026 · v5.0.0**  
+<a id="current"></a>
+**Working review · 31 December 2026 · 5.2.0**  
 [Full published edition 4.0](https://doi.org/10.5281/zenodo.25009619) · [All editions](https://doi.org/10.5281/zenodo.24792423)
 
-**Current result.** A moving-window integral gives no threshold for binding. That comparison requires separated and combined states with matching conserved quantities, the same exterior and a radiation budget. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
+**Current result · 5.2.0 · through 871.** A resolved encounter concentrates 93.98% of the work near the centre before separation. At late samples at most 0.00638% remains there. Seven other paired histories stop at numerical limits.
+
+**How to check it.** Compare the cost of the assembly to the separated infimum at fixed totals. The late lines in this example also occur in isolated controls. Their timing cannot serve as a binding energy.
+
+**Open.** Test a bound minimum and a free release against every competing partition. No nuclear binding scale follows from a transient overlap.
+
+[Mathematical route](../BLIND/08-assemblies.md) · [Passport J](../lineage/index.html#J) · [Limits of the measurements](../lineage/METHOD.md) · [Test P10](../OPEN_PROBLEMS.md#P10) · [Edition status](../STATUS.md)
+
+**Further check.** An assigned number of mutual turns is compatible with later spreading in a weak family. A fixed majority of both inputs at fixed resolution and size is a stricter test. [Comparison methods](../lineage/METHOD.md) · [Study index](../encounters/INDEX.md)
+
+### Review at 5.0.0
+
+**Earlier conclusion.** A moving-window integral gives no threshold for binding. That comparison requires separated and combined states with matching conserved quantities, the same exterior and a radiation budget. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
 
 ### Evidence from earlier drafts
 

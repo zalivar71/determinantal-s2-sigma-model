@@ -1,6 +1,8 @@
 # Asking a verifiable question about S²
 
-Use the [fifth edition](../v5/README.md) for current claims. Give a fresh reader only the mathematical folder for a blind exercise. Ask for the hypotheses, an independent route and the first missing step. Then compare with the [question index](../v5/QUESTIONS.md).
+**5.2.0** · [Coverage through 871](../v5/STATUS.md) · [Ten topic reviews](../v5/HISTORY.md) · [Independent questions](../v5/ASK.md) · [Passports](../v5/lineage/README.md)
+
+Use the [fifth edition](../v5/README.md) for current claims. For a blind exercise send only the output of `python3 -IBS -O v5/ask.py pair --blind` to a fresh reader. The worked mathematical folder includes answers. Ask for the hypotheses, an independent route and the first missing step. Then compare with the [question index](../v5/QUESTIONS.md).
 
 For example, can work stay localized while the contour count changes? Recompute the work changes on both grids, find the least resolved slice and state which inference about long-term stability is still missing. Follow the [checking guide](../v5/CHECKING.md).
 

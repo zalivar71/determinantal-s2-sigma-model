@@ -1,5 +1,7 @@
 # 1 · Imagine a field of arrows
 
+**5.2.0** · [Coverage through 871](../v5/STATUS.md) · [Ten topic reviews](../v5/HISTORY.md) · [Independent questions](../v5/ASK.md) · [Passports](../v5/lineage/README.md)
+
 **[Field atlas](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/diversity/)** · [Explore five families](../v5/diversity/README.md) · [Try one question without the solution](../v5/diversity/question.md) · [Test the measurements](../v5/diversity/check.py)
 
 [Home](../README.md) · [Physics questions](map.md) · [Next · Experiments](experiments.md)

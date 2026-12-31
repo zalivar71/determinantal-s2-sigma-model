@@ -1,11 +1,24 @@
 # The neutrino
 
-[Topic index](../HISTORY.md) · [Current review](#review) · Earlier text below retains its original scope.
+[Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
-**Fifth Edition supplement · 29 December 2026 · v5.0.0**  
+<a id="current"></a>
+**Working review · 31 December 2026 · 5.2.0**  
 [Full published edition 4.0](https://doi.org/10.5281/zenodo.25009555) · [All editions](https://doi.org/10.5281/zenodo.24792304)
 
-**Current result.** A vanishing initial link and transport of localized work do not determine the rest mass, interaction channels or helicity required for a neutrino comparison. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
+**Current result · 5.2.0 · through 871.** An orientation-sensitive signal can remain after a passing front. A weak input can deflect an expanding receiver. The centre velocity alone does not establish localized transport.
+
+**How to check it.** Compare the input alone, receiver alone, joint run and exterior. Match the energy and momentum of a control wave and change the background realization. The background sensitivity in S is a methodological control from another preparation.
+
+**Open.** No independent weak-interaction identification or flavour spectrum is added here. Require a reproducible handed response and a persistent outgoing carrier on a common accepted interval.
+
+[Mathematical route](../BLIND/02-waves.md) · [Passport S](../lineage/index.html#S) · [Limits of the measurements](../lineage/METHOD.md) · [Test P07](../OPEN_PROBLEMS.md#P07) · [Edition status](../STATUS.md)
+
+**Further check.** A direction inferred from a moving centre need not fix the axial moment of its current. Identifying a helicity requires a common frame and a propagation test. [Comparison methods](../lineage/METHOD.md) · [Study index](../encounters/INDEX.md)
+
+### Review at 5.0.0
+
+**Earlier conclusion.** A vanishing initial link and transport of localized work do not determine the rest mass, interaction channels or helicity required for a neutrino comparison. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
 
 ### Evidence from earlier drafts
 

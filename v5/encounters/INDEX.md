@@ -1,10 +1,16 @@
-# Seventy-four numerical studies after 724
+# 147 numerical studies after 724
 
 [Diversity and internal structure](../diversity/README.md) · Follow the missing-motion question through 785, 794 and 795–798. Compare the weak wave histories in 787 and 790–792 separately.
 
 [Edition](../README.md) · [Measured encounters](README.md) · [Derivation](DERIVATION.md) · [Run instructions](REPLAY.md)
 
 These are guides to specific constructions. Each row opens the actual numerical example and its reference. Conclusions about limiting solutions require the assumptions of the corresponding branch. The replay covers computational witnesses. This supplement does not reproduce all original proof manuscripts.
+
+**Three more comparisons**
+
+* Follow a current from its initial sign to late separation in 853–855 and 866–871. The examples distinguish centre motion, angular travel and intrinsic moment. The two outgoing parts may exchange moment without reversing the total.
+* Recover a mixed response in 856–857, change the readout in 858–859 and restore missed pairs in 860. A change of measurement can change the conclusion.
+* Compare finite turns with persistent confinement in 861–862. In 863–865 vary the width, the partition or the velocity constraint before interpreting an energy difference.
 
 **Three routes through the list**
 
@@ -88,3 +94,76 @@ These are guides to specific constructions. Each row opens the actual numerical 
 | 796 | **Axis passage** · Polar lines change connectivity under fixed integral constraints. | [Code](studies/s796.py) | [Data](studies/s796.json) |
 | 797 | **Different continuations** · Matching local densities need not fix the future history of the lines. | [Code](studies/s797.py) | [Data](studies/s797.json) |
 | 798 | **Moving boundary** · A dividing surface with a handle may require additional periods to track local linking. | [Code](studies/s798.py) | [Data](studies/s798.json) |
+| 799 | Follow an odd region under height and parity conditions. | [Code](studies/s799.py) | [Data](studies/s799.json) |
+| 800 | Test the sufficient two-share threshold and its limitations. | [Code](studies/s800.py) | [Data](studies/s800.json) |
+| 801 | Reverse net transfer by changing the gap in mirror data. | [Code](studies/s801.py) | [Data](studies/s801.json) |
+| 802 | Separate recurrent observation from continuous localization. | [Code](studies/s802.py) | [Data](studies/s802.json) |
+| 803 | Test local compatibility and missing angular derivatives. | [Code](studies/s803.py) | [Data](studies/s803.json) |
+| 804 | Compare observable ranges at equal totals. | [Code](studies/s804.py) | [Data](studies/s804.json) |
+| 805 | Export a residual on a slice and over an interval. | [Code](studies/s805.py) | [Data](studies/s805.json) |
+| 806 | Minimize work under four constraints. | [Code](studies/s806.py) | [Data](studies/s806.json) |
+| 807 | Test stress in a moving window with an open boundary. | [Code](studies/s807.py) | [Data](studies/s807.json) |
+| 808 | Account for surrounding layers together. | [Code](studies/s808.py) | [Data](studies/s808.json) |
+| 809 | Test isotropic stress under motion of map and surroundings. | [Code](studies/s809.py) | [Data](studies/s809.json) |
+| 810 | Compare a density return and later spreading on one history. | [Code](studies/s810.py) | [Data](studies/s810.json) |
+| 811 | Track work crossing a sphere with two spectral shares. | [Code](studies/s811.py) | [Data](studies/s811.json) |
+| 812 | Remove the unknown starting time from phase readings. | [Code](studies/s812.py) | [Data](studies/s812.json) |
+| 813 | Test an off-equator competitor at fixed angular momentum. | [Code](studies/s813.py) | [Data](studies/s813.json) |
+| 814 | Bound the duration of a saving at changing radius. | [Code](studies/s814.py) | [Data](studies/s814.json) |
+| 815 | Read handedness from outside a region. | [Code](studies/s815.py) | [Data](studies/s815.json) |
+| 816 | Track a spatial sign beyond three wave fronts. | [Code](studies/s816.py) | [Data](studies/s816.json) |
+| 817 | Control early crossings in a transfer experiment. | [Code](studies/s817.py) | [Data](studies/s817.json) |
+| 818 | Oppose interior and exterior moments at zero total. | [Code](studies/s818.py) | [Data](studies/s818.json) |
+| 819 | Bound the possibility of straight transit. | [Code](studies/s819.py) | [Data](studies/s819.json) |
+| 820 | Separate recurrence from return of the same work. | [Code](studies/s820.py) | [Data](studies/s820.json) |
+| 821 | Change the exchange by reversing handedness. | [Code](studies/s821.py) | [Data](studies/s821.json) |
+| 822 | Match initial mechanical data while changing internal motion. | [Code](studies/s822.py) | [Data](studies/s822.json) |
+| 823 | Compare two hidden inputs on both outputs. | [Code](studies/s823.py) | [Data](studies/s823.json) |
+| 824 | Measure a carried moment without a launch clock. | [Code](studies/s824.py) | [Data](studies/s824.json) |
+| 825 | Relate spatial momentum change, centre motion and spreading. | [Code](studies/s825.py) | [Data](studies/s825.json) |
+| 826 | Measure the current moment near a work minimum. | [Code](studies/s826.py) | [Data](studies/s826.json) |
+| 827 | Read axial current moment in an open moving region. | [Code](studies/s827.py) | [Data](studies/s827.json) |
+| 828 | Track a near-optimal preparation after separation. | [Code](studies/s828.py) | [Data](studies/s828.json) |
+| 829 | Compare an internal rate with boundary transport. | [Code](studies/s829.py) | [Data](studies/s829.json) |
+| 830 | Change axial current moment at fixed map, totals and work. | [Code](studies/s830.py) | [Data](studies/s830.json) |
+| 831 | Price an admissibility margin and simultaneous readings. | [Code](studies/s831.py) | [Data](studies/s831.json) |
+| 832 | Test return after a mirror encounter. | [Code](studies/s832.py) | [Data](studies/s832.json) |
+| 833 | Isolate joint transfer on a common phase ripple. | [Code](studies/s833.py) | [Data](studies/s833.json) |
+| 834 | Read mixed recoil after separation. | [Code](studies/s834.py) | [Data](studies/s834.json) |
+| 835 | Constrain two moments at a given size. | [Code](studies/s835.py) | [Data](studies/s835.json) |
+| 836 | Limit residence of a nearly maximal flow. | [Code](studies/s836.py) | [Data](studies/s836.json) |
+| 837 | Distinguish two radial layers on one output. | [Code](studies/s837.py) | [Data](studies/s837.json) |
+| 838 | Test simultaneous storage of work and current moment. | [Code](studies/s838.py) | [Data](studies/s838.json) |
+| 839 | Average phase and sign before reading recoil. | [Code](studies/s839.py) | [Data](studies/s839.json) |
+| 840 | Price sustained readings with boundary exchange. | [Code](studies/s840.py) | [Data](studies/s840.json) |
+| 841 | Bound time-averaged unsigned flow in a fixed ball. | [Code](studies/s841.py) | [Data](studies/s841.json) |
+| 842 | Test delayed passage at the first launch site. | [Code](studies/s842.py) | [Data](studies/s842.json) |
+| 843 | Average three signs and integrate over the front. | [Code](studies/s843.py) | [Data](studies/s843.json) |
+| 844 | Separate sign transfer from work crossing a mirror plane. | [Code](studies/s844.py) | [Data](studies/s844.json) |
+| 845 | Test internal vector storage on a rotating exterior. | [Code](studies/s845.py) | [Data](studies/s845.json) |
+| 846 | Read a passing profile with crossed probes. | [Code](studies/s846.py) | [Data](studies/s846.json) |
+| 847 | Reconstruct a restricted equatorial input from four exterior observations. | [Code](studies/s847.py) | [Data](studies/s847.json) |
+| 848 | Test a moving boundary shared by two balances. | [Code](studies/s848.py) | [Data](studies/s848.json) |
+| 849 | Constrain the boundary of simultaneous internal-vector transport. | [Code](studies/s849.py) | [Data](studies/s849.json) |
+| 850 | Compare spontaneous phase emission and half-space momentum. | [Code](studies/s850.py) | [Data](studies/s850.json) |
+| 851 | Track velocity of the spreading receiver after the front. | [Code](studies/s851.py) | [Data](studies/s851.json) |
+| 852 | Compare two transverse inputs with no initial phase disturbance. | [Code](studies/s852.py) | [Data](studies/s852.json) |
+| 853 | Separate the axial moment from centre motion and width. | [Code](studies/s853.py) | [Data](studies/s853.json) |
+| 854 | Track the angular path after repeated turns. | [Code](studies/s854.py) | [Data](studies/s854.json) |
+| 855 | Bound relative motion inside a moving region. | [Code](studies/s855.py) | [Data](studies/s855.json) |
+| 856 | Compare signed transfer to a spreading receiver. | [Code](studies/s856.py) | [Data](studies/s856.json) |
+| 857 | Detect successive inputs with an angular projection. | [Code](studies/s857.py) | [Data](studies/s857.json) |
+| 858 | Measure additional amplitudes on a periodic support. | [Code](studies/s858.py) | [Data](studies/s858.json) |
+| 859 | Limit transverse reach at bounded cost. | [Code](studies/s859.py) | [Data](studies/s859.json) |
+| 860 | Compare a common list of trials with time-selected coincidences. | [Code](studies/s860.py) | [Data](studies/s860.json) |
+| 861 | Count mutual turns before spreading. | [Code](studies/s861.py) | [Data](studies/s861.json) |
+| 862 | Limit mutual turns for fixed majorities. | [Code](studies/s862.py) | [Data](studies/s862.json) |
+| 863 | Compare the costs of two oriented annular readings. | [Code](studies/s863.py) | [Data](studies/s863.json) |
+| 864 | Regroup identical initial pieces and test a later layer. | [Code](studies/s864.py) | [Data](studies/s864.json) |
+| 865 | Test departure from a constrained minimum. | [Code](studies/s865.py) | [Data](studies/s865.json) |
+| 866 | Distinguish two hidden velocities by outgoing work. | [Code](studies/s866.py) | [Data](studies/s866.json) |
+| 867 | Measure two moments at a common centre. | [Code](studies/s867.py) | [Data](studies/s867.json) |
+| 868 | Compare angular speeds and radial transport. | [Code](studies/s868.py) | [Data](studies/s868.json) |
+| 869 | Follow the circle of equal rates after an edge passes. | [Code](studies/s869.py) | [Data](studies/s869.json) |
+| 870 | Test orientation at nearly minimal cost with increasing size. | [Code](studies/s870.py) | [Data](studies/s870.json) |
+| 871 | Reverse the moment in one outgoing part. | [Code](studies/s871.py) | [Data](studies/s871.json) |

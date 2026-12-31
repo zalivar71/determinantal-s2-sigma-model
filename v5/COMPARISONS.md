@@ -1,5 +1,7 @@
 # Reading the historical comparisons
 
+**5.2.0** · [Coverage through 871](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+
 These are limits on interpretation. The full original runs for these five comparisons are outside this compact edition.
 
 <a id="M-localnull"></a>

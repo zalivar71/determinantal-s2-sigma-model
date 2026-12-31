@@ -4,11 +4,17 @@
 
 *Vladimir Zuikov · Fifth Edition*
 
-**5.1.0** · [Release](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.1.0) · [Online reader](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/reader.html) · [Interactive atlas](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/diversity/)
+**5.2.0** · [Coverage through 871](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+
+[Reproduce a field experiment](reproduction/README.md) · [First five studies and two tests](reproduction/EVIDENCE.md)
+
+[Explore the family tree](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/lineage/) · [Read the 16 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md)
+
+**5.2.0** · [Release](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.2.0) · [Online reader](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/reader.html) · [Interactive atlas](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/diversity/)
 
 **Diversity and internal structure** · [Field atlas](diversity/README.md) · [Offline tree](diversity/index.html) · [What the densities miss](diversity/DERIVATION.md) · [Independent question](diversity/question.md)
 
-**What can one encounter pass to another?** [Start with the evidence](encounters/README.md) · [Compare line histories](encounters/viewer.html) · [Derive the tests](encounters/DERIVATION.md) · [Studies 725–798](encounters/INDEX.md) · [Run the checks](encounters/REPLAY.md)
+**What can one encounter pass to another?** [Start with the evidence](encounters/README.md) · [Compare line histories](encounters/viewer.html) · [Derive the tests](encounters/DERIVATION.md) · [Studies 725–871](encounters/INDEX.md) · [Run the checks](encounters/REPLAY.md)
 
 [Choose one unanswered problem](ASK.md) · [Notation](NOTATION.md) · [Reproduction levels](REPRODUCIBILITY.md) · [Separate assumptions](ADDITIONAL_ASSUMPTIONS.md)
 

@@ -1,11 +1,24 @@
 # The field and its measurable state
 
-[Topic index](../HISTORY.md) · [Current review](#review) · Earlier text below retains its original scope.
+[Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
-**Fifth Edition supplement · 29 December 2026 · v5.0.0**  
+<a id="current"></a>
+**Working review · 31 December 2026 · 5.2.0**  
 [Full published edition 4.0.1](https://doi.org/10.5281/zenodo.25010325) · [All editions](https://doi.org/10.5281/zenodo.24793340)
 
-**Current result.** A common action generates the examples in this edition. The three-dimensional ring tests require a prepared field and a specified rotating exterior. The selection of those initial conditions remains a separate problem. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
+**Current result · 5.2.0 · through 871.** A moving concentration, a detected line and a conserved integral need separate records. The same pulse produces four ring episodes on each of two grids. The moving ball keeps at least 78.29% of the initial work on sampled slices through 288.
+
+**How to check it.** Derive the canonical velocity from the Hamiltonian. Track the work peak independently of the polar set. A return of the detected radius can occur without a return of the full map.
+
+**Open.** Identify the medium independently and test continuous identity through the visibility gaps. Do not assign the other experiments to this pulse.
+
+[Mathematical route](../BLIND/00-field.md) · [Passport R](../lineage/index.html#R) · [Limits of the measurements](../lineage/METHOD.md) · [Test P01](../OPEN_PROBLEMS.md#P01) · [Edition status](../STATUS.md)
+
+**Further check.** On a rank-one region the same map, local work and spatial momentum can hide a choice of transverse velocity. Full rank can remove that freedom. Test the rank before attempting reconstruction. [Comparison methods](../lineage/METHOD.md) · [Study index](../encounters/INDEX.md)
+
+### Review at 5.0.0
+
+**Earlier conclusion.** A common action generates the examples in this edition. The three-dimensional ring tests require a prepared field and a specified rotating exterior. The selection of those initial conditions remains a separate problem. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
 
 ### Evidence from earlier drafts
 

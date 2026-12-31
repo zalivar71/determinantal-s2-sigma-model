@@ -1,4 +1,18 @@
-# S² 5.1.0 · 30 December 2026
+# S² 5.2.0 · 31 December 2026
+
+[Reproduction laboratory](reproduction/README.md) · [Limits and results](reproduction/EVIDENCE.md) · [147 examples](encounters/INDEX.md)
+
+The new commands separate fresh solutions, reconstruction of initial arrays and reduction of recorded data. On both reference meshes the matched preparation reproduces the field and the two momenta byte for byte in the tested environment. The long FP64 cross-checks remain open. Studies 799–871 add 73 numerical examples to the 5.1 set. The final 19 cover current moments, repeated passages, selection effects and the dependence of a comparison on its preparation. [Explore the family tree](lineage/index.html) · [Read the 16 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md). The new audit reads reduced trajectories and tests guard times. The fourth phase turn, a five-input assembly and the independent long replay remain open. The single-field action and the seven open physical goals remain unchanged.
+
+### What can the same picture hide?
+
+The [current constructor](lineage/prepare.py) rebuilds two states with equal work and equal integrated internal components but opposite current moments. The [four new comparisons](lineage/METHOD.md) also include a compensating layer, a reflection control and a half-volume measurement that changes sign with box size. Only the constructor regenerates its full initial states. These tests do not establish an isolated bound pair or identify a physical particle.
+
+### Topic reviews
+
+[All ten reviews](HISTORY.md) and both readings of all eleven volumes have a current opening. [Sixteen independent tasks](ASK.md) include three new exercises. [All 16 open problems](OPEN_PROBLEMS.md) remain open. The field atlas adds an audited comparison of a fixed core and two outer momenta. Its moving-boundary check distinguishes a local sign change from stability of the whole. Archive snapshots and DOI assignments have not been revised.
+
+## S² 5.1.0 · 30 December 2026
 
 ## Diversity and internal structure
 

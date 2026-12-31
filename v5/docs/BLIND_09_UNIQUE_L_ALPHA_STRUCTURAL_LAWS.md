@@ -1,11 +1,24 @@
 # Structural laws
 
-[Topic index](../HISTORY.md) · [Current review](#review) · Earlier text below retains its original scope.
+[Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
-**Fifth Edition supplement · 29 December 2026 · v5.0.0**  
+<a id="current"></a>
+**Working review · 31 December 2026 · 5.2.0**  
 [Full published edition 1.0](https://doi.org/10.5281/zenodo.25009137) · [All editions](https://doi.org/10.5281/zenodo.25009136)
 
-**Current result.** All new ring records use the square-root action with zero area correction. Results obtained with a positive area correction retain their original scope. Taking the correction to zero is a separate limiting question. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
+**Current result · 5.2.0 · through 871.** Four suitably oriented exterior observations suffice in a restricted equatorial reconstruction. For a moving surface, joint transport of work and the full internal vector imposes stronger constraints than a single integrated balance.
+
+**How to check it.** Test compatible normal fluxes over an interval. A successful instantaneous cut may not extend. In weak crossed inputs a generated phase can contribute to the slower outgoing response even without a prescribed phase perturbation.
+
+**Open.** The existence results apply to the stated families. Neither uniqueness of the action nor a universal inventory of objects follows. Results at positive regulator stay on their original branch.
+
+[Mathematical route](../BLIND/10-tests.md) · [Passport F](../lineage/index.html#F) · [Limits of the measurements](../lineage/METHOD.md) · [Test P03](../OPEN_PROBLEMS.md#P03) · [Edition status](../STATUS.md)
+
+**Further check.** For two finite annular constraints the relative orientation can change the infimum of work. For two ideal lines the infimum can vanish. The width is part of the mathematical statement. [Comparison methods](../lineage/METHOD.md) · [Study index](../encounters/INDEX.md)
+
+### Review at 5.0.0
+
+**Earlier conclusion.** All new ring records use the square-root action with zero area correction. Results obtained with a positive area correction retain their original scope. Taking the correction to zero is a separate limiting question. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
 
 ### Evidence from earlier drafts
 

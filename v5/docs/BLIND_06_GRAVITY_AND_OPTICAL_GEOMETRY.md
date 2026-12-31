@@ -1,11 +1,24 @@
 # Gravity and optical geometry
 
-[Topic index](../HISTORY.md) · [Current review](#review) · Earlier text below retains its original scope.
+[Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
-**Fifth Edition supplement · 29 December 2026 · v5.0.0**  
+<a id="current"></a>
+**Working review · 31 December 2026 · 5.2.0**  
 [Full published edition 4.0](https://doi.org/10.5281/zenodo.25009958) · [All editions](https://doi.org/10.5281/zenodo.24790699)
 
-**Current result.** The transverse impulse divided by speed depends on which centre is followed. A universal inertia or a universal acceleration cannot be assigned from these runs. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
+**Current result · 5.2.0 · through 871.** The mean excess impulse at one separation keeps its sign on two meshes for one input background. A second background gives the opposite sign. Its amplitude also differs.
+
+**How to check it.** A prescribed oscillatory source can give an approximate inverse-square fit. A time delay of one outgoing wave can also create a mixed signal. Measure the receiver after passage, subtract isolated controls and test the source without driving.
+
+**Open.** No universal attraction or coupling follows from these examples. An optical ray response and the acceleration of an extended object require separate predictions on one history.
+
+[Mathematical route](../BLIND/02-waves.md) · [Passport S](../lineage/index.html#S) · [Limits of the measurements](../lineage/METHOD.md) · [Test P13](../OPEN_PROBLEMS.md#P13) · [Edition status](../STATUS.md)
+
+**Further check.** A phase-dependent response is possible even when total impulse and a projected contribution have different signs. A universal acceleration has not been recovered. [Comparison methods](../lineage/METHOD.md) · [Study index](../encounters/INDEX.md)
+
+### Review at 5.0.0
+
+**Earlier conclusion.** The transverse impulse divided by speed depends on which centre is followed. A universal inertia or a universal acceleration cannot be assigned from these runs. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
 
 ### Evidence from earlier drafts
 

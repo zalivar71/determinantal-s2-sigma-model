@@ -1,5 +1,9 @@
 # Diversity and internal structure
 
+**5.2.0** · [Rebuild the two starts](../reproduction/README.md) · [Compare the response in two regions](../reproduction/EVIDENCE.md). The original tree retains its 5.1 evidence labels.
+
+[Explore the family tree](../lineage/index.html) · [Read the 16 passports](../lineage/README.md) · [How the evidence was checked](../lineage/METHOD.md)
+
 [Open the field atlas](index.html) · [One question to give a fresh reader](question.md) · [Derivation](DERIVATION.md) · [Numerical studies](../encounters/INDEX.md) · [Edition](../README.md)
 
 **What would you have to know to predict the next shape?** A picture of the field can miss part of its motion. Even a picture annotated with two local densities can miss it. In a paired test, four lines became two in one run and remained four through the comparison time in the other.

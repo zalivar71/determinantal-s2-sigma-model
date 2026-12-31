@@ -1,5 +1,9 @@
 # S² · Candidate record 01 · A travelling ring
 
+**5.2.0** · [Coverage through 871](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+
+**5.2.0** · [Explore the family tree](lineage/index.html) · [Read the 16 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md)
+
 **5.1 · Diversity and internal structure.** [New evidence](diversity/README.md) · [Independent task](diversity/question.md) · [Verification scope](diversity/README.md#contrast). The historical inventory below keeps its original scope.
 
 For the later meeting series and the separately prepared triple link see [the 5.1 history comparison](encounters/README.md). The single-ring measurements below remain separate.

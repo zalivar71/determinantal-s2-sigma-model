@@ -1,5 +1,11 @@
 # S2D-10 · Tests of sign, transport and persistence · extended reading
 
+### Reading through 871 · What can an exterior measurement distinguish?
+
+At a rotating exterior distinguish the unweighted internal integral from its first spatial moment. For the smooth profile of volume 06, a paired perturbation ±λ(∂zφ)∂θN keeps the integrated transverse increment zero because the z derivative of exp(iφ) has equal limits. Integration by parts gives a change of −2λ∫(1 − cos φ) in the z-weighted first component. The two preparations thus agree in an integral while differing in a spatial moment.
+
+With zero transverse total change the first-moment difference survives a common shift of origin. In one axial discretization the intervals between two detections were 77.2 and 78.8. The comparison was selected after reading the histories. The step in observation time was 0.4. Only one spatial resolution is available for this matched pair. An external readout or a second grid must be tested separately. If a comparison discards a different set of pairs at each setting, its four means need not arise from one common sample. Recover the complete list before applying a common-sample bound.
+
 The last question is what one can certify about a moving concentration without guessing its identity. We give three tests that survive changes of representation, show how signed windows can mislead and derive an upper speed bound under a strict majority hypothesis.
 
 Vladimir Zuikov · CC BY 4.0 · adapted mathematical extracts. [Short edition](../10-tests.md) · [All volumes](README.md) · [Notation](../base/CORE.md)

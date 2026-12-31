@@ -1,5 +1,11 @@
 # S2D-09 · Encounters, release and memory
 
+### Reading through 871 · Can a sign pass without net work transfer?
+
+For a mirror preparation the normal work current can be odd under the reflection and hence vanish on its fixed plane. A target reflection of height has determinant −1. The internal cross product transforms as an axial vector in target coordinates. Its transverse sign can compensate the spatial normal reversal. A transverse flux is therefore allowed by symmetry even when the work current is zero. This argument permits the flux and does not by itself prove it is nonzero.
+
+In a separate axial trial, equal-height inputs at ±64 on h = 0.10 again show two lines at 102.4. Each isolated run shows a line at the same sample. From 108 to 124 the share inside central radius 14 is below 0.000064. Only one of eight paired runs reaches the late interval. The symmetry argument and this trial are distinct witnesses. Two separated inputs can leave a mixed fourth harmonic in an evolving receiver. Check both single-input controls and translations of the measuring frame.
+
 [Common input and balances](base/CORE.md) · [Calculations](base/NUMERICS.md) · [All studies](studies.md) · [Nine records](records.md)
 
 A passage can change the set of regular fibres, release a component already in the incident spectrum, or leave a measurable difference in later probes. We separate these mechanisms by inspecting the initial data and comparing fluxes on a complete time interval.

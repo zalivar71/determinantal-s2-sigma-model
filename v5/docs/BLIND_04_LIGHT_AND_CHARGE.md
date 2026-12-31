@@ -1,11 +1,24 @@
 # Light and charge
 
-[Topic index](../HISTORY.md) · [Current review](#review) · Earlier text below retains its original scope.
+[Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
-**Fifth Edition supplement · 29 December 2026 · v5.0.0**  
+<a id="current"></a>
+**Working review · 31 December 2026 · 5.2.0**  
 [Full published edition 4.0](https://doi.org/10.5281/zenodo.25009768) · [All editions](https://doi.org/10.5281/zenodo.24792542)
 
-**Current result.** Mechanical histories can distinguish outgoing profiles with the same initial speed. The reconstruction in study 716 supplies no Coulomb charge or proof of the required propagating polarizations. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
+**Current result · 5.2.0 · through 871.** The sign of a local excess can change through its boundary while most work stays inside. In a separate symmetric construction an internal sign crosses the dividing plane at zero net work flux.
+
+**How to check it.** Integrate the current on the moving boundary and measure the mask translation separately. Compare the opposite projections in rotating and fixed coordinates. A sign-dependent outgoing impulse is distinct from a persistent force.
+
+**Open.** Require a localized source, the same response law for an independent probe and a measured separation dependence. Two homogeneous tangent modes alone do not supply this identification.
+
+[Mathematical route](../BLIND/04-layers.md) · [Passport M](../lineage/index.html#M) · [Limits of the measurements](../lineage/METHOD.md) · [Test P08](../OPEN_PROBLEMS.md#P08) · [Edition status](../STATUS.md)
+
+**Further check.** The mixed impulse of a half-volume changed by less than 0.4% on removing polar cores at time 18. Increasing the box reversed the sign. This observable alone does not isolate a force. [Comparison methods](../lineage/METHOD.md) · [Study index](../encounters/INDEX.md)
+
+### Review at 5.0.0
+
+**Earlier conclusion.** Mechanical histories can distinguish outgoing profiles with the same initial speed. The reconstruction in study 716 supplies no Coulomb charge or proof of the required propagating polarizations. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
 
 ### Evidence from earlier drafts
 

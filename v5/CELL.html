@@ -10,7 +10,7 @@ small,.mono,output{font:14px/1.5 ui-monospace,monospace;font-variant-numeric:tab
 svg{display:block;width:100%;height:auto;margin:15px 0}b{color:#ffcb90}strong{font-size:19px}footer{margin-top:22px;border-top:1px solid #354258;padding:16px 0}.caption{font-size:14px}#bar{min-height:44px}
 @media(max-width:750px){main{grid-template-columns:1fr}body{padding:18px}}
 </style>
-<header><strong>S² · Fifth Edition</strong><nav><a href="README.md">Overview</a><a href="BLIND/circulation/README.md">Reproduce</a><a href="FROM_FIRST_PRINCIPLES.html">Open tests</a></nav></header>
+<header><strong>S² · Fifth Edition</strong><nav><a href="README.md">Overview</a><a href="BLIND/circulation/README.md">Reproduce</a><a href="FROM_FIRST_PRINCIPLES.html">Open tests</a></nav><a href="STATUS.md">5.2 status</a></header>
 <h1>What holds a turning cell together?</h1>
 <p>Work follows circles and all three integrated stresses vanish. A cut just beyond the cell still changes the motion inside it. Explore two calculations that test different parts of this statement.</p>
 <main><section><small>01 / NONLINEAR PROFILE</small><h2>One plane through the cell</h2>
@@ -77,13 +77,15 @@ function cut(){
 data.cells.forEach((v,i)=>$('profile').add(new Option(v.eps+' · '+v.N+' × '+v.M,i)));$('profile').value='5';$('profile').onchange=select;$('r').oninput=radius;$('cut').oninput=cut;select();cut()
 </script>
 <script>
+</script>
+<script>
 if(location.hostname==='zalivar71.github.io' && location.pathname.startsWith('/determinantal-s2-sigma-model/')){
  const root='/determinantal-s2-sigma-model/';
  function sources(el){
   for(const a of el.querySelectorAll('a[href]')){
    const u=new URL(a.href,location.href);
    if(u.origin===location.origin && u.pathname.startsWith(root) && /[.](md|py|json|cpp|txt|png)$/.test(u.pathname)){
-    a.href='https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.1.0/'+u.pathname.slice(root.length)+u.hash;
+    a.href='https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.2.0/'+u.pathname.slice(root.length)+u.hash;
    }
   }
  }
@@ -96,4 +98,5 @@ if(location.hostname==='zalivar71.github.io' && location.pathname.startsWith('/d
  }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['href']});
 }
 </script>
+
 </html>

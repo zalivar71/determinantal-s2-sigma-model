@@ -1,11 +1,17 @@
 # S² — The Determinantal S² Sigma Model
 
+**5.2.0** · [Coverage through 871](v5/STATUS.md) · [Ten topic reviews](v5/HISTORY.md) · [Independent questions](v5/ASK.md) · [Passports](v5/lineage/README.md)
+
+**5.2.0** · [Explore the family tree](v5/lineage/index.html) · [Read the 16 passports](v5/lineage/README.md) · [How the evidence was checked](v5/lineage/METHOD.md)
+
+New in 5.2.0. Run python3 -IB -O v5/lineage/prepare.py 64 to regenerate the initial current comparison. [Local experiments](v5/reproduction/README.md) and [limits](v5/reproduction/EVIDENCE.md) supplement the 5.1 material below.
+
 For 5.1.0 start with [Diversity and internal structure](v5/diversity/README.md). [Independent problem](v5/diversity/question.md) · [Local calculation](v5/diversity/DERIVATION.md). Run python3 -IBS -O v5/diversity/check.py for a local construction and a diagnostic audit of six comparisons. Separate the mathematical examples from 3D histories.
 
 For 5.1 read v5/encounters/README.md and v5/encounters/INDEX.md. For an independent exercise provide only v5/encounters/question.md. Distinguish initial topology, line geometry, work flux and long-time evidence.
 
 > One field. One action. How much of physics follows?
-> Vladimir Zuikov · Fifth Edition · 5.1.0 based on v5.0.0
+> Vladimir Zuikov · Fifth Edition · 5.2.0 based on v5.0.0
 
 - [Illustrated introduction for readers](guide/README.md)
 - [Physical questions and missing evidence](guide/map.md)

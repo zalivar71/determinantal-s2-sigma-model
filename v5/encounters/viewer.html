@@ -11,7 +11,7 @@ article{min-width:0;background:#101e31;border:1px solid #29415e;border-radius:10
 svg{display:block;width:100%;height:auto}strong,output{color:#74efe1}small{color:#cbd9ee;font:13px/1.5 ui-monospace,monospace}
 input{display:block;width:100%;accent-color:#74efe1}output{font-variant-numeric:tabular-nums;font-weight:bold}
 </style>
-<nav><span>S² &nbsp; / &nbsp; 5.1.0 &nbsp; / &nbsp; 3D measurements</span><a href="../reader.html">Research reader</a></nav>
+<nav><span>S² &nbsp; / &nbsp; 5.2.0 &nbsp; / &nbsp; 3D measurements</span><a href="../reader.html">Research reader</a><a href="../STATUS.md">5.2 status</a></nav>
 <h1>What survives a meeting?</h1>
 <p>Inspect the recorded contours on two grids at the same time. Each closed trace connects saved vertices of a polar line. Overlap in a projection can hide separate lines.</p>
 <div class="bar"><select id="case" aria-label="Preparation"><option value="compact">Four · close pairs</option><option value="O4">Four · reference</option><option value="medium">Four · changed exterior</option><option value="O3">Three · pair plus one</option><option value="O2">Two · first meeting</option><option value="depth">Four · sequential attempt</option></select>
@@ -49,13 +49,15 @@ document.querySelectorAll('[data-i]').forEach(x=>x.onclick=()=>jump(+x.dataset.i
 ['case','axes','step'].forEach(id=>$(id).oninput=draw);draw();
 </script>
 <script>
+</script>
+<script>
 if(location.hostname==='zalivar71.github.io' && location.pathname.startsWith('/determinantal-s2-sigma-model/')){
  const root='/determinantal-s2-sigma-model/';
  function sources(el){
   for(const a of el.querySelectorAll('a[href]')){
    const u=new URL(a.href,location.href);
    if(u.origin===location.origin && u.pathname.startsWith(root) && /[.](md|py|json|cpp|txt|png)$/.test(u.pathname)){
-    a.href='https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.1.0/'+u.pathname.slice(root.length)+u.hash;
+    a.href='https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.2.0/'+u.pathname.slice(root.length)+u.hash;
    }
   }
  }
@@ -68,4 +70,5 @@ if(location.hostname==='zalivar71.github.io' && location.pathname.startsWith('/d
  }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['href']});
 }
 </script>
+
 </html>

@@ -1,5 +1,11 @@
 # S2D-05 · Regular fibres, tubes and columns
 
+### Reading through 871 · Does a missing fibre determine the work?
+
+For a regular target value on a compact domain, local persistence of a transverse preimage follows from the implicit function theorem. It does not bound the integral of the derivative cost on a neighbourhood. Conversely, rotate the selected target slightly beyond the range of a smooth nonconstant map into a small cap. The preimage is empty but the static gradient cost is positive somewhere.
+
+In an axial reduction archive the axis, target, two transverse components, winding convention and threshold. Separate the last detected time from the first failure of regularity. Neither an empty detector nor a failed interpolation continues the topological history across a gap. Replace the centre line by a window of fixed width before comparing infima. Passing to zero width can remove the cost being measured.
+
 [Common input and balances](base/CORE.md) · [Calculations](base/NUMERICS.md) · [All studies](studies.md) · [Nine records](records.md)
 
 A regular level, a flow tube and a periodic column describe three different structures. We derive a local velocity formula, track two exact inequalities and then solve the inverse problem in the doubly saturated degree-two class. In this chapter $`J`$ acting on a vector denotes rotation in the tangent plane. The scalar spatial moment will be written $`J_z`$.

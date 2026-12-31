@@ -1,0 +1,212 @@
+[
+  {
+    "code": "R",
+    "name": "A ring returns",
+    "status": "Two grids",
+    "setup": "One smooth pulse, a = 0.25, axial symmetry. No line supplied. Step 0.12 or 0.10, time up to 288.",
+    "answer": "Four separate intervals with radius above two cells. The fourth peak radius is 0.818 or 0.899, down from 2.140 or 2.226. The moving window of radius 14 retains at least 78.29% of initial work.",
+    "limit": "The central phase test resolves the first three turns only. No continuous ring identity through the gaps. A finite record cannot establish periodic motion.",
+    "marks": [
+      "pulse",
+      "ring",
+      "ring",
+      "ring",
+      "ring"
+    ],
+    "source": "returns"
+  },
+  {
+    "code": "M",
+    "name": "Core and surroundings",
+    "status": "Same trajectory as R",
+    "setup": "The same moving centre, radii 10, 14 and 18. Thirteen samples after launch on each grid.",
+    "answer": "The local transverse moment projects positively in the rotating frame. In fixed axes its projection is negative at all samples from 144 to 288. At 264 the fine grid gives −0.943 inside radius 14 and +1.943 outside, relative to the initial total.",
+    "limit": "The sum is conserved within numerical drift. The part is not isolated. A sampling step of 24 is close to one background period. No precession frequency follows.",
+    "marks": [
+      "ring",
+      "coat"
+    ],
+    "source": "shells"
+  },
+  {
+    "code": "F",
+    "name": "Two return times",
+    "status": "One grid",
+    "setup": "Same initial map, work, spatial momentum and full integrated internal vector. Opposite local momentum increments with the derivative profile. Axial run to 128, step 0.12.",
+    "answer": "First detection to next detection takes 77.2 or 78.8. The intervals differ by 1.6. A uniform change of the clock origin cannot produce this difference.",
+    "limit": "Retrospective selection. Sampling alone allows up to 0.8 uncertainty in the difference. Only one of four comparisons matches the full vector. Mesh convergence is open.",
+    "marks": [
+      "pulse",
+      "split"
+    ],
+    "source": "twins"
+  },
+  {
+    "code": "J",
+    "name": "A meeting ends in separation",
+    "status": "One resolved case",
+    "setup": "Two mirrored pulses at ±64, equal heights, step 0.10. Initial net longitudinal momentum near zero. Time up to 128.",
+    "answer": "Work in the central window reaches 93.98%. On 41 samples from 108 to 124 at most 0.00638% remains within radius 14. Two lines reappear at 102.4. The isolated controls each show a line at the same sample.",
+    "limit": "Seven other paired trials hit a cutoff. The fine late outcome has no second grid. Reappearance alone cannot be attributed to the encounter.",
+    "marks": [
+      "twowaves",
+      "pulse",
+      "two"
+    ],
+    "source": "late"
+  },
+  {
+    "code": "O5",
+    "name": "A fifth input",
+    "status": "Cutoff",
+    "setup": "Two pairs and a fifth ring in a 280³ box. Prepared comparison with one orientation reversed.",
+    "answer": "One history has two lines at 40.96 and one at 41.60. Its determinant guard fails at 42.24. The reversed history fails the angle guard at 41.60.",
+    "limit": "Compare only through 40.96. A reproducible five-input assembly remains open.",
+    "marks": [
+      "five",
+      "two",
+      "stop"
+    ],
+    "source": "five.json"
+  },
+  {
+    "code": "T3",
+    "name": "Three lines, a knot, three lines",
+    "status": "Recorded",
+    "setup": "One prepared triple on 160³. Samples at 0, 29, 32, 37 and 48.",
+    "answer": "Counts run 3 → 2 → 2 → 2 → 3. A knot and a loop occur in the middle views.",
+    "limit": "The final count alone cannot identify the original link. Separate prepared trefoils are not descendants of this history.",
+    "marks": [
+      "three",
+      "knot",
+      "three"
+    ],
+    "source": "paths.json"
+  },
+  {
+    "code": "X",
+    "name": "One map, two outcomes",
+    "status": "Two grids",
+    "setup": "Four linked lines with matching work and axial densities. Two transverse momenta. 200³ and 240³.",
+    "answer": "At 3.024 the up preparation gives two lines with link 2. The down preparation gives four with links 1 + 1. Both starts have been rebuilt from formulas.",
+    "limit": "The long histories are archived measurements. The short independent runs stop at 0.02.",
+    "marks": [
+      "four",
+      "split"
+    ],
+    "source": "matched.json"
+  },
+  {
+    "code": "A",
+    "name": "A core with a current layer",
+    "status": "Partial",
+    "setup": "Core alone or with either sense of surrounding current. The two preparations use different cores.",
+    "answer": "Both initial dipole shifts reverse with the current. The shifts of the normalized ratio reverse only for preparation B. The last common samples for the two follow-up grid comparisons are 28 and 8 respectively.",
+    "limit": "No matched late triple of bare core and both current directions. The moving pulse in R is a different preparation.",
+    "marks": [
+      "ring",
+      "coat"
+    ],
+    "source": "coats.json"
+  },
+  {
+    "code": "W",
+    "name": "A wide linked profile",
+    "status": "Unequal inputs",
+    "setup": "128³, box 64, a = 0.60. Two prepared windings +8 and −8. Width, amplitude and angular velocity differ from earlier trials.",
+    "answer": "One launch passes to 40. The other fails at 39.28. Their last common sample is 30. A separate pair with identical inner starts has opposite total angular momenta. Both inner moments stay positive through 39. The local excess changes sign between 14.6 and 14.8 on both box sizes.",
+    "limit": "The first two launches differ in several inputs. The separate layer test uses two time steps but one spatial spacing. Current crosses the moving surface. Retention of an isolated layer remains open.",
+    "marks": [
+      "coat",
+      "stop"
+    ],
+    "source": "wide, layer, flights, transport"
+  },
+  {
+    "code": "D",
+    "name": "A moving centre can spread",
+    "status": "Negative control",
+    "setup": "Two axially symmetric inputs with zero or opposite kicks, steps 0.30 and 0.24. Twelve long runs.",
+    "answer": "At 96 an upper bound on the share in any radius-18 ball is below 47.7% in all twelve runs. The centre of total work can still respond positively.",
+    "limit": "This bound uses axial symmetry and the unwrapped domain. A smaller remnant remains possible.",
+    "marks": [
+      "ring",
+      "pulse"
+    ],
+    "source": "spread"
+  },
+  {
+    "code": "S",
+    "name": "The background changes the sign",
+    "status": "Control",
+    "setup": "Two inputs 12 apart. Subtract the single inputs and background, then subtract the quiet comparison. Samples at 15, 16, 18, 20 and 22.",
+    "answer": "Mean excess of full momentum inside radius 6, in millionths, is +72.79 and +74.97 on 64³ and 80³. A different background on 64³ gives −36.32.",
+    "limit": "The seeds also differ in RMS. This is a finite window, with no universal sign or distance exponent.",
+    "marks": [
+      "twowaves",
+      "split"
+    ],
+    "source": "sea"
+  },
+  {
+    "code": "B",
+    "name": "Reversing the moment",
+    "status": "Conditional bound",
+    "setup": "One fixed 80³ map and axis. Hold the excess and axial linear and angular momenta fixed. Vary only the tangent momenta.",
+    "answer": "The support inequality requires at least 232.988 more work to zero the current moment, or 941.76 to reverse it at equal magnitude. The latter is 34.68% or more of the recorded work.",
+    "limit": "This tests a single slice. The map can change in an evolution. The included check reconstructs the arithmetic from interval endpoints only.",
+    "marks": [
+      "coat"
+    ],
+    "source": "fixed"
+  },
+  {
+    "code": "I",
+    "name": "Opposite currents",
+    "status": "Five meshes · initial data",
+    "setup": "One meridional map with two sign choices in concentric regions. The spatial impulse, work density and integrated internal vector agree to numerical precision.",
+    "answer": "The axial current moment has opposite signs on all five meshes. At 160³ the values are −0.06302 and +0.13900 with the same positive angular momentum.",
+    "limit": "The preparation is adjusted on each mesh. The numerical values still drift. These are initial states. Persistence under release is open.",
+    "marks": [
+      "coat"
+    ],
+    "source": "comparisons / belt"
+  },
+  {
+    "code": "N",
+    "name": "A neutral assembly",
+    "status": "One mesh · five samples",
+    "setup": "A prepared linked profile with a compensating layer. Box 36, 80³, exterior rate 0.6. Compare the ball of radius 12 with its complement.",
+    "answer": "The inner excess changes from −307.6 to +495.9 by time 40. The final outer value is −495.9. The initial cost is 74.08 below the sum for two chosen preparations.",
+    "limit": "A small total leaves interior exchange possible. No minimum over separated states, isolated late interval or second mesh has been established.",
+    "marks": [
+      "coat",
+      "coat"
+    ],
+    "source": "comparisons / neutral"
+  },
+  {
+    "code": "V",
+    "name": "Changing the aperture",
+    "status": "Reflected launches",
+    "setup": "Two separated smooth inputs. At 64³ reverse transverse motion and compare a common box with its intersection with a moving ball.",
+    "answer": "At time 6 the two preparations give opposite radial changes in both symmetric windows. At time 22 the first preparation gives +0.044 in the box and −0.309 in its intersection with the ball.",
+    "limit": "The controls match work but differ in amplitude. The late sign depends on the window. An orbit and a binding threshold remain open.",
+    "marks": [
+      "twowaves"
+    ],
+    "source": "comparisons / aperture"
+  },
+  {
+    "code": "L",
+    "name": "A wave control",
+    "status": "Two box sizes",
+    "setup": "At separation 20 remove both polar cores while retaining the signed axial integrals. Read the mixed impulse in half the periodic box.",
+    "answer": "At time 18 removing the cores changes the reading by less than 0.4% in each box. Changing the side from 48 to 60 reverses the sign in both preparations.",
+    "limit": "A wave crossing a cut can account for the signal. The separate input works differ. The result cannot identify a force between persistent cores.",
+    "marks": [
+      "twowaves"
+    ],
+    "source": "comparisons / boundary"
+  }
+]

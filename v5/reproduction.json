@@ -143,7 +143,7 @@
         "BLIND/survival/flight/README.md"
       ],
       "command": "python3 -IB -O BLIND/survival/flight/run.py CORE128_CTRL_128 --backend cupy --out \"${OUT:?}/control\" --compare",
-      "limit": "Requires NumPy, CuPy, CUDA and a fresh path outside the edition. Not rerun for this draft. Formation and map optimization remain open."
+      "limit": "Requires NumPy, CuPy, CUDA and a fresh path outside the edition. Not rerun for this release. Formation and map optimization remain open."
     },
     "turn": {
       "level": "R2",
@@ -180,7 +180,7 @@
         "BLIND/limits/README.md"
       ],
       "command": "python3 -IB -O BLIND/limits/evolve.py GENTLE-64-0-1",
-      "limit": "Requires NumPy and C++17. Not rerun for this draft. This is a separate preparation from the flight."
+      "limit": "Requires NumPy and C++17. Not rerun for this release. This is a separate preparation from the flight."
     }
   },
   "claims": {

@@ -1,5 +1,7 @@
 # Explore S² with an AI reader
 
+**5.2.0** · [Coverage through 871](../v5/STATUS.md) · [Ten topic reviews](../v5/HISTORY.md) · [Independent questions](../v5/ASK.md) · [Passports](../v5/lineage/README.md)
+
 **Field atlas** · [Explore five families](../v5/diversity/README.md) · [Try one question without the solution](../v5/diversity/question.md) · [Test the measurements](../v5/diversity/check.py)
 
 For a standalone challenge on motion and transport, provide [one question](../v5/encounters/question.md) alone. For a guided check start at [the new chapter](../v5/encounters/README.md).

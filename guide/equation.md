@@ -1,5 +1,7 @@
 # 3 · Why the wave travels
 
+**5.2.0** · [Coverage through 871](../v5/STATUS.md) · [Ten topic reviews](../v5/HISTORY.md) · [Independent questions](../v5/ASK.md) · [Passports](../v5/lineage/README.md)
+
 [Home](../README.md) · [Previous · Experiments](experiments.md) · [Next · Mathematical collection](../v5/BLIND/README.md)
 
 ## Turn the arrows into a rule

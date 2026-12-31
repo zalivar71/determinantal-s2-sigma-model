@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "S² — The Determinantal S² Sigma Model"
-message: "Cite version 5.1.0 using the release URL. The 5.0.0 DOI in references identifies the previous release."
+message: "Cite the 5.2.0 software release at its version URL. Earlier DOIs refer to their respective editions."
 type: software
 authors:
   - family-names: "Zuikov"
@@ -9,9 +9,9 @@ authors:
     orcid: "https://orcid.org/0009-0006-5973-0085"
 license: "MIT"
 repository-code: "https://github.com/zalivar71/determinantal-s2-sigma-model"
-url: "https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.1.0"
-version: "5.1.0"
-date-released: "2026-12-30"
+url: "https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.2.0"
+version: "5.2.0"
+date-released: "2026-12-31"
 keywords:
   - "determinantal sigma model"
   - "S^2 wave maps"

@@ -1,19 +1,21 @@
-# Ten historical topics
+# Ten current reviews and their published texts
+
+[5.2.0 · Edition status](STATUS.md) · All ten current reviews cover the working set through 871. Version links below identify historical publications only.
 
 Each file opens with a review and retains a historical text. Older assertions, names, open problems and announcements belong to their dated versions. Use the review before quoting them as current results. Numbers in this series differ from the eleven mathematical volumes. The [original hashes](versions.json) and [section ledger](legacy-review.json) keep the published articles traceable.
 
 |Topic|Review|Published edition|Concept DOI|
 |---|---|---|---|
-|00|[Model](docs/BLIND_00_DETERMINANTAL_S2_MODEL.md#review)|[4.0.1](https://doi.org/10.5281/zenodo.25010325)|[10.5281/zenodo.24793340](https://doi.org/10.5281/zenodo.24793340)|
-|01|[Proton](docs/BLIND_01_PROTON.md#review)|[4.0](https://doi.org/10.5281/zenodo.25009507)|[10.5281/zenodo.24791651](https://doi.org/10.5281/zenodo.24791651)|
-|02|[Neutrino](docs/BLIND_02_NEUTRINO.md#review)|[4.0](https://doi.org/10.5281/zenodo.25009555)|[10.5281/zenodo.24792304](https://doi.org/10.5281/zenodo.24792304)|
-|03|[Binding](docs/BLIND_03_NUCLEAR_BINDING.md#review)|[4.0](https://doi.org/10.5281/zenodo.25009619)|[10.5281/zenodo.24792423](https://doi.org/10.5281/zenodo.24792423)|
-|04|[Light and charge](docs/BLIND_04_LIGHT_AND_CHARGE.md#review)|[4.0](https://doi.org/10.5281/zenodo.25009768)|[10.5281/zenodo.24792542](https://doi.org/10.5281/zenodo.24792542)|
-|05|[Spin and quantum phase](docs/BLIND_05_SPIN_AND_QUANTUM_PHASE.md#review)|[4.0](https://doi.org/10.5281/zenodo.25009897)|[10.5281/zenodo.24792696](https://doi.org/10.5281/zenodo.24792696)|
-|06|[Gravity](docs/BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md#review)|[4.0](https://doi.org/10.5281/zenodo.25009958)|[10.5281/zenodo.24790699](https://doi.org/10.5281/zenodo.24790699)|
-|07|[Cosmology](docs/BLIND_07_LATE_COSMOLOGY.md#review)|[4.0](https://doi.org/10.5281/zenodo.25010017)|[10.5281/zenodo.24792812](https://doi.org/10.5281/zenodo.24792812)|
-|08|[Electron](docs/BLIND_08_ELECTRON.md#review)|[4.0](https://doi.org/10.5281/zenodo.25010065)|[10.5281/zenodo.24793087](https://doi.org/10.5281/zenodo.24793087)|
-|09|[Structural laws](docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md#review)|[1.0](https://doi.org/10.5281/zenodo.25009137)|[10.5281/zenodo.25009136](https://doi.org/10.5281/zenodo.25009136)|
+|00|[Model](docs/BLIND_00_DETERMINANTAL_S2_MODEL.md#current)|[4.0.1](https://doi.org/10.5281/zenodo.25010325)|[10.5281/zenodo.24793340](https://doi.org/10.5281/zenodo.24793340)|
+|01|[Proton](docs/BLIND_01_PROTON.md#current)|[4.0](https://doi.org/10.5281/zenodo.25009507)|[10.5281/zenodo.24791651](https://doi.org/10.5281/zenodo.24791651)|
+|02|[Neutrino](docs/BLIND_02_NEUTRINO.md#current)|[4.0](https://doi.org/10.5281/zenodo.25009555)|[10.5281/zenodo.24792304](https://doi.org/10.5281/zenodo.24792304)|
+|03|[Binding](docs/BLIND_03_NUCLEAR_BINDING.md#current)|[4.0](https://doi.org/10.5281/zenodo.25009619)|[10.5281/zenodo.24792423](https://doi.org/10.5281/zenodo.24792423)|
+|04|[Light and charge](docs/BLIND_04_LIGHT_AND_CHARGE.md#current)|[4.0](https://doi.org/10.5281/zenodo.25009768)|[10.5281/zenodo.24792542](https://doi.org/10.5281/zenodo.24792542)|
+|05|[Spin and quantum phase](docs/BLIND_05_SPIN_AND_QUANTUM_PHASE.md#current)|[4.0](https://doi.org/10.5281/zenodo.25009897)|[10.5281/zenodo.24792696](https://doi.org/10.5281/zenodo.24792696)|
+|06|[Gravity](docs/BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md#current)|[4.0](https://doi.org/10.5281/zenodo.25009958)|[10.5281/zenodo.24790699](https://doi.org/10.5281/zenodo.24790699)|
+|07|[Cosmology](docs/BLIND_07_LATE_COSMOLOGY.md#current)|[4.0](https://doi.org/10.5281/zenodo.25010017)|[10.5281/zenodo.24792812](https://doi.org/10.5281/zenodo.24792812)|
+|08|[Electron](docs/BLIND_08_ELECTRON.md#current)|[4.0](https://doi.org/10.5281/zenodo.25010065)|[10.5281/zenodo.24793087](https://doi.org/10.5281/zenodo.24793087)|
+|09|[Structural laws](docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md#current)|[1.0](https://doi.org/10.5281/zenodo.25009137)|[10.5281/zenodo.25009136](https://doi.org/10.5281/zenodo.25009136)|
 
 ## Published file checks
 

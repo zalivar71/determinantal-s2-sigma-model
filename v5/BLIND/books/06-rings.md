@@ -1,5 +1,11 @@
 # S2D-06 · Rings and closed currents · extended reading
 
+### Reading through 871 · Four detections or one persistent curve?
+
+Take a = 1/4, b = √(1 − a²), g = exp(−ρ²/72 − z²/2), θ = 0.95g and φ = zg. Use N = (cos θ cos φ, cos θ sin φ, sin θ) and V = a e₃ × N − b∂zN. The third component stays below one initially. No polar circle is supplied. The interval count uses the outer detected radius above 2h, sampled every 0.4. At h = 0.12 the first samples are 25.2, 103.2, 178.8 and 255.6. At h = 0.10 they are 25.2, 102.4, 177.2 and 253.2.
+
+A window of radius 14 following the work peak holds at least 0.7829 of initial work on these two sampled histories through 288. The fourth strip has a weak boundary signal. Do not join the four detections into a continuous curve. These are reduced axial observations, without a new full evolution in the volume. An integral of angular speed counts travel. An integral of angular momentum weights the lever arm differently. Nonzero late momentum can survive finite angular travel.
+
 A circle seen on a slice can be a regular fibre, a locus of high work or a contour of a current. The following three constructions isolate these meanings. We then follow a work label instead of a moving maximum.
 
 Vladimir Zuikov · CC BY 4.0 · adapted mathematical extracts. [Short edition](../06-rings.md) · [All volumes](README.md) · [Notation](../base/CORE.md)

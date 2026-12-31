@@ -1,5 +1,11 @@
 # S2D-04 · Transitions, layers and local returns · extended reading
 
+### Reading through 871 · What crosses a moving boundary?
+
+For ∂t q + div j = 0 and a smooth compact mask χ(x − X(t)), integrate by parts to get d∫χq/dt = ∫∇χ·j − X′·∫q∇χ. The two terms distinguish current through the mask from the effect of translation. Subtract a constant exterior from q before integrating and keep the sign convention fixed. For a changing radius include its explicit mask derivative.
+
+For two conserved densities a surface comoving with both must satisfy j₁·ν = vₙq₁ and j₂·ν = vₙq₂ pointwise. Elimination gives q₂ j₁·ν = q₁ j₂·ν. At a zero of one density check the original normal current directly. Instantaneous compatibility does not produce a closed surface for a whole time interval. If the two angular rates match on a circle but only one radial flux vanishes, no common motion of both densities follows from the angular condition alone.
+
 A layer can be held by its ends, travel along a prescribed exterior or recur on a restricted symmetry class. The distinction matters even before taking a spectrum. We start with the smallest boundary problem and follow its changes of admissible variation.
 
 Vladimir Zuikov · CC BY 4.0 · adapted mathematical extracts. [Short edition](../04-layers.md) · [All volumes](README.md) · [Notation](../base/CORE.md)

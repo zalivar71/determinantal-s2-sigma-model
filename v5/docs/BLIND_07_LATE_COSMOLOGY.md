@@ -1,11 +1,24 @@
 # Late cosmology and optical clocks
 
-[Topic index](../HISTORY.md) · [Current review](#review) · Earlier text below retains its original scope.
+[Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
-**Fifth Edition supplement · 29 December 2026 · v5.0.0**  
+<a id="current"></a>
+**Working review · 31 December 2026 · 5.2.0**  
 [Full published edition 4.0](https://doi.org/10.5281/zenodo.25010017) · [All editions](https://doi.org/10.5281/zenodo.24792812)
 
-**Current result.** A rotation rate and an imposed fluctuation amplitude specify different properties of a numerical exterior. No independent relation to redshift or to the thermal history has been established. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
+**Current result · 5.2.0 · through 871.** The rates 0.25 and 0.60 used in local runs label imposed rotating exteriors. Neither rate has been derived as the present cosmic state.
+
+**How to check it.** A local transverse projection can retain its orientation relative to the background while reversing in fixed axes. Undo the frame rotation before treating a rate as an observed clock. This is a local check only.
+
+**Open.** No new likelihood is claimed. Derive a common history, clock, sound scale and source population before reusing a comparison to distance or abundance data.
+
+[Mathematical route](../BLIND/01-medium.md) · [Passport M](../lineage/index.html#M) · [Limits of the measurements](../lineage/METHOD.md) · [Test P15](../OPEN_PROBLEMS.md#P15) · [Edition status](../STATUS.md)
+
+**Further check.** The new current examples use prescribed exteriors. A residual density used to fix a relaxation rate cannot then serve as an independent prediction of that same density. [Comparison methods](../lineage/METHOD.md) · [Study index](../encounters/INDEX.md)
+
+### Review at 5.0.0
+
+**Earlier conclusion.** A rotation rate and an imposed fluctuation amplitude specify different properties of a numerical exterior. No independent relation to redshift or to the thermal history has been established. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
 
 ### Evidence from earlier drafts
 

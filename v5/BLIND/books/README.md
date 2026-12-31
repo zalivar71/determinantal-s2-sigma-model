@@ -1,5 +1,7 @@
 # Eleven continuous readings
 
+**Reading through 871.** The opening notes update the eleven volumes. The original numbered sections and extracts retain their earlier scope. These are worked texts. A first independent attempt requires a question alone.
+
 Independent volumes assembled from the short lessons and the local mathematical extracts. Start with one question and follow its assumptions. Repeated pages are supplied for convenience and count once as evidence.
 
 [Short edition](../README.md) · [Dependency order](../DEPENDENCIES.md)

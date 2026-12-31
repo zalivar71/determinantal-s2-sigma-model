@@ -1,5 +1,9 @@
 # AI Agent & Adversarial Referee Guide (`AGENTS.md`)
 
+**5.2.0** · [Coverage through 871](v5/STATUS.md) · [Ten topic reviews](v5/HISTORY.md) · [Independent questions](v5/ASK.md) · [Passports](v5/lineage/README.md)
+
+For the 5.2.0 release, distinguish fresh field steps, regenerated starts and audits of existing traces. Begin with [the command guide](v5/reproduction/README.md). No long replay is implied by a successful audit.
+
 For the new internal-motion test give a fresh reader [one question](v5/diversity/question.md) alone. For an audit, run `python3 -IBS -O v5/diversity/check.py`. The curve viewer and reductions do not replay high-resolution evolution.
 
 For this release check [the new replay scopes](v5/encounters/REPLAY.md). Keep the 3D histories distinct. The 5.0.0 DOI identifies the previous edition.
@@ -8,7 +12,7 @@ This public guide covers the Fifth Edition and the earlier benchmark suite.
 
 ---
 
-## Fifth Edition · 5.1.0 based on v5.0.0
+## Fifth Edition · 5.2.0 based on v5.0.0
 
 For an answer-free attempt send only the output of `python3 -IBS -O v5/ask.py 2.1 --blind` to a fresh reader. See [task selection](v5/ASK.md). The worked collection `v5/BLIND/` contains answers. Record which materials the reader saw. Check the [reproduction level](v5/REPRODUCIBILITY.md) and use one compatible history for a joint claim. Run `python3 -IBS -O v5/verify_all.py` to verify the edition.
 

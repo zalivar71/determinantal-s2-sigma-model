@@ -4,7 +4,7 @@
 
 Four rings were present at the start. In one continuous field evolution, each pair produced a loop that could be matched to the result of running that pair alone. Later, the two grids both showed one forward loop. The closest preparation gave 15 consecutive matching samples. During that interval the work in a moving ball fell by 11.56% and 12.15%. The shape, the work inside the ball and the history of the incoming work are three different measurements.
 
-[Inspect the measured lines online](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/encounters/viewer.html) · [Offline viewer](viewer.html) · [Derive the tests](DERIVATION.md) · [Studies 725–798](INDEX.md) · [Reproduce the evidence](REPLAY.md) · [Edition](../README.md)
+[Inspect the measured lines online](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/encounters/viewer.html) · [Offline viewer](viewer.html) · [Derive the tests](DERIVATION.md) · [Studies 725–871](INDEX.md) · [Reproduce the evidence](REPLAY.md) · [Edition](../README.md)
 
 ## Read the history before naming the result
 

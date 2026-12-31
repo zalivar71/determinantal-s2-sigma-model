@@ -1,11 +1,24 @@
 # Spin and quantum phase
 
-[Topic index](../HISTORY.md) · [Current review](#review) · Earlier text below retains its original scope.
+[Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
-**Fifth Edition supplement · 29 December 2026 · v5.0.0**  
+<a id="current"></a>
+**Working review · 31 December 2026 · 5.2.0**  
 [Full published edition 4.0](https://doi.org/10.5281/zenodo.25009897) · [All editions](https://doi.org/10.5281/zenodo.24792696)
 
-**Current result.** The normalized second angular mode in the ring record measures a deformation. It does not fix a quantized angular momentum, the action of a cycle or the outcome statistics of a measurement. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
+**Current result · 5.2.0 · through 871.** At fixed map and fixed axial angular momentum a supported lower bound on reversing a current moment costs at least 34.68% of the initial work in one discrete example.
+
+**How to check it.** The exterior perturbation in W instead allows the total axial angular momentum to change. Reconcile the tests by listing which sums are fixed. A winding of a measured projection counts turns. The integral of the canonical form still uses the original normalization.
+
+**Open.** No universal half-integer spectrum or quantum of action follows. Test the same object under continuous changes of preparation and observation frame.
+
+[Mathematical route](../BLIND/06-rings.md) · [Passport B](../lineage/index.html#B) · [Limits of the measurements](../lineage/METHOD.md) · [Test P11](../OPEN_PROBLEMS.md#P11) · [Edition status](../STATUS.md)
+
+**Further check.** At equal accepted fraction r, comparing local times can allow a contrast as large as min(4,6/r − 4) in the selected sample. On one complete list the bound is 2. Specify the ensemble before comparison. [Comparison methods](../lineage/METHOD.md) · [Study index](../encounters/INDEX.md)
+
+### Review at 5.0.0
+
+**Earlier conclusion.** The normalized second angular mode in the ring record measures a deformation. It does not fix a quantized angular momentum, the action of a cycle or the outcome statistics of a measurement. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
 
 ### Evidence from earlier drafts
 

@@ -13,7 +13,7 @@
         "E",
         "P"
       ],
-      "result": "The two homogeneous exteriors give different spectra.",
+      "result": "The two homogeneous exteriors give different spectra. Local exteriors are prescribed. No single cosmological medium selected.",
       "gap": "Which background persists?",
       "limit": "A solution for any allowed rotation does not select one rate.",
       "test": "Evolve generic bounded preparations or classify their conserved sectors.",
@@ -49,7 +49,7 @@
         "E",
         "M"
       ],
-      "result": "The constant map has two gapless tangent modes.",
+      "result": "The constant map has two gapless tangent modes. Weak transverse inputs can generate a phase front. A common two-polarization source and detector remain open.",
       "gap": "Two long-range polarizations on the selected background",
       "limit": "Uniform rotation gaps one branch. Induced curvature has no independent initial data.",
       "test": "Compare long waves on inhomogeneous backgrounds with a detector made of the same field.",
@@ -77,7 +77,7 @@
         "P",
         "N"
       ],
-      "result": "A smooth velocity angle can produce prescribed opposite local links. A separate grid replay retains opposite units for 168 steps.",
+      "result": "A smooth velocity angle can produce prescribed opposite local links. A separate grid replay retains opposite units for 168 steps. Four ring episodes repeat on two axial grids. No continuous ring identity through the gaps is certified.",
       "gap": "Two separately linked, persistent products",
       "limit": "A section winding at one pole cannot measure a three-dimensional Hopf index.",
       "test": "Track two separated closed surfaces with controlled caps and flux through them.",
@@ -123,7 +123,7 @@
         "P",
         "N"
       ],
-      "result": "A prepared ring retains local work through 39.99 on a 128³ grid. The perturbed shape has yet to recover.",
+      "result": "A prepared ring retains local work through 39.99 on a 128³ grid. The perturbed shape has yet to recover. An expanding receiver can change velocity. The 12 spreading controls exclude majority retention at radius 18 by time 96 for those inputs.",
       "gap": "An autonomous compact carrier",
       "limit": "Prepared neighbours affect the cell before one turn. At rest its regular face cannot join an indefinitely stationary exterior with the specified rotation. A vanishing integral leaves this coupling possible.",
       "test": "Remove the neighbouring continuation outside a fixed collar. Test recovery of the cell and its response after the perturbation arrives.",
@@ -147,7 +147,7 @@
         "M",
         "U"
       ],
-      "result": "Linking distinguishes sectors of smooth maps.",
+      "result": "Linking distinguishes sectors of smooth maps. At fixed initial core, the surrounding layer can reverse total angular momentum. No proton or neutron identification follows.",
       "gap": "Mass splitting and independent form factors",
       "limit": "Reflection alone preserves the energy. A positive regulator changes the size problem.",
       "test": "Search for inequivalent persistent states and derive their measured current.",
@@ -170,7 +170,7 @@
         "M",
         "U"
       ],
-      "result": "A contour can carry either sign of an internal excess.",
+      "result": "A contour can carry either sign of an internal excess. The two revised wide profiles have different totals. Their last common accepted stored frame is 30. A fitted moment at one time is insufficient.",
       "gap": "Stable opposite responses at one rest scale",
       "limit": "Local excess can reverse while a contour survives.",
       "test": "Compare two separated products under the same weak probe and in reversed order.",
@@ -192,7 +192,7 @@
         "P",
         "M"
       ],
-      "result": "A probe can couple weakly through overlap.",
+      "result": "A probe can couple weakly through overlap. No new species identification. A sign-dependent response still needs matched controls and a surviving carrier.",
       "gap": "Production, propagation and detection probabilities",
       "limit": "Small overlap alone supplies neither mixing nor a universal rate.",
       "test": "Prepare different sources, propagate through the same medium and resolve detector channels.",
@@ -218,7 +218,7 @@
         "P",
         "M"
       ],
-      "result": "A weak impulse contrast can scale as inverse distance squared after passage.",
+      "result": "A weak impulse contrast can scale as inverse distance squared after passage. Boundary current changes local axial excess through zero on two box sizes. This does not establish an enduring electric charge.",
       "gap": "An orientation-independent signed inverse-square law",
       "limit": "A similar sign pattern occurs without winding in smooth waves. The periodic seam can even reverse the global impulse sign.",
       "test": "Separate steady stress, radiative passage and changing preparation at several distances.",
@@ -241,7 +241,7 @@
         "U",
         "Q"
       ],
-      "result": "The action gives clocks and a continuous cycle integral.",
+      "result": "The action gives clocks and a continuous cycle integral. No bound atom is certified. Establish the separated threshold and converged discrete modes before any spectral identification.",
       "gap": "An absolute coupling and a discrete spectrum",
       "limit": "Choosing a radius or a unit of action cannot predict the dimensionless coupling.",
       "test": "Derive bound modes of two established carriers with the long-range response fixed independently.",
@@ -264,7 +264,7 @@
         "R",
         "N"
       ],
-      "result": "Three-input tests isolate an irreducible response.",
+      "result": "Three-input tests isolate an irreducible response. The one fully resolved late mirrored encounter separates. Other cutoffs leave binding open.",
       "gap": "Stable binding and reaction thresholds",
       "limit": "A merger in a regulated branch cannot establish binding at zero regulator.",
       "test": "Release all centres and account for work through nested surfaces.",
@@ -288,7 +288,7 @@
         "P",
         "Q"
       ],
-      "result": "Work, ordinary energy and target phase give distinct turn counts.",
+      "result": "Work, ordinary energy and target phase give distinct turn counts. The core and the whole can have different angular signs. No discrete spin or universal action scale has been measured.",
       "gap": "A common action quantum and a spin rule",
       "limit": "Loop parity does not determine the action integral or the amplitude phase.",
       "test": "Classify dynamically selected cycles and compare transport around two loops.",
@@ -310,7 +310,7 @@
         "M",
         "Q"
       ],
-      "result": "A common setting-independent distribution with bounded local outcomes implies CHSH at most two.",
+      "result": "A common setting-independent distribution with bounded local outcomes implies CHSH at most two. No new measurement law. The local bound under a common setting-independent distribution is unchanged.",
       "gap": "Operational probabilities for all settings",
       "limit": "Finite propagation alone gives no sampling law. With the stated assumptions no larger CHSH value is possible.",
       "test": "Derive a preparation and outcome measure, stating any change of assumptions.",
@@ -333,7 +333,7 @@
         "M",
         "U"
       ],
-      "result": "The induced metric determines a ray response.",
+      "result": "The induced metric determines a ray response. The excess momentum sign depends on the background realization. The driven distance fit is insufficient for universal attraction.",
       "gap": "Universal attraction and free fall",
       "limit": "Eliminating a free coefficient leaves source generation and body response undecided.",
       "test": "Derive the far solution and move two different compact probes through it.",
@@ -356,7 +356,7 @@
         "M",
         "U"
       ],
-      "result": "Conditional response functions can be compared with rotation data.",
+      "result": "Conditional response functions can be compared with rotation data. No new galactic rotation fit or self-consistent halo is supplied by the local impulse data.",
       "gap": "A universal acceleration relation",
       "limit": "A constant inverse-square coefficient alone supplies no change of slope.",
       "test": "Derive the environment and memory of an extended source under a common preparation rule.",
@@ -380,7 +380,7 @@
         "X",
         "U"
       ],
-      "result": "An optical cone fixes part of a distance integral.",
+      "result": "An optical cone fixes part of a distance integral. No new early history or likelihood. Neither local rotation rate supplies the missing sound scale.",
       "gap": "One early and late history",
       "limit": "A late distance fit cannot specify the sound horizon, thermal budget or reaction rates.",
       "test": "Derive expansion, transport, recombination clocks and freeze-out from a compatible ensemble.",
@@ -403,7 +403,7 @@
         "N",
         "Q"
       ],
-      "result": "Small amplitude permits high wave numbers at positive determinant.",
+      "result": "Small amplitude permits high wave numbers at positive determinant. No new ultraviolet limit. The reduced histories are finite-resolution tests only.",
       "gap": "A regulator-independent equilibrium spectrum",
       "limit": "Admissibility alone places no universal upper bound on wave number.",
       "test": "Derive an invariant ensemble or demonstrate failure of equilibration.",

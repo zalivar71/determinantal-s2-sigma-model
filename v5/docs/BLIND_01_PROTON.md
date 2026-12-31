@@ -1,11 +1,24 @@
 # The proton in the determinantal S² model
 
-[Topic index](../HISTORY.md) · [Current review](#review) · Earlier text below retains its original scope.
+[Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
-**Fifth Edition supplement · 29 December 2026 · v5.0.0**  
+<a id="current"></a>
+**Working review · 31 December 2026 · 5.2.0**  
 [Published monograph](https://doi.org/10.5281/zenodo.25009507) · [All editions](https://doi.org/10.5281/zenodo.24791651) · [Full previous text](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/8c70e9d401a8510c82042d67ee41af0e6404dc22/docs/BLIND_01_PROTON.md)
 
-**Current result.** The moving ring begins in the zero Hopf sector. The linked preparation has a different initial map. Combining their measured lifetimes would give an unsupported lifetime for a unit-link object. A proton identification remains open. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
+**Current result · 5.2.0 · through 871.** The linked 128³ preparation and a second preparation with a different surrounding current have a common accepted sample at 30. One passes to 40. The other violates its angle guard at 39.28. Their initial excesses differ.
+
+**How to check it.** In a separate test keep the core and the whole map fixed. Vary only the momentum in a layer. Total angular momentum reverses while the local angular momentum stays positive on accepted samples through 39. This isolates a sensitivity of the whole to its surroundings.
+
+**Open.** Recover a stable rest scale, local current, spin and form factors in the same history. A near-unit global index cannot distinguish two physical species or fix their mass difference.
+
+[Mathematical route](../BLIND/07-hopf.md) · [Passport W](../lineage/index.html#W) · [Limits of the measurements](../lineage/METHOD.md) · [Test P05](../OPEN_PROBLEMS.md#P05) · [Edition status](../STATUS.md)
+
+**Further check.** The sign of a moment about a chosen origin can reverse under translation when integrated current is present. For origin shift c subtract half of c crossed with that current. Compare the full vectors and remove drift before using a component ratio. [Comparison methods](../lineage/METHOD.md) · [Study index](../encounters/INDEX.md)
+
+### Review at 5.0.0
+
+**Earlier conclusion.** The moving ring begins in the zero Hopf sector. The linked preparation has a different initial map. Combining their measured lifetimes would give an unsupported lifetime for a unit-link object. A proton identification remains open. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
 
 ### Evidence from earlier drafts
 

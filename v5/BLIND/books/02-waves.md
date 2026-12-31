@@ -1,5 +1,11 @@
 # S2D-02 · Waves, fronts and packets · extended reading
 
+### Reading through 871 · What survives a common front?
+
+For two disjoint inputs A and B on one exterior evaluate ΔY = Y(A,B) − Y(A,0) − Y(0,B) + Y(0,0). At leading order a small time displacement δ of a passing signal produces −δY′. Its integral over a complete front vanishes if the endpoint values agree. Its first time moment can remain nonzero by integration by parts. A peak in a restricted time window therefore needs a delayed single-input control.
+
+In the weak rotating construction with two transverse inputs, a generated common phase contributes to the slower output even without a supplied initial phase perturbation. An output that spreads can change its centre velocity. This is insufficient to identify a localized receiver. Check residence in balls of fixed size separately. The number of measured amplitudes need not equal the dimension of a propagating sector. Change the direction of observation and test the rank again.
+
 The elementary exact front makes a useful control. It lets us calculate transport without scattering, demonstrate how cancellation can conceal structure and determine precisely what must change before a confined wave could be inferred.
 
 Vladimir Zuikov · CC BY 4.0 · adapted mathematical extracts. [Short edition](../02-waves.md) · [All volumes](README.md) · [Notation](../base/CORE.md)

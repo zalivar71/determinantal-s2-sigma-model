@@ -1,5 +1,11 @@
 # S2D-07 · A unit link and its internal states
 
+### Reading through 871 · Can an exterior variation change a global moment?
+
+At fixed N, use a tangent direction e with (N × e)₃ = 0, supported outside a specified core. Remove unwanted integrated linear variations by projection in the allowed subspace. If a direction u remains with nonzero derivative of integrated H, strict convexity of H(Π + λu) and growth as the absolute parameter increases give a second intersection with the initial level. For nonzero u, strict convexity follows from C > 0 and Cauchy–Schwarz in the S metric. A change of sign of any selected moment still needs a quantitative test.
+
+In one discrete reconstruction the core up to 13.4 and the exterior from 28 were held fixed. The third spatial angular moment changed from +2711.60 to −684.71. The two current moments stayed positive. The inner sign and the sign of the whole answer different questions. This is a fixed-map construction, without a proof of spontaneous preparation. The same integrated internal vector can accompany opposite current moments on one meridional map. The map in that construction has trivial linking.
+
 [Common input and balances](base/CORE.md) · [Calculations](base/NUMERICS.md) · [All studies](studies.md) · [Nine records](records.md)
 
 A nonzero homotopy class is a strong constraint. This volume asks exactly how much of a localized structure it fixes. The construction below separates its orientation from its energy, size and initial currents.

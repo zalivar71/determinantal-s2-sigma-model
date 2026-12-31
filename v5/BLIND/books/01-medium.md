@@ -1,5 +1,11 @@
 # S2D-01 · Reference states and changes of frame · extended reading
 
+### Reading through 871 · Which frame carries a sign?
+
+Use a rotating exterior of rate a about the third axis. Write U = R₃(−at)N and p = R₃(−at)Π. The cross product transforms by the same rotation. The first two components of U × p, combined as a complex number, must be multiplied by exp(iat) before summing in the fixed frame. For integrable transverse current with no boundary flux the full fixed-frame sum is constant.
+
+An exact global return after T, up to spatial translation and a height reflection of sign σ, then requires (1 − σ exp(iaT)) C₀ = 0 for initial transverse sum C₀. This condition is empty at C₀ = 0. A moving aperture needs its own flux balance. A sign measured on an aperture cannot be promoted to a new conserved integral by changing frames. At one instant two currents can have matching centre speeds and opposite intrinsic moments. Fix a common origin before comparing their first moments.
+
 A constant exterior, a revolving exterior and a travelling exterior give different answers to the question of what is at rest. We first calculate their local spectra, then construct a stationary modulation in one moving frame and finish with the subtraction needed for two-region measurements.
 
 Vladimir Zuikov · CC BY 4.0 · adapted mathematical extracts. [Short edition](../01-medium.md) · [All volumes](README.md) · [Notation](../base/CORE.md)

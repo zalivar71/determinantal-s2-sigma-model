@@ -1,5 +1,11 @@
 # What did the reader actually repeat?
 
+**5.2.0** · [Coverage through 871](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+
+**5.2.0** · [Explore the family tree](lineage/index.html) · [Read the 16 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md)
+
+**5.2.0.** [New laboratory](reproduction/README.md). R2 covers regenerated matched inputs on both historical meshes, the trial integral and the eight-trace comparison. R3 covers only the short fields actually advanced here. Long O4 and matched histories remain R2 as archived measurements. The table below describes evidence levels, not a score for the whole edition.
+
 **5.1 · Diversity and internal structure.** [New evidence](diversity/README.md) · [Independent task](diversity/question.md) · [Verification scope](diversity/README.md#contrast). The historical inventory below keeps its original scope.
 
 **5.1 supplement.** [Replay guide](encounters/REPLAY.md). The new studies and computations on exported diagnostic rows reach R2. Field evolution for these new volume runs remains external. The original catalogue below retains its own counts.
@@ -29,7 +35,7 @@ Run from the directory containing [ask.py](ask.py). [The register](reproduction.
 | Oblique encounter | R2 [three grids](BLIND/survival/flight/geometry.py) | Only the middle grid resolves two lines at 13.44. The later cutoff does not establish decay. |
 | Ring in the reader | R2 [profile comparison](BLIND/survival/flight/check.py) from sampled frames | The stored admission flags omit the interval minimum `seg_w_min`. |
 | Short release | R3 [two steps](BLIND/survival/flight/run.py) on 40³ to 0.02 with NumPy | A different taper and mesh prevent extrapolation to 39.99. |
-| Control flight | R3 [128³ recipe](BLIND/survival/flight/README.md) to 39.99, available separately | This draft does not claim a new full flight. The supplied meridional map and the rotating exterior are inputs. |
+| Control flight | R3 [128³ recipe](BLIND/survival/flight/README.md) to 39.99, available separately | This release does not claim a new full flight. The supplied meridional map and the rotating exterior are inputs. |
 | Separate 64³ crossing | R3 [source and launch instructions](BLIND/limits/README.md), NumPy and C++17 | A separate experiment. It cannot fill the missing initial history of the 128³ profile. |
 
 ## A reproducible report for the ring

@@ -1,0 +1,158 @@
+# S² · What survives?
+
+[Open the offline tree](index.html) · [Measurements and assumptions](METHOD.md) · [Machine-readable passports](passports.json) · [Observations](observations.json) · [Audit](check.py)
+
+**A returning shape, a conserved total and a persistent object are three different claims.** In this edition one smooth input develops a ring four times. In a separate encounter the central concentration disperses. Both outcomes occur in a model with a rotating exterior.
+
+[Online tree](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/lineage/) · [Rebuild the current comparison](prepare.py) · [Instructions](METHOD.md)
+
+### How to follow a family
+
+* **Composition.** The 27 entries in Families include drawings, prepared inputs, measured states and unresolved trials. Neighbouring branches do not imply formation. Use the triple-link sequence for a time-ordered example.
+* **Histories.** R and M share one preparation at two resolutions. F changes the input. J adds a second pulse. None is a later stage of the previous trial. T3 alone connects the triple, knot with loop and final triple by time. O5 ends at a cutoff.
+* **Comparisons.** B holds the map fixed. W varies the map and several other quantities. S varies the medium. Do not combine their measurements into a single object.
+
+| Test | Preparation | Evidence | Source key |
+|---|---|---|---|
+| [R](index.html#R) | A ring returns | Two grids | returns |
+| [M](index.html#M) | Core and surroundings | Same trajectory as R | shells |
+| [F](index.html#F) | Two return times | One grid | twins |
+| [J](index.html#J) | A meeting ends in separation | One resolved case | late |
+| [O5](index.html#O5) | A fifth input | Cutoff | five.json |
+| [T3](index.html#T3) | Three lines, a knot, three lines | Recorded | paths.json |
+| [X](index.html#X) | One map, two outcomes | Two grids | matched.json |
+| [A](index.html#A) | A core with a current layer | Partial | coats.json |
+| [W](index.html#W) | A wide linked profile | Unequal inputs | wide, layer, flights, transport |
+| [D](index.html#D) | A moving centre can spread | Negative control | spread |
+| [S](index.html#S) | The background changes the sign | Control | sea |
+| [B](index.html#B) | Reversing the moment | Conditional bound | fixed |
+
+## R · A ring returns
+
+One smooth pulse, a = 0.25, axial symmetry. No line supplied. Step 0.12 or 0.10, time up to 288.
+
+Four separate intervals with radius above two cells. The fourth peak radius is 0.818 or 0.899, down from 2.140 or 2.226. The moving window of radius 14 retains at least 78.29% of initial work.
+
+**Limit.** The central phase test resolves the first three turns only. No continuous ring identity through the gaps. A finite record cannot establish periodic motion.
+
+## M · Core and surroundings
+
+The same moving centre, radii 10, 14 and 18. Thirteen samples after launch on each grid.
+
+The local transverse moment projects positively in the rotating frame. In fixed axes its projection is negative at all samples from 144 to 288. At 264 the fine grid gives −0.943 inside radius 14 and +1.943 outside, relative to the initial total.
+
+**Limit.** The sum is conserved within numerical drift. The part is not isolated. A sampling step of 24 is close to one background period. No precession frequency follows.
+
+## F · Two return times
+
+Same initial map, work, spatial momentum and full integrated internal vector. Opposite local momentum increments with the derivative profile. Axial run to 128, step 0.12.
+
+First detection to next detection takes 77.2 or 78.8. The intervals differ by 1.6. A uniform change of the clock origin cannot produce this difference.
+
+**Limit.** Retrospective selection. Sampling alone allows up to 0.8 uncertainty in the difference. Only one of four comparisons matches the full vector. Mesh convergence is open.
+
+## J · A meeting ends in separation
+
+Two mirrored pulses at ±64, equal heights, step 0.10. Initial net longitudinal momentum near zero. Time up to 128.
+
+Work in the central window reaches 93.98%. On 41 samples from 108 to 124 at most 0.00638% remains within radius 14. Two lines reappear at 102.4. The isolated controls each show a line at the same sample.
+
+**Limit.** Seven other paired trials hit a cutoff. The fine late outcome has no second grid. Reappearance alone cannot be attributed to the encounter.
+
+## O5 · A fifth input
+
+Two pairs and a fifth ring in a 280³ box. Prepared comparison with one orientation reversed.
+
+One history has two lines at 40.96 and one at 41.60. Its determinant guard fails at 42.24. The reversed history fails the angle guard at 41.60.
+
+**Limit.** Compare only through 40.96. A reproducible five-input assembly remains open.
+
+## T3 · Three lines, a knot, three lines
+
+One prepared triple on 160³. Samples at 0, 29, 32, 37 and 48.
+
+Counts run 3 → 2 → 2 → 2 → 3. A knot and a loop occur in the middle views.
+
+**Limit.** The final count alone cannot identify the original link. Separate prepared trefoils are not descendants of this history.
+
+## X · One map, two outcomes
+
+Four linked lines with matching work and axial densities. Two transverse momenta. 200³ and 240³.
+
+At 3.024 the up preparation gives two lines with link 2. The down preparation gives four with links 1 + 1. Both starts have been rebuilt from formulas.
+
+**Limit.** The long histories are archived measurements. The short independent runs stop at 0.02.
+
+## A · A core with a current layer
+
+Core alone or with either sense of surrounding current. The two preparations use different cores.
+
+Both initial dipole shifts reverse with the current. The shifts of the normalized ratio reverse only for preparation B. The last common samples for the two follow-up grid comparisons are 28 and 8 respectively.
+
+**Limit.** No matched late triple of bare core and both current directions. The moving pulse in R is a different preparation.
+
+## W · A wide linked profile
+
+128³, box 64, a = 0.60. Two prepared windings +8 and −8. Width, amplitude and angular velocity differ from earlier trials.
+
+One launch passes to 40. The other fails at 39.28. Their last common sample is 30. A separate pair with identical inner starts has opposite total angular momenta. Both inner moments stay positive through 39. The local excess changes sign between 14.6 and 14.8 on both box sizes.
+
+**Limit.** The first two launches differ in several inputs. The separate layer test uses two time steps but one spatial spacing. Current crosses the moving surface. Retention of an isolated layer remains open.
+
+[Trace the surface balance](METHOD.md#transport). The prepared layer changes the initial total from +2711.60 to −684.71. The global sign and the inner sign are distinct observations.
+
+## D · A moving centre can spread
+
+Two axially symmetric inputs with zero or opposite kicks, steps 0.30 and 0.24. Twelve long runs.
+
+At 96 an upper bound on the share in any radius-18 ball is below 47.7% in all twelve runs. The centre of total work can still respond positively.
+
+**Limit.** This bound uses axial symmetry and the unwrapped domain. A smaller remnant remains possible.
+
+## S · The background changes the sign
+
+Two inputs 12 apart. Subtract the single inputs and background, then subtract the quiet comparison. Samples at 15, 16, 18, 20 and 22.
+
+Mean excess of full momentum inside radius 6, in millionths, is +72.79 and +74.97 on 64³ and 80³. A different background on 64³ gives −36.32.
+
+**Limit.** The seeds also differ in RMS. This is a finite window, with no universal sign or distance exponent.
+
+## B · Reversing the moment
+
+One fixed 80³ map and axis. Hold the excess and axial linear and angular momenta fixed. Vary only the tangent momenta.
+
+The support inequality requires at least 232.988 more work to zero the current moment, or 941.76 to reverse it at equal magnitude. The latter is 34.68% or more of the recorded work.
+
+**Limit.** This tests a single slice. The map can change in an evolution. The included check reconstructs the arithmetic from interval endpoints only.
+
+## I · Opposite currents
+
+One meridional map with two sign choices in concentric regions. The spatial impulse, work density and integrated internal vector agree to numerical precision.
+
+The axial current moment has opposite signs on all five meshes. At 160³ the values are −0.06302 and +0.13900 with the same positive angular momentum.
+
+**Limit.** The preparation is adjusted on each mesh. The numerical values still drift. These are initial states. Persistence under release is open.
+
+## N · A neutral assembly
+
+A prepared linked profile with a compensating layer. Box 36, 80³, exterior rate 0.6. Compare the ball of radius 12 with its complement.
+
+The inner excess changes from −307.6 to +495.9 by time 40. The final outer value is −495.9. The initial cost is 74.08 below the sum for two chosen preparations.
+
+**Limit.** A small total leaves interior exchange possible. No minimum over separated states, isolated late interval or second mesh has been established.
+
+## V · Changing the aperture
+
+Two separated smooth inputs. At 64³ reverse transverse motion and compare a common box with its intersection with a moving ball.
+
+At time 6 the two preparations give opposite radial changes in both symmetric windows. At time 22 the first preparation gives +0.044 in the box and −0.309 in its intersection with the ball.
+
+**Limit.** The controls match work but differ in amplitude. The late sign depends on the window. An orbit and a binding threshold remain open.
+
+## L · A wave control
+
+At separation 20 remove both polar cores while retaining the signed axial integrals. Read the mixed impulse in half the periodic box.
+
+At time 18 removing the cores changes the reading by less than 0.4% in each box. Changing the side from 48 to 60 reverses the sign in both preparations.
+
+**Limit.** A wave crossing a cut can account for the signal. The separate input works differ. The result cannot identify a force between persistent cores.

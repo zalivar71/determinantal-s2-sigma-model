@@ -2,9 +2,13 @@
 
 **5.1 · Diversity and internal structure.** [New evidence](diversity/README.md) · [Independent task](diversity/question.md) · [Verification scope](diversity/README.md#contrast). The historical inventory below keeps its original scope.
 
-For the new moving-line exercise send only [the standalone question](encounters/question.md) to a fresh reader. This file is separate from the thirteen command-line prompts.
+For the new moving-line exercise send only [the standalone question](encounters/question.md) to a fresh reader. This file is separate from the sixteen command-line prompts.
 
 Use Python 3.10 or later from the directory containing this file. No network or third-party packages are needed for the guide. Use the first pair of commands to select a question for another reader.
+
+## New independent questions
+
+Use `python3 -IBS -O ask.py layer --blind` for a fixed inner region, `pair` for a two-part assembly or `flux` for a moving boundary. Send only the printed text. After recording the attempt compare the new opening notes in volumes 07, 08 and 04 respectively. The three questions extend the isolated set. They do not enlarge the numbered guide.
 
 ## Derive before looking
 
@@ -15,7 +19,7 @@ python3 -IBS -O ask.py 2.5 --blind
 
 Send only the printed text to a fresh reader with no access to the repository or prior discussion. Without Python, concatenate [the common problem](BLIND_START/README.md) and [one task](BLIND_START/2.5.md). Record the input, the attempted argument and the first missing step before revealing any comparison. A challenge specifies a mathematical family. It tests recovery of consequences within that family. It cannot certify that the reader would independently have selected the action, the family or the research question.
 
-There are thirteen reviewed prompts across eleven volumes. The special key `ring` asks for a moving-domain balance and a measurement design. It supplies no numerical map. The prompts can be narrower than the corresponding worked sections. An unsupported key fails explicitly in this mode. If an interpretation or worked answer was already visible, report an informed reconstruction.
+There are sixteen reviewed prompts across eleven volumes. The special key `ring` asks for a moving-domain balance and a measurement design. It supplies no numerical map. The prompts can be narrower than the corresponding worked sections. An unsupported key fails explicitly in this mode. If an interpretation or worked answer was already visible, report an informed reconstruction.
 
 ## Pick a task without a terminal
 

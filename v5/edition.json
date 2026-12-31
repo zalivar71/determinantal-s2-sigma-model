@@ -1,0 +1,160 @@
+{
+  "version": "5.2.0",
+  "through": 871,
+  "topics": [
+    {
+      "id": "00",
+      "title": "The field and its measurable state",
+      "review": "docs/BLIND_00_DETERMINANTAL_S2_MODEL.md",
+      "volume": "00-field.md",
+      "problem": "P01",
+      "passport": "R",
+      "scope": "New comparison"
+    },
+    {
+      "id": "01",
+      "title": "Proton and neutron",
+      "review": "docs/BLIND_01_PROTON.md",
+      "volume": "07-hopf.md",
+      "problem": "P05",
+      "passport": "W",
+      "scope": "New control"
+    },
+    {
+      "id": "02",
+      "title": "Neutrino candidates",
+      "review": "docs/BLIND_02_NEUTRINO.md",
+      "volume": "02-waves.md",
+      "problem": "P07",
+      "passport": "S",
+      "scope": "No identification"
+    },
+    {
+      "id": "03",
+      "title": "Nuclear binding",
+      "review": "docs/BLIND_03_NUCLEAR_BINDING.md",
+      "volume": "08-assemblies.md",
+      "problem": "P10",
+      "passport": "J",
+      "scope": "New negative control"
+    },
+    {
+      "id": "04",
+      "title": "Light and charge",
+      "review": "docs/BLIND_04_LIGHT_AND_CHARGE.md",
+      "volume": "04-layers.md",
+      "problem": "P08",
+      "passport": "M",
+      "scope": "New transport test"
+    },
+    {
+      "id": "05",
+      "title": "Spin and quantum phase",
+      "review": "docs/BLIND_05_SPIN_AND_QUANTUM_PHASE.md",
+      "volume": "06-rings.md",
+      "problem": "P11",
+      "passport": "B",
+      "scope": "New constraint"
+    },
+    {
+      "id": "06",
+      "title": "Gravity and optical geometry",
+      "review": "docs/BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md",
+      "volume": "02-waves.md",
+      "problem": "P13",
+      "passport": "S",
+      "scope": "New negative control"
+    },
+    {
+      "id": "07",
+      "title": "Late cosmology and optical clocks",
+      "review": "docs/BLIND_07_LATE_COSMOLOGY.md",
+      "volume": "01-medium.md",
+      "problem": "P15",
+      "passport": "M",
+      "scope": "Scope unchanged"
+    },
+    {
+      "id": "08",
+      "title": "Electron and positron",
+      "review": "docs/BLIND_08_ELECTRON.md",
+      "volume": "07-hopf.md",
+      "problem": "P06",
+      "passport": "W",
+      "scope": "New discrimination"
+    },
+    {
+      "id": "09",
+      "title": "Structural laws",
+      "review": "docs/BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md",
+      "volume": "10-tests.md",
+      "problem": "P03",
+      "passport": "F",
+      "scope": "New mathematical tests"
+    }
+  ],
+  "extensions": [
+    "layer",
+    "pair",
+    "flux"
+  ],
+  "domains": [
+    "Local exteriors are prescribed. No single cosmological medium selected.",
+    "Weak transverse inputs can generate a phase front. A common two-polarization source and detector remain open.",
+    "Four ring episodes repeat on two axial grids. No continuous ring identity through the gaps is certified.",
+    "An expanding receiver can change velocity. The 12 spreading controls exclude majority retention at radius 18 by time 96 for those inputs.",
+    "At fixed initial core, the surrounding layer can reverse total angular momentum. No proton or neutron identification follows.",
+    "The two revised wide profiles have different totals. Their last common accepted stored frame is 30. A fitted moment at one time is insufficient.",
+    "No new species identification. A sign-dependent response still needs matched controls and a surviving carrier.",
+    "Boundary current changes local axial excess through zero on two box sizes. This does not establish an enduring electric charge.",
+    "No bound atom is certified. Establish the separated threshold and converged discrete modes before any spectral identification.",
+    "The one fully resolved late mirrored encounter separates. Other cutoffs leave binding open.",
+    "The core and the whole can have different angular signs. No discrete spin or universal action scale has been measured.",
+    "No new measurement law. The local bound under a common setting-independent distribution is unchanged.",
+    "The excess momentum sign depends on the background realization. The driven distance fit is insufficient for universal attraction.",
+    "No new galactic rotation fit or self-consistent halo is supplied by the local impulse data.",
+    "No new early history or likelihood. Neither local rotation rate supplies the missing sound scale.",
+    "No new ultraviolet limit. The reduced histories are finite-resolution tests only."
+  ],
+  "entrances": [
+    "README.md",
+    "AGENTS.md",
+    "CONTRIBUTING.md",
+    "llms.txt",
+    "guide/README.md",
+    "guide/experiments.md",
+    "guide/ai.md",
+    "guide/equation.md",
+    "guide/map.md",
+    "guide/verify.md",
+    "docs/00_HOW_TO_DISCUSS_WITH_AI.md",
+    "lab/README.md",
+    "v5/README.md",
+    "v5/HISTORY.md",
+    "v5/JOINT.md",
+    "v5/QUESTIONS.md",
+    "v5/BENCHMARKS.md",
+    "v5/COMPARISONS.md",
+    "v5/PASSPORT.md",
+    "v5/REPRODUCIBILITY.md"
+  ],
+  "views": [
+    "reader.html",
+    "CELL.html",
+    "FROM_FIRST_PRINCIPLES.html",
+    "encounters/viewer.html",
+    "diversity/index.html"
+  ],
+  "texts": {
+    "BLIND_08_ELECTRON.md": "0050cb7e4020635ad1b77767cd8f84e008c41abfde0314cb1ee24f274a333de3",
+    "BLIND_04_LIGHT_AND_CHARGE.md": "e682f4b71c447e06de741ff45c22232828c777f753bb31b70da9915471135098",
+    "BLIND_09_UNIQUE_L_ALPHA_STRUCTURAL_LAWS.md": "e6dcfe56eb12dd4f2774d62067b8b40e2c6d3b2326abaff24188cb80dcb82e59",
+    "BLIND_00_DETERMINANTAL_S2_MODEL.md": "ffdee393cd41d48efae3723f7499b4ee2c61c3610c3bb9fbeec504d503aee98b",
+    "BLIND_01_PROTON.md": "f49c7ed4e296e9fce850a21e7f6eb11ad71b67f2d6655319b273030933be9ebb",
+    "BLIND_05_SPIN_AND_QUANTUM_PHASE.md": "0433af001c1d991d506c84593f8ca596bf0fff2533b07ae8744ca9367dcecce9",
+    "BLIND_02_NEUTRINO.md": "2a471423bc6a61a678a02d1a9437e33e4fb25d0c2f46a765d18f7417fd18f493",
+    "BLIND_07_LATE_COSMOLOGY.md": "e6e13c21e9820390639856c3e258d606e62aaa73eb585cd40fb1f617c8a9ea96",
+    "BLIND_06_GRAVITY_AND_OPTICAL_GEOMETRY.md": "a33fb4be19b0d69fae9fc8f6d1998632aca1e26dc01da4e07cd30e07aafe8409",
+    "BLIND_03_NUCLEAR_BINDING.md": "39d9f80e8cafdab59e4328e4d6c5a05786fdb3a37a5f7153b451f3fdd12c4bdf"
+  }
+}

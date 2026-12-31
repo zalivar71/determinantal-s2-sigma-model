@@ -1,11 +1,24 @@
 # The electron
 
-[Topic index](../HISTORY.md) · [Current review](#review) · Earlier text below retains its original scope.
+[Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
-**Fifth Edition supplement · 29 December 2026 · v5.0.0**  
+<a id="current"></a>
+**Working review · 31 December 2026 · 5.2.0**  
 [Full published edition 4.0](https://doi.org/10.5281/zenodo.25010065) · [All editions](https://doi.org/10.5281/zenodo.24793087)
 
-**Current result.** A pattern carrying work can deform while it travels. To identify an electron would also require a reproducible rest scale, charge with a sign-sensitive long-range response and independently calibrated spin on the same branch. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
+**Current result · 5.2.0 · through 871.** Changing only an exterior layer can reverse the total angular momentum at identical inner initial data. At radius 14 the local angular momentum and current moment keep their positive signs in both trajectories through the last common accepted sample.
+
+**How to check it.** A separate moving-mask balance finds the axial excess crosses zero between 14.6 and 14.8 on both box sizes. A normalized ratio with that local excess in its denominator cannot identify an intrinsic moment there. The whole-box ratios also drift.
+
+**Open.** A stable charge, rest scale and spin on one carrier remain open. The two-body test in P09 must establish its carriers and an independently determined interaction before comparing a spectrum.
+
+[Mathematical route](../BLIND/07-hopf.md) · [Passport W](../lineage/index.html#W) · [Limits of the measurements](../lineage/METHOD.md) · [Test P06](../OPEN_PROBLEMS.md#P06) · [Edition status](../STATUS.md)
+
+**Further check.** Two neutral preparations on the same meridional map have opposite current moments on five grids. They have zero linking and prescribed momentum profiles. No freely persistent light carrier has been established. [Comparison methods](../lineage/METHOD.md) · [Study index](../encounters/INDEX.md)
+
+### Review at 5.0.0
+
+**Earlier conclusion.** A pattern carrying work can deform while it travels. To identify an electron would also require a reproducible rest scale, charge with a sign-sensitive long-range response and independently calibrated spin on the same branch. [Candidate record](../PASSPORT.md) · [Limits of identification](../JOINT.md)
 
 ### Evidence from earlier drafts
 

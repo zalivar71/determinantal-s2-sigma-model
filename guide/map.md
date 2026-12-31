@@ -1,5 +1,7 @@
 # Which parts of physics can we test?
 
+**5.2.0** · [Coverage through 871](../v5/STATUS.md) · [Ten topic reviews](../v5/HISTORY.md) · [Independent questions](../v5/ASK.md) · [Passports](../v5/lineage/README.md)
+
 **Field atlas** · [Explore five families](../v5/diversity/README.md) · [Try one question without the solution](../v5/diversity/question.md) · [Test the measurements](../v5/diversity/check.py)
 
 [Home](../README.md) · [Study a travelling ring](experiments.md) · [Full question index](../v5/QUESTIONS.md)
@@ -41,6 +43,6 @@ A familiar name in the first column identifies the **question**. The second colu
 
 ## A worked route through the evidence
 
-**Does a linked configuration give a proton?** Start with [the proposed link](../v5/QUESTIONS.md#Q06). Check [what the radius measurement would mean](../v5/QUESTIONS.md#Q07) and [what reflection does to the energy](../v5/QUESTIONS.md#Q08). The direct references are [the current and radius review](../v5/docs/BLIND_01_PROTON.md#review), [orientation under reflection](../v5/BLIND/base/CORE.md#g-three-distinctions-that-cost-no-fitting-parameter) and [the size test](../v5/BLIND/base/CORE.md#j-construct-a-linked-map-and-test-its-size). The travelling ring on the home page starts in the zero Hopf class. A fit using an extra scale on an older branch cannot supply the missing prediction at zero regulator.
+**Does a linked configuration give a proton?** Start with [the proposed link](../v5/QUESTIONS.md#Q06). Check [what the radius measurement would mean](../v5/QUESTIONS.md#Q07) and [what reflection does to the energy](../v5/QUESTIONS.md#Q08). The direct references are [the current assessment](../v5/docs/BLIND_01_PROTON.md#current), [the earlier radius review](../v5/docs/BLIND_01_PROTON.md#review), [orientation under reflection](../v5/BLIND/base/CORE.md#g-three-distinctions-that-cost-no-fitting-parameter) and [the size test](../v5/BLIND/base/CORE.md#j-construct-a-linked-map-and-test-its-size). The travelling ring on the home page starts in the zero Hopf class. A fit using an extra scale on an older branch cannot supply the missing prediction at zero regulator.
 
 Use [the list of assumptions](../v5/ASSUMPTIONS.md) to track added inputs. Then apply [the seven joint tests](../v5/JOINT.md) to one compatible solution. Only afterwards compare with [the external benchmarks](../v5/BENCHMARKS.md). This ordering prevents a measured answer from entering the premises of the derivation.
