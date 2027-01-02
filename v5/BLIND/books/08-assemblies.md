@@ -1,6 +1,12 @@
 # S2D-08 · Composite maps and binding tests · extended reading
 
-### Reading through 975 · What would establish binding of two unequal parts?
+### Reading through 1105 · What would establish binding of two unequal parts?
+
+Single and pair contributions to the central work do not exhaust the response of three profiles. The residual on the finer planar grid at time 12 is negative.
+
+A stable regional sum can coexist with exchange across both edges. Replacing the layer also changes the initial momentum budget.
+
+The sixteen polarity words form five classes under the declared operations. Two balanced classes share an index and still give distinct sampled link counts.
 
 Studies 954–956 compare return of the carrier and change of the transmitted probe. Local recurrence alone need not reset all outputs.
 

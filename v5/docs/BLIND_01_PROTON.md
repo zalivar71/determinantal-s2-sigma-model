@@ -3,7 +3,13 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 1 January 2027 · 5.4.0 · through 975**
+**Working review · 2 January 2027 · 5.5.0 · through 1105**
+
+Separating the work centre from a moving marker (1084) sharpens the test of inertia. No common mass, charge and spin identification follows. [Evidence and limits](../transit/LIMITS.md)
+
+The two tracking estimates approach one another for a single window edge and diverge for adjacent choices. A robust inertial comparison remains open. [Return tests](../return/README.md) · [Controls](../return/EVIDENCE.md)
+
+A test of initial inertia rejects the identification of a tuned work ratio with the measured response of two prepared profiles. An independently moving reference body remains missing. [New measurements](../selection/README.md) · [Study index](../encounters/INDEX.md)
 
 The two-order contrast changes transverse shape. Neither a rest mass nor a magnetic moment is measured. The linked preparation and the smooth pulse remain distinct. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 

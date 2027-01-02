@@ -1,10 +1,14 @@
 # Measurements kept outside the derivation
 
-**5.4 · [Where does the memory reside?](memory/README.md)** Change the core, layer and exterior separately. [Compare the errors](memory/index.html) · [Derive the test](BLIND/memory.md). The new measurements extend R. No species or external calibration has been added.
+**5.5.0 · [Transit or capture?](transit/README.md)** · [Experiment](transit/index.html) · [Limits](transit/LIMITS.md). Only the second planar case includes a fresh CPU evolution in this chapter.
+
+**5.5.0 · [What comes back?](return/README.md)** · [Three histories](return/index.html) · [Order and response](selection/README.md) · [Status through study 1105](STATUS.md). The 3D records are saved measurements.
+
+[Earlier regional tests](memory/index.html) · [Derive the contrast](BLIND/memory.md) · [Second grid](selection/README.md)
 
 **Independence rule.** A measured atmospheric splitting used to set a scale cannot be counted again as a successful prediction. Distinct high-energy normalizations need a common calibration before comparison. A bound on cycle action does not give a quantum of action. [Explore](response/index.html) · [Methods and controls](response/README.md)
 
-**5.4.0** · [Coverage through 975](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
+**5.5.0** · [Coverage through 1105](STATUS.md) · [Ten topic reviews](HISTORY.md) · [Independent questions](ASK.md) · [Passports](lineage/README.md)
 
 Frozen 2026-12-03. Reported errors, intervals, limits and derived ratios have different meanings. [Full metadata](benchmarks.json) include correlations and scope. No fit is performed here.
 

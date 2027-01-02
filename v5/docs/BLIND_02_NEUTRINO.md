@@ -3,7 +3,13 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 1 January 2027 · 5.4.0 · through 975**
+**Working review · 2 January 2027 · 5.5.0 · through 1105**
+
+A freely transmitted signal is a control for temporary storage. A long flight by itself supplies neither a rest mass nor a flavour assignment. [Evidence and limits](../transit/LIMITS.md)
+
+Equal longitudinal inputs acquire a detectable first response. The residual after endpoint subtraction distinguishes paths but supplies no mass spectrum. [Return tests](../return/README.md) · [Controls](../return/EVIDENCE.md)
+
+Two displacement readings from one smooth launch distinguish sign combinations. They do not measure an interaction cross section or establish a neutral species. [New measurements](../selection/README.md) · [Study index](../encounters/INDEX.md)
 
 A second probe distinguishes histories in a rotating exterior. The measured contrast is conditional on the incident probe and does not give a new freely propagating species. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 

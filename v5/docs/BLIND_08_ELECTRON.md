@@ -3,7 +3,13 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 1 January 2027 · 5.4.0 · through 975**
+**Working review · 2 January 2027 · 5.5.0 · through 1105**
+
+The same observed work can accompany opposite local excess moments. This does not yield a quantized carrier or a mass ratio. [Evidence and limits](../transit/LIMITS.md)
+
+Double returns and a late quiet layer were measured on separate restarts. A single isolated, charged and continuously tracked object remains open. [Return tests](../return/README.md) · [Controls](../return/EVIDENCE.md)
+
+Selecting 1836.15 as a work target gives an initial momentum trace ratio near 3451.15. This rules out that identification for the tested preparations. A light free carrier remains open. [New measurements](../selection/README.md) · [Study index](../encounters/INDEX.md)
 
 The moving window can distinguish histories without a conserved species label. The axial shape test has no independent mass or electric charge calibration. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 

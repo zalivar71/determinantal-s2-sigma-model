@@ -1,6 +1,6 @@
 {
-  "version": "5.4.0",
-  "through": 975,
+  "version": "5.5.0",
+  "through": 1105,
   "topics": [
     {
       "id": "00",
@@ -100,7 +100,10 @@
     "variation",
     "transfer",
     "origin",
-    "memory"
+    "memory",
+    "order",
+    "recross",
+    "concentration"
   ],
   "domains": [
     "Local exteriors are prescribed. No single cosmological medium selected.",
@@ -148,7 +151,10 @@
     "FROM_FIRST_PRINCIPLES.html",
     "encounters/viewer.html",
     "diversity/index.html",
-    "memory/index.html"
+    "memory/index.html",
+    "selection/index.html",
+    "return/index.html",
+    "transit/index.html"
   ],
   "texts": {
     "BLIND_08_ELECTRON.md": "0050cb7e4020635ad1b77767cd8f84e008c41abfde0314cb1ee24f274a333de3",

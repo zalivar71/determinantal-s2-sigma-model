@@ -1,16 +1,22 @@
 # S² — The Determinantal S² Sigma Model
 
+**Late concentrations.** [Distinguish one from several](concentration.md).
+
+**Repeated passages.** [Derive the bound](recross.md).
+
+**Four cyclic positions.** [Derive the orbits and the cross sum](order.md).
+
 **New derivation.** [Remove single-label effects and test regional additivity](memory.md). The mathematics is distinct from the numerical transfer records.
 
-**5.4.0** · [Joint origin and continuous residence](origin.md). The new test is conditional on the specified initial data.
+**5.5.0** · [Joint origin and continuous residence](origin.md). The new test is conditional on the specified initial data.
 
 **Local supplement.** [Can a local sign distinguish two histories?](transfer/README.md) · [How does an exterior change?](variation/README.md) The additional notes are separate from the numbered survey.
 
-**Reading through 975.** The opening notes update the eleven volumes. The original numbered sections and extracts retain their earlier scope. These are worked texts. A first independent attempt requires a question alone.
+**Reading through 1105.** The opening notes update the eleven volumes. The original numbered sections and extracts retain their earlier scope. These are worked texts. A first independent attempt requires a question alone.
 
 ### From one map to its observable consequences
 
-Vladimir Zuikov · Fifth Edition · 5.4.0. This collection contains worked answers and historical terminology. Use it for reconstruction after recording an independent attempt. Begin with [the input and its consequences](base/CORE.md). The starting point is conditional. The metric, dimension, target, regular branch and zero correction are specified. The answer may be known in advance. Use it for comparison only. An independent proof with the same hypotheses is admissible.
+Vladimir Zuikov · Fifth Edition · 5.5.0. This collection contains worked answers and historical terminology. Use it for reconstruction after recording an independent attempt. Begin with [the input and its consequences](base/CORE.md). The starting point is conditional. The metric, dimension, target, regular branch and zero correction are specified. The answer may be known in advance. Use it for comparison only. An independent proof with the same hypotheses is admissible.
 
 [Read each volume as one file with its prerequisites and selected studies](books/README.md)
 

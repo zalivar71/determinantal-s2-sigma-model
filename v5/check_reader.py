@@ -44,7 +44,7 @@ def verify():
     checks=g.records["checks"]
     need(set(claims)==set(g.sections)|{"ring"},"coverage")
     need({k.split(".")[0] for k in keys if "." in k}==set(map(str,range(11))),"volumes")
-    need(len(keys)==20 and {k for k in keys if "." not in k}=={"ring","pair","layer","flux","variation","transfer","origin","memory"},"extra questions")
+    need(len(keys)==23 and {k for k in keys if "." not in k}=={"ring","pair","layer","flux","variation","transfer","origin","memory","order","recross","concentration"},"extra questions")
     need(sum(any(checks[x]["level"]=="R2" for x in claims[k]) for k in g.sections)==16,"R2 register")
     for k in [*claims,*g.questions]:
         row=g.route(k)
@@ -71,7 +71,7 @@ def verify():
         pass
     else:
         raise ValueError("cycle")
-    print("PASS 20 isolated prompts, 11 volumes, 190 sections, 191 questions, 8 numerical sections and negative controls")
+    print("PASS 23 isolated prompts, 11 volumes, 190 sections, 191 questions, 8 numerical sections and negative controls")
 
 
 if __name__=="__main__":

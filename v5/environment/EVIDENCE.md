@@ -4,7 +4,7 @@
 
 [Compare the histories offline](index.html) · [Passports](../lineage/README.md) · [Derivation](../BLIND/origin.md) · [Numbers](result.json) · [Reduced records](records/origins.json)
 
-**5.4.0** · Release. All times and lengths use the original model units. All tests below use one field on S² with α = 0. The exterior rate and preparation are inputs. Do not combine different exteriors into one physical history.
+**5.5.0** · Release. All times and lengths use the original model units. All tests below use one field on S² with α = 0. The exterior rate and preparation are inputs. Do not combine different exteriors into one physical history.
 
 ## Two grids, five supplied inputs
 

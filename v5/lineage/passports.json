@@ -342,5 +342,164 @@
       "Second appearance later and smaller for UP on both grids.",
       "Open. No independent calibration."
     ]
+  },
+  {
+    "code": "O1",
+    "name": "Two readings after one launch",
+    "status": "Sampled formation",
+    "source": "pulse and two probes",
+    "setup": "A smooth pulse and both probes are set at the start at rate 0.25.",
+    "answer": "Four triangulations first count one line at 7.2. The early x and late y displacements have different sign rules.",
+    "limit": "The late transverse momentum depends on the window. Continued identity beyond the samples is open.",
+    "marks": [
+      "pulse",
+      "ring"
+    ],
+    "medium": [
+      "No line supplied.",
+      "First sampled at 7.2.",
+      "Probe signs distinguish x and y.",
+      "Single counts through 36.",
+      "Open. No independent mass."
+    ]
+  },
+  {
+    "code": "W4",
+    "name": "Four linked tubes",
+    "status": "Prepared order",
+    "source": "paired triangulations",
+    "setup": "At rate +0.4 exchange two polarity orders with the same initial index and matched totals.",
+    "answer": "At 7.2 the order ++-- retains four lines and six links. The order +--+ has two lines and no pair links. Reversing the starting rate exchanges the outcomes.",
+    "limit": "The tubes are supplied. A wider box reaches the angular cutoff at 8.0 for the two retained linked cases.",
+    "marks": [
+      "ring",
+      "ring"
+    ],
+    "medium": [
+      "Four linked tubes supplied.",
+      "Circulations alternate.",
+      "Zero rate gives two unlinked lines for both balanced orders tested here.",
+      "Only a finite interval is observed.",
+      "Open. No proof of binding."
+    ]
+  },
+  {
+    "code": "R2",
+    "name": "Work returns twice",
+    "status": "Tracked crossings",
+    "source": "return measurements",
+    "setup": "Restart at 160 with the remote exterior replaced. Mark initial work inside 9.",
+    "answer": "By elapsed 208, 6.24–6.32% of A and 3.65–3.77% of B complete two returns via 11.",
+    "limit": "A translating control returns more. The path assignment depends on the current.",
+    "marks": [
+      "pulse",
+      "ring"
+    ],
+    "medium": [
+      "Two smooth starts.",
+      "Two grids.",
+      "Taper from 30 to 40.",
+      "No double return via 14.",
+      "Open. Autonomous regulation."
+    ]
+  },
+  {
+    "code": "RT",
+    "name": "The remaining layer",
+    "status": "Separate trim",
+    "source": "return measurements",
+    "setup": "Start from 200 and replace the exterior between 10 and 20.",
+    "answer": "At elapsed 264 the finer runs hold 94.69% and 95.57% of initial work inside 24.",
+    "limit": "Two quiet windows after intervention give no period or uninterrupted lifetime.",
+    "marks": [
+      "ring",
+      "coat"
+    ],
+    "medium": [
+      "Independent restart.",
+      "Two grids.",
+      "No subsequent loading.",
+      "Work is measured locally.",
+      "Open. Long-term supply."
+    ]
+  },
+  {
+    "code": "W8",
+    "name": "Eight linked tubes",
+    "status": "Short interval",
+    "source": "return measurements",
+    "setup": "Prepare ++--++-- at rate 0.4 on grids 288 and 320.",
+    "answer": "Eight lines and 28 absolute unit links appear on both triangulations at 0 and 1.2.",
+    "limit": "The next interval after 2 fails the determinant test. Binding remains open.",
+    "marks": [
+      "link",
+      "stop"
+    ],
+    "medium": [
+      "Prepared tubes.",
+      "Prescribed exterior.",
+      "Two grids.",
+      "No late continuation.",
+      "Open. Persistence."
+    ]
+  },
+  {
+    "code": "X2",
+    "name": "Two identical paths",
+    "status": "Longitudinal response",
+    "source": "return measurements",
+    "setup": "Meet identical waves with zero initial first response. Remove the shortest arc contribution.",
+    "answer": "The leading residual to full norm ratio tends to 7/15 for this family.",
+    "limit": "The ratio concerns a response. It gives no universal coupling or work fraction.",
+    "marks": [
+      "twowaves",
+      "twowaves"
+    ],
+    "medium": [
+      "Equal inputs.",
+      "Uniform exterior.",
+      "One longitudinal coordinate.",
+      "Twelve weak controls and two follow-up predictions.",
+      "Open. Generic three-dimensional continuation."
+    ]
+  },
+  {
+    "code": "CT",
+    "name": "A pulse in transit",
+    "status": "Planar measurements",
+    "source": "transit",
+    "setup": "Incoming pulse and three prepared centres inside a faster layer.",
+    "answer": "At radius 9.2 the negative input gives about 68% work contrast at 18 and 1–2% at 40.",
+    "limit": "The signed difference can be negative. A fourth retained constituent is unverified.",
+    "marks": [
+      "pulse",
+      "coat"
+    ],
+    "medium": [
+      "Prepared layer.",
+      "Two spacings.",
+      "Wider square.",
+      "Free control.",
+      "Open. Late identity."
+    ]
+  },
+  {
+    "code": "CR",
+    "name": "A faster centre",
+    "status": "Planar measurements",
+    "source": "transit",
+    "setup": "Three centres on a circle of radius 12 with common initial rate 0.25. No probe.",
+    "answer": "In the disk of radius 6 the mean rate rises to about 0.361 at 12. At 36 the excess moment has the opposite sign.",
+    "limit": "The two rises in work do not certify a period or an autonomous body.",
+    "marks": [
+      "bag3"
+    ],
+    "medium": [
+      "Planar.",
+      "Two grids.",
+      "No imposed faster layer.",
+      "Single and pair controls.",
+      "Open. Three-dimensional persistence."
+    ]
   }
 ]

@@ -1,6 +1,12 @@
 # S2D-00 · The map and its equation · extended reading
 
-### Reading through 975 · What does a single image determine?
+### Reading through 1105 · What does a single image determine?
+
+For planar data the same initial rotation rate can develop a higher mean rate between three separated centres. The later excess moment can have the other sign even when the work nearly repeats.
+
+Conservation fixes the difference of the one-sided flows. If either exceeds total work, any compatible positive path representation has repeated crossings.
+
+At a fixed time, identical work densities can admit different internal arrangements (1028, 1030). A scalar density is insufficient initial data.
 
 Study 975 separates recovery from sphere values with known exterior data from recovery with both values and normal derivative when those data are unknown. This is a small smooth regime.
 

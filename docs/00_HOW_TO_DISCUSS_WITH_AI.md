@@ -1,8 +1,10 @@
 # Asking a verifiable question about S²
 
+**5.5.0 · [What comes back?](../v5/return/README.md)** · [Three histories](../v5/return/index.html) · [Order and response](../v5/selection/README.md) · [Status through study 1105](../v5/STATUS.md). The 3D records are saved measurements.
+
 **5.4 · [Which part remembers?](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/memory/)** The contrast depends on the observable. Run `python3 -IBS -O v5/memory/check.py` at the repository root to audit saved trajectories. For an independent derivation use only the output of `python3 -IBS -O v5/ask.py memory --blind`.
 
-[5.4.0 current guide](../v5/STATUS.md). The following guide also covers earlier editions.
+[5.5.0 current guide](../v5/STATUS.md). The following guide also covers earlier editions.
 
 **5.2.0** · [Earlier coverage through 871](../v5/STATUS.md) · [Ten topic reviews](../v5/HISTORY.md) · [Independent questions](../v5/ASK.md) · [Passports](../v5/lineage/README.md)
 

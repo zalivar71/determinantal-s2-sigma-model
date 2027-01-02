@@ -1,10 +1,12 @@
 # S² · What survives?
 
+**5.5.0 · [What comes back?](../return/README.md)** · [Three histories](../return/index.html) · [Order and response](../selection/README.md) · [Status through study 1105](../STATUS.md). The 3D records are saved measurements.
+
 **5.4 · [Region transfers](../memory/README.md)** · [Viewer](../memory/index.html). Use `python3 -IBS -O v5/memory/check.py` from the repository root to reproduce the measurements from saved records. This does not repeat the field evolution.
 
 **On the map.** R denotes the smooth preparation. SR denotes a supplied ring. A localized response in one history cannot establish continuity in the other. [Explore](../response/index.html) · [Methods and controls](../response/README.md)
 
-**5.4.0** · [Compare E and O5](../environment/index.html) · [Limits and replay](../environment/EVIDENCE.md) · [Current status](../STATUS.md)
+**Earlier measurements** · [Compare E and O5](../environment/index.html) · [Limits and replay](../environment/EVIDENCE.md) · [Current status](../STATUS.md)
 
 **Earlier coverage.** [Changing environments](../environment/README.md) · [Worked mathematics](../BLIND/variation/README.md) · [Independent problem](../ASK.md). The published survey ends at 871. The 16 original records retain their observations. [E](index.html#E) adds an exterior exchange. Five environment questions accompany each record.
 
@@ -181,3 +183,45 @@ A second episode also occurs without strips. In seven nested windows the DOWN mi
 The original direct O5 comparison recorded two lines at 40.96 and one at 41.60. Its determinant guard failed at 42.24 and the reversed angle guard at 41.60. For E on the original longer plateau the radius-8 axial reading distinguished the orders at the 17 shared times from 57.6 to 64. Both final readings were positive at radius 16. [Earlier comparison](../environment/COMPARISON.md).
 
 The [residence test](../environment/EVIDENCE.md) concerns the original four-appearance history R. The later strip comparison E uses a different exterior history.
+
+## New records · [Compare the measurements](../selection/README.md)
+
+### O1 · Two readings after one launch
+
+A smooth pulse and both probes are set at the start at rate 0.25. Four triangulations first count one line at 7.2. The early x and late y displacements have different sign rules. The late transverse momentum depends on the window. Continued identity beyond the samples is open.
+
+### W4 · Four linked tubes
+
+At rate +0.4 exchange two polarity orders with the same initial index and matched totals. At 7.2 the order ++-- retains four lines and six links. The order +--+ has two lines and no pair links. Reversing the starting rate exchanges the outcomes. The tubes are supplied. A wider box reaches the angular cutoff at 8.0 for the two retained linked cases.
+
+## Return and response
+
+[Methods](../return/README.md) · [Controls](../return/EVIDENCE.md)
+
+### R2 · Work returns twice
+
+Restart at 160 with the remote exterior replaced. Mark initial work inside 9. By elapsed 208, 6.24–6.32% of A and 3.65–3.77% of B complete two returns via 11. A translating control returns more. The path assignment depends on the current.
+
+### RT · The remaining layer
+
+Start from 200 and replace the exterior between 10 and 20. At elapsed 264 the finer runs hold 94.69% and 95.57% of initial work inside 24. Two quiet windows after intervention give no period or uninterrupted lifetime.
+
+### W8 · Eight linked tubes
+
+Prepare ++--++-- at rate 0.4 on grids 288 and 320. Eight lines and 28 absolute unit links appear on both triangulations at 0 and 1.2. The next interval after 2 fails the determinant test. Binding remains open.
+
+### X2 · Two identical paths
+
+Meet identical waves with zero initial first response. Remove the shortest arc contribution. The leading residual to full norm ratio tends to 7/15 for this family. The ratio concerns a response. It gives no universal coupling or work fraction.
+
+## Two planar experiments
+
+[Methods](../transit/README.md) · [Time comparison](../transit/index.html)
+
+### CT · A pulse in transit
+
+Incoming pulse and three prepared centres inside a faster layer. At radius 9.2 the negative input gives about 68% work contrast at 18 and 1–2% at 40. The signed difference can be negative. A fourth retained constituent is unverified.
+
+### CR · A faster centre
+
+Three centres on a circle of radius 12 with common initial rate 0.25. No probe. In the disk of radius 6 the mean rate rises to about 0.361 at 12. At 36 the excess moment has the opposite sign. The two rises in work do not certify a period or an autonomous body.

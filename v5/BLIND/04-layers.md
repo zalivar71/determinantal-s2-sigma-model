@@ -1,6 +1,12 @@
 # S2D-04 · Transitions, layers and local returns
 
-### Reading through 975 · What crosses a moving boundary?
+### Reading through 1105 · What crosses a moving boundary?
+
+Two distinct nontrivial rigid rotations cannot in general be patched across a smooth interface. A time-dependent transition region is a separate problem (1100).
+
+In a separate trim, the range of the stock between 10 and 24 falls below one percent of its mean for two late windows. This does not select a natural period.
+
+One can add three separate regional responses. In the repeated test this reproduces one current combination much better than it reproduces a radius. A joint transfer remains a separate operation.
 
 Studies 950–953 separate an observed response from its cause. Compare joint and separate transfers before treating two layers as additive.
 

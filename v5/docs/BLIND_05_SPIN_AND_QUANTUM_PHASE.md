@@ -3,7 +3,13 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 1 January 2027 · 5.4.0 · through 975**
+**Working review · 2 January 2027 · 5.5.0 · through 1105**
+
+Conditioning on recorded earlier outputs differs from choosing independent settings. Local complete records under measurement independence still satisfy the CHSH bound. A joint extra statistical law would be another assumption. [Evidence and limits](../transit/LIMITS.md)
+
+The ratio 7/15 compares two response norms in a particular weak family. Neither the absolute action nor a discrete spin follows. [Return tests](../return/README.md) · [Controls](../return/EVIDENCE.md)
+
+Study 1034 gives a shape return with internal rotation under specified paths. Choosing a sign representation of a loop or supplying an action unit remains an extra input. [New measurements](../selection/README.md) · [Study index](../encounters/INDEX.md)
 
 Order sensitivity can occur with continuous classical data. A sign-dependent response alone cannot establish a numerical unit of action or an independent spin. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 

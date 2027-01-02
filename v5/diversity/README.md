@@ -2,11 +2,11 @@
 
 **5.4 · [Region transfers](../memory/README.md)** · [Viewer](../memory/index.html). Use `python3 -IBS -O v5/memory/check.py` from the repository root to reproduce the measurements from saved records. This does not repeat the field evolution.
 
-**5.4.0** · [Compare E and O5](../environment/index.html) · [Limits and replay](../environment/EVIDENCE.md) · [Current status](../STATUS.md)
+**5.5.0** · [Compare E and O5](../environment/index.html) · [Limits and replay](../environment/EVIDENCE.md) · [Current status](../STATUS.md)
 
-**5.4.0** · [Rebuild the two starts](../reproduction/README.md) · [Compare the response in two regions](../reproduction/EVIDENCE.md). The original tree retains its 5.1 evidence labels.
+**5.5.0** · [Rebuild the two starts](../reproduction/README.md) · [Compare the response in two regions](../reproduction/EVIDENCE.md). The original tree retains its 5.1 evidence labels.
 
-[Explore the family tree](../lineage/index.html) · [Read the 17 passports](../lineage/README.md) · [How the evidence was checked](../lineage/METHOD.md)
+[Explore the family tree](../lineage/index.html) · [Read the 25 passports](../lineage/README.md) · [How the evidence was checked](../lineage/METHOD.md)
 
 [Open the field atlas](index.html) · [One question to give a fresh reader](question.md) · [Derivation](DERIVATION.md) · [Numerical studies](../encounters/INDEX.md) · [Edition](../README.md)
 

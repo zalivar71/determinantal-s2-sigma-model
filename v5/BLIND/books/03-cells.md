@@ -1,6 +1,12 @@
 # S2D-03 · Periodic cells and exchange · extended reading
 
-### Reading through 975 · Does repetition in a periodic cell count as return?
+### Reading through 1105 · Does repetition in a periodic cell count as return?
+
+For an initially uniform ball the two endpoint travel times give a strict lower bound on attaining minimum work at a prescribed nonzero excess moment (1103).
+
+Changing the integration domain of the initial squared tilt changes a ratio from 10.84 to 4.37. The same late numerator is used twice.
+
+An initially balanced integrated momentum does not fix a stationary pattern. Compare the motion of the centre of work with the motion of an extracted level.
 
 Studies 964–966 vary the medium or the probe to distinguish transverse measures. One successful inversion does not establish uniqueness for every preparation.
 

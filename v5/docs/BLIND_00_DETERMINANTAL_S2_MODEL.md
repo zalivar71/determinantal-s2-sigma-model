@@ -3,13 +3,19 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 1 January 2027 · 5.4.0 · through 975**
+**Working review · 2 January 2027 · 5.5.0 · through 1105**
+
+An initially common rate develops a faster region between three prepared centres. The same disk later has nearly the same work with opposite excess moment. [Evidence and limits](../transit/LIMITS.md)
+
+The return budget gives a lower bound for repeated crossings in A. Following particular marks requires the extra choice of current divided by density. [Return tests](../return/README.md) · [Controls](../return/EVIDENCE.md)
+
+The four-tube comparison distinguishes arrangements that share integral data. It requires a prepared environment and a finite observation interval. The single-field assumption remains conditional. [New measurements](../selection/README.md) · [Study index](../encounters/INDEX.md)
 
 The action is unchanged. The new comparison separates what crosses a sphere from what is identifiable inside it. Exterior data matter in study 975. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 
 Reflecting a local part of both canonical variables reverses a later differential impulse in a prepared history. The complementary experiment is a symmetry partner. [Response tests](../response/README.md)
 
-The 17 passports now separate appearance, retention, passage, return and calibration. None supplies the present exterior. [Evidence and scope](../environment/EVIDENCE.md) · [Test](../BLIND/origin.md)  
+The 25 passports now separate appearance, retention, passage, return and calibration. None supplies the present exterior. [Evidence and scope](../environment/EVIDENCE.md) · [Test](../BLIND/origin.md)
 [Full published edition 4.0.1](https://doi.org/10.5281/zenodo.25010325) · [All editions](https://doi.org/10.5281/zenodo.24793340)
 
 **[Earlier transfer comparison](../environment/COMPARISON.md)** · The endpoint of an exterior change does not specify the local state. Compare the same preparation along different histories, then change the size of the measuring region.

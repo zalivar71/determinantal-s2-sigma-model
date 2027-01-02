@@ -1,6 +1,6 @@
 # Matter and its environment · earlier 5.3 comparison
 
-**5.4.0** · [Compare E and O5](../environment/index.html) · [Limits and replay](../environment/EVIDENCE.md) · [Current status](../STATUS.md)
+**5.5.0** · [Compare E and O5](../environment/index.html) · [Limits and replay](../environment/EVIDENCE.md) · [Current status](../STATUS.md)
 
 [Passport E](../lineage/index.html#E) · [Derivation and samples](../BLIND/transfer/README.md) · [Checks](audit.py) · [Comparison data](data/comparison.json) · [Earlier scope](README.md)
 

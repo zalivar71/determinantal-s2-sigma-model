@@ -110,7 +110,8 @@ for tag,g in read('column').items():
  need(rec['PP']['W']>1.5*rec['PM']['W'],'different budgets')
 need(len(out['column'])==8 and out['column']['a0_128_d14']['PM']['delta'][-1]>0,'late reversal')
 s=read('survey');h=s['histories']
-need([c[0]for c in s['cards']]==[c['code']for c in json.loads((D.parent/'lineage/passports.json').read_text())],'passports')
+codes=[c['code']for c in json.loads((D.parent/'lineage/passports.json').read_text())]
+need([c[0]for c in s['cards']]==codes[:17] and codes[17:]==['O1','W4','R2','RT','W8','X2','CT','CR'],'passports')
 need(len(s['designs'])==26 and len({a[0]for _,group in s['designs'] for a in group})==39,'designs')
 need(len(h)==len({r['id'] for r in h})==91,'histories')
 for k,target in [('ever',[34,29,28]),('post12',[5,5,81])]:

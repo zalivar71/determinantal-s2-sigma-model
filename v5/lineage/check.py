@@ -142,7 +142,7 @@ def main():
     html=(root/'index.html').read_text()
     db=json.loads(html.split('id="db">')[1].split('</script>')[0])
     cards=json.loads((root/'passports.json').read_text())
-    need(cards==db['cards'] and len(cards)==len({x['code'] for x in cards})==17,'cards')
+    need(cards==db['cards'] and len(cards)==len({x['code'] for x in cards})==25,'cards')
     need(db['series']==[[round(x[0],3) for x in d['returns'][k]['rows']] for k in ('long12','long10')],'plot')
     catalog=json.loads((root/'forms.json').read_text())
     need(db['forms']==catalog and len(catalog['rows'])==27 and

@@ -1,6 +1,12 @@
 # S2D-05 · Regular fibres, tubes and columns
 
-### Reading through 975 · Does a missing fibre determine the work?
+### Reading through 1105 · Does a missing fibre determine the work?
+
+Displacement of a marked feature and displacement of a work centre need not coincide (1084).
+
+The eight prescribed tubes have 28 absolute unit pair links on two decompositions at 0 and 1.2. The determinant test stops the next interval after 2.
+
+For alternating circulations, preserve the parity of the first position of a like-sign pair. Translation by a single position changes the assigned circulation.
 
 Studies 970–972 ask what information travels with a measured ordering. Carrying a label and carrying the surrounding field are separate conditions.
 

@@ -1,10 +1,14 @@
 # What can be checked from the small archive?
 
+**5.5.0 · [Transit or capture?](../transit/README.md)** · [Experiment](../transit/index.html) · [Limits](../transit/LIMITS.md). Only the second planar case includes a fresh CPU evolution in this chapter.
+
+**5.5.0 · [What comes back?](../return/README.md)** · [Three histories](../return/index.html) · [Order and response](../selection/README.md) · [Status through study 1105](../STATUS.md). The 3D records are saved measurements.
+
 **5.4 · [Region transfers](../memory/README.md)** · [Viewer](../memory/index.html). Use `python3 -IBS -O v5/memory/check.py` from the repository root to reproduce the measurements from saved records. This does not repeat the field evolution.
 
 **How much stayed?** For R, under the causal transport assumptions, at least 54.33% of the work stays inside a moving radius of 28 throughout times 24–144. At radius 48 the bound is 51.74% throughout 0–288. At radius 14 the full interval 0–288 remains uncertified. [Recompute the bound](../environment/EVIDENCE.md).
 
-**5.4.0** · [Compare E and O5](../environment/index.html) · [Limits and replay](../environment/EVIDENCE.md) · [Current status](../STATUS.md)
+**Earlier measurements** · [Compare E and O5](../environment/index.html) · [Limits and replay](../environment/EVIDENCE.md) · [Current status](../STATUS.md)
 
 [Passports](README.md) · [Tree](index.html) · [Rows](observations.json) · [Audit](check.py)
 

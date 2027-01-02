@@ -1,5 +1,11 @@
 # Choose one question
 
+**Independent problem 23.** Run `python3 -IBS -O ask.py concentration --blind` inside v5. [Worked derivation](BLIND/concentration.md).
+
+**Independent problem 22.** Run `python3 -IBS -O ask.py recross --blind` inside v5. [Worked derivation](BLIND/recross.md).
+
+**Independent problem 21.** Run `python3 -IBS -O ask.py order --blind` inside v5. [Worked derivation](BLIND/order.md).
+
 **Independent problem 20.** Run `python3 -IBS -O ask.py memory --blind` inside v5. Compare the [decomposition](BLIND/memory.md) and [observations](memory/README.md) only after recording the attempt.
 
 **Additional question with data.** Which part of the state has to change to reverse a later impulse? Keep the smooth and prepared starts separate. This worked comparison is outside the isolated question set. [Explore](response/index.html) · [Methods and controls](response/README.md)

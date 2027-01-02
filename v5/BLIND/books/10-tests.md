@@ -1,6 +1,12 @@
 # S2D-10 · Tests of sign, transport and persistence · extended reading
 
-### Reading through 975 · What can an exterior measurement distinguish?
+### Reading through 1105 · What can an exterior measurement distinguish?
+
+Pair and triple proximity measurements distinguish one asymptotic concentration under the stated limits (1093). Exchanging the limits loses the distinction.
+
+Test one-sided crossing counts, conditional exit fractions and simultaneous stocks separately. Finite probes can miss a change of interface (1053).
+
+Use an independent momentum response after selecting a ratio of initial works. With zero initial velocity the trace equals three times the work minus its derivative under logarithmic dilation. A deformable preparation need not have the same ratio of responses.
 
 Studies 974–975 separate repeated measurements on chords from a complete spherical observation. Finite tests of a formula do not certify its full inverse problem.
 

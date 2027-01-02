@@ -1,10 +1,44 @@
-# S² 5.4.0 · Where Memory Resides
+# S² 5.5.0 · What Stays Behind?
+
+Release, 2 January 2027. [Current result](STATUS.md) · [Measurements and limitations](selection/README.md) · [Interactive comparison](selection/index.html)
+
+## What stays behind?
+
+[Two experiments](transit/README.md) · [Move through time](transit/index.html) · [Try the independent problem](BLIND_START/concentration.md) · [Worked argument](BLIND/concentration.md)
+
+- With a pulse, the early 68% work contrast inside radius 9.2 falls to about 1–2% by time 40. Changing the radius to 17.5 gives about 24–25%. A fourth retained constituent is unverified.
+- Without a probe, three separated centres develop a faster region between them. The work rises twice with opposite signs of the excess moment. The [CPU example](transit/field.cpp) evolves this second planar preparation from the field itself.
+- [Studies 1056–1105](encounters/INDEX.md) extend the tests to local readings, transport and limiting concentrations. [What the evidence permits](transit/LIMITS.md) separates the model from changes of preparation or action.
+
+## Repeated crossings
+
+[Return and response](return/README.md) · [Interactive comparison](return/index.html) · [Methods and limitations](return/EVIDENCE.md)
+
+- R2 follows repeated passages of marked work. A translating control gives more returns. RT measures a quieter layer after a different trim. The observations cannot be joined into one lifetime.
+- W8 retains 28 absolute unit links in two early samples. A determinant failure ends the test. X2 measures a residual in two equal waves after subtracting their endpoint displacement.
+- A 3D profile comparison falls from 10.84 to 4.37 when the initial integral includes the whole cube. It measures squared tilt.
+- [Two forecasts](return/RELAY.md) distinguish the influence of a previous meeting from the response to a fresh input. Study 1055 gives a separate finite-order construction and its counterexample.
+- Studies 1035–1055 extend the tests of return, observation and transfer. [Try the new question](BLIND_START/recross.md) before opening the [derivation](BLIND/recross.md).
+
+## Also included
+
+- W4 compares prepared four-tube orders. The rotation sign exchanges the two endpoints at fixed geometry. A stopped numerical history gives no lifetime.
+- O1 records two displacements after a smooth launch. Both probes were supplied at the start.
+- A second regional-transfer grid retains the sharp difference between a current combination and the radius.
+- The initial trace response rejects a tuned work ratio as a proxy for inertia for these data.
+- The [study index](encounters/INDEX.md) adds 976–1105. Run all 381 examples separately from the saved 3D reductions. The [four-position exercise](BLIND_START/order.md) can be attempted before reading the calculation.
+
+The field law and the seven open physical goals are unchanged. The atlas has 25 experiment records and 27 starting forms. Five classes here describe preparations within a comparison.
+
+## Previous release
+
+### S² 5.4.0 · Where Memory Resides
 
 A smooth pulse encounters the same two bands in opposite orders. In unrestricted 3D the final measured loop radius differs by 31.0% and 28.9% across the two orders on the respective grids. The sign is conditional on preparation and observation time.
 
 In a separate axial experiment the core and layer together recover a shape contrast within 3% at four shared positions on each mesh. The full contrasts differ by 11.16% between meshes. The same transfer misses a current and work contrast by about 28%. In the separate 3D probe experiment the sum of three individual responses misses this last contrast by 4.89%. Joint regional transfers in unrestricted 3D remain open.
 
-[Explore the experiment](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/memory/) · [Methods](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.4.0/v5/memory/README.md) · [Status](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.4.0/v5/STATUS.md)
+[Explore the experiment](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/memory/) · [Methods](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.5.0/v5/memory/README.md) · [Status](https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.5.0/v5/STATUS.md)
 
 Studies 947–975 extend the numerical index to 251 examples. The 27 forms and 17 records retain their scope. No new particle identification is claimed. The 20 independent prompts contain no worked answers. Use Python 3.10+ and run `python3 -IBS -O v5/verify_all.py` from the full edition. The trajectory audit uses saved records. It does not rerun the long volume simulations.
 

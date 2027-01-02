@@ -1,8 +1,10 @@
 # Explore S² with an AI reader
 
-**5.4 · [Which part remembers?](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/memory/)** The contrast depends on the observable. Run `python3 -IBS -O v5/memory/check.py` at the repository root to audit saved trajectories. For an independent derivation use only the output of `python3 -IBS -O v5/ask.py memory --blind`.
+**5.5.0 · [Transit or capture?](../v5/transit/README.md)** · [Experiment](../v5/transit/index.html) · [Limits](../v5/transit/LIMITS.md). Only the second planar case includes a fresh CPU evolution in this chapter.
 
-**5.4.0 · release** · [Status](../v5/STATUS.md) · [Compare the observations](../v5/environment/index.html) · [Recompute](../v5/environment/EVIDENCE.md)
+**5.5.0 · [What comes back?](../v5/return/README.md)** · [Three histories](../v5/return/index.html) · [Order and response](../v5/selection/README.md) · [Status through study 1105](../v5/STATUS.md). The 3D records are saved measurements. Run `python3 -IBS -O v5/return/check.py` from the repository root. With mpmath installed, `python3 -IB -O v5/return/replay.py` solves twelve longitudinal cases. For the new independent exercise give only the output of `python3 -IBS -O v5/ask.py recross --blind`.
+
+**5.4 · [Which part remembers?](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/memory/)** The contrast depends on the observable. Run `python3 -IBS -O v5/memory/check.py` at the repository root to audit saved trajectories. For an independent derivation use only the output of `python3 -IBS -O v5/ask.py memory --blind`.
 
 **Field atlas** · [Explore five families](../v5/diversity/README.md) · [Try one question without the solution](../v5/diversity/question.md) · [Test the measurements](../v5/diversity/check.py)
 

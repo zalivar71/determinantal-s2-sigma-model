@@ -2,7 +2,7 @@
 
 **One field. One action. How much of physics follows?**
 
-**[Release 5.4.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.4.0) · Where Memory Resides** · [Evidence through study 975](v5/STATUS.md) · [Results and limits](v5/memory/README.md)
+**[Release 5.5.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.5.0) · What Stays Behind?** · [Evidence through study 1105](v5/STATUS.md) · [Results and limits](v5/transit/LIMITS.md)
 
 [Explore the memory test](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/memory/) · [Run the response test](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/response/) · [Compare environments](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/environment/) · [Interactive lab](https://zalivar71.github.io/determinantal-s2-sigma-model/) · [Cite this version](#citation)
 
@@ -10,9 +10,15 @@ Imagine a unit arrow at every point in space. One equation governs how the arrow
 
 We start with a single field taking values on the unit sphere S², the determinantal action at α = 0 and flat spacetime. We specify the initial disturbance and the surrounding field. **No observed particle has been identified.** [All seven physics goals remain open.](v5/JOINT.md)
 
+**Did the wave stay?** At time 18 the central work contrast is about 68%. By time 40 it is about 1–2%. In a separate experiment three centres start at a common rate and a faster region forms between them. [Move through time](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/transit/) · [Rebuild the second experiment](v5/transit/README.md)
+
+**Can a wave pass on a trace of an earlier meeting?** Two predictions distinguish a change of direction that a comparison of lengths largely misses. [Test the predictions](v5/return/RELAY.md)
+
+**Does the same work come back twice?** Some marked work does. Even a prescribed moving pattern can give a larger return. [Compare three histories](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/return/) · [See the controls](v5/return/EVIDENCE.md)
+
 **What travels with a ring?** Change the inside of a moving ring and its response can reverse. Change only the surroundings and it can keep its sign. A second experiment starts with a smooth pulse and shows how much the result depends on where we draw the boundary. [Try both tests](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/response/) · [See the numbers and limits](v5/memory/README.md).
 
-[Download the full edition, pocket kit, update from 5.3 or 20 independent questions](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.4.0)
+[Compare four tubes](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/selection/) · [Full archive, pocket kit, 5.4 update and 23 independent problems](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.5.0)
 
 ## Choose a route
 
@@ -22,13 +28,19 @@ We start with a single field taking values on the unit sphere S², the determina
 | Check the physics | [Field equation](guide/equation.md) and [assumptions](v5/ASSUMPTIONS.md) | [Compare the claims](guide/map.md) with [measurements](v5/BENCHMARKS.md) |
 | Repeat a calculation | [Check one number](guide/verify.md) | [Run a field experiment](v5/reproduction/README.md) or [attempt a derivation independently](v5/ASK.md) |
 
-## What changed in 5.4?
+## What can the same totals hide?
+
+Four linked tubes start with the same total index. With one polarity order all six links remain at the last comparison. With another order no pair links remain. Starting with the opposite background rotation swaps these outcomes. This was measured over a finite time. [Inspect both orders](v5/selection/README.md) or [derive the five classes](v5/BLIND/order.md).
+
+The new atlas has [25 experiment records](v5/lineage/README.md) and 27 starting forms. A separate test finds an initial momentum response ratio near 3451 when the work ratio is tuned to 1836. One number cannot substitute for the other. Run `python3 -IBS -O v5/selection/check.py` from this folder.
+
+## Previous release 5.4
 
 **A shape can be easier to recover than a current.** Send a pulse through two bands. Reverse their order. In three dimensions the measured radius at the last observation changes by 31% and 29% on two grids. Which part carries the difference?
 
 In a separate test with axial symmetry, transferring the core and its surrounding layer together reproduces the radius contrast at four positions within 3% on each mesh. The same transfer misses a current and work contrast by about 28%. The full radius signals themselves differ by 11.16% across meshes. [Try the comparison](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/memory/) or [check the numbers](v5/memory/README.md).
 
-The atlas still has **27 forms and 17 experiment records**. We have stronger tests for distinguishing histories. A continuously surviving, independently identified particle remains open.
+That edition contained **27 forms and 17 experiment records**. We have stronger tests for distinguishing histories. A continuously surviving, independently identified particle remains open.
 
 ## Earlier results from 5.3
 
@@ -57,7 +69,7 @@ Look for `PASS reduced observations. No new time evolution.` This checks the rec
 ## Where to look
 
 - **Introduction** · [Guide](guide/README.md) · [Lab](lab/README.md) · [Flight of a prepared ring](guide/flight.svg) · [Using AI](guide/ai.md)
-- **Results** · [17 experiment records](v5/lineage/README.md) · [Reproduction](v5/reproduction/README.md) · [Interactive reader](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/reader.html). The tree groups forms by composition. Adjacent branches imply no ancestry.
+- **Results** · [25 experiment records](v5/lineage/README.md) · [Reproduction](v5/reproduction/README.md) · [Interactive reader](https://zalivar71.github.io/determinantal-s2-sigma-model/v5/reader.html). The tree groups forms by composition. Adjacent branches imply no ancestry.
 - **Mathematics** · [Worked derivations](v5/BLIND/README.md) include answers. For a blind attempt, start with [a question alone](v5/ASK.md).
 - **Physical interpretations** · [Current reviews of ten topics](v5/HISTORY.md) in `v5/docs/`. [Earlier monographs](docs/README.md) in `docs/` retain their historical claims.
 
@@ -86,12 +98,13 @@ Look for `PASS reduced observations. No new time evolution.` This checks the rec
 
 ## Citation
 
-For 5.4.0 cite the tagged GitHub release. Earlier DOIs refer to their respective versions.
+For 5.5.0 cite the tagged GitHub release. Earlier DOIs refer to their respective versions.
 
 Vladimir Zuikov, *S² — The Determinantal S² Sigma Model*. Cite the version you used. [Citation metadata](CITATION.cff) · [All fifth-edition versions](https://doi.org/10.5281/zenodo.25755030)
 
 | Release | Date | Coverage | Version DOI |
 |---|---|---|---|
+| [5.5.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.5.0) | 2027-01-02 | Through 1105 | GitHub tag |
 | [5.4.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.4.0) | 2027-01-01 | Through 975 | GitHub tag |
 | [5.3.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.3.0) | 2026-12-31 | Through 946 | GitHub tag |
 | [5.2.0](https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.2.0) | 2026-12-31 | Through 871 | [10.5281/zenodo.25825886](https://doi.org/10.5281/zenodo.25825886) |

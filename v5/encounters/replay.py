@@ -17,15 +17,15 @@ def one(n):
 if __name__=='__main__':
     args=sys.argv[1:]
     if args==['--all']:
-        ids=list(range(725,976))
+        ids=list(range(725,1106))
     elif args and args[0]=='--child':
-        need(len(args)==2 and 725<=int(args[1])<=975,'invalid child')
+        need(len(args)==2 and 725<=int(args[1])<=1105,'invalid child')
         one(int(args[1]))
         sys.exit(0)
     else:
         ids=[int(x) for x in args] if args else [750,756,767]
     env=dict(os.environ,OPENBLAS_NUM_THREADS='1',VECLIB_MAXIMUM_THREADS='1',OMP_NUM_THREADS='1')
     for n in ids:
-        need(725<=n<=975,'invalid study')
+        need(725<=n<=1105,'invalid study')
         subprocess.run([sys.executable,'-IB','-O',str(Path(__file__).resolve()),'--child',str(n)],check=True,env=env)
     print('PASS',len(ids),'examples. No volume evolution.')

@@ -1,6 +1,12 @@
 # S2D-02 · Waves, fronts and packets
 
-### Reading through 975 · What survives a common front?
+### Reading through 1105 · What survives a common front?
+
+The outgoing signal depends on the earlier configuration. A clipped observation window cannot determine the origin of its work (1105).
+
+Equal incoming paths can have zero first response and leave a nonzero response after meeting. Removing the endpoint contribution still leaves a leading term for the circular family.
+
+The two transverse displacements in the smooth launch have distinct reflection characters. Symmetry fixes sign changes without requiring nonzero amplitudes.
 
 Studies 947–949 test outgoing signals and the limits of matching one-point data. Equal local statistics need not give the same transmitted probe.
 

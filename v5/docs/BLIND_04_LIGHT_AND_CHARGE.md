@@ -3,7 +3,13 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 1 January 2027 · 5.4.0 · through 975**
+**Working review · 2 January 2027 · 5.5.0 · through 1105**
+
+A prescribed static contact can produce an inverse-square response (1095). Its source strength and sign are inputs. A universal charge law remains open. [Evidence and limits](../transit/LIMITS.md)
+
+Study 1054 gives opposite integrated internal excesses at leading order in a prepared open geometry. A long-range charge law is still missing. [Return tests](../return/README.md) · [Controls](../return/EVIDENCE.md)
+
+Reversing the medium exchanges geometric outcomes. A polarity sign has not supplied a universal electric charge or a radial force law. [New measurements](../selection/README.md) · [Study index](../encounters/INDEX.md)
 
 The current and work combination depends on the outer region. No universal inverse-square interaction follows from its mixed contrast. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 

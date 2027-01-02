@@ -3,7 +3,13 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 1 January 2027 · 5.4.0 · through 975**
+**Working review · 2 January 2027 · 5.5.0 · through 1105**
+
+The new time bound uses endpoint homogeneity and smooth evolution. Neither a change in the action nor a fitted threshold enters the planar tests. [Evidence and limits](../transit/LIMITS.md)
+
+The measured return depends on the specified observable and preparation. The determinant law and the flat background remain explicit inputs. [Return tests](../return/README.md) · [Controls](../return/EVIDENCE.md)
+
+All new examples keep the zero-regulator field law. Dependence on ordering within a fixed law does not establish uniqueness of that law. [New measurements](../selection/README.md) · [Study index](../encounters/INDEX.md)
 
 All region comparisons hold the action fixed. Study 960 restricts joint pressure and work readings without selecting a new regulator. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 

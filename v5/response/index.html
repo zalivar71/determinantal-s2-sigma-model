@@ -6,7 +6,7 @@
 a{color:#8adcff}header,nav,.stats,.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}header{justify-content:space-between;border-bottom:1px solid #2b4157;padding-bottom:15px}h1{font-size:clamp(29px,4.2vw,46px);line-height:1.13;letter-spacing:-.035em;margin:28px 0 12px}p{max-width:80ch;color:#c5d6e5}h2{font-size:21px;margin:12px 0}button,select{cursor:pointer;background:#12243a;color:white;font:inherit;border:1px solid #43607f;border-radius:8px;padding:8px 13px}button[aria-pressed=true]{color:#031324;background:#88e1ff;border-color:#88e1ff}
 .stats>div{flex:1;min-width:130px}strong{font-variant-numeric:tabular-nums;color:#8ce5ff;display:block;font-size:23px}small,.key,footer{font-size:14px;color:#acc2da}section{border:1px solid #2a435f;border-radius:14px;background:#0d1c30;margin-top:18px;padding:clamp(12px,2.4vw,26px)}svg{width:100%;display:block;overflow:visible}input{width:100%;accent-color:#89dfff}label{display:block}.row{justify-content:space-between}.note{border-left:3px solid #ffbd7e;padding-left:14px;margin:18px 0}footer{margin-top:24px}table{width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse;font-size:clamp(12px,2vw,16px)}td,th{text-align:right;border-bottom:1px solid #2b4157;padding:9px 3px}td:first-child,th:first-child{text-align:left}nav button{flex:auto}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ffca84;outline-offset:3px}
 </style>
-<header><b>S² &nbsp; / &nbsp; 5.4.0</b><a href="../lineage/index.html">Family tree</a><a href="../environment/index.html">Environment</a></header>
+<header><b>S² &nbsp; / &nbsp; 5.5.0</b><a href="../lineage/index.html">Family tree</a><a href="../environment/index.html">Environment</a></header>
 <h1>Where does the response come from?</h1>
 <p>Change the centre or its surroundings. Then send a second wave. These experiments test two different questions in the same field equation.</p>
 <nav><button id="s">01 · A prepared sign</button><button id="r">02 · A previous encounter</button></nav>
@@ -295,7 +295,7 @@ if(location.hostname==='zalivar71.github.io' && location.pathname.startsWith('/d
   for(const a of el.querySelectorAll('a[href]')){
    const u=new URL(a.href,location.href);
    if(u.origin===location.origin && u.pathname.startsWith(root) && /[.](md|py|json|cpp|txt|png)$/.test(u.pathname)){
-    a.href='https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.4.0/'+u.pathname.slice(root.length)+u.hash;
+    a.href='https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.5.0/'+u.pathname.slice(root.length)+u.hash;
    }
   }
  }

@@ -9,9 +9,9 @@ authors:
     orcid: "https://orcid.org/0009-0006-5973-0085"
 license: "MIT"
 repository-code: "https://github.com/zalivar71/determinantal-s2-sigma-model"
-version: "5.4.0"
-date-released: 2027-01-01
-url: "https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.4.0"
+version: "5.5.0"
+date-released: 2027-01-02
+url: "https://github.com/zalivar71/determinantal-s2-sigma-model/releases/tag/v5.5.0"
 keywords:
   - "determinantal sigma model"
   - "S^2 wave maps"

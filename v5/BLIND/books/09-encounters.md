@@ -1,6 +1,12 @@
 # S2D-09 · Encounters, release and memory · extended reading
 
-### Reading through 975 · Can a sign pass without net work transfer?
+### Reading through 1105 · Can a sign pass without net work transfer?
+
+A fixed disk can show an early excess and nearly lose it after transit. Compare with and without a pulse on each preparation separately.
+
+For a symmetric longitudinal encounter, the linear coefficient of the leading transfer polynomial is 15 while its evaluation at one is 8. The residual ratio is family specific. A subsequent probe can distinguish histories with matched first readings (1055 and the two-contact test).
+
+In study 1034 the return of a shape need not return the three internal values to the same orientation. The result requires the permitted paths and does not specify their free production.
 
 Study 973 treats arrival counts. For a signed second input, use the mixed difference of four histories to separate order sensitivity from either label alone.
 

@@ -1,6 +1,12 @@
 # S2D-01 · Reference states and changes of frame
 
-### Reading through 975 · Which frame carries a sign?
+### Reading through 1105 · Which frame carries a sign?
+
+The two endpoint cones constrain preparation time from both ends (1103). A new steady rate cannot be inserted across an arbitrary smooth seam (1100).
+
+Changing the remote data at one instant gives a new initial value problem. Time in such a branch must be reported separately.
+
+In the four-tube comparison reversing the supplied rotation exchanges the outcomes of two orders. Each evolution starts separately. Continuation across a rate change remains open.
 
 Studies 962–963 distinguish an arbitrarily long finite preparation from a single history that persists for all times. A larger transverse support can carry a larger cost.
 

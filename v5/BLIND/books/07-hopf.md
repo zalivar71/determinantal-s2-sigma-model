@@ -1,6 +1,12 @@
 # S2D-07 · A unit link and its internal states · extended reading
 
-### Reading through 975 · Can an exterior variation change a global moment?
+### Reading through 1105 · Can an exterior variation change a global moment?
+
+Counting planar windings does not supply a three-dimensional linking invariant. A finite record cannot certify the limiting number of concentrations (1093).
+
+Counting components and summing absolute links describes a sampled inverse image. The test alone cannot give a complete signed invariant on the entire history.
+
+The signed cross sum for four initially linked tubes is the square of half the alternating sum of polarities for the specified handedness. See the worked four-position problem.
 
 A north-pole face count gives no linking number without an oriented reconstruction and the required boundary control.
 

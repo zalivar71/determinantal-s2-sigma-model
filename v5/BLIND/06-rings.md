@@ -1,6 +1,12 @@
 # S2D-06 · Rings and closed currents
 
-### Reading through 975 · Four detections or one persistent curve?
+### Reading through 1105 · Four detections or one persistent curve?
+
+For the prepared planar target, changing the observation radius changes the late signed contrast. A return count is insufficient for persistence.
+
+The sequence 9 to 11 to 9 to 11 to 9 occurs for positive marked weight under both evolving and prescribed translating flows. It does not distinguish autonomous renewal.
+
+Distinguish a loop detected at consecutive samples from a single history of regular preimages. At exceptional times a change of triangulation can change the number of short components.
 
 At equal axial positions the joint transfer of two regions recovers a radius contrast on two meshes. The absolute contrasts still differ by 11.16%. See the three-region decomposition in this volume set.
 

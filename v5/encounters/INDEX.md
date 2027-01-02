@@ -1,4 +1,4 @@
-# 251 numerical studies after 724
+# 381 numerical studies after 724
 
 [Diversity and internal structure](../diversity/README.md) · Follow the missing-motion question through 785, 794 and 795–798. Compare the weak wave histories in 787 and 790–792 separately.
 
@@ -271,3 +271,133 @@ These are guides to specific constructions. Each row opens the actual numerical 
 | 973 | Two interval operations and arrival counts. | [Code](studies/s973.py) | [Data](studies/s973.json) |
 | 974 | Repeating a composite observation in a ball. | [Code](studies/s974.py) | [Data](studies/s974.json) |
 | 975 | Observation on a single exterior sphere. | [Code](studies/s975.py) | [Data](studies/s975.json) |
+| 976 | Rigidity and splitting at equal work. | [Code](studies/s976.py) | [Data](studies/s976.json) |
+| 977 | Reversal of an annular stability test. | [Code](studies/s977.py) | [Data](studies/s977.json) |
+| 978 | Mechanical equality and substitution at the next encounter. | [Code](studies/s978.py) | [Data](studies/s978.json) |
+| 979 | When a further observation permits substitution. | [Code](studies/s979.py) | [Data](studies/s979.json) |
+| 980 | Loss of information in a sequence of layers. | [Code](studies/s980.py) | [Data](studies/s980.json) |
+| 981 | Different assemblies with the same mechanical history. | [Code](studies/s981.py) | [Data](studies/s981.json) |
+| 982 | Changing the surroundings twice during motion. | [Code](studies/s982.py) | [Data](studies/s982.json) |
+| 983 | A complete passage with purely temporal rotation. | [Code](studies/s983.py) | [Data](studies/s983.json) |
+| 984 | A shape that hides the order of two encounters. | [Code](studies/s984.py) | [Data](studies/s984.json) |
+| 985 | Identical snapshots with different connections. | [Code](studies/s985.py) | [Data](studies/s985.json) |
+| 986 | Excursions of a complete line between observations. | [Code](studies/s986.py) | [Data](studies/s986.json) |
+| 987 | Coupled transfer at several frequencies. | [Code](studies/s987.py) | [Data](studies/s987.json) |
+| 988 | Closure without a common direction. | [Code](studies/s988.py) | [Data](studies/s988.json) |
+| 989 | Cost of a transverse internal integral over time. | [Code](studies/s989.py) | [Data](studies/s989.json) |
+| 990 | A moving window at zero total momentum. | [Code](studies/s990.py) | [Data](studies/s990.json) |
+| 991 | Why endpoint neighbourhoods cannot identify ring histories. | [Code](studies/s991.py) | [Data](studies/s991.json) |
+| 992 | One line at each end and the possibility of replacement. | [Code](studies/s992.py) | [Data](studies/s992.json) |
+| 993 | Work retained by a newly formed ring. | [Code](studies/s993.py) | [Data](studies/s993.json) |
+| 994 | Empty intersection at identical density and flux. | [Code](studies/s994.py) | [Data](studies/s994.json) |
+| 995 | Area at changing resolution and cost. | [Code](studies/s995.py) | [Data](studies/s995.json) |
+| 996 | Cost of two currents on a rotating background. | [Code](studies/s996.py) | [Data](studies/s996.json) |
+| 997 | Sharp boundary ratio and edge cost. | [Code](studies/s997.py) | [Data](studies/s997.json) |
+| 998 | Joint cost and free transport of closed network measurements. | [Code](studies/s998.py) | [Data](studies/s998.json) |
+| 999 | A local transfer between circles and its exact imitation. | [Code](studies/s999.py) | [Data](studies/s999.json) |
+| 1000 | Mutual deflection of two persistent transitions. | [Code](studies/s1000.py) | [Data](studies/s1000.json) |
+| 1001 | Longitudinal restriction and transverse momentum exchange. | [Code](studies/s1001.py) | [Data](studies/s1001.json) |
+| 1002 | Changing the transverse shape of an outgoing signal. | [Code](studies/s1002.py) | [Data](studies/s1002.json) |
+| 1003 | Exchange of a complete output and response of its parts. | [Code](studies/s1003.py) | [Data](studies/s1003.json) |
+| 1004 | Memory in one separated arc. | [Code](studies/s1004.py) | [Data](studies/s1004.json) |
+| 1005 | Changing background rate at a fixed momentum increment. | [Code](studies/s1005.py) | [Data](studies/s1005.json) |
+| 1006 | Response of a full return to a change of rate. | [Code](studies/s1006.py) | [Data](studies/s1006.json) |
+| 1007 | Which return constraints survive different observation windows. | [Code](studies/s1007.py) | [Data](studies/s1007.json) |
+| 1008 | From a local reading to a closed measurement. | [Code](studies/s1008.py) | [Data](studies/s1008.json) |
+| 1009 | Two shells reading each other. | [Code](studies/s1009.py) | [Data](studies/s1009.json) |
+| 1010 | Reading the first output before a second encounter. | [Code](studies/s1010.py) | [Data](studies/s1010.json) |
+| 1011 | Repeated readings after passage through the centre. | [Code](studies/s1011.py) | [Data](studies/s1011.json) |
+| 1012 | Reconstruction from a segment of a probe. | [Code](studies/s1012.py) | [Data](studies/s1012.json) |
+| 1013 | A pair with specified cores and the cost of separation. | [Code](studies/s1013.py) | [Data](studies/s1013.json) |
+| 1014 | Splitting two regions of finite volume. | [Code](studies/s1014.py) | [Data](studies/s1014.json) |
+| 1015 | Instantaneous and prolonged separation. | [Code](studies/s1015.py) | [Data](studies/s1015.json) |
+| 1016 | Coarse measurements of oriented patches. | [Code](studies/s1016.py) | [Data](studies/s1016.json) |
+| 1017 | A finite number of oriented areas on one map. | [Code](studies/s1017.py) | [Data](studies/s1017.json) |
+| 1018 | Sufficient data for the next encounter. | [Code](studies/s1018.py) | [Data](studies/s1018.json) |
+| 1019 | Reading an area beyond a hidden encounter. | [Code](studies/s1019.py) | [Data](studies/s1019.json) |
+| 1020 | Separating internal motion from advection. | [Code](studies/s1020.py) | [Data](studies/s1020.json) |
+| 1021 | Changing axis and accelerating centre. | [Code](studies/s1021.py) | [Data](studies/s1021.json) |
+| 1022 | Projections constrained by the map. | [Code](studies/s1022.py) | [Data](studies/s1022.json) |
+| 1023 | One winding about a moving line. | [Code](studies/s1023.py) | [Data](studies/s1023.json) |
+| 1024 | Distinguishing the order of two circuits. | [Code](studies/s1024.py) | [Data](studies/s1024.json) |
+| 1025 | Spatial circuits from delays in actual passages. | [Code](studies/s1025.py) | [Data](studies/s1025.json) |
+| 1026 | Compressing a pattern and its internal current. | [Code](studies/s1026.py) | [Data](studies/s1026.json) |
+| 1027 | Time between two complete concentrations. | [Code](studies/s1027.py) | [Data](studies/s1027.json) |
+| 1028 | Linked lines at identical work density. | [Code](studies/s1028.py) | [Data](studies/s1028.json) |
+| 1029 | Three centres and a late response. | [Code](studies/s1029.py) | [Data](studies/s1029.json) |
+| 1030 | Three internal axes from one work density. | [Code](studies/s1030.py) | [Data](studies/s1030.json) |
+| 1031 | Residence in a moving region. | [Code](studies/s1031.py) | [Data](studies/s1031.json) |
+| 1032 | One pattern at different background rates. | [Code](studies/s1032.py) | [Data](studies/s1032.json) |
+| 1033 | Combining two transitions. | [Code](studies/s1033.py) | [Data](studies/s1033.json) |
+| 1034 | Return of the shape of separated values. | [Code](studies/s1034.py) | [Data](studies/s1034.json) |
+| 1035 | A local mark separates recurrence from transit. | [Code](studies/s1035.py) | [Data](studies/s1035.json) |
+| 1036 | Dispersal costs and a concentration bound. | [Code](studies/s1036.py) | [Data](studies/s1036.json) |
+| 1037 | Returning momentum with a changing map. | [Code](studies/s1037.py) | [Data](studies/s1037.json) |
+| 1038 | Layer signs and a moving remainder. | [Code](studies/s1038.py) | [Data](studies/s1038.json) |
+| 1039 | Separating radial preparations by a central trace. | [Code](studies/s1039.py) | [Data](studies/s1039.json) |
+| 1040 | Return through an emptied region. | [Code](studies/s1040.py) | [Data](studies/s1040.json) |
+| 1041 | A renewed flank and the next inflow. | [Code](studies/s1041.py) | [Data](studies/s1041.json) |
+| 1042 | Fixed totals near an extremal profile. | [Code](studies/s1042.py) | [Data](studies/s1042.json) |
+| 1043 | Replacing motion in a prescribed layer. | [Code](studies/s1043.py) | [Data](studies/s1043.json) |
+| 1044 | Matched budgets after a change of layer. | [Code](studies/s1044.py) | [Data](studies/s1044.json) |
+| 1045 | When a probe forgets an encounter. | [Code](studies/s1045.py) | [Data](studies/s1045.json) |
+| 1046 | Gradient contact and a local response. | [Code](studies/s1046.py) | [Data](studies/s1046.json) |
+| 1047 | A forced return of an outgoing radial pulse. | [Code](studies/s1047.py) | [Data](studies/s1047.json) |
+| 1048 | A second departure versus an internal reserve. | [Code](studies/s1048.py) | [Data](studies/s1048.json) |
+| 1049 | Inferring inflow from two internal records. | [Code](studies/s1049.py) | [Data](studies/s1049.json) |
+| 1050 | Motion without selecting a carrier. | [Code](studies/s1050.py) | [Data](studies/s1050.json) |
+| 1051 | Reachable responses under small perturbations. | [Code](studies/s1051.py) | [Data](studies/s1051.json) |
+| 1052 | One passage reveals hidden higher orders. | [Code](studies/s1052.py) | [Data](studies/s1052.json) |
+| 1053 | Finite probes and an undetectable interface. | [Code](studies/s1053.py) | [Data](studies/s1053.json) |
+| 1054 | Signed transfer between two outgoing parts. | [Code](studies/s1054.py) | [Data](studies/s1054.json) |
+| 1055 | Two-sided relay and a control with a different outcome. | [Code](studies/s1055.py) | [Data](studies/s1055.json) |
+| 1056 | Prediction from a finite history. | [Code](studies/s1056.py) | [Data](studies/s1056.json) |
+| 1057 | Contact with an outgoing disturbance. | [Code](studies/s1057.py) | [Data](studies/s1057.json) |
+| 1058 | Angular dependence of contact. | [Code](studies/s1058.py) | [Data](studies/s1058.json) |
+| 1059 | Source left after subtraction. | [Code](studies/s1059.py) | [Data](studies/s1059.json) |
+| 1060 | Rotating sources and their response. | [Code](studies/s1060.py) | [Data](studies/s1060.json) |
+| 1061 | Cancellation of the leading moment. | [Code](studies/s1061.py) | [Data](studies/s1061.json) |
+| 1062 | Projected winding and the choice of section. | [Code](studies/s1062.py) | [Data](studies/s1062.json) |
+| 1063 | Reflections in a compact preparation. | [Code](studies/s1063.py) | [Data](studies/s1063.json) |
+| 1064 | Separating rates of change. | [Code](studies/s1064.py) | [Data](studies/s1064.json) |
+| 1065 | Equal transport and distinct readings. | [Code](studies/s1065.py) | [Data](studies/s1065.json) |
+| 1066 | Paired records of a local history. | [Code](studies/s1066.py) | [Data](studies/s1066.json) |
+| 1067 | Resetting a middle region. | [Code](studies/s1067.py) | [Data](studies/s1067.json) |
+| 1068 | Repeated input and transfer. | [Code](studies/s1068.py) | [Data](studies/s1068.json) |
+| 1069 | Local round trips. | [Code](studies/s1069.py) | [Data](studies/s1069.json) |
+| 1070 | Sign choices at fixed data. | [Code](studies/s1070.py) | [Data](studies/s1070.json) |
+| 1071 | Return of a signed measurement. | [Code](studies/s1071.py) | [Data](studies/s1071.json) |
+| 1072 | Comparing paired sequences. | [Code](studies/s1072.py) | [Data](studies/s1072.json) |
+| 1073 | Independent prefixes and local settings. | [Code](studies/s1073.py) | [Data](studies/s1073.json) |
+| 1074 | Common changes of preparation. | [Code](studies/s1074.py) | [Data](studies/s1074.json) |
+| 1075 | Rate from a local reading. | [Code](studies/s1075.py) | [Data](studies/s1075.json) |
+| 1076 | Comparison with a local clock. | [Code](studies/s1076.py) | [Data](studies/s1076.json) |
+| 1077 | Disentangling two rates. | [Code](studies/s1077.py) | [Data](studies/s1077.json) |
+| 1078 | Moving endpoints. | [Code](studies/s1078.py) | [Data](studies/s1078.json) |
+| 1079 | Rate along an axis. | [Code](studies/s1079.py) | [Data](studies/s1079.json) |
+| 1080 | Low-speed encounter. | [Code](studies/s1080.py) | [Data](studies/s1080.json) |
+| 1081 | Width of a trace. | [Code](studies/s1081.py) | [Data](studies/s1081.json) |
+| 1082 | Odd part of the shell response. | [Code](studies/s1082.py) | [Data](studies/s1082.json) |
+| 1083 | Radial rest condition. | [Code](studies/s1083.py) | [Data](studies/s1083.json) |
+| 1084 | Separating a marked centre from a work centre. | [Code](studies/s1084.py) | [Data](studies/s1084.json) |
+| 1085 | Return across an interval. | [Code](studies/s1085.py) | [Data](studies/s1085.json) |
+| 1086 | Transmission through a third encounter. | [Code](studies/s1086.py) | [Data](studies/s1086.json) |
+| 1087 | Single-shell balance. | [Code](studies/s1087.py) | [Data](studies/s1087.json) |
+| 1088 | Exterior probe test. | [Code](studies/s1088.py) | [Data](studies/s1088.json) |
+| 1089 | Lower bound for a return from radial deficits. | [Code](studies/s1089.py) | [Data](studies/s1089.json) |
+| 1090 | Rate in the gap between regions. | [Code](studies/s1090.py) | [Data](studies/s1090.json) |
+| 1091 | Angular barriers. | [Code](studies/s1091.py) | [Data](studies/s1091.json) |
+| 1092 | Shared inertia test. | [Code](studies/s1092.py) | [Data](studies/s1092.json) |
+| 1093 | Late concentration from two and three work samples. | [Code](studies/s1093.py) | [Data](studies/s1093.json) |
+| 1094 | Impulse carried by one late concentration. | [Code](studies/s1094.py) | [Data](studies/s1094.json) |
+| 1095 | Static response to prescribed sources. | [Code](studies/s1095.py) | [Data](studies/s1095.json) |
+| 1096 | Collective rotation. | [Code](studies/s1096.py) | [Data](studies/s1096.json) |
+| 1097 | Cost of turning. | [Code](studies/s1097.py) | [Data](studies/s1097.json) |
+| 1098 | Rotation shared between regions. | [Code](studies/s1098.py) | [Data](studies/s1098.json) |
+| 1099 | Reflected histories and the gap. | [Code](studies/s1099.py) | [Data](studies/s1099.json) |
+| 1100 | Compatibility of two rigid rates across a seam. | [Code](studies/s1100.py) | [Data](studies/s1100.json) |
+| 1101 | Time needed to sweep a layer. | [Code](studies/s1101.py) | [Data](studies/s1101.json) |
+| 1102 | Transport subject to both endpoint constraints. | [Code](studies/s1102.py) | [Data](studies/s1102.json) |
+| 1103 | Joint bound on the time to fill a ball. | [Code](studies/s1103.py) | [Data](studies/s1103.json) |
+| 1104 | A transverse cut and its limits. | [Code](studies/s1104.py) | [Data](studies/s1104.json) |
+| 1105 | Origin of work measured in a finite window. | [Code](studies/s1105.py) | [Data](studies/s1105.json) |

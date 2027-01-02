@@ -3,7 +3,13 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 1 January 2027 · 5.4.0 · through 975**
+**Working review · 2 January 2027 · 5.5.0 · through 1105**
+
+Three prepared planar centres give a nonzero residual after single and pair controls. The incoming wave comparison does not certify an additional bound constituent. [Evidence and limits](../transit/LIMITS.md)
+
+Eight prepared tubes retain all 28 pair links in two early samples. The next failing interval rules out a binding inference from this run. [Return tests](../return/README.md) · [Controls](../return/EVIDENCE.md)
+
+Four prepared lines retain six links for one polarity order while another loses the links in the measured window. Binding energy, spontaneous assembly and a dissociation threshold remain open. [New measurements](../selection/README.md) · [Study index](../encounters/INDEX.md)
 
 A joint transfer can differ from a sum of transfers. That observation supplies no binding energy or stable constituent count. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 

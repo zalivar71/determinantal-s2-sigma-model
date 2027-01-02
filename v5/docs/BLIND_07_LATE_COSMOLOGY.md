@@ -3,7 +3,13 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 1 January 2027 · 5.4.0 · through 975**
+**Working review · 2 January 2027 · 5.5.0 · through 1105**
+
+A common initial rate need not stay locally uniform. The planar transient supplies no cosmological history or independently calibrated present rate. [Evidence and limits](../transit/LIMITS.md)
+
+The square of the tilt is sensitive to the initial exterior and to periodicity. The profile comparison supplies no history of the ambient rate. [Return tests](../return/README.md) · [Controls](../return/EVIDENCE.md)
+
+Rates 0 and ±0.4 are supplied in separate histories. The exchange of endpoints supplies no law for selecting the current epoch or its expansion rate. [New measurements](../selection/README.md) · [Study index](../encounters/INDEX.md)
 
 Study 963 distinguishes arbitrarily long finite transverse preparations from one unforced history of unlimited duration. A cosmological history is still an input. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 

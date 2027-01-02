@@ -1,8 +1,42 @@
 # S² · What changed and where to test it
 
-**5.4 · [Where does the memory reside?](memory/README.md)** Change the core, layer and exterior separately. [Compare the errors](memory/index.html) · [Derive the test](BLIND/memory.md). The new measurements extend R. No species or external calibration has been added.
+**5.5.0 · [What comes back?](return/README.md)** · [Three histories](return/index.html) · [Order and response](selection/README.md) · [Status through study 1105](STATUS.md). The 3D records are saved measurements.
 
-## Progress through study 975
+## What stays behind?
+
+[Two experiments](transit/README.md) · [Move through time](transit/index.html) · [Try the independent problem](BLIND_START/concentration.md) · [Worked argument](BLIND/concentration.md)
+
+- With a pulse, the early 68% work contrast inside radius 9.2 falls to about 1–2% by time 40. Changing the radius to 17.5 gives about 24–25%. A fourth retained constituent is unverified.
+- Without a probe, three separated centres develop a faster region between them. The work rises twice with opposite signs of the excess moment. The [CPU example](transit/field.cpp) evolves this second planar preparation from the field itself.
+- [Studies 1056–1105](encounters/INDEX.md) extend the tests to local readings, transport and limiting concentrations. [What the evidence permits](transit/LIMITS.md) separates the model from changes of preparation or action.
+
+## Repeated crossings
+
+[Return and response](return/README.md) · [Interactive comparison](return/index.html) · [Methods and limitations](return/EVIDENCE.md)
+
+- R2 follows repeated passages of marked work. A translating control gives more returns. RT measures a quieter layer after a different trim. The observations cannot be joined into one lifetime.
+- W8 retains 28 absolute unit links in two early samples. A determinant failure ends the test. X2 measures a residual in two equal waves after subtracting their endpoint displacement.
+- A 3D profile comparison falls from 10.84 to 4.37 when the initial integral includes the whole cube. It measures squared tilt.
+- [Two forecasts](return/RELAY.md) distinguish the influence of a previous meeting from the response to a fresh input. Study 1055 gives a separate finite-order construction and its counterexample.
+- Studies 1035–1055 extend the tests of return, observation and transfer. [Try the new question](BLIND_START/recross.md) before opening the [derivation](BLIND/recross.md).
+
+## Also included
+
+- W4 compares prepared four-tube orders. The rotation sign exchanges the two endpoints at fixed geometry. A stopped numerical history gives no lifetime.
+- O1 records two displacements after a smooth launch. Both probes were supplied at the start.
+- A second regional-transfer grid retains the sharp difference between a current combination and the radius.
+- The initial trace response rejects a tuned work ratio as a proxy for inertia for these data.
+- The [study index](encounters/INDEX.md) adds 976–1105. Run all 381 examples separately from the saved 3D reductions. The [four-position exercise](BLIND_START/order.md) can be attempted before reading the calculation.
+
+The field law and the seven open physical goals are unchanged. The atlas has 25 experiment records and 27 starting forms. Five classes here describe preparations within a comparison.
+
+**Limits of inference.** [1028](encounters/studies/s1028.py) compares links at identical work density. [1031](encounters/studies/s1031.py) concerns complete support in two moving windows. A near-total fraction is a different hypothesis. [1034](encounters/studies/s1034.py) separates shape return from internal orientation for prescribed paths. None supplies a universal interaction.
+
+**Main gap.** Can one and the same freely formed body be followed through a change in its surroundings and then measured independently for inertia and response? Neither the prepared four-tube comparison nor the two displacements answers this.
+
+[Earlier regional tests](memory/index.html) · [Derive the contrast](BLIND/memory.md) · [Second grid](selection/README.md)
+
+## Previous comparison through study 975
 
 | Question | Strongest new evidence | Remaining gap |
 |---|---|---|
@@ -16,7 +50,7 @@
 | Are the forms identified? | The same 27 forms and 17 records now have a stronger test for R. | No new identification or common external scale. |
 | What can be falsified next? | The radius and current respond differently to the transfer. | Check joint transfers, seam dependence and timing in 3D. |
 
-**Two scope checks.** All seven physical goals remain open. The field law stays fixed. The preparations and observation windows vary. Recomputing [251 examples](encounters/INDEX.md) and remeasuring [saved trajectories](memory/README.md) answer different reproducibility questions.
+**Two scope checks.** All seven physical goals remain open. The field law stays fixed. The preparations and observation windows vary. Recomputing [381 examples](encounters/INDEX.md) and remeasuring [saved trajectories](memory/README.md) answer different reproducibility questions.
 
 For study [975](encounters/studies/s975.py), consider sufficiently small smooth histories near a constant exterior. With initial exterior data known beyond radius r₀, values on the entire sphere of radius R ≥ r₀ suffice for T > R + r₀ under the stated smallness conditions. With unknown exterior data, add the exterior normal derivative and take T > 2R. Values alone can conceal motion for any prescribed finite time in the latter class. No threshold equality is asserted here. The included numerical examples illustrate the argument. They do not prove the general result.
 
@@ -24,11 +58,9 @@ For study [975](encounters/studies/s975.py), consider sufficiently small smooth 
 
 **Three open tests.** The fifth input joins in two resolved histories, but reversing it loses numerical validity at the transition. A second ring appearance depends on the earlier surroundings. The same work has yet to be tracked continuously. An early sign effect in extended columns still requires a matched test with two surviving compact outputs. [See the numerical comparison](environment/EVIDENCE.md) · [Recompute studies 725–975](encounters/INDEX.md).
 
-**5.4.0 · Where memory resides** · [Status through study 975](memory/README.md) · [Compare the records](environment/index.html) · [Independent question 20](ASK.md)
-
 **How much stayed?** For R, under the causal transport assumptions, at least 54.33% of the work stays inside a moving radius of 28 throughout times 24–144. At radius 48 the bound is 51.74% throughout 0–288. At radius 14 the full interval 0–288 remains uncertified. [Recompute the bound](environment/EVIDENCE.md).
 
-**5.4.0 · 1 January 2027 · through study 975.** One unit field, zero regulator, specified flat spacetime. The exterior and preparation are inputs. A named topic is a question about a candidate. No physical species has been identified.
+**5.5.0 · 2 January 2027 · through study 1105.** One unit field, zero regulator, specified flat spacetime. The exterior and preparation are inputs. A named topic is a question about a candidate. No physical species has been identified.
 
 [Start simply](README.md) · [Family tree](lineage/index.html) · [Passport audit](lineage/METHOD.md) · [Field experiments](reproduction/README.md) · [Independent attempts](ASK.md)
 

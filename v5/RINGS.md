@@ -2,7 +2,7 @@
 
 **5.4 · [Where does the memory reside?](memory/README.md)** Change the core, layer and exterior separately. [Compare the errors](memory/index.html) · [Derive the test](BLIND/memory.md). The new measurements extend R. No species or external calibration has been added.
 
-**5.4.0** · [Explore the family tree](lineage/index.html) · [Read the 17 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md)
+**5.5.0** · [Explore the family tree](lineage/index.html) · [Read the 25 passports](lineage/README.md) · [How the evidence was checked](lineage/METHOD.md)
 
 **5.1 · Diversity and internal structure.** [New evidence](diversity/README.md) · [Independent task](diversity/question.md) · [Verification scope](diversity/README.md#contrast). The historical inventory below keeps its original scope.
 

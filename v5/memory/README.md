@@ -1,5 +1,7 @@
 # Where does the memory reside?
 
+**5.5.0 · [What comes back?](../return/README.md)** · [Three histories](../return/index.html) · [Order and response](../selection/README.md) · [Status through study 1105](../STATUS.md). The 3D records are saved measurements.
+
 [Interactive comparison](index.html) · [Study index](../encounters/INDEX.md) · [Atlas](../lineage/README.md) · [Scope](../STATUS.md)
 
 **Supplement to R, the smooth start.** This is a new test of a preparation, not a new species. Replace parts of the field at the same time and ask which later readings can be recovered. The answer depends on the reading. The exterior matters even when the shape looks right.

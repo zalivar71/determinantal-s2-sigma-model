@@ -3,7 +3,13 @@
 [Topic index](../HISTORY.md) · [Current review](#current) · [Earlier analysis](#review) · Earlier text below retains its original scope.
 
 <a id="current"></a>
-**Working review · 1 January 2027 · 5.4.0 · through 975**
+**Working review · 2 January 2027 · 5.5.0 · through 1105**
+
+The static Green function for a specified source does not establish a universal coupling to the work of freely evolving bodies (1095). [Evidence and limits](../transit/LIMITS.md)
+
+Repeated near-boundary transport coexists with a much larger return in a translated control. It does not identify a universal source for deflection. [Return tests](../return/README.md) · [Controls](../return/EVIDENCE.md)
+
+Propagation on a prescribed background and producing that background with a localized source remain separate requirements. No common coupling to clocks, trajectories and rays follows from these preparations. [New measurements](../selection/README.md) · [Study index](../encounters/INDEX.md)
 
 Inferring the interior from ideal boundary observations in study 975 requires hypotheses on exterior data. This does not identify a universal gravitational source. [Protocol and limits](../memory/README.md) · [New studies](../encounters/INDEX.md)
 
