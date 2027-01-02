@@ -4,7 +4,7 @@
 *{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#143936;font:16px/1.53 system-ui,sans-serif}main{max-width:1220px;margin:auto;padding:2vw 4vw}a{color:#10665e;text-underline-offset:3px}header,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 header{border-bottom:1px solid #99b4ab;padding:10px 0}strong{font: bold 32px Georgia}h1,h2{font:normal clamp(30px,4vw,48px)/1.07 Georgia;margin:22px 0 12px}h2{font-size:clamp(23px,3vw,31px);margin-top:9px}h3,small{font:600 12px/1.5 system-ui;letter-spacing:1.3px;text-transform:uppercase}h3{margin:18px 0 5px}p{margin:5px 0 13px}select,button{font:inherit;color:inherit;background:transparent;border:1px solid #91aba5;border-radius:4px;padding:8px;cursor:pointer;max-width:100%}select{font-weight:600;background:white}button{font-size:14px;text-align:left;background:#fffefa}button:hover,button[aria-pressed=true]{background:#114840;color:white}button:focus-visible,select:focus-visible{outline:3px solid #d39248}.grid{display:grid;grid-template-columns: minmax(0,1.3fr) minmax(0,1fr);gap:clamp(15px,3vw,41px);margin:18px 0}.note{border-left:3px solid #ba572d;padding-left:13px}.steps{display:flex;gap:6px;flex-wrap:wrap}.lane{padding:10px 0;border-bottom:1px solid #c1ccc6;display:grid;grid-template-columns:54px auto;align-items:baseline}.lane small{color:#42645e}article{padding:20px;background:#e6eee8;border-radius:5px;align-self:start;position:sticky;top:8px;max-height:94vh;overflow:auto}#path{max-height:52vh;overflow:auto}.hot{color:#9e411d}#story{padding:12px 0}footer{margin:25px 0;padding-top:14px;border-top:1px solid #99b4ab} @media(max-width:770px){.grid{grid-template-columns:1fr}article{position:static;max-height:none}#path{max-height:32vh}main{padding:16px}select{width:100%}}
 </style>
-<main><header><strong>S²</strong><small>Fifth Edition · 5.4.0</small><a href="diversity/index.html">Field atlas</a><a href="reader.html">Explore measurements ↗</a><a href="STATUS.md">5.2 status</a></header>
+<main><header><strong>S²</strong><small>Fifth Edition · 5.5.0</small><a href="diversity/index.html">Field atlas</a><a href="reader.html">Explore measurements ↗</a><a href="STATUS.md">5.2 status</a></header>
 <h1>What follows from one field?</h1>
 <p>Begin with a smooth sphere-valued map on flat spacetime, positive determinant and zero regulator. Follow one question from the declared input to its first unresolved physical step.</p>
 <div class="row"><label for="domain">Choose a field of inquiry</label><select id="domain"></select></div>
@@ -55,7 +55,7 @@ if(location.hostname==='zalivar71.github.io' && location.pathname.startsWith('/d
   for(const a of el.querySelectorAll('a[href]')){
    const u=new URL(a.href,location.href);
    if(u.origin===location.origin && u.pathname.startsWith(root) && /[.](md|py|json|cpp|txt|png)$/.test(u.pathname)){
-    a.href='https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.4.0/'+u.pathname.slice(root.length)+u.hash;
+    a.href='https://github.com/zalivar71/determinantal-s2-sigma-model/blob/v5.5.0/'+u.pathname.slice(root.length)+u.hash;
    }
   }
  }
